@@ -1,0 +1,101 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+ 
+# repo recursively
+**/repo.lock
+**/.angular
+ 
+# compiled output
+**/dist
+**/tmp
+**/out-tsc
+ 
+# dependencies
+**/node_modules
+ 
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+ 
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+testem.log
+/typings
+ 
+# e2e
+/e2e/*.js
+/e2e/*.map
+ 
+# System Files
+.DS_Store
+Thumbs.db
+ 
+# Npm & Yarn
+npm-debug.*
+yarn-error.log
+ 
+/server/.vs
+/server/**/.vs
+/server/**/bin
+/server/**/obj
+/codegen/ca-cli.error.log
+/codegen/ca-cli.warning.log
+/codegen/model/c4modeler-index-*.index.json
+/codegen/generated-code-map.json
+ 
+Tenants/
+
+# Claude Local overrides
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/
+
+# DevTeam agent-team runtime state: scheduler lock, run log, jobs/messages/events
+.caep/agent-team/lock.json
+.caep/agent-team/runs.json
+.caep/agent-team/state.json
+
+# CAIP node AI session logs
+*.caip-context.log.md
+
+# CAIP AI run history
+.caep/pipeline/
+*.ai.trace.jsonl
+
+# CAIP AI Assistant
+.caep/assistant/exports/
+.caep/assistant/archives/
+.caep/assistant/auto-approvals.json
+.caep/reports/
+.caep/session-trace/
+
+# CAIP req-loop runtime
+.caep/req-loop/
+.caep/req-loop-beta/
+.caep/req-loop-driver.mcp.json
+
+# CAIP analysis notebook
+analysis-notes/.jobs.json
+analysis-notes/.inbox-feed.json
+analysis-notes/inbox/.taking/
+analysis-notes/inbox/.feeding-*
+
+# CAIP per-machine settings and caches
+.caep/local.json
+.caep/metadata-cache.json
+.vscode/streampulse-metadata.yaml
+.vscode/.caep-signal-*
+
+# Playwright
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache

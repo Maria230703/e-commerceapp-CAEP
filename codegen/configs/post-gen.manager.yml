@@ -1,0 +1,6 @@
+manager: post-gen  
+storageAdapter: "@caep/codegen-fs-adapters"
+seed: "@caep/codegen"
+serverOutputPath: ../server
+clientOutputPath: ../client
+modelData: ./model/**/*.@(yml|nomnoml)

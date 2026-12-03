@@ -1,0 +1,40 @@
+{
+  "name": "codegen",
+  "version": "1.0.0",
+  "description": "This project contains the Code Architects code generator.",
+  "dependencies": {
+    "@caep/codegen-core": "~3.3.15",
+    "@caep/codegen-fs-adapters": "~3.3.15",
+    "@caep/codegen": "~3.3.15",
+    "@caep/codegen-models": "~3.3.15",
+    "@caep/codegen-cli": "~3.3.15",
+    "@oclif/plugin-help": "^2.1.6",
+    "reflect-metadata": "^0.2.2",
+    "strip-json-comments": "~3.0.1",
+    "ts-node": "~8.3.0",
+    "typescript": "^5.7.2"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "clean": "del package-lock.json & rmdir /s /q dist & if exist node_modules rmdir /s /q node_modules",
+    "gen": "caep-codegen-cli gen --config configs/all.yml",
+    "gen.client": "caep-codegen-cli gen --config configs/client.yml",
+    "gen.client.format": "caep-codegen-cli gen --config configs/client.yml --format true",
+    "gen.format": "caep-codegen-cli gen --config configs/all.yml --format true",
+    "gen.server": "caep-codegen-cli gen --config configs/server.yml",
+    "gen.server.format": "caep-codegen-cli gen --config configs/server.yml --format true",
+    "gen.server-tests": "caep-codegen-cli gen --config configs/server-tests.yml",
+    "init": "npm run clean & npm run setup",
+    "postgen": "caep-codegen-cli post-gen --config configs/post-gen.manager.yml",
+    "postinstall": "node -e \"require('fs').copyFileSync('./node_modules/@caep/codegen/model.schema.json', './model.schema.json')\"",
+    "postsync.ai-assets": "node -e \"const fs = require('fs'); for (const f of ['../.claude/agents/caip-client.agent.md', '../.github/agents/caip-client.agent.md']) { if (fs.existsSync(f)) { fs.unlinkSync(f); } }\"",
+    "prune": "caep-codegen-cli prune --config configs/prune.manager.yml",
+    "setup": "npm install --no-optional --loglevel=error --force",
+    "sync.ai-assets": "caep-codegen-cli sync-ai-assets",
+    "upgrade": "caep-codegen-cli upgrade",
+    "upgrade.angular": "caep-codegen-cli upgrade-angular --to-version 21",
+    "use.aspire": "caep-codegen-cli switch-orchestrator aspire",
+    "use.docker": "caep-codegen-cli switch-orchestrator docker"
+  },
+  "author": "Code Architects"
+}

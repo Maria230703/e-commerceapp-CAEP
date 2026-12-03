@@ -1,0 +1,7 @@
+seed: "@caep/codegen"
+generator: server
+modelData: ./model/**/*.@(yml|nomnoml)
+storageAdapter: "@caep/codegen-fs-adapters"
+output: ../server/
+templatesIndex: index.ejs
+templatesPath: ./templates/server

@@ -1,0 +1,40 @@
+{
+  "servers": {
+    "caip": {
+      "type": "http",
+      "url": "http://127.0.0.1:52120/mcp"
+    },
+    "caip-c4modeler": {
+      "type": "http",
+      "url": "http://127.0.0.1:52111/mcp"
+    },
+    "caip-eventstorm": {
+      "type": "http",
+      "url": "http://127.0.0.1:52113/mcp"
+    },
+    "caip-gherkin": {
+      "type": "http",
+      "url": "http://127.0.0.1:52114/mcp"
+    },
+    "caip-graph": {
+      "type": "http",
+      "url": "http://127.0.0.1:52118/mcp"
+    },
+    "caip-sequence": {
+      "type": "http",
+      "url": "http://127.0.0.1:52119/mcp"
+    },
+    "caip-streampulse": {
+      "type": "http",
+      "url": "http://127.0.0.1:52116/mcp"
+    },
+    "caip-tools": {
+      "type": "http",
+      "url": "http://127.0.0.1:52115/mcp"
+    },
+    "caip-vscode": {
+      "type": "http",
+      "url": "http://127.0.0.1:52117/mcp"
+    }
+  }
+}

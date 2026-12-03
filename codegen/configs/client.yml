@@ -1,0 +1,12 @@
+# common
+seed: "@caep/codegen"
+modelData: ./model/**/*.@(yml|nomnoml)
+storageAdapter: "@caep/codegen-fs-adapters"
+# client
+client.output: ../client/
+client.templatesIndex: index.ejs
+client.templatesPath: ./templates/client
+# webapp
+webapp.output: ../client/
+webapp.templatesIndex: index.ejs
+webapp.templatesPath: ./templates/webapp
