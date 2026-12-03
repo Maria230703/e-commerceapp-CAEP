@@ -1,0 +1,17 @@
+type: domain
+name: Favourites
+title: Favourites
+description: The customer's saved products.
+id: d94119ed-6b18-cd9c-8978-37ae43f12a59
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 378
+        'y': 859.5
+interactions:
+  - targetId: f64c4fdd-c25b-3ada-007d-14910b43a279
+    type: scenario
+    level: component
+    description: offers the FavouritesOverview journey

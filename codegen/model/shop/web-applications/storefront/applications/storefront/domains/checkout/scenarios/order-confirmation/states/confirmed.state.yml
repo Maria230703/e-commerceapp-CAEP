@@ -1,0 +1,11 @@
+type: state
+name: confirmed
+description: The confirmed step of OrderConfirmation.
+id: 06cb9e78-adf8-c8d0-aedd-082986669682
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      dda68ea8-1b8d-bab5-b1da-3abc1ba97889:
+        x: 90.5
+        'y': 285

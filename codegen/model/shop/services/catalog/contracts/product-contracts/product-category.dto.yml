@@ -1,0 +1,22 @@
+type: dto
+name: ProductCategory
+description: The values of ProductCategory.
+dtoType: enum
+id: 3cdee339-c8f5-76ce-ba92-daf14ff67c57
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      00d44ded-1d04-42c4-9069-26e57e64c79d:
+        x: -213
+        'y': 214.00000000000009
+enumeratorList:
+  - name: Arredo
+    description: Arredo
+    annotations: []
+  - name: Oggettistica
+    description: Oggettistica
+    annotations: []
+  - name: Cornici
+    description: Cornici
+    annotations: []

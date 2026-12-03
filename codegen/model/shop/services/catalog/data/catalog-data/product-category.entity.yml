@@ -1,0 +1,22 @@
+type: entity
+name: ProductCategory
+description: The values of ProductCategory.
+entityType: enum
+id: 338f2c1c-5b8e-d344-ef97-51eae72aa48a
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      671964e8-225c-50d2-eab6-0e571c356dfa:
+        x: -213
+        'y': 214.00000000000009
+enumeratorList:
+  - name: Arredo
+    description: Arredo
+    annotations: []
+  - name: Oggettistica
+    description: Oggettistica
+    annotations: []
+  - name: Cornici
+    description: Cornici
+    annotations: []

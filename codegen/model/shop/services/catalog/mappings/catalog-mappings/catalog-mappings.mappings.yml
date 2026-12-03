@@ -1,0 +1,24 @@
+type: mappings
+name: CatalogMappings
+title: Catalog mappings
+description: Maps the entities of Catalog to their DTOs and back.
+id: 62e36307-84cd-243f-9e82-5ddc15507f87
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      b137290f-5344-d1c4-33e8-00889978ecd0:
+        x: 291
+        'y': 88.5
+interactions:
+  - targetId: 671964e8-225c-50d2-eab6-0e571c356dfa
+    type: data
+    level: component
+    description: maps its entities
+  - targetId: 00d44ded-1d04-42c4-9069-26e57e64c79d
+    type: contracts
+    level: component
+    description: maps Product to its DTOs
+children:
+  - id: 6069fca2-ac4e-b5c2-bfa2-9b5cbda66e4f
+    type: mapping-profile

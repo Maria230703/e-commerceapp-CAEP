@@ -1,0 +1,14 @@
+type: state
+name: details
+description: The details step of PaymentDetails.
+id: 9145cfb6-b851-7c1a-28ec-da3e0ebec510
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      0dc967e9-93e4-1643-8b96-8675b53fdd55:
+        x: 401
+        'y': 362
+transitions:
+  - target: 67f06b17-4440-5eb4-246b-e154b0e73584
+    name: paypal-approval

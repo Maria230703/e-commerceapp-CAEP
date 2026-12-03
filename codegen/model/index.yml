@@ -4,3 +4,8 @@ title: E Commerceapp Caep
 type: c4-project
 caepVersion: 6
 description: re-engenering e-commerce app
+children:
+  - id: 842e08f2-f819-e693-bd6c-4aef9687ef2e
+    type: software-system
+  - id: 8e4cac46-6ea4-cc07-de0a-f95a8fd6dd22
+    type: person

@@ -1,0 +1,21 @@
+type: domain
+name: Layout
+title: Page layout
+description: Custom top bar, header and footer shared by every page (no CAEP shell).
+id: 9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 889.5
+        'y': 859.5
+interactions:
+  - targetId: 17d5ff0e-0d76-63c8-7def-98b48df95bd4
+    type: scenario
+    level: component
+    description: offers the Header journey
+  - targetId: b3aacce7-2f5b-c49d-213c-ba1f9a77823f
+    type: scenario
+    level: component
+    description: offers the CouponBanner journey

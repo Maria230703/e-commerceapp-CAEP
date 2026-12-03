@@ -1,0 +1,57 @@
+type: software-system
+name: Shop
+isExternal: false
+namespace: EShop.Store
+title: E Shop online store
+description: >-
+  Italian online store for home decor and custom picture frames: catalogue,
+  favourites, cart, simulated checkout.
+id: 842e08f2-f819-e693-bd6c-4aef9687ef2e
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      e-commerceapp-caep:
+        x: 90.5
+        'y': 459.5
+  - namespace: c4modeler
+    name: boundary
+    value:
+      x: 518.875
+      'y': 1328
+      width: 667.25
+      height: 1294
+configuration:
+  ports:
+    sqlServer: 5433
+    postgres: 5432
+    oracle:
+      listener: 1521
+      emExpress: 5500
+    rabbit: 5672
+    redis: 5379
+    jaeger:
+      agentCompactUdp: 5775
+      agentConfigHttp: 5778
+      agentThriftCompactUdp: 6831
+      agentThriftBinaryUdp: 6832
+      zipkinHttp: 9411
+      collectorHttp: 14268
+      uiHttp: 16686
+  orchestrator:
+    provider: aspire
+children:
+  - id: 08187148-a2fc-d37f-f2ea-005c29b1865d
+    type: web-application
+  - id: e5d86d4d-a9ec-3fe5-ecb8-fbb7a476a98b
+    type: gateway
+  - id: bcc50801-8201-7073-1328-3e13d11cc0c3
+    type: nexus
+  - id: b137290f-5344-d1c4-33e8-00889978ecd0
+    type: service
+  - id: f1b7f894-083f-5e5b-72a7-30267b9362a2
+    type: database
+  - id: 5bda9bff-28ed-a89d-8759-2d99f6f45fef
+    type: service
+  - id: b6eb6371-5278-7c26-86ab-ae89de59a802
+    type: database

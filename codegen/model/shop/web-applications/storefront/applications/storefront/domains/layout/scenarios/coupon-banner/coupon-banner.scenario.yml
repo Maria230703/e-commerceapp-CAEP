@@ -1,0 +1,12 @@
+type: scenario
+name: CouponBanner
+title: Coupon message in the top bar
+description: Centered first-purchase message with the copyable coupon code.
+id: b3aacce7-2f5b-c49d-213c-ba1f9a77823f
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 719
+        'y': 1116.5

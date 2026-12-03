@@ -1,0 +1,53 @@
+type: dto
+name: OrderConfirmation
+dtoType: interface
+description: >-
+  What the customer sees after placing an order: number, status, amount and, for
+  bank transfer, the test IBAN and reference.
+id: ad49b126-06ee-1155-dad2-01d7e9855473
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 3695.5
+        'y': -952.2919717587652
+fields:
+  - name: number
+    type: string
+    description: Order number
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: status
+    type: OrderStatus
+    description: Confirmed or AwaitingPayment
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: paymentMethod
+    type: PaymentMethod
+    description: Chosen method
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: totalCents
+    type: integer
+    description: Amount charged or due
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: bankTransferIban
+    type: string
+    description: Test IBAN, bank transfer only
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isOptional: true
+  - name: bankTransferReference
+    type: string
+    description: Payment reference with the order number, bank transfer only
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isOptional: true

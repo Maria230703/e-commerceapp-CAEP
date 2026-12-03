@@ -1,0 +1,23 @@
+type: operation
+name: getProductBySlug
+description: Reads a Product by its stable slug.
+method: http_get
+id: 5f05d420-c149-3124-1f1a-27c2db93b932
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      ce081eeb-a5cf-0872-1a9a-1a58f4ada5c9:
+        x: 217.5
+        'y': -208.5
+parameters:
+  - name: slug
+    type: string
+    description: The slug of the Product.
+    annotations: []
+    direction: in
+  - name: product
+    type: Product
+    description: The Product.
+    annotations: []
+    direction: out

@@ -1,0 +1,175 @@
+version: 1
+document:
+  sourceFeature: favourites-state.feature
+  generatedAt: '2026-12-03T15:17:32.261Z'
+  copilotSessionId: 11612961d6f8398317422d24e6d1d32c
+feature:
+  id: 2f690e10-8b83-4d73-816b-76f8c820104e
+  createdAt: '2026-12-03T15:17:32.209Z'
+  updatedAt: '2026-12-03T15:17:32.210Z'
+  title: Favourites state in the browser
+  description:
+    - As a customer
+    - I want save products I like and find them again
+    - So that I can return to them later, even after reloading
+  comments:
+    - >-
+      The Favourites application service keeps the favourite product slugs in browser local storage and shares them
+      across pages.
+    - I preferiti stanno nel browser e restano dopo il ricarico.
+    - 'Source: features/preferiti.feature, model-extra/preferiti-e-carrello.feature (PRFR-E-CRRL-62BSED).'
+  tags:
+    - c4-id:225696a6-0d35-f323-56b2-7024da37c3ad
+  scenarios:
+    - id: FVRT-STT-84FR7Y
+      title: Add a product to favourites
+      comments:
+        - Toggling a product that is not a favourite makes it one, from the catalogue or from the product page.
+        - 'Tocco il cuore: l''articolo va nei preferiti.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:32.209Z'
+        updatedAt: '2026-12-03T15:17:32.209Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I have no favourites
+        - keyword: When
+          text: I tap the heart of "Vaso Duna" on the Scopri page or on its product page
+        - keyword: Then
+          text: '"Vaso Duna" is a favourite'
+        - keyword: And
+          text: its heart is active, pitch black without a tick
+    - id: FVRT-STT-6CYGXU
+      title: Remove a product from favourites
+      comments:
+        - Tapping the heart of a favourite removes it.
+        - 'Tocco di nuovo il cuore: sparisce dai preferiti.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:32.209Z'
+        updatedAt: '2026-12-03T15:17:32.209Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: '"Vaso Duna" is a favourite'
+        - keyword: When
+          text: I tap the heart of "Vaso Duna" again
+        - keyword: Then
+          text: the heart is no longer active
+        - keyword: And
+          text: '"Vaso Duna" is not in the favourites'
+    - id: FVRT-STT-7FP4XZ
+      title: Favourites survive a reload
+      comments:
+        - The favourites are written to local storage and read back when the page loads.
+        - Ricarico la pagina e i preferiti ci sono ancora.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:32.209Z'
+        updatedAt: '2026-12-03T15:17:32.209Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: '"Vaso Duna" is a favourite'
+        - keyword: When
+          text: I reload the page
+        - keyword: Then
+          text: the heart of "Vaso Duna" is still active
+    - id: FVRT-STT-327QSG
+      title: The header count follows favourites immediately
+      comments:
+        - >-
+          Heart and "Salva nei preferiti" change the same list and the header badge updates at once, announced to screen
+          readers.
+        - Cuore e 'Salva nei preferiti' toccano la stessa lista; il pallino si aggiorna subito.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:32.209Z'
+        updatedAt: '2026-12-03T15:17:32.209Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on any page
+        - keyword: When
+          text: I tap the heart of a product or "Salva nei preferiti" on a cart line
+        - keyword: Then
+          text: the favourites change in the same way
+        - keyword: And
+          text: the count in the header changes immediately
+        - keyword: And
+          text: the change is announced to screen readers
+    - id: FVRT-STT-6Y78PQ
+      title: Unreadable stored favourites are ignored
+      comments:
+        - If the stored value cannot be read the favourites start empty and the page still works.
+        - Se i dati salvati sono rovinati si riparte da zero senza errori.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:32.209Z'
+        updatedAt: '2026-12-03T15:17:32.209Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the stored favourites are not valid
+        - keyword: When
+          text: the page loads
+        - keyword: Then
+          text: I have no favourites
+        - keyword: And
+          text: the page works normally

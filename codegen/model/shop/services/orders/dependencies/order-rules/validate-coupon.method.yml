@@ -1,0 +1,27 @@
+type: method
+name: validateCoupon
+description: >-
+  Checks a code against a subtotal: unknown code and subtotal not above 50,00
+  are refused.
+mode: sync
+id: c1d2a573-f04e-083c-b885-0322762c7d9f
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      51b6c419-6afe-bbb6-86ff-32db48eec2c0:
+        x: -217.5
+        'y': 150
+parameters:
+  - name: code
+    type: string
+    description: Coupon code, case-insensitive
+    direction: in
+  - name: subtotalCents
+    type: integer
+    description: Subtotal in cents
+    direction: in
+  - name: check
+    type: CouponCheck
+    description: Outcome
+    direction: retval

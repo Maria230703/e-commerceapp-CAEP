@@ -56,6 +56,10 @@
   "aspire.enableAspireDashboardAutoLaunch": "launch",
   "aspire.dashboardBrowser": "integratedBrowser",
   "chat.subagents.allowInvocationsFromSubagents": true,
-  "chat.useHooks": true
+  "chat.useHooks": true,
   // --endinject:ca-scarface
+  "caep.aiChat.externalMcpServers": [
+    "caep-mcp-ng-ui-kit",
+    "caep-mcp-ng-form-designer"
+  ]
 }

@@ -1,0 +1,17 @@
+type: scenario
+name: FavouritesOverview
+title: Preferiti page
+description: List of favourite products with add-to-cart actions.
+id: f64c4fdd-c25b-3ada-007d-14910b43a279
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 378
+        'y': 1116.5
+children:
+  - id: 61cc3bbe-6021-c281-9710-0a1cb0776f13
+    type: state
+  - id: 61f982d3-fe6b-169e-a29e-11deb55bdf0e
+    type: state

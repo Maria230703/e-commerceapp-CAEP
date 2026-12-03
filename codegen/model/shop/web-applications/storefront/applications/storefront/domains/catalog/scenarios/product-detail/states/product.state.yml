@@ -1,0 +1,11 @@
+type: state
+name: product
+description: The product step of ProductDetail.
+id: 6a7e2a8e-1588-056c-8ca7-4a2943913f8c
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      7fc46fb7-9952-0257-efac-d28eb6ee69c4:
+        x: 90.5
+        'y': 285

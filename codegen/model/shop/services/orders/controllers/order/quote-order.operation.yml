@@ -1,0 +1,30 @@
+type: operation
+name: quoteOrder
+description: Prices a cart without side effects.
+method: http_post
+id: 558ab4dd-7f6e-d8e0-43e3-7a432ecf865d
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5244153f-7d4f-60ed-81d7-a8302aba2c3e:
+        x: 0
+        'y': 172.5
+parameters:
+  - name: lines
+    type: OrderLineInput
+    description: Cart lines
+    annotations: []
+    direction: in
+    isArray: true
+  - name: couponCode
+    type: string
+    description: Coupon typed by the customer
+    annotations: []
+    direction: in
+    isOptional: true
+  - name: quote
+    type: Quote
+    description: Amounts in cents
+    annotations: []
+    direction: out

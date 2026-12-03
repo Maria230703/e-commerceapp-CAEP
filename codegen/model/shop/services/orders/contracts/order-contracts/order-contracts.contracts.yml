@@ -1,0 +1,39 @@
+type: contracts
+name: OrderContracts
+title: Order contracts
+description: The DTOs of Order.
+id: 42843cd2-9eb4-4d4d-339f-d3c289831063
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: 677.25
+        'y': 859.5
+children:
+  - id: 0d726659-6fdc-1215-0260-aa4004f7a7b3
+    type: dto
+  - id: cee19cd2-eb3d-2caa-a59c-85889db1f912
+    type: dto
+  - id: c1684af2-9eb7-58f7-3b27-e870abc1747b
+    type: dto
+  - id: 2277b0f9-48c0-acd2-968a-fb4b502707c5
+    type: dto
+  - id: a440db80-4115-1c49-6d8f-12b3d1ab32e3
+    type: dto
+  - id: 5e8b2d20-c45c-6ea0-d549-777642f05c21
+    type: dto
+  - id: 536ad77a-c24a-0c71-efd2-da82ff9bc3b8
+    type: dto
+  - id: c02b6fd7-7438-0629-824c-4ebe45f2acc7
+    type: dto
+  - id: d5bf9732-04cf-9685-01cc-cb5d07ead6ee
+    type: dto
+  - id: aa2af15f-14be-a017-2d5f-f31066e907c4
+    type: dto
+  - id: 2236ecb9-fee6-836a-ae13-e8092ff6c6bc
+    type: dto
+  - id: d0859e38-ec3c-66e3-7e52-092281c61ed8
+    type: dto
+  - id: ad49b126-06ee-1155-dad2-01d7e9855473
+    type: dto

@@ -1,0 +1,26 @@
+type: dependency
+name: Order
+title: Order application service
+description: Orchestrates the use cases of Order.
+scope: Application
+lifetime: Scoped
+id: 293ee5c7-88da-9556-bb12-1387715017d0
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: 632
+        'y': 345.5
+interactions:
+  - targetId: 42843cd2-9eb4-4d4d-339f-d3c289831063
+    type: contracts
+    level: component
+    description: takes and returns Order DTOs
+children:
+  - id: 60d26a3a-f808-88bf-5579-3b48660fc1d6
+    type: method
+  - id: dbf235d6-790d-56a2-48d1-f58f4745c070
+    type: method
+  - id: 62e4081e-263b-f751-f45b-0fd84cdf0732
+    type: method

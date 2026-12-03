@@ -1,0 +1,31 @@
+type: dto
+name: CouponInfo
+dtoType: interface
+description: 'The single coupon the site knows: code, percentage and minimum subtotal.'
+id: d5bf9732-04cf-9685-01cc-cb5d07ead6ee
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 3695.5
+        'y': 1500.2919717587652
+fields:
+  - name: code
+    type: string
+    description: Coupon code
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: discountPercent
+    type: integer
+    description: Percentage off the subtotal
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: minimumSubtotalCents
+    type: integer
+    description: Subtotal must be strictly greater than this
+    isPublic: true
+    enumerable: true
+    annotations: []

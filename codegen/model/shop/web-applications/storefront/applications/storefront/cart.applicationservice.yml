@@ -1,0 +1,14 @@
+type: application-service
+name: Cart
+description: >-
+  Cart held in browser local storage: lines, quantities, count,
+  add/toggle/remove, move to favourites with undo.
+scope: root
+id: d1ecc68f-016b-f280-4246-4793de1c614a
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5b4fd28e-bd71-0b5a-c16e-81b3eca978ee:
+        x: -170.5
+        'y': -140

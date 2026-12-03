@@ -1,0 +1,21 @@
+type: mapping-profile
+name: Order
+description: Maps Order to its DTO and back.
+entity: 3caf420a-0472-e010-3c01-5c610f17e2dd
+id: 3d0d0869-f586-d8b0-176a-c893721faa14
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      f0118b27-76d8-e840-8c1c-77a2ea9759e5:
+        x: -217.5
+        'y': 0
+mappings:
+  - dto: cee19cd2-eb3d-2caa-a59c-85889db1f912
+    fields: []
+    annotations: []
+    reverse: false
+  - dto: cee19cd2-eb3d-2caa-a59c-85889db1f912
+    fields: []
+    annotations: []
+    reverse: true

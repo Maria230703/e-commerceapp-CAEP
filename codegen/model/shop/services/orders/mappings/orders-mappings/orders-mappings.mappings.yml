@@ -1,0 +1,26 @@
+type: mappings
+name: OrdersMappings
+title: Orders mappings
+description: Maps the entities of Orders to their DTOs and back.
+id: f0118b27-76d8-e840-8c1c-77a2ea9759e5
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: 847.75
+        'y': 602.5
+interactions:
+  - targetId: bd8b0f49-1381-2a56-1e15-aadef25c01b8
+    type: data
+    level: component
+    description: maps its entities
+  - targetId: 42843cd2-9eb4-4d4d-339f-d3c289831063
+    type: contracts
+    level: component
+    description: maps Order to its DTOs
+children:
+  - id: 1fd1f58b-2f91-4e7f-a5bf-f6eb98862212
+    type: mapping-profile
+  - id: 3d0d0869-f586-d8b0-176a-c893721faa14
+    type: mapping-profile

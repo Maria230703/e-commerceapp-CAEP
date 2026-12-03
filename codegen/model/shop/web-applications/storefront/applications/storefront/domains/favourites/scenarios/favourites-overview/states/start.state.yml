@@ -1,0 +1,15 @@
+type: state
+name: start
+start: true
+description: The entry of FavouritesOverview.
+id: 61cc3bbe-6021-c281-9710-0a1cb0776f13
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      f64c4fdd-c25b-3ada-007d-14910b43a279:
+        x: 90.5
+        'y': 20
+transitions:
+  - target: 61f982d3-fe6b-169e-a29e-11deb55bdf0e
+    name: favourites

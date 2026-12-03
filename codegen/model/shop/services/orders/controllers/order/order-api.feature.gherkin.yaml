@@ -1,0 +1,146 @@
+version: 1
+document:
+  sourceFeature: order-api.feature
+  generatedAt: '2026-12-03T15:16:41.349Z'
+  copilotSessionId: 8a371a595976b2e97b2ac36cae44373a
+feature:
+  id: 9af3ed51-0fbc-406c-8333-09b4330e147e
+  createdAt: '2026-12-03T15:16:41.294Z'
+  updatedAt: '2026-12-03T15:16:41.295Z'
+  title: Orders HTTP API
+  description:
+    - As a storefront
+    - I want call quote, coupon and place-order endpoints
+    - So that the browser gets small, safe answers and clear errors
+  comments:
+    - HTTP surface of the Orders service behind the gateway at /orders/*.
+    - 'Le API degli ordini: risposte piccole e senza dati personali.'
+    - >-
+      Source: analysis-notes/source-requirements/model-extra/ordini-e-resi.feature (generic-error and no-personal-data
+      principles).
+  tags:
+    - c4-id:5244153f-7d4f-60ed-81d7-a8302aba2c3e
+    - c4-related(42843cd2-9eb4-4d4d-339f-d3c289831063)
+  scenarios:
+    - id: ORDR-ORDR-API-23VS4U
+      title: Quote and coupon info are public
+      comments:
+        - Quote and coupon info need no login and change nothing.
+        - 'Preventivo e coupon: pubblici, non modificano niente.'
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:41.294Z'
+        updatedAt: '2026-12-03T15:16:41.294Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: an anonymous client
+        - keyword: When
+          text: it posts a quote request or reads the coupon info
+        - keyword: Then
+          text: it gets the answer without authentication
+    - id: ORDR-ORDR-API-3P6TWM
+      title: Placing an order answers without personal data
+      comments:
+        - >-
+          The confirmation holds number, status, method, total and bank-transfer details only, never the address, phone
+          or email.
+        - La risposta non rimanda indietro indirizzo, telefono o email.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:41.294Z'
+        updatedAt: '2026-12-03T15:16:41.294Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a valid order request
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the answer contains number, status, payment method and total
+        - keyword: And
+          text: it contains no address, phone or email
+    - id: ORDR-ORDR-API-2X82YS
+      title: Failures answer with a client error and a message
+      comments:
+        - >-
+          Validation, coupon and payment failures return a client-error status with the Italian message and field
+          errors, never a server error.
+        - Gli errori dell'utente sono errori 4xx col messaggio, non 500.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:41.294Z'
+        updatedAt: '2026-12-03T15:16:41.294Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: an order request that fails validation, coupon or payment rules
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the status is a client error
+        - keyword: And
+          text: the body carries the message and any field errors
+    - id: ORDR-ORDR-API-8HXSKC
+      title: Oversized or malformed bodies are rejected
+      comments:
+        - A body that is not valid JSON of the expected shape is rejected with a client error before any rule runs.
+        - 'Corpo malformato: respinto subito.'
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:41.294Z'
+        updatedAt: '2026-12-03T15:16:41.294Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a request body that is not an object
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the request is rejected with "Richiesta non valida"
+        - keyword: And
+          text: no order is stored

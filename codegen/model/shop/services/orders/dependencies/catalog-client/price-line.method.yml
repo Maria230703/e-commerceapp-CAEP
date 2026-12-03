@@ -1,0 +1,27 @@
+type: method
+name: priceLine
+description: >-
+  Reads the product by slug from Catalog over HTTP and returns the line with the
+  authoritative name and unit price; unknown slug is refused.
+mode: async
+id: 6adfbf1f-a3be-61ee-5227-89d001078ca5
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      68de33ed-af4b-3054-3c96-8f9145a94d7c:
+        x: 0
+        'y': 0
+parameters:
+  - name: productSlug
+    type: string
+    description: Catalog product slug
+    direction: in
+  - name: quantity
+    type: integer
+    description: Pieces
+    direction: in
+  - name: item
+    type: OrderItem
+    description: Priced line
+    direction: retval

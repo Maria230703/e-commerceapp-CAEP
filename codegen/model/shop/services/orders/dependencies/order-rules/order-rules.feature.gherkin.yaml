@@ -1,0 +1,450 @@
+version: 1
+document:
+  sourceFeature: order-rules.feature
+  generatedAt: '2026-12-03T15:16:03.360Z'
+  copilotSessionId: 1ef900c51fe53cbd641f2fb7a28ebe64
+feature:
+  id: 73e6ab18-75e3-47d5-bcdd-3abdfabc935b
+  createdAt: '2026-12-03T15:16:03.251Z'
+  updatedAt: '2026-12-03T15:16:03.257Z'
+  title: Pricing, coupon and payment rules
+  description:
+    - As a order service
+    - I want apply shipping, coupon, address and simulated-card rules in one place
+    - So that the same rules decide every quote and every order, whatever the browser sends
+  comments:
+    - >-
+      Domain rules of the Orders service: shipping, free-shipping progress, coupon, shipping-address validation and
+      simulated card authorization.
+    - Le regole di spedizione, coupon, indirizzo e carta finta stanno solo qui.
+    - >-
+      Source: analysis-notes/source-requirements (carrello, spedizionegratuita, couponcode, pagamento). Money in euro
+      cents.
+  tags:
+    - c4-id:51b6c419-6afe-bbb6-86ff-32db48eec2c0
+    - c4-related(42843cd2-9eb4-4d4d-339f-d3c289831063)
+  scenarios:
+    - id: ORDR-ORDR-RLS-2P3MWS
+      title: Shipping costs 4.90 euro below 79.00 and is free from 79.00
+      comments:
+        - Shipping is 490 cents when the subtotal is below 7900 and 0 from 7900 upwards; an empty cart has no shipping.
+        - Spedizione 4,90 sotto i 79,00, gratis da 79,00 in su.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a cart with subtotal <subtotalCents> cents
+        - keyword: When
+          text: the quote is calculated
+        - keyword: Then
+          text: shipping is <shippingCents> cents
+        - keyword: And
+          text: the total is <totalCents> cents
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| subtotalCents | shippingCents | totalCents |'
+        - keyword: __raw__
+          text: '| 3400 | 490 | 3890 |'
+        - keyword: __raw__
+          text: '| 7890 | 490 | 8380 |'
+        - keyword: __raw__
+          text: '| 7900 | 0 | 7900 |'
+        - keyword: __raw__
+          text: '| 12300 | 0 | 12300 |'
+        - keyword: __raw__
+          text: '| 0 | 0 | 0 |'
+    - id: ORDR-ORDR-RLS-2KDT4R
+      title: Free-shipping progress
+      comments:
+        - The quote says how many cents are missing for free shipping, or that it is unlocked.
+        - Quanto manca per la spedizione gratuita, oppure 'sbloccata'.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a cart with subtotal <subtotalCents> cents
+        - keyword: When
+          text: the quote is calculated
+        - keyword: Then
+          text: the cents missing for free shipping are <missingCents>
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| subtotalCents | missingCents |'
+        - keyword: __raw__
+          text: '| 3400 | 4500 |'
+        - keyword: __raw__
+          text: '| 7899 | 1 |'
+        - keyword: __raw__
+          text: '| 7900 | 0 |'
+        - keyword: __raw__
+          text: '| 8900 | 0 |'
+    - id: ORDR-ORDR-RLS-6KMFSS
+      title: Coupon FirstPurchase is available only above 50.00 euro
+      comments:
+        - The coupon is accepted only when the subtotal is strictly greater than 5000 cents.
+        - 'Il coupon vale solo sopra i 50,00: Lampada e Specchio sì, gli altri no.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a cart holding only "<product>" at subtotal <subtotalCents> cents
+        - keyword: When
+          text: the coupon "FirstPurchase" is validated
+        - keyword: Then
+          text: the coupon is <outcome>
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| product | subtotalCents | outcome |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 8900 | accepted |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | 11900 | accepted |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 4500 | refused |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 3400 | refused |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | 2200 | refused |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 2900 | refused |'
+    - id: ORDR-ORDR-RLS-6WZD4V
+      title: A subtotal of exactly 50.00 euro does not get the coupon
+      comments:
+        - 'The 50.00 euro limit is exclusive: 5000 refused, 5001 accepted.'
+        - Esattamente 50,00 non basta, serve di più.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a cart with subtotal <subtotalCents> cents
+        - keyword: When
+          text: the coupon "FirstPurchase" is validated
+        - keyword: Then
+          text: the coupon is <outcome>
+        - keyword: And
+          text: a refusal says "Il coupon è disponibile per acquisti superiori a 50,00 €"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| subtotalCents | outcome |'
+        - keyword: __raw__
+          text: '| 5000 | refused |'
+        - keyword: __raw__
+          text: '| 5001 | accepted |'
+    - id: ORDR-ORDR-RLS-4Z4NAD
+      title: The coupon takes 10 percent off the subtotal, not off shipping
+      comments:
+        - >-
+          The discount is 10% of the subtotal rounded to the cent; shipping is still decided on the undiscounted
+          subtotal.
+        - Sconto del 10% sul subtotale; la spedizione si calcola sul subtotale pieno.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a cart with subtotal <subtotalCents> cents and the valid coupon "FirstPurchase"
+        - keyword: When
+          text: the quote is calculated
+        - keyword: Then
+          text: the discount is <discountCents> cents
+        - keyword: And
+          text: shipping is <shippingCents> cents
+        - keyword: And
+          text: the total is <totalCents> cents
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| subtotalCents | discountCents | shippingCents | totalCents |'
+        - keyword: __raw__
+          text: '| 5500 | 550 | 490 | 5440 |'
+        - keyword: __raw__
+          text: '| 8900 | 890 | 0 | 8010 |'
+        - keyword: __raw__
+          text: '| 11900 | 1190 | 0 | 10710 |'
+    - id: ORDR-ORDR-RLS-34JRC5
+      title: Unknown or empty coupon code
+      comments:
+        - A code other than FirstPurchase, ignoring case and spaces around it, is refused; a blank code asks for one.
+        - 'Codice sbagliato o vuoto: rifiutato. ''firstpurchase'' in minuscolo va bene.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a cart with subtotal 8900 cents
+        - keyword: When
+          text: the coupon "<code>" is validated
+        - keyword: Then
+          text: the coupon is <outcome>
+        - keyword: And
+          text: the message is "<message>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| code | outcome | message |'
+        - keyword: __raw__
+          text: '| SCONTO20 | refused | Codice coupon non valido |'
+        - keyword: __raw__
+          text: '|     | refused | Inserisci un coupon |'
+        - keyword: __raw__
+          text: '| firstpurchase | accepted | none |'
+        - keyword: __raw__
+          text: '|   FirstPurchase  | accepted | none |'
+    - id: ORDR-ORDR-RLS-544P9V
+      title: The site knows a single coupon
+      comments:
+        - >-
+          The advertised coupon is FirstPurchase, 10 percent, minimum subtotal 5000 cents exclusive; it is the same code
+          the checkout accepts.
+        - 'Un solo coupon: FirstPurchase, 10%, sopra 50,00.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.251Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the Orders service is running
+        - keyword: When
+          text: the coupon info is read
+        - keyword: Then
+          text: the code is "FirstPurchase", the discount 10 percent and the minimum subtotal 5000 cents
+    - id: ORDR-ORDR-RLS-7CXUKA
+      title: Simulated card authorization
+      comments:
+        - >-
+          Only the test card 4242 4242 4242 4242 is approved; expired, malformed or other cards are refused with their
+          message.
+        - Passa solo la 4242...; scaduta o con dati sbagliati no.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the current date is 2026-12-03
+        - keyword: When
+          text: the card "<number>" with expiry "<expiry>" and code "<code>" is authorized
+        - keyword: Then
+          text: the payment is <outcome>
+        - keyword: And
+          text: the message is "<message>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| number | expiry | code | outcome | message |'
+        - keyword: __raw__
+          text: '| 4242 4242 4242 4242 | 12/30 | 123 | approved | none |'
+        - keyword: __raw__
+          text: '| 4000 0000 0000 0002 | 12/30 | 123 | refused | Pagamento rifiutato. Prova con un''altra carta. |'
+        - keyword: __raw__
+          text: '| 5555 5555 5555 4444 | 12/30 | 123 | refused | Pagamento rifiutato. Prova con un''altra carta. |'
+        - keyword: __raw__
+          text: '| 4242 4242 4242 4242 | 01/20 | 123 | refused | La carta è scaduta |'
+        - keyword: __raw__
+          text: '| 4242 4242 4242 42 | 12/30 | 123 | refused | Inserisci un numero di carta valido |'
+        - keyword: __raw__
+          text: '|  | 12/30 | 123 | refused | Inserisci il numero della carta |'
+        - keyword: __raw__
+          text: '| 4242 4242 4242 4242 | 13/30 | 123 | refused | Inserisci una scadenza valida (MM/AA) |'
+        - keyword: __raw__
+          text: '| 4242 4242 4242 4242 | 12/30 | 12 | refused | Inserisci un CVV valido |'
+    - id: ORDR-ORDR-RLS-2Y7PV9
+      title: Required shipping data
+      comments:
+        - A missing required field is reported with its message and the data is not valid.
+        - Ogni campo obbligatorio vuoto ha il suo messaggio.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: complete valid shipping data except "<field>" which is blank
+        - keyword: When
+          text: the shipping data is validated
+        - keyword: Then
+          text: the error for "<field>" is "<message>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| field | message |'
+        - keyword: __raw__
+          text: '| name | Inserisci il nome |'
+        - keyword: __raw__
+          text: '| surname | Inserisci il cognome |'
+        - keyword: __raw__
+          text: '| address | Inserisci l''indirizzo |'
+        - keyword: __raw__
+          text: '| city | Inserisci la città |'
+        - keyword: __raw__
+          text: '| postalCode | Inserisci il CAP |'
+        - keyword: __raw__
+          text: '| phone | Inserisci il numero di telefono |'
+        - keyword: __raw__
+          text: '| email | Inserisci l''email |'
+    - id: ORDR-ORDR-RLS-43X38H
+      title: Malformed shipping data
+      comments:
+        - >-
+          Postal code must have 5 digits, the phone 6 to 15 digits after removing separators, the email a valid shape
+          and the prefix a European one.
+        - CAP a 5 cifre, telefono di 6-15 cifre, email valida, prefisso europeo.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:03.251Z'
+        updatedAt: '2026-12-03T15:16:03.360Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: complete valid shipping data except "<field>" set to "<value>"
+        - keyword: When
+          text: the shipping data is validated
+        - keyword: Then
+          text: the error for "<field>" is "<message>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| field | value | message |'
+        - keyword: __raw__
+          text: '| postalCode | 123 | Il CAP deve avere 5 cifre |'
+        - keyword: __raw__
+          text: '| postalCode | 12a45 | Il CAP deve avere 5 cifre |'
+        - keyword: __raw__
+          text: '| phone | 12ab | Inserisci un numero di telefono valido |'
+        - keyword: __raw__
+          text: '| email | maria.esempio.it | Inserisci un''email valida |'
+        - keyword: __raw__
+          text: '| phonePrefix | +1 | Seleziona un prefisso internazionale valido |'

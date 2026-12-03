@@ -1,0 +1,21 @@
+type: data
+name: OrdersData
+title: Orders data
+description: The entities Orders keeps in its database.
+id: bd8b0f49-1381-2a56-1e15-aadef25c01b8
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: 1018.25
+        'y': 859.5
+children:
+  - id: e7e971bf-45de-0236-7546-5e81913bc9c9
+    type: entity
+  - id: 3caf420a-0472-e010-3c01-5c610f17e2dd
+    type: entity
+  - id: 0d8be666-2e01-b62c-73af-a88a9f297d0d
+    type: entity
+  - id: b073d7f4-7026-6f9b-1203-de5a7f24f5be
+    type: entity

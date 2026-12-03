@@ -1,0 +1,28 @@
+type: method
+name: getProducts
+description: Reads the Products.
+mode: async
+id: f87026de-9443-4430-5b44-038cfda27de4
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      9e46642f-38bf-26f7-3303-749ad6e07398:
+        x: 0
+        'y': 174
+parameters:
+  - name: products
+    type: Product
+    description: The Product.
+    direction: retval
+    isArray: true
+  - name: category
+    type: ProductCategory
+    description: Only products of this category; all when omitted
+    direction: in
+    isOptional: true
+  - name: search
+    type: string
+    description: Text matched against name and description, case-insensitive
+    direction: in
+    isOptional: true

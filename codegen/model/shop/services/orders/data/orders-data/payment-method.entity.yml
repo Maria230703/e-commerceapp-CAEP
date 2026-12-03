@@ -1,0 +1,22 @@
+type: entity
+name: PaymentMethod
+description: The values of PaymentMethod.
+entityType: enum
+id: b073d7f4-7026-6f9b-1203-de5a7f24f5be
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      bd8b0f49-1381-2a56-1e15-aadef25c01b8:
+        x: 137.49999999999972
+        'y': -943.5
+enumeratorList:
+  - name: Card
+    description: Card
+    annotations: []
+  - name: Paypal
+    description: Paypal
+    annotations: []
+  - name: BankTransfer
+    description: BankTransfer
+    annotations: []

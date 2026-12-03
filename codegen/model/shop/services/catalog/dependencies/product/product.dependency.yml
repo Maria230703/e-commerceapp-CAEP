@@ -1,0 +1,26 @@
+type: dependency
+name: Product
+title: Product application service
+description: Orchestrates the use cases of Product.
+scope: Application
+lifetime: Scoped
+id: 9e46642f-38bf-26f7-3303-749ad6e07398
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      b137290f-5344-d1c4-33e8-00889978ecd0:
+        x: 802.5
+        'y': 345.5
+interactions:
+  - targetId: 00d44ded-1d04-42c4-9069-26e57e64c79d
+    type: contracts
+    level: component
+    description: takes and returns Product DTOs
+children:
+  - id: 2165c0c1-b466-dc89-098e-3d735bd17f11
+    type: method
+  - id: f87026de-9443-4430-5b44-038cfda27de4
+    type: method
+  - id: da17fbb5-107e-0af4-a8be-5579c0ad0c5a
+    type: method

@@ -1,0 +1,18 @@
+type: state
+name: start
+start: true
+description: The entry of ProductDetail.
+id: 275fdbe5-0532-d91b-197e-c7cfce7898a1
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      7fc46fb7-9952-0257-efac-d28eb6ee69c4:
+        x: 90.5
+        'y': 20
+transitions:
+  - target: 6a7e2a8e-1588-056c-8ca7-4a2943913f8c
+    name: product
+    routeParams:
+      - name: slug
+        description: Slug of the product shown, e.g. lampada-lume

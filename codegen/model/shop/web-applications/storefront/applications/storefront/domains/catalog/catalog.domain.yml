@@ -1,0 +1,21 @@
+type: domain
+name: Catalog
+title: Catalogue
+description: Browsing products and reading a product page.
+id: 831f7d5d-9f04-c42e-5f0a-237621ae3741
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 632
+        'y': 345.5
+interactions:
+  - targetId: fc64e2c7-19aa-903e-9861-c5e37709d392
+    type: scenario
+    level: component
+    description: offers the BrowseCatalog journey
+  - targetId: 7fc46fb7-9952-0257-efac-d28eb6ee69c4
+    type: scenario
+    level: component
+    description: offers the ProductDetail journey

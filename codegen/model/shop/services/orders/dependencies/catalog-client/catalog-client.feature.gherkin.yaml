@@ -1,0 +1,107 @@
+version: 1
+document:
+  sourceFeature: catalog-client.feature
+  generatedAt: '2026-12-03T15:16:41.459Z'
+  copilotSessionId: ae8a51f90357704a95d2ec193374773f
+feature:
+  id: 6863b307-763f-4f0c-b5d7-ef60175822d0
+  createdAt: '2026-12-03T15:16:41.416Z'
+  updatedAt: '2026-12-03T15:16:41.417Z'
+  title: Catalog client of the Orders service
+  description:
+    - As a order service
+    - I want read authoritative product name and price from Catalog
+    - So that quotes and orders never depend on prices sent by the browser
+  comments:
+    - Infrastructure client that asks the Catalog service for a product over HTTP.
+    - Il client che chiede il prodotto al catalogo.
+    - 'Source: modelling decision, no source feature.'
+  tags:
+    - c4-id:68de33ed-af4b-3054-3c96-8f9145a94d7c
+  scenarios:
+    - id: ORDR-CTLG-CLNT-93A8J3
+      title: A known product is priced from Catalog
+      comments:
+        - The client returns the line with Catalog's name and unit price and the requested quantity.
+        - 'Prodotto noto: nome e prezzo del catalogo.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:41.416Z'
+        updatedAt: '2026-12-03T15:16:41.416Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the Catalog holds "vaso-duna" at 3400 cents
+        - keyword: When
+          text: the Orders service prices 2 "vaso-duna"
+        - keyword: Then
+          text: the line has name "Vaso Duna", unit price 3400 and quantity 2
+    - id: ORDR-CTLG-CLNT-79TMEX
+      title: An unknown product is refused
+      comments:
+        - If Catalog answers not found, the line is refused as an invalid article.
+        - 'Il catalogo non lo conosce: ''Articolo non valido''.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:41.416Z'
+        updatedAt: '2026-12-03T15:16:41.416Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the Catalog does not hold "divano-che-non-esiste"
+        - keyword: When
+          text: the Orders service prices that product
+        - keyword: Then
+          text: the line is refused with "Articolo non valido"
+    - id: ORDR-CTLG-CLNT-7GKPK2
+      title: Catalog unavailable
+      comments:
+        - When Catalog cannot be reached, quotes and orders fail with a service-unavailable error and store nothing.
+        - 'Catalogo irraggiungibile: niente ordine, errore chiaro.'
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:41.416Z'
+        updatedAt: '2026-12-03T15:16:41.416Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the Catalog service does not answer
+        - keyword: When
+          text: an order is placed
+        - keyword: Then
+          text: the request fails with a service-unavailable error
+        - keyword: And
+          text: no order is stored

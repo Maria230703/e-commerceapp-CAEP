@@ -1,0 +1,30 @@
+type: method
+name: calculateQuote
+description: >-
+  Totals of priced lines: subtotal, shipping (4,90 euro below 79,00, else free),
+  coupon discount (10% only above 50,00, FirstPurchase only) and free-shipping
+  progress.
+mode: sync
+id: 3fec1037-27b6-4927-175f-6e9ed9cdf592
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      51b6c419-6afe-bbb6-86ff-32db48eec2c0:
+        x: 0
+        'y': -150
+parameters:
+  - name: items
+    type: OrderItem
+    description: Priced lines
+    direction: in
+    isArray: true
+  - name: couponCode
+    type: string
+    description: Coupon typed by the customer
+    direction: in
+    isOptional: true
+  - name: quote
+    type: Quote
+    description: Amounts in cents
+    direction: retval

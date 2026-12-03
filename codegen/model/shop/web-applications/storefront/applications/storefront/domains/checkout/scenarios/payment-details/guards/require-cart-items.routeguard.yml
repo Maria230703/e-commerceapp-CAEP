@@ -1,0 +1,12 @@
+type: route-guard
+name: RequireCartItems
+description: Blocks the payment page when the cart is empty.
+pattern: activate
+id: 76e19cd0-c70a-6bb1-41ea-8de1761fdb21
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      0dc967e9-93e4-1643-8b96-8675b53fdd55:
+        x: -262.22013050087355
+        'y': 347.75000000000006

@@ -1,0 +1,26 @@
+version: 1
+document:
+  sourceFeature: order-placement.feature
+  updatedAt: '2026-12-03T15:16:41.274Z'
+changes:
+  - changedAt: '2026-12-03T15:16:41.274Z'
+    ref: ORDR-ORDR-PLCM-9EM7GC
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-03T15:16:41.274Z'
+    ref: ORDR-ORDR-PLCM-7PUQJY
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-03T15:16:41.274Z'
+    ref: ORDR-ORDR-PLCM-2CAZQM
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

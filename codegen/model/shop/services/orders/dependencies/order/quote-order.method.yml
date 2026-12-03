@@ -1,0 +1,29 @@
+type: method
+name: quoteOrder
+description: >-
+  Prices the lines with the Catalog and returns the Quote; unknown products are
+  refused.
+mode: async
+id: 60d26a3a-f808-88bf-5579-3b48660fc1d6
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      293ee5c7-88da-9556-bb12-1387715017d0:
+        x: 0
+        'y': 150
+parameters:
+  - name: lines
+    type: OrderLineInput
+    description: Cart lines
+    direction: in
+    isArray: true
+  - name: couponCode
+    type: string
+    description: Coupon typed by the customer
+    direction: in
+    isOptional: true
+  - name: quote
+    type: Quote
+    description: Amounts in cents
+    direction: retval

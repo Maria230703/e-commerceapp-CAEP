@@ -1,0 +1,19 @@
+type: scenario
+name: OrderConfirmation
+title: Order outcome
+description: >-
+  Order confirmed, or bank-transfer instructions with the awaiting-payment
+  status.
+id: dda68ea8-1b8d-bab5-b1da-3abc1ba97889
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 1143.5
+        'y': 602.5
+children:
+  - id: d1f84909-08de-5981-d88d-91a63528f3a5
+    type: state
+  - id: 06cb9e78-adf8-c8d0-aedd-082986669682
+    type: state

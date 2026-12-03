@@ -1,0 +1,25 @@
+type: dependency
+name: CatalogClient
+title: Catalog client
+description: Calls the API of Catalog.
+scope: Infrastructure
+lifetime: Scoped
+id: 68de33ed-af4b-3054-3c96-8f9145a94d7c
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: 120.5
+        'y': 88.5
+interactions:
+  - targetId: b137290f-5344-d1c4-33e8-00889978ecd0
+    type: service
+    level: component
+    description: invokes Catalog [HTTP]
+  - targetId: 42843cd2-9eb4-4d4d-339f-d3c289831063
+    type: contracts
+    level: component
+children:
+  - id: 6adfbf1f-a3be-61ee-5227-89d001078ca5
+    type: method

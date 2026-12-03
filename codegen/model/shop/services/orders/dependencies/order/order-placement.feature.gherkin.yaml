@@ -1,0 +1,447 @@
+version: 1
+document:
+  sourceFeature: order-placement.feature
+  generatedAt: '2026-12-03T15:16:40.983Z'
+  copilotSessionId: 9edaa2e120eed39274cce7033fc96fd6
+feature:
+  id: 64d9f3d2-7698-43f8-8e15-99d108beb289
+  createdAt: '2026-12-03T15:16:40.861Z'
+  updatedAt: '2026-12-03T15:16:40.863Z'
+  title: Order placement and quote
+  description:
+    - As a storefront
+    - I want quote a cart and place an order with a simulated payment
+    - So that orders are priced, validated and stored by the server, never trusted from the browser
+  comments:
+    - 'Application use cases of the Orders service: quote a cart, read the coupon, place and persist an order.'
+    - 'Il server prezza, valida e salva l''ordine: del browser non si fida.'
+    - 'Source: analysis-notes/source-requirements (pagamento, couponcode) and old server orders.js. Payment is simulated.'
+  tags:
+    - c4-id:293ee5c7-88da-9556-bb12-1387715017d0
+    - c4-related(bd8b0f49-1381-2a56-1e15-aadef25c01b8)
+    - c4-related(f0118b27-76d8-e840-8c1c-77a2ea9759e5)
+    - c4-related(42843cd2-9eb4-4d4d-339f-d3c289831063)
+    - c4-related(51b6c419-6afe-bbb6-86ff-32db48eec2c0)
+  scenarios:
+    - id: ORDR-ORDR-PLCM-2KVNBN
+      title: Quote a cart
+      comments:
+        - >-
+          Quoting prices each line from the Catalog and returns subtotal, shipping, discount and total, changing
+          nothing.
+        - 'Il preventivo del carrello: prezzi dal catalogo, nulla viene salvato.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "vaso-duna"
+        - keyword: When
+          text: the cart is quoted
+        - keyword: Then
+          text: the quote has subtotal 3400, shipping 490 and total 3890 cents
+        - keyword: And
+          text: no order is stored
+    - id: ORDR-ORDR-PLCM-7R8S7C
+      title: Prices always come from the Catalog
+      comments:
+        - The browser sends only product slugs and quantities; amounts are recomputed from the Catalog prices.
+        - I prezzi li dà il catalogo, non il browser.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a request for 2 "vaso-duna" that also claims a unit price of 1 cent
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the order line has unit price 3400 cents from the Catalog
+        - keyword: And
+          text: the subtotal is 6800 cents
+    - id: ORDR-ORDR-PLCM-9CE5TN
+      title: Card payment confirms the order
+      comments:
+        - A valid card creates a confirmed order with a number ORD-YYYYMMDD- plus 8 uppercase hexadecimal characters.
+        - 'Carta buona: ordine confermato con il suo numero.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a valid cart of 1 "vaso-duna", valid shipping data and the method Card
+        - keyword: When
+          text: the order is placed with card "4242 4242 4242 4242", expiry "12/30" and code "123"
+        - keyword: Then
+          text: the order is stored with status Confirmed
+        - keyword: And
+          text: the confirmation has an order number like "ORD-20261203-1A2B3C4D"
+        - keyword: And
+          text: the total is 3890 cents
+    - id: ORDR-ORDR-PLCM-73V9MC
+      title: PayPal payment confirms the order
+      comments:
+        - >-
+          With PayPal the order is confirmed straight away: the PayPal approval screen is a simulation in the
+          storefront.
+        - 'PayPal: ordine confermato; la schermata PayPal è finta, sta nel browser.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a valid cart, valid shipping data and the method Paypal
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the order is stored with status Confirmed
+        - keyword: And
+          text: the confirmation has an order number
+    - id: ORDR-ORDR-PLCM-55FS6U
+      title: Bank transfer leaves the order awaiting payment
+      comments:
+        - >-
+          A bank transfer order is stored as AwaitingPayment and the confirmation carries the test IBAN and a reference
+          with the order number.
+        - 'Bonifico: ''In attesa di pagamento'', con IBAN di prova e causale col numero.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a valid cart, valid shipping data and the method BankTransfer
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the order is stored with status AwaitingPayment
+        - keyword: And
+          text: the confirmation shows the test IBAN "IT00 X000 0000 0000 0000 0000 000"
+        - keyword: And
+          text: the payment reference contains the order number
+    - id: ORDR-ORDR-PLCM-64XR96
+      title: A refused card creates no order
+      comments:
+        - When the simulated authorization refuses the card the request fails with its message and nothing is stored.
+        - 'Carta rifiutata: nessun ordine.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a valid cart and valid shipping data
+        - keyword: When
+          text: the order is placed with card "4000 0000 0000 0002", expiry "12/30" and code "123"
+        - keyword: Then
+          text: the request is rejected with "Pagamento rifiutato. Prova con un'altra carta."
+        - keyword: And
+          text: no order is stored
+    - id: ORDR-ORDR-PLCM-65WG6S
+      title: Card data is never stored or logged
+      comments:
+        - Card number, expiry and code are used only to authorize and are not persisted or written to logs.
+        - I dati della carta non si salvano e non finiscono nei log.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: an order paid with card "4242 4242 4242 4242"
+        - keyword: When
+          text: the stored order and the service logs are inspected
+        - keyword: Then
+          text: no card number, expiry or code appears in them
+    - id: ORDR-ORDR-PLCM-4WBMB8
+      title: An empty cart is refused
+      comments:
+        - Placing an order without lines fails with the empty-cart message.
+        - Senza articoli non si ordina.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a request with no lines
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the request is rejected with "Il carrello è vuoto"
+        - keyword: And
+          text: no order is stored
+    - id: ORDR-ORDR-PLCM-9EM7GC
+      title: Unknown product or quantity out of range
+      comments:
+        - Each line must name a catalogue product and a quantity from 1 to 100.
+        - 'Prodotto inesistente o quantità fuori da 1-100: rifiutato.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.983Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a line for "<slug>" with quantity <quantity>
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the request is rejected with "Articolo non valido"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| slug | quantity |'
+        - keyword: __raw__
+          text: '| divano-che-non-esiste | 1 |'
+        - keyword: __raw__
+          text: '| vaso-duna | 0 |'
+        - keyword: __raw__
+          text: '| vaso-duna | 101 |'
+        - keyword: __raw__
+          text: '| vaso-duna | -2 |'
+    - id: ORDR-ORDR-PLCM-6RN768
+      title: Invalid shipping data is refused
+      comments:
+        - Shipping data failing the validation rules rejects the order with the field errors.
+        - 'Dati di spedizione sbagliati: ordine rifiutato.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a valid cart and shipping data with postal code "123"
+        - keyword: When
+          text: the order is placed
+        - keyword: Then
+          text: the request is rejected with "Dati di spedizione non validi"
+        - keyword: And
+          text: the field error "Il CAP deve avere 5 cifre" is reported for postalCode
+        - keyword: And
+          text: no order is stored
+    - id: ORDR-ORDR-PLCM-7PUQJY
+      title: Payment method must be valid and a card needs its details
+      comments:
+        - A missing method is refused; the method Card without card details is refused.
+        - 'Metodo mancante o carta senza dati: no.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.983Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a valid cart and valid shipping data
+        - keyword: When
+          text: the order is placed with payment method "<method>" and card details "<card>"
+        - keyword: Then
+          text: the request is rejected with "<message>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| method | card | message |'
+        - keyword: __raw__
+          text: '| none | none | Metodo di pagamento non valido |'
+        - keyword: __raw__
+          text: '| Cheque | none | Metodo di pagamento non valido |'
+        - keyword: __raw__
+          text: '| Card | none | Inserisci il numero della carta |'
+    - id: ORDR-ORDR-PLCM-2CAZQM
+      title: A coupon is stored with the order
+      comments:
+        - A valid coupon lowers the total and is stored with its code and discount; an invalid one refuses the order.
+        - Con il coupon l'ordine costa meno e lo ricorda; coupon sbagliato, ordine rifiutato.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.983Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: a cart of 1 "lampada-lume" and valid shipping data and method Paypal
+        - keyword: When
+          text: the order is placed with coupon "<code>"
+        - keyword: Then
+          text: <outcome>
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| code | outcome |'
+        - keyword: __raw__
+          text: '| FirstPurchase | the order is stored with discount 890 cents and total 8010 cents |'
+        - keyword: __raw__
+          text: '| SCONTO20 | the request is rejected with "Codice coupon non valido" and no order is stored |'
+    - id: ORDR-ORDR-PLCM-8BW39H
+      title: Order lines keep the purchase-time price
+      comments:
+        - Each stored line keeps product slug, name and unit price at the time of purchase.
+        - La riga ordine ricorda nome e prezzo di quando hai comprato.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:16:40.861Z'
+        updatedAt: '2026-12-03T15:16:40.861Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: an order of 1 "vaso-duna" placed when its price is 3400 cents
+        - keyword: When
+          text: the Catalog price changes later
+        - keyword: Then
+          text: the stored order line still shows unit price 3400 cents

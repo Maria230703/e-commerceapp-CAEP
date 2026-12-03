@@ -1,0 +1,33 @@
+type: dto
+name: CardDetails
+dtoType: interface
+description: >-
+  Test card data for the simulated payment. Used only to authorize, never stored
+  or logged.
+id: 536ad77a-c24a-0c71-efd2-da82ff9bc3b8
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 3600.645985879383
+        'y': -79.99999999999977
+fields:
+  - name: number
+    type: string
+    description: Card number, spaces allowed
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: expiry
+    type: string
+    description: Expiry as MM/YY
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: code
+    type: string
+    description: CVV, 3 or 4 digits
+    isPublic: true
+    enumerable: true
+    annotations: []

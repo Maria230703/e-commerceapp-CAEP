@@ -1,0 +1,19 @@
+type: scenario
+name: ProductDetail
+title: Product page with gallery
+description: >-
+  Product page: image gallery, price, add to cart, favourite heart and
+  information.
+id: 7fc46fb7-9952-0257-efac-d28eb6ee69c4
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 461.5
+        'y': 602.5
+children:
+  - id: 275fdbe5-0532-d91b-197e-c7cfce7898a1
+    type: state
+  - id: 6a7e2a8e-1588-056c-8ca7-4a2943913f8c
+    type: state

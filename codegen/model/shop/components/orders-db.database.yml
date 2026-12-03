@@ -1,0 +1,16 @@
+type: database
+name: OrdersDb
+provider: postgres
+title: Orders database
+description: The data of Orders.
+id: b6eb6371-5278-7c26-86ab-ae89de59a802
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      842e08f2-f819-e693-bd6c-4aef9687ef2e:
+        x: 546.75
+        'y': 1205.5
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: 600.5
+        'y': 1277

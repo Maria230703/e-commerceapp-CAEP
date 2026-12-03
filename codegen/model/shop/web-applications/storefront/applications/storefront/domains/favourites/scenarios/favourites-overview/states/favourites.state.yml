@@ -1,0 +1,11 @@
+type: state
+name: favourites
+description: The favourites step of FavouritesOverview.
+id: 61f982d3-fe6b-169e-a29e-11deb55bdf0e
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      f64c4fdd-c25b-3ada-007d-14910b43a279:
+        x: 90.5
+        'y': 285

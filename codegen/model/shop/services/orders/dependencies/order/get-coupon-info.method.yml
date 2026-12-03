@@ -1,0 +1,17 @@
+type: method
+name: getCouponInfo
+description: Returns the advertised coupon.
+mode: async
+id: dbf235d6-790d-56a2-48d1-f58f4745c070
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      293ee5c7-88da-9556-bb12-1387715017d0:
+        x: -217.5
+        'y': -150
+parameters:
+  - name: info
+    type: CouponInfo
+    description: The coupon
+    direction: retval

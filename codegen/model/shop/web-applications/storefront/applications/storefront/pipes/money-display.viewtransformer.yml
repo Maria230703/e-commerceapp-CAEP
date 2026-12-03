@@ -1,0 +1,12 @@
+type: view-transformer
+name: MoneyDisplay
+description: Formats euro cents as Italian currency (34,00 euro), pure.
+pure: true
+id: cef0354c-df22-1d73-525c-997ad43614df
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5b4fd28e-bd71-0b5a-c16e-81b3eca978ee:
+        x: 0
+        'y': 140

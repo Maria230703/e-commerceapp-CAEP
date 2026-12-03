@@ -1,0 +1,531 @@
+version: 1
+document:
+  sourceFeature: product-detail.feature
+  generatedAt: '2026-12-03T15:17:32.094Z'
+  copilotSessionId: 0305ce60c6682bd6251923d7216f3e69
+feature:
+  id: 950dbc5e-b893-45b1-aa50-8d9774138b8c
+  createdAt: '2026-12-03T15:17:31.998Z'
+  updatedAt: '2026-12-03T15:17:32.001Z'
+  title: Product page with image gallery
+  description:
+    - As a customer
+    - I want read a product's details and look at its photos
+    - So that I can decide whether to buy it
+  comments:
+    - >-
+      The product page shows a photo gallery on the left and title, price, "Aggiungi", heart and information on the
+      right.
+    - 'La scheda prodotto: galleria a sinistra, titolo, prezzo, Aggiungi, cuore e info a destra.'
+    - 'Source: features/scheda_prodotto.feature, galleria_immagini.feature. Mockup: productdispaly.'
+  tags:
+    - c4-id:7fc46fb7-9952-0257-efac-d28eb6ee69c4
+    - c4-related(831f7d5d-9f04-c42e-5f0a-237621ae3741)
+    - c4-related(cef0354c-df22-1d73-525c-997ad43614df)
+  scenarios:
+    - id: CTLG-PRDC-DTL-9S33AH
+      title: Open a product page
+      comments:
+        - The page shows the product name, price and description from the Catalog.
+        - Apro un articolo e vedo nome, prezzo e descrizione.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page
+        - keyword: When
+          text: I tap the product "<name>"
+        - keyword: Then
+          text: I see the page with name "<name>", price <price> euro and description "<description>"
+        - keyword: And
+          text: the name appears once, as the only title, at the top of the right column
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | price | description |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 89 | Paralume in lino e base in metallo. Luce calda e diffusa. |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | 119 | Specchio tondo con bordo sottile in metallo. |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 45 | Intreccio in rattan naturale con fondo impermeabile. |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 34 | Ceramica smaltata a mano con finitura opaca. |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | 22 | Cera vegetale in vasetto di vetro riutilizzabile. |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 29 | Profilo in plastica con vetro antiriflesso. |'
+    - id: CTLG-PRDC-DTL-69R8ZY
+      title: Read the product information
+      comments:
+        - The information block lists Dimensioni, Materiali, Provenienza and, where it exists, Colore.
+        - 'Le informazioni: Dimensioni, Materiali, Provenienza e a volte Colore.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the page of "<name>"
+        - keyword: When
+          text: I read the product information
+        - keyword: Then
+          text: 'I see "Dimensioni": "<dimensions>"'
+        - keyword: And
+          text: 'I see "Materiali": "<materials>"'
+        - keyword: And
+          text: 'I see "Provenienza": "Made in Italy"'
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | dimensions | materials |'
+        - keyword: __raw__
+          text: >-
+            | Lampada Lume | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | lino, metallo, porta
+            lampadina in acciaio inox |
+        - keyword: __raw__
+          text: '| Vaso Duna | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | ceramica smaltata |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 40 x 60 cm | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio |'
+    - id: CTLG-PRDC-DTL-5NH7E7
+      title: Back to the catalogue
+      comments:
+        - '"← Torna al catalogo" returns to the Scopri page.'
+        - Torno al catalogo.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the page of "Lampada Lume"
+        - keyword: When
+          text: I tap "← Torna al catalogo"
+        - keyword: Then
+          text: I am on the Scopri page
+    - id: CTLG-PRDC-DTL-6MNHRZ
+      title: Back to the catalogue keeps the filter
+      comments:
+        - Going back keeps the category I had chosen.
+        - Tornando al catalogo il filtro resta.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I chose the category "Cornici"
+        - keyword: And
+          text: I am on the page of "Cornice Atelier"
+        - keyword: When
+          text: I tap "← Torna al catalogo"
+        - keyword: Then
+          text: I see the Scopri page with the category "Cornici" selected and 1 product
+    - id: CTLG-PRDC-DTL-38EEGF
+      title: Two columns on wide screens
+      comments:
+        - >-
+          From 900 pixels wide the gallery takes about 55 percent on the left and the details the right; narrower
+          windows use one column.
+        - 'Schermo largo: galleria a sinistra (55%), dettagli a destra; stretto: una colonna.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the page of "Lampada Lume" with a window at least 900 pixels wide
+        - keyword: When
+          text: I look at the page
+        - keyword: Then
+          text: the gallery with large image, arrows and thumbnails takes about 55 percent of the width on the left
+        - keyword: And
+          text: the details are on the right
+        - keyword: And
+          text: a narrower window shows one column with large image and thumbnails centred
+    - id: CTLG-PRDC-DTL-3FFCKK
+      title: Order of the details
+      comments:
+        - Below the title come the price, then "Aggiungi" (or "Aggiunto") with the heart, and the information last.
+        - Titolo, prezzo, Aggiungi col cuore, e poi le informazioni.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the page of "Vaso Duna"
+        - keyword: When
+          text: I look at the page
+        - keyword: Then
+          text: the price is prominent right below the title
+        - keyword: And
+          text: right below the price are "Aggiungi" and the heart
+        - keyword: And
+          text: the product information comes after them at the bottom of the right column
+    - id: CTLG-PRDC-DTL-88UNEJ
+      title: Title, price and Aggiungi are visible without scrolling
+      comments:
+        - At 1440 by 900 pixels title, price and "Aggiungi" fit on screen.
+        - Titolo, prezzo e Aggiungi si vedono senza scorrere.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the browser window is 1440 by 900 pixels
+        - keyword: When
+          text: I open a product page
+        - keyword: Then
+          text: I see the title, the price and "Aggiungi" without scrolling
+    - id: CTLG-PRDC-DTL-4GKM3W
+      title: Unknown product
+      comments:
+        - A page for a slug the Catalog does not know shows a not-found message with a way back to the catalogue.
+        - 'Un articolo che non esiste: messaggio e link al catalogo.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the Catalog does not know the product "divano-che-non-esiste"
+        - keyword: When
+          text: I open its page
+        - keyword: Then
+          text: I see a message that the product was not found
+        - keyword: And
+          text: I can go back to the catalogue
+    - id: CTLG-PRDC-DTL-4ABQNA
+      title: The gallery opens on the first photo
+      comments:
+        - >-
+          The first photo is shown with arrows and one thumbnail per photo: 4 for Lampada Lume, 2 for Specchio Orbita
+          and Cornice Atelier, 3 for the others.
+        - Si apre sulla foto 1, con frecce e le miniature di tutte le foto.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the page of "<name>"
+        - keyword: When
+          text: I look at the gallery
+        - keyword: Then
+          text: I see photo 1
+        - keyword: And
+          text: I see the navigation arrows and <photos> thumbnails
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | photos |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 4 |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | 2 |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 3 |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 3 |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | 3 |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 2 |'
+    - id: CTLG-PRDC-DTL-6ARR7K
+      title: Next photo
+      comments:
+        - The right arrow moves forward one photo.
+        - 'Freccia a destra: foto successiva.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo <from> of "<name>"
+        - keyword: When
+          text: I tap the right arrow
+        - keyword: Then
+          text: the carousel slides forward
+        - keyword: And
+          text: photo <to> is shown
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | from | to |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 1 | 2 |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 2 | 3 |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 2 | 3 |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 1 | 2 |'
+    - id: CTLG-PRDC-DTL-7Q8ZWM
+      title: Wrap to the first photo after the last
+      comments:
+        - From the last photo the right arrow returns to photo 1 and keeps the order.
+        - Dopo l'ultima si riparte dalla prima.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo <last> of <last> of "<name>"
+        - keyword: When
+          text: I tap the right arrow
+        - keyword: Then
+          text: I see photo 1 of <last>
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | last |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 4 |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | 2 |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 3 |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 2 |'
+    - id: CTLG-PRDC-DTL-9RHQCA
+      title: Previous photo
+      comments:
+        - The left arrow moves back one photo.
+        - 'Freccia a sinistra: foto precedente.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo 2 of "<name>"
+        - keyword: When
+          text: I tap the left arrow
+        - keyword: Then
+          text: the carousel slides backwards
+        - keyword: And
+          text: photo 1 is shown
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name |'
+        - keyword: __raw__
+          text: '| Lampada Lume |'
+        - keyword: __raw__
+          text: '| Specchio Orbita |'
+        - keyword: __raw__
+          text: '| Cornice Atelier |'
+    - id: CTLG-PRDC-DTL-48FXTE
+      title: Pick a photo from the thumbnails
+      comments:
+        - Tapping a thumbnail shows that photo in the main frame; the selected thumbnail is at 50 percent transparency.
+        - Tocco una miniatura e la foto va nel riquadro grande.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo 2 of "Lampada Lume"
+        - keyword: When
+          text: I tap the thumbnail of photo 1
+        - keyword: Then
+          text: photo 1 appears in the main frame replacing photo 2
+        - keyword: And
+          text: the thumbnail of photo 1 is selected with 50 percent transparency
+    - id: CTLG-PRDC-DTL-8DNBUA
+      title: Arrows are black in cream circles
+      comments:
+        - >-
+          Arrows are black, each inside a cream circle at 50 percent transparency, and are real buttons with an
+          accessible name.
+        - Frecce nere in cerchi panna al 50%, con un nome per chi non vede.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at a photo of any product
+        - keyword: When
+          text: I look at the navigation arrows
+        - keyword: Then
+          text: the arrows are black
+        - keyword: And
+          text: each arrow is inside a cream circle with 50 percent transparency
+        - keyword: And
+          text: each arrow is a button with an accessible name

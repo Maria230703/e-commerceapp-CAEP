@@ -1,0 +1,61 @@
+type: dto
+name: ShippingAddress
+dtoType: interface
+description: Shipping and contact data entered at checkout.
+id: 5e8b2d20-c45c-6ea0-d549-777642f05c21
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 2987.5
+        'y': -434
+fields:
+  - name: name
+    type: string
+    description: First name
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: surname
+    type: string
+    description: Surname
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: address
+    type: string
+    description: Street address
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: postalCode
+    type: string
+    description: Italian postal code, 5 digits
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: city
+    type: string
+    description: City
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: phonePrefix
+    type: string
+    description: European international prefix, e.g. +39
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: phone
+    type: string
+    description: Phone number, 6 to 15 digits
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: email
+    type: string
+    description: Email address
+    isPublic: true
+    enumerable: true
+    annotations: []

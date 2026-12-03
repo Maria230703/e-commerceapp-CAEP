@@ -1,0 +1,12 @@
+version: 1
+document:
+  sourceFeature: browse-catalog.feature
+  updatedAt: '2026-12-03T15:17:31.987Z'
+changes:
+  - changedAt: '2026-12-03T15:17:31.987Z'
+    ref: CTLG-BRWS-CTLG-46UA9Y
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

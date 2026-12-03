@@ -1,0 +1,13 @@
+type: nexus
+name: Nexus
+title: Nexus
+description: Serves the forms of the Form Designer pages of the web application.
+port: 3000
+id: bcc50801-8201-7073-1328-3e13d11cc0c3
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      842e08f2-f819-e693-bd6c-4aef9687ef2e:
+        x: 120.5
+        'y': 691.5

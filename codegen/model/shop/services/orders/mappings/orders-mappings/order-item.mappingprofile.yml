@@ -1,0 +1,21 @@
+type: mapping-profile
+name: OrderItem
+description: Maps OrderItem to its DTO and back.
+entity: e7e971bf-45de-0236-7546-5e81913bc9c9
+id: 1fd1f58b-2f91-4e7f-a5bf-f6eb98862212
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      f0118b27-76d8-e840-8c1c-77a2ea9759e5:
+        x: 217.5
+        'y': 0
+mappings:
+  - dto: 0d726659-6fdc-1215-0260-aa4004f7a7b3
+    fields: []
+    annotations: []
+    reverse: false
+  - dto: 0d726659-6fdc-1215-0260-aa4004f7a7b3
+    fields: []
+    annotations: []
+    reverse: true

@@ -1,0 +1,21 @@
+type: method
+name: getProductBySlug
+description: Reads a Product by its stable slug.
+mode: async
+id: da17fbb5-107e-0af4-a8be-5579c0ad0c5a
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      9e46642f-38bf-26f7-3303-749ad6e07398:
+        x: 217.5
+        'y': -186
+parameters:
+  - name: slug
+    type: string
+    description: The slug of the Product.
+    direction: in
+  - name: product
+    type: Product
+    description: The Product.
+    direction: retval

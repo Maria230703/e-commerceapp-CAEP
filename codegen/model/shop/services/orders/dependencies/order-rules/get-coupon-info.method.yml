@@ -1,0 +1,17 @@
+type: method
+name: getCouponInfo
+description: The one coupon the site knows.
+mode: sync
+id: 0a7a32a7-23da-6fda-e717-0560420478c0
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      51b6c419-6afe-bbb6-86ff-32db48eec2c0:
+        x: 435
+        'y': -150
+parameters:
+  - name: info
+    type: CouponInfo
+    description: The coupon
+    direction: retval

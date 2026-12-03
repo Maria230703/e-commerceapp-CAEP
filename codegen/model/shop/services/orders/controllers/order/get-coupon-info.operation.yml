@@ -1,0 +1,18 @@
+type: operation
+name: getCouponInfo
+description: Reads the advertised coupon shown in the top bar.
+method: http_get
+id: ddd39770-2b47-cf07-1488-4bb8dfb531e3
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5244153f-7d4f-60ed-81d7-a8302aba2c3e:
+        x: -217.5
+        'y': -172.5
+parameters:
+  - name: info
+    type: CouponInfo
+    description: The coupon
+    annotations: []
+    direction: out

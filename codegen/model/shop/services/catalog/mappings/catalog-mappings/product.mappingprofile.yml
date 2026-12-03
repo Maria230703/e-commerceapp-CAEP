@@ -1,0 +1,21 @@
+type: mapping-profile
+name: Product
+description: Maps Product to its DTO and back.
+entity: 02ac9664-84ab-622d-cf2c-af76c5512e0c
+id: 6069fca2-ac4e-b5c2-bfa2-9b5cbda66e4f
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      62e36307-84cd-243f-9e82-5ddc15507f87:
+        x: 0
+        'y': 0
+mappings:
+  - dto: 26fcbeba-cac1-8c01-7ee2-633fc340b775
+    fields: []
+    annotations: []
+    reverse: false
+  - dto: 26fcbeba-cac1-8c01-7ee2-633fc340b775
+    fields: []
+    annotations: []
+    reverse: true

@@ -1,0 +1,58 @@
+type: dto
+name: Quote
+dtoType: interface
+description: >-
+  Amounts of a cart in euro cents, with free-shipping progress and coupon
+  outcome.
+id: c02b6fd7-7438-0629-824c-4ebe45f2acc7
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 4403.5
+        'y': 274
+fields:
+  - name: subtotalCents
+    type: integer
+    description: Sum of lines
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: shippingCents
+    type: integer
+    description: 4,90 euro below 79,00 subtotal, else 0
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: discountCents
+    type: integer
+    description: Coupon discount
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: totalCents
+    type: integer
+    description: subtotal + shipping - discount
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: freeShippingRemainingCents
+    type: integer
+    description: Cents missing to free shipping, 0 when unlocked
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: couponApplied
+    type: boolean
+    description: Whether the coupon was accepted
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: couponMessage
+    type: string
+    description: Reason when a coupon was refused
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isOptional: true

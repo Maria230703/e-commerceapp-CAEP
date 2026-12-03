@@ -1,0 +1,14 @@
+type: scenario
+name: Header
+title: Top bar, header and footer
+description: >-
+  Top bar, sticky header with logo, search, favourites and cart, back button
+  rules and footer notice.
+id: 17d5ff0e-0d76-63c8-7def-98b48df95bd4
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 1060
+        'y': 1116.5

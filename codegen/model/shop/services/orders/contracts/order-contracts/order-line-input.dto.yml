@@ -1,0 +1,27 @@
+type: dto
+name: OrderLineInput
+dtoType: interface
+description: >-
+  A cart line sent by the storefront: product slug and quantity. Prices are
+  never sent.
+id: a440db80-4115-1c49-6d8f-12b3d1ab32e3
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 2374.354014120617
+        'y': -79.99999999999983
+fields:
+  - name: productSlug
+    type: string
+    description: Catalog product slug
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: quantity
+    type: integer
+    description: Pieces, 1 to 100
+    isPublic: true
+    enumerable: true
+    annotations: []

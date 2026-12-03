@@ -1,0 +1,435 @@
+version: 1
+document:
+  sourceFeature: cart-overview.feature
+  generatedAt: '2026-12-03T15:18:13.373Z'
+  copilotSessionId: 76ba0d48752c04a5f31db547be85a4b1
+feature:
+  id: 6b01e275-5e8c-4fec-b619-0011244f8776
+  createdAt: '2026-12-03T15:18:13.336Z'
+  updatedAt: '2026-12-03T15:18:13.337Z'
+  title: Cart page
+  description:
+    - As a customer
+    - I want review my cart, change quantities and see the total with shipping
+    - So that I decide what to buy
+  comments:
+    - >-
+      The cart page lists lines with quantity buttons, the quote from the Orders service (shipping, total, free-shipping
+      bar) and leads to payment.
+    - 'La pagina del carrello: righe, quantità, spedizione, totale e Vai al pagamento.'
+    - >-
+      Source: features/carrello.feature, spedizionegratuita.feature, model-extra/preferiti-e-carrello.feature. Mockup:
+      yourkart. Custom-frame lines are phase 2.
+  tags:
+    - c4-id:ddeb8a31-22d7-3618-42e6-7fd6170ad86b
+    - c4-related(eae309a5-28b6-9daf-c534-25d2b91bfa0d)
+    - c4-related(cef0354c-df22-1d73-525c-997ad43614df)
+  scenarios:
+    - id: CART-OVRV-4MHMRA
+      title: Empty cart
+      comments:
+        - With nothing added the cart page says it is empty and offers no way to pay.
+        - 'Carrello vuoto: messaggio e niente ''Vai al pagamento''.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I have added nothing
+        - keyword: When
+          text: I open the cart
+        - keyword: Then
+          text: I see the message "Il carrello è vuoto"
+        - keyword: And
+          text: I do not see the button "Vai al pagamento"
+    - id: CART-OVRV-7AJTE5
+      title: The summary is not on the Scopri page
+      comments:
+        - The cart summary appears only after tapping the cart button; the button stays visible in the header.
+        - Su Scopri non c'è il riepilogo, solo il pulsante Carrello.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page
+        - keyword: When
+          text: I have not tapped the cart button
+        - keyword: Then
+          text: I do not see the cart summary
+        - keyword: And
+          text: the cart button stays visible in the header
+    - id: CART-OVRV-65FQ5E
+      title: Open the cart from the button
+      comments:
+        - The cart button opens the cart page with the summary, the total and "← Torna al catalogo".
+        - Dal pulsante Carrello apro la pagina del carrello.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page
+        - keyword: When
+          text: I tap the cart button
+        - keyword: Then
+          text: the cart page opens
+        - keyword: And
+          text: I can see the summary and the total
+        - keyword: And
+          text: I see the button "← Torna al catalogo"
+    - id: CART-OVRV-7VMC2M
+      title: Increase the quantity
+      comments:
+        - Raising a quantity updates the line amount.
+        - Aumento la quantità e la riga si aggiorna.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I raise the quantity of "Vaso Duna" to 3
+        - keyword: Then
+          text: the line "Vaso Duna" shows 102,00 euro
+    - id: CART-OVRV-9VN4JS
+      title: Lowering the quantity to zero removes the line
+      comments:
+        - Decreasing from 1 removes the product and shows the empty message.
+        - 'Diminuisco da 1: l''articolo esce.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I decrease the quantity of "Vaso Duna"
+        - keyword: Then
+          text: '"Vaso Duna" is no longer in the cart'
+        - keyword: And
+          text: I see the message "Il carrello è vuoto"
+    - id: CART-OVRV-5KRDPK
+      title: Quantity buttons are stacked
+      comments:
+        - '"+" sits above "-" on each line.'
+        - Il + sta sopra il -.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I open the cart
+        - keyword: Then
+          text: the button "+" appears above the button "-"
+    - id: CART-OVRV-4KMT42
+      title: Shipping and total come from the server quote
+      comments:
+        - The page shows the shipping and total returned by the Orders quote, never computed in the browser.
+        - Spedizione e totale li calcola il server.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.373Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart subtotal is <subtotal> euro
+        - keyword: When
+          text: I look at the cart summary
+        - keyword: Then
+          text: shipping costs <shipping> euro
+        - keyword: And
+          text: the total is <total> euro
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| subtotal | shipping | total |'
+        - keyword: __raw__
+          text: '| 34,00 | 4,90 | 38,90 |'
+        - keyword: __raw__
+          text: '| 78,90 | 4,90 | 83,80 |'
+        - keyword: __raw__
+          text: '| 79,00 | 0,00 | 79,00 |'
+        - keyword: __raw__
+          text: '| 123,00 | 0,00 | 123,00 |'
+    - id: CART-OVRV-77VZC9
+      title: Free-shipping bar
+      comments:
+        - Below 79,00 euro the summary shows how much is missing; from 79,00 it says free shipping is unlocked.
+        - 'Barra: ''Ti mancano 45,00 euro'' oppure ''sbloccata''.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.373Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "<product>"
+        - keyword: When
+          text: I look at the cart summary
+        - keyword: Then
+          text: I see "<message>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| product | message |'
+        - keyword: __raw__
+          text: '| Vaso Duna | Ti mancano 45,00 euro per la spedizione gratuita |'
+        - keyword: __raw__
+          text: '| Lampada Lume | Spedizione gratuita sbloccata |'
+    - id: CART-OVRV-6H2TA2
+      title: Go to payment
+      comments:
+        - '"Vai al pagamento" opens the payment page when the cart has lines.'
+        - Con articoli nel carrello, Vai al pagamento apre il pagamento.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna" and the total is 38,90 euro
+        - keyword: When
+          text: I tap "Vai al pagamento"
+        - keyword: Then
+          text: I see the page with shipping data and the choice of payment method
+    - id: CART-OVRV-2XKDDH
+      title: The quote cannot be loaded
+      comments:
+        - If the Orders service does not answer the page says the total cannot be calculated and does not offer payment.
+        - Se il server non risponde non posso pagare e lo dice.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna" and the Orders service does not answer
+        - keyword: When
+          text: I open the cart
+        - keyword: Then
+          text: I see a message that the total cannot be calculated
+        - keyword: And
+          text: I do not see the button "Vai al pagamento"
+    - id: CART-OVRV-5FS6DD
+      title: Save a cart line to the favourites
+      comments:
+        - >-
+          "Salva nei preferiti" moves the line out of the cart into the favourites and offers "Annulla" for 5 seconds;
+          header counts update at once.
+        - 'Salvo nei preferiti: la riga lascia il carrello, 5 secondi per annullare.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds "Vaso Duna" twice and it is not a favourite
+        - keyword: When
+          text: I tap "Salva nei preferiti" on its line
+        - keyword: Then
+          text: the line disappears from the cart and "Vaso Duna" is a favourite
+        - keyword: And
+          text: for 5 seconds "Spostato nei preferiti" appears with the button "Annulla"
+        - keyword: And
+          text: the header counts update immediately
+    - id: CART-OVRV-63W3MV
+      title: Undo the move to favourites
+      comments:
+        - Tapping "Annulla" within 5 seconds restores the line with its quantity.
+        - 'Annulla entro 5 secondi: la riga torna con la sua quantità.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I just moved the line "Vaso Duna" with quantity 2 to the favourites
+        - keyword: When
+          text: within 5 seconds I tap "Annulla"
+        - keyword: Then
+          text: the line "Vaso Duna" is back in the cart with quantity 2
+        - keyword: And
+          text: '"Vaso Duna" is no longer a favourite added by that action'
+    - id: CART-OVRV-8EA7NN
+      title: A product already among the favourites
+      comments:
+        - The line button reads "Già nei preferiti" and is disabled; "Rimuovi" is unchanged.
+        - Se è già nei preferiti il pulsante è spento.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.336Z'
+        updatedAt: '2026-12-03T15:18:13.336Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds "Vaso Duna" and it is already a favourite
+        - keyword: When
+          text: I look at its line
+        - keyword: Then
+          text: the button reads "Già nei preferiti" and is disabled
+        - keyword: And
+          text: '"Rimuovi" stays as it is'

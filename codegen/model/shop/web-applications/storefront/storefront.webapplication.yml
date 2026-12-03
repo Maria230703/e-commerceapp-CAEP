@@ -1,0 +1,69 @@
+type: web-application
+name: Storefront
+title: Shop storefront
+description: >-
+  Angular 21 single-page storefront with a custom layout (no CAEP shell): top
+  bar, header, catalogue, product page, favourites, cart and checkout. Cart and
+  favourites live in browser local storage.
+visualDesign: true
+id: 08187148-a2fc-d37f-f2ea-005c29b1865d
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      842e08f2-f819-e693-bd6c-4aef9687ef2e:
+        x: 291
+        'y': 88.5
+  - namespace: c4modeler
+    name: boundary
+    value:
+      x: 0
+      'y': 0
+      width: 1605
+      height: 1205
+prefix: eshop
+author: CodeArchitects
+target: angular@21
+architecture: single-page-application
+strict: false
+port: 4200
+mode: standalone
+designSystem:
+  kit: caep
+  theme:
+    - cupertino
+  icons: fontAwesomeV5Free
+interactions:
+  - targetId: e5d86d4d-a9ec-3fe5-ecb8-fbb7a476a98b
+    type: gateway
+    level: container
+    description: sends every API call of the UI through the gateway
+children:
+  - id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee
+    type: application
+  - id: 831f7d5d-9f04-c42e-5f0a-237621ae3741
+    type: domain
+  - id: fc64e2c7-19aa-903e-9861-c5e37709d392
+    type: scenario
+  - id: 7fc46fb7-9952-0257-efac-d28eb6ee69c4
+    type: scenario
+  - id: d94119ed-6b18-cd9c-8978-37ae43f12a59
+    type: domain
+  - id: f64c4fdd-c25b-3ada-007d-14910b43a279
+    type: scenario
+  - id: eae309a5-28b6-9daf-c534-25d2b91bfa0d
+    type: domain
+  - id: ddeb8a31-22d7-3618-42e6-7fd6170ad86b
+    type: scenario
+  - id: 13d4d975-d0bd-b603-0054-235caf4c61f0
+    type: domain
+  - id: 0dc967e9-93e4-1643-8b96-8675b53fdd55
+    type: scenario
+  - id: dda68ea8-1b8d-bab5-b1da-3abc1ba97889
+    type: scenario
+  - id: 9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e
+    type: domain
+  - id: 17d5ff0e-0d76-63c8-7def-98b48df95bd4
+    type: scenario
+  - id: b3aacce7-2f5b-c49d-213c-ba1f9a77823f
+    type: scenario

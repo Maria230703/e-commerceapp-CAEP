@@ -1,0 +1,50 @@
+type: service
+name: Catalog
+title: Product catalogue
+description: Serves the six catalogue products with details, images and categories.
+namespace: EShop.Store.Catalog
+sidecar: false
+id: b137290f-5344-d1c4-33e8-00889978ecd0
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      842e08f2-f819-e693-bd6c-4aef9687ef2e:
+        x: 251
+        'y': 948.5
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: -17.875
+        'y': 149.5
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: -1013
+        'y': -544
+  - namespace: c4modeler
+    name: boundary
+    value:
+      x: 435.875
+      'y': 921.5
+      width: 923
+      height: 434
+target:
+  framework: net
+  version: 10
+generationMode: default
+data:
+  orm: EntityFrameworkCore
+mapperProvider: mapster
+interactions:
+  - targetId: f1b7f894-083f-5e5b-72a7-30267b9362a2
+    type: database
+    level: container
+    description: reads and writes the Catalog data
+children:
+  - id: 671964e8-225c-50d2-eab6-0e571c356dfa
+    type: data
+  - id: 62e36307-84cd-243f-9e82-5ddc15507f87
+    type: mappings
+  - id: 00d44ded-1d04-42c4-9069-26e57e64c79d
+    type: contracts
+  - id: 9e46642f-38bf-26f7-3303-749ad6e07398
+    type: dependency
+  - id: ce081eeb-a5cf-0872-1a9a-1a58f4ada5c9
+    type: controller

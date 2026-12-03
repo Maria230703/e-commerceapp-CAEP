@@ -1,0 +1,17 @@
+type: scenario
+name: BrowseCatalog
+title: 'Scopri: browse the catalogue'
+description: Product grid with category filter and search results.
+id: fc64e2c7-19aa-903e-9861-c5e37709d392
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 802.5
+        'y': 602.5
+children:
+  - id: 835042bb-ccc6-7642-a331-f6a0dabe5c88
+    type: state
+  - id: 90f61fac-1e1f-aab4-a5ac-0b64014d8311
+    type: state

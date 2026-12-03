@@ -1,0 +1,11 @@
+type: state
+name: catalog
+description: The catalog step of BrowseCatalog.
+id: 90f61fac-1e1f-aab4-a5ac-0b64014d8311
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      fc64e2c7-19aa-903e-9861-c5e37709d392:
+        x: 90.5
+        'y': 285

@@ -1,0 +1,209 @@
+version: 1
+document:
+  sourceFeature: cart-state.feature
+  generatedAt: '2026-12-03T15:18:13.161Z'
+  copilotSessionId: 81e72b0f24e1f8dbe3c06b4af541ceff
+feature:
+  id: cff99a23-ec0d-410f-8a52-29b4b0411801
+  createdAt: '2026-12-03T15:18:13.105Z'
+  updatedAt: '2026-12-03T15:18:13.106Z'
+  title: Cart state in the browser
+  description:
+    - As a customer
+    - I want collect the products I want to buy
+    - So that I can see what I picked and buy it later
+  comments:
+    - >-
+      The Cart application service keeps the lines (product slug and quantity) in browser local storage and drives the
+      Aggiungi/Aggiunto buttons and the confirmation message.
+    - Il carrello vive nel browser e comanda i pulsanti Aggiungi/Aggiunto.
+    - 'Source: features/carrello.feature (CRRL-040..120), spedizione notes. Custom-frame lines are phase 2.'
+  tags:
+    - c4-id:d1ecc68f-016b-f280-4246-4793de1c614a
+  scenarios:
+    - id: CART-STT-3M5BW4
+      title: Add a product from its page
+      comments:
+        - Adding a product from its page creates a cart line of quantity 1 and the cart icon shows 1.
+        - 'Aggiungo dalla scheda: 1 riga e il carrello mostra 1.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.105Z'
+        updatedAt: '2026-12-03T15:18:13.105Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart is empty and I am on the page of "Vaso Duna"
+        - keyword: When
+          text: I tap "Aggiungi"
+        - keyword: Then
+          text: the cart holds 1 "Vaso Duna" at 34,00 euro
+        - keyword: And
+          text: the cart icon shows 1
+    - id: CART-STT-9WNYMW
+      title: Adding the same product twice
+      comments:
+        - The cart keeps a single line and raises its quantity.
+        - 'Due volte lo stesso: una sola riga, quantità 2.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.105Z'
+        updatedAt: '2026-12-03T15:18:13.105Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I add "Vaso Duna" again from its page
+        - keyword: Then
+          text: the cart has a single "Vaso Duna" line with quantity 2
+        - keyword: And
+          text: the cart icon shows 2
+    - id: CART-STT-29SES6
+      title: The cart survives a reload
+      comments:
+        - The lines are written to local storage and read back when the page loads.
+        - Ricarico e il carrello c'è ancora.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.105Z'
+        updatedAt: '2026-12-03T15:18:13.105Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I reload the page
+        - keyword: Then
+          text: the cart still holds 1 "Vaso Duna"
+    - id: CART-STT-389BX9
+      title: The button becomes Aggiunto and confirms
+      comments:
+        - >-
+          After adding, the button turns cream and reads "Aggiunto" in the same place; for 3 seconds "Aggiunto al
+          carrello" with "Vedi carrello" appears near the cart, announced to screen readers and covering no control.
+        - Il pulsante diventa 'Aggiunto' al suo posto e compare la conferma per 3 secondi.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.105Z'
+        updatedAt: '2026-12-03T15:18:13.105Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page and the cart is empty
+        - keyword: When
+          text: I tap "Aggiungi" on "Lampada Lume"
+        - keyword: Then
+          text: the button of "Lampada Lume" turns cream and reads "Aggiunto"
+        - keyword: And
+          text: for 3 seconds "Aggiunto al carrello" appears near the cart with the link "Vedi carrello"
+        - keyword: And
+          text: the message is announced to screen readers and covers no other control
+        - keyword: And
+          text: the same confirmation appears when adding from the product page or the favourites
+        - keyword: And
+          text: the button stays where it is
+        - keyword: And
+          text: the other products keep "Aggiungi"
+    - id: CART-STT-9SRGSD
+      title: A second tap removes the product
+      comments:
+        - Tapping "Aggiunto" again takes the product out of the cart and the button reads "Aggiungi".
+        - 'Secondo tocco: l''articolo esce dal carrello.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.105Z'
+        updatedAt: '2026-12-03T15:18:13.105Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: '"Lampada Lume" is in the cart'
+        - keyword: When
+          text: I tap the button of "Lampada Lume" again
+        - keyword: Then
+          text: '"Lampada Lume" is no longer in the cart'
+        - keyword: And
+          text: the button reads "Aggiungi"
+    - id: CART-STT-7QPBXM
+      title: The button resets when the product leaves the cart
+      comments:
+        - Removing a product in the cart page makes its buttons read "Aggiungi" everywhere.
+        - Tolgo l'articolo dal carrello e il pulsante torna 'Aggiungi'.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.105Z'
+        updatedAt: '2026-12-03T15:18:13.105Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: '"Lampada Lume" is in the cart'
+        - keyword: When
+          text: I remove "Lampada Lume" from the cart
+        - keyword: Then
+          text: the button of "Lampada Lume" reads "Aggiungi"

@@ -1,0 +1,51 @@
+type: application
+name: Storefront
+title: Shop storefront
+description: Customer-facing storefront (E SHOP) with custom layout.
+baseApiUrl: storefront
+id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 802.5
+        'y': 88.5
+interactions:
+  - targetId: 831f7d5d-9f04-c42e-5f0a-237621ae3741
+    type: domain
+    level: component
+    description: holds the Catalog area
+  - targetId: d94119ed-6b18-cd9c-8978-37ae43f12a59
+    type: domain
+    level: component
+    description: holds the Favourites area
+  - targetId: eae309a5-28b6-9daf-c534-25d2b91bfa0d
+    type: domain
+    level: component
+    description: holds the Cart area
+  - targetId: 13d4d975-d0bd-b603-0054-235caf4c61f0
+    type: domain
+    level: component
+    description: holds the Checkout area
+  - targetId: 9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e
+    type: domain
+    level: component
+    description: holds the Layout area
+  - targetId: b137290f-5344-d1c4-33e8-00889978ecd0
+    type: service
+    level: component
+    description: >-
+      calls Catalog for BrowseCatalog, ProductDetail, FavouritesOverview,
+      CartOverview
+  - targetId: 5bda9bff-28ed-a89d-8759-2d99f6f45fef
+    type: service
+    level: component
+    description: calls Orders for CartOverview, PaymentDetails, CouponBanner
+children:
+  - id: d1ecc68f-016b-f280-4246-4793de1c614a
+    type: application-service
+  - id: 225696a6-0d35-f323-56b2-7024da37c3ad
+    type: application-service
+  - id: cef0354c-df22-1d73-525c-997ad43614df
+    type: view-transformer

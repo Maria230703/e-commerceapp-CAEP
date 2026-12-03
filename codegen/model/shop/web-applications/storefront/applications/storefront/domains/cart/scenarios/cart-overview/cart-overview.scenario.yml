@@ -1,0 +1,17 @@
+type: scenario
+name: CartOverview
+title: Cart page
+description: Cart lines, quantities, shipping and total, move to favourites, go to payment.
+id: ddeb8a31-22d7-3618-42e6-7fd6170ad86b
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 120.5
+        'y': 602.5
+children:
+  - id: c2643ea9-e9e4-bdce-4b60-15a934d1dd97
+    type: state
+  - id: d4bcb709-c01c-8e5a-c618-d0532753b702
+    type: state

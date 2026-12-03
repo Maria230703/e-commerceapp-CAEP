@@ -1,0 +1,79 @@
+version: 1
+document:
+  sourceFeature: require-cart-items.feature
+  generatedAt: '2026-12-03T15:18:13.527Z'
+  copilotSessionId: ad3c9e79f6cf196faf704eeece7e8ac0
+feature:
+  id: 4f06e88e-5aa3-429c-8d15-33be3a27280d
+  createdAt: '2026-12-03T15:18:13.492Z'
+  updatedAt: '2026-12-03T15:18:13.492Z'
+  title: Payment needs a non-empty cart
+  description:
+    - As a customer
+    - I want reach the payment page only with something in the cart
+    - So that I never pay for an empty order
+  comments:
+    - The route guard blocks the payment route when the cart has no lines.
+    - Senza articoli non si arriva al pagamento.
+    - 'Source: features/pagamento.feature PGMN-DATI-DI-SPDZ-ICN-020.'
+  tags:
+    - c4-id:76e19cd0-c70a-6bb1-41ea-8de1761fdb21
+  scenarios:
+    - id: CHCK-PYMN-DTLS-RQR-CART-ITMS-5VTKKV
+      title: Payment is not offered with an empty cart
+      comments:
+        - After emptying the cart the cart page has no "Vai al pagamento".
+        - 'Svuoto il carrello: niente Vai al pagamento.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.492Z'
+        updatedAt: '2026-12-03T15:18:13.492Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I empty the cart and open it
+        - keyword: Then
+          text: I do not see the button "Vai al pagamento"
+    - id: CHCK-PYMN-DTLS-RQR-CART-ITMS-9CABUE
+      title: Opening the payment address with an empty cart
+      comments:
+        - Entering the payment route directly with no lines redirects to the cart page.
+        - Se scrivo l'indirizzo del pagamento a mano con il carrello vuoto torno al carrello.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:13.492Z'
+        updatedAt: '2026-12-03T15:18:13.492Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart is empty
+        - keyword: When
+          text: I open the payment page address directly
+        - keyword: Then
+          text: I am taken to the cart page
+        - keyword: And
+          text: I see the message "Il carrello è vuoto"

@@ -1,0 +1,52 @@
+type: entity
+name: OrderItem
+description: >-
+  One order line: a catalogue product snapshot (name and unit price at purchase
+  time) with its quantity.
+entityType: domain
+useRepository: true
+id: e7e971bf-45de-0236-7546-5e81913bc9c9
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      bd8b0f49-1381-2a56-1e15-aadef25c01b8:
+        x: -546.5
+        'y': 562.0000000000001
+fields:
+  - name: productSlug
+    type: string
+    description: Catalog product slug
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: productName
+    type: string
+    description: Product name at purchase time
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: unitPriceCents
+    type: integer
+    description: Unit price in euro cents at purchase time
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: quantity
+    type: integer
+    description: The quantity of the OrderItem.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: orderId
+    type: uuid
+    description: Owning order
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: order
+    type: Order
+    description: Owning order navigation
+    isPublic: true
+    enumerable: true
+    annotations: []

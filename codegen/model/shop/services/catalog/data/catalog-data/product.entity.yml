@@ -1,0 +1,91 @@
+type: entity
+name: Product
+description: >-
+  A product on sale in the shop (home decor or picture frame), identified by its
+  stable slug.
+entityType: domain
+useRepository: true
+id: 02ac9664-84ab-622d-cf2c-af76c5512e0c
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      671964e8-225c-50d2-eab6-0e571c356dfa:
+        x: 375
+        'y': 214
+fields:
+  - name: slug
+    type: string
+    description: Stable business key used by cart, favourites and routes, e.g. lampada-lume
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: name
+    type: string
+    description: The name of the Product.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: category
+    type: ProductCategory
+    description: The category of the Product.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: priceCents
+    type: integer
+    description: Unit price in euro cents
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: description
+    type: string
+    description: The description of the Product.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: badge
+    type: string
+    description: The badge of the Product.
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isOptional: true
+  - name: dimensions
+    type: string
+    description: The dimensions of the Product.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: materials
+    type: string
+    description: The materials of the Product.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: color
+    type: string
+    description: The color of the Product.
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isOptional: true
+  - name: origin
+    type: string
+    description: The origin of the Product.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: imageUrls
+    type: string
+    description: Ordered gallery photos, first is the main one
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isArray: true
+  - name: sortOrder
+    type: integer
+    description: Position in the featured order of the catalogue
+    isPublic: true
+    enumerable: true
+    annotations: []

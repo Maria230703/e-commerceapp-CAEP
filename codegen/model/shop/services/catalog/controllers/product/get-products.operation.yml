@@ -1,0 +1,31 @@
+type: operation
+name: getProducts
+description: Reads the Products.
+method: http_get
+id: ac736cfa-a87e-9b68-56ce-a4dead3bc4e9
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      ce081eeb-a5cf-0872-1a9a-1a58f4ada5c9:
+        x: 0
+        'y': 196.5
+parameters:
+  - name: products
+    type: Product
+    description: The Product.
+    annotations: []
+    direction: out
+    isArray: true
+  - name: category
+    type: ProductCategory
+    description: Only products of this category; all when omitted
+    annotations: []
+    direction: in
+    isOptional: true
+  - name: search
+    type: string
+    description: Text matched against name and description, case-insensitive
+    annotations: []
+    direction: in
+    isOptional: true

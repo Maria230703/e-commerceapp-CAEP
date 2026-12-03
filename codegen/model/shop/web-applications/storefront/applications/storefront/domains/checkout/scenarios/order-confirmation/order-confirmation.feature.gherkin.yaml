@@ -1,0 +1,212 @@
+version: 1
+document:
+  sourceFeature: order-confirmation.feature
+  generatedAt: '2026-12-03T15:18:50.128Z'
+  copilotSessionId: bb723fe61d4f91dbdf1df79f90593bf5
+feature:
+  id: 3e378de8-1f05-4bd0-80db-df41f8ee7eaa
+  createdAt: '2026-12-03T15:18:50.096Z'
+  updatedAt: '2026-12-03T15:18:50.096Z'
+  title: Order outcome
+  description:
+    - As a customer
+    - I want see whether my order and payment succeeded
+    - So that I know what happens next
+  comments:
+    - >-
+      The outcome page and messages after "Conferma ordine": confirmed order, refused or expired card, PayPal approval,
+      bank-transfer instructions.
+    - 'L''esito dell''ordine: confermato, carta rifiutata o scaduta, PayPal, bonifico.'
+    - 'Source: features/pagamento.feature PGMN-EST-ORDN-PEC-010..060. Payment is simulated.'
+  tags:
+    - c4-id:dda68ea8-1b8d-bab5-b1da-3abc1ba97889
+    - c4-related(13d4d975-d0bd-b603-0054-235caf4c61f0)
+  scenarios:
+    - id: CHCK-ORDR-CNFR-9WHU7R
+      title: Card payment succeeds
+      comments:
+        - A valid test card confirms the order with its number and empties the cart.
+        - 'Carta buona: ''Ordine confermato'', numero d''ordine, carrello vuoto.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:50.096Z'
+        updatedAt: '2026-12-03T15:18:50.096Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I filled in the shipping data correctly and chose "Carta di credito"
+        - keyword: When
+          text: I enter the test number "4242 4242 4242 4242", expiry "12/30" and CVV "123"
+        - keyword: And
+          text: I tap "Conferma ordine"
+        - keyword: Then
+          text: I see "Ordine confermato" with an order number
+        - keyword: And
+          text: the total paid is 38,90 euro
+        - keyword: And
+          text: the cart is empty
+    - id: CHCK-ORDR-CNFR-8JY279
+      title: Card refused
+      comments:
+        - A refused card shows the message, confirms nothing and keeps the cart.
+        - 'Carta rifiutata: messaggio, carrello intatto.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:50.096Z'
+        updatedAt: '2026-12-03T15:18:50.096Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I filled in the shipping data correctly and chose "Carta di credito"
+        - keyword: When
+          text: I enter the test number "4000 0000 0000 0002", expiry "12/30" and CVV "123"
+        - keyword: And
+          text: I tap "Conferma ordine"
+        - keyword: Then
+          text: I see the message "Pagamento rifiutato. Prova con un'altra carta."
+        - keyword: And
+          text: the order is not confirmed
+        - keyword: And
+          text: the cart still holds 1 "Vaso Duna"
+    - id: CHCK-ORDR-CNFR-326WV9
+      title: Expired card
+      comments:
+        - An expired card shows its message and confirms nothing.
+        - 'Carta scaduta: messaggio.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:50.096Z'
+        updatedAt: '2026-12-03T15:18:50.096Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I filled in the shipping data correctly and chose "Carta di credito"
+        - keyword: When
+          text: I enter the test number "4242 4242 4242 4242", expiry "01/20" and CVV "123"
+        - keyword: And
+          text: I tap "Conferma ordine"
+        - keyword: Then
+          text: I see the message "La carta è scaduta"
+        - keyword: And
+          text: the order is not confirmed
+    - id: CHCK-ORDR-CNFR-49T39B
+      title: PayPal approval confirms the order
+      comments:
+        - After approving on the simulated PayPal screen I see "Ordine confermato" with an order number.
+        - Approvo su PayPal finto e l'ordine è confermato.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:50.096Z'
+        updatedAt: '2026-12-03T15:18:50.096Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I chose "PayPal" and see the simulated PayPal screen
+        - keyword: When
+          text: I approve the payment
+        - keyword: Then
+          text: I see "Ordine confermato" with an order number
+    - id: CHCK-ORDR-CNFR-2VQTNA
+      title: Bank transfer shows the test IBAN
+      comments:
+        - >-
+          With "Bonifico bancario" I see the test IBAN and a reference with the order number, and the status "In attesa
+          di pagamento".
+        - 'Bonifico: IBAN di prova, causale col numero e stato ''In attesa di pagamento''.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:50.096Z'
+        updatedAt: '2026-12-03T15:18:50.096Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I filled in the shipping data correctly and chose "Bonifico bancario"
+        - keyword: When
+          text: I tap "Conferma ordine"
+        - keyword: Then
+          text: I see the test IBAN and the reference with the order number
+        - keyword: And
+          text: the order status is "In attesa di pagamento"
+    - id: CHCK-ORDR-CNFR-9K7T9S
+      title: Card data is not kept
+      comments:
+        - Reopening the payment page shows empty card fields.
+        - I dati della carta non restano.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:50.096Z'
+        updatedAt: '2026-12-03T15:18:50.096Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I paid by card
+        - keyword: When
+          text: I open the payment page again
+        - keyword: Then
+          text: the card fields are empty

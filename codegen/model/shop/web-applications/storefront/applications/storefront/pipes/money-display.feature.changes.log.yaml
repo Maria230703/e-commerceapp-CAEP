@@ -1,0 +1,12 @@
+version: 1
+document:
+  sourceFeature: money-display.feature
+  updatedAt: '2026-12-03T15:19:23.395Z'
+changes:
+  - changedAt: '2026-12-03T15:19:23.395Z'
+    ref: MNY-DSPL-2YYSSE
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

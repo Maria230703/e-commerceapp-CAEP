@@ -1,0 +1,19 @@
+type: entity
+name: OrderStatus
+description: The values of OrderStatus.
+entityType: enum
+id: 0d8be666-2e01-b62c-73af-a88a9f297d0d
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      bd8b0f49-1381-2a56-1e15-aadef25c01b8:
+        x: 137.50000000000009
+        'y': 2067.5
+enumeratorList:
+  - name: Confirmed
+    description: Confirmed
+    annotations: []
+  - name: AwaitingPayment
+    description: AwaitingPayment
+    annotations: []

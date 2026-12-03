@@ -1,0 +1,31 @@
+type: person
+name: Cliente
+title: Shop customer
+description: Visitor who browses and buys home decor and picture frames.
+id: 8e4cac46-6ea4-cc07-de0a-f95a8fd6dd22
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      e-commerceapp-caep:
+        x: 90.5
+        'y': 190.5
+      842e08f2-f819-e693-bd6c-4aef9687ef2e:
+        x: 518.875
+        'y': 470.5
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 0
+        'y': -813
+interactions:
+  - targetId: 842e08f2-f819-e693-bd6c-4aef9687ef2e
+    type: software-system
+    level: context
+    description: >-
+      browses the catalogue, saves favourites, fills the cart and places
+      simulated orders
+  - targetId: 08187148-a2fc-d37f-f2ea-005c29b1865d
+    type: web-application
+    level: container
+    description: >-
+      uses the storefront in the browser to browse, save favourites, fill the
+      cart and pay

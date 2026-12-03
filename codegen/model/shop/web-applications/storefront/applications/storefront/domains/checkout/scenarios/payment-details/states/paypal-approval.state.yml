@@ -1,0 +1,11 @@
+type: state
+name: paypal-approval
+description: The paypal-approval step of PaymentDetails.
+id: 67f06b17-4440-5eb4-246b-e154b0e73584
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      0dc967e9-93e4-1643-8b96-8675b53fdd55:
+        x: 401
+        'y': 632

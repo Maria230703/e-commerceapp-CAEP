@@ -1,0 +1,15 @@
+type: state
+name: start
+start: true
+description: The entry of OrderConfirmation.
+id: d1f84909-08de-5981-d88d-91a63528f3a5
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      dda68ea8-1b8d-bab5-b1da-3abc1ba97889:
+        x: 90.5
+        'y': 20
+transitions:
+  - target: 06cb9e78-adf8-c8d0-aedd-082986669682
+    name: confirmed

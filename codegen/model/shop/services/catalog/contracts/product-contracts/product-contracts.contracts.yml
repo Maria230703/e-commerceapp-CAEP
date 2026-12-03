@@ -1,0 +1,17 @@
+type: contracts
+name: ProductContracts
+title: Product contracts
+description: The DTOs of Product.
+id: 00d44ded-1d04-42c4-9069-26e57e64c79d
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      b137290f-5344-d1c4-33e8-00889978ecd0:
+        x: 461.5
+        'y': 345.5
+children:
+  - id: 26fcbeba-cac1-8c01-7ee2-633fc340b775
+    type: dto
+  - id: 3cdee339-c8f5-76ce-ba92-daf14ff67c57
+    type: dto

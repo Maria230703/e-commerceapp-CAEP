@@ -1,0 +1,23 @@
+type: domain
+name: Checkout
+title: Checkout
+description: >-
+  Shipping data, payment method, coupon and order outcome (payment is
+  simulated).
+id: 13d4d975-d0bd-b603-0054-235caf4c61f0
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 1314
+        'y': 345.5
+interactions:
+  - targetId: 0dc967e9-93e4-1643-8b96-8675b53fdd55
+    type: scenario
+    level: component
+    description: offers the PaymentDetails journey
+  - targetId: dda68ea8-1b8d-bab5-b1da-3abc1ba97889
+    type: scenario
+    level: component
+    description: offers the OrderConfirmation journey

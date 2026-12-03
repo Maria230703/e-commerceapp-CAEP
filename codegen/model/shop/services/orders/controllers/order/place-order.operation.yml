@@ -1,0 +1,48 @@
+type: operation
+name: placeOrder
+description: >-
+  Places an order and returns its confirmation; 400 with field errors, refused
+  coupon or refused payment.
+method: http_post
+id: db27d9d7-660f-1d15-6e77-ee1e4d18235e
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5244153f-7d4f-60ed-81d7-a8302aba2c3e:
+        x: 217.5
+        'y': -172.5
+parameters:
+  - name: lines
+    type: OrderLineInput
+    description: Cart lines
+    annotations: []
+    direction: in
+    isArray: true
+  - name: address
+    type: ShippingAddress
+    description: Shipping data
+    annotations: []
+    direction: in
+  - name: paymentMethod
+    type: PaymentMethod
+    description: Chosen method
+    annotations: []
+    direction: in
+  - name: couponCode
+    type: string
+    description: Coupon typed by the customer
+    annotations: []
+    direction: in
+    isOptional: true
+  - name: card
+    type: CardDetails
+    description: Required when the method is Card
+    annotations: []
+    direction: in
+    isOptional: true
+  - name: confirmation
+    type: OrderConfirmation
+    description: Outcome
+    annotations: []
+    direction: out

@@ -1,0 +1,16 @@
+type: database
+name: CatalogDb
+provider: postgres
+title: Catalog database
+description: The data of Catalog.
+id: f1b7f894-083f-5e5b-72a7-30267b9362a2
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      842e08f2-f819-e693-bd6c-4aef9687ef2e:
+        x: 165.75
+        'y': 1205.5
+      b137290f-5344-d1c4-33e8-00889978ecd0:
+        x: 274.375
+        'y': 1406.5

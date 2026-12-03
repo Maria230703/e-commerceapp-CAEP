@@ -1,0 +1,15 @@
+type: state
+name: start
+start: true
+description: The entry of PaymentDetails.
+id: 319d2033-dcf5-49f3-5b8c-ee3042b50204
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      0dc967e9-93e4-1643-8b96-8675b53fdd55:
+        x: 401
+        'y': 58.5
+transitions:
+  - target: 9145cfb6-b851-7c1a-28ec-da3e0ebec510
+    name: details

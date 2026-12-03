@@ -1,0 +1,27 @@
+type: method
+name: authorizeCardPayment
+description: >-
+  Simulated authorization: only 4242 4242 4242 4242 is approved; expired,
+  malformed or other cards are refused.
+mode: sync
+id: 6503189b-d275-9f1a-9169-fb9f88b22301
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      51b6c419-6afe-bbb6-86ff-32db48eec2c0:
+        x: -435
+        'y': -150
+parameters:
+  - name: card
+    type: CardDetails
+    description: Test card
+    direction: in
+  - name: now
+    type: datetime
+    description: Current instant, passed in so expiry is testable
+    direction: in
+  - name: result
+    type: PaymentResult
+    description: Outcome
+    direction: retval

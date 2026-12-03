@@ -1,0 +1,129 @@
+type: entity
+name: Order
+description: >-
+  A placed order: shipping data, payment method, amounts in euro cents, status
+  and lines. No card data is ever stored.
+entityType: domain
+useRepository: true
+auditable: true
+id: 3caf420a-0472-e010-3c01-5c610f17e2dd
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      bd8b0f49-1381-2a56-1e15-aadef25c01b8:
+        x: 137.5
+        'y': 562
+fields:
+  - name: number
+    type: string
+    description: Order number ORD-YYYYMMDD-XXXXXXXX
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: status
+    type: OrderStatus
+    description: The status of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: paymentMethod
+    type: PaymentMethod
+    description: The paymentMethod of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: couponCode
+    type: string
+    description: The couponCode of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isOptional: true
+  - name: discountCents
+    type: integer
+    description: The discountCents of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: subtotalCents
+    type: integer
+    description: The subtotalCents of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: shippingCents
+    type: integer
+    description: The shippingCents of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: totalCents
+    type: integer
+    description: The totalCents of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: name
+    type: string
+    description: Customer first name
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: surname
+    type: string
+    description: The surname of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: address
+    type: string
+    description: Street address
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: postalCode
+    type: string
+    description: The postalCode of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: city
+    type: string
+    description: The city of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: phonePrefix
+    type: string
+    description: The phonePrefix of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: phone
+    type: string
+    description: The phone of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: email
+    type: string
+    description: The email of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: items
+    type: OrderItem
+    description: The order lines
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isArray: true
+associations:
+  - target:
+      entity: e7e971bf-45de-0236-7546-5e81913bc9c9
+      navigation: order
+      foreignKey: orderId
+    type: aggregate
+    multiplicity: one-to-many
+    navigation: items

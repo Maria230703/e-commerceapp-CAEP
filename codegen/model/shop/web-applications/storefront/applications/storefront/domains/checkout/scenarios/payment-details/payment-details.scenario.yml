@@ -1,0 +1,23 @@
+type: scenario
+name: PaymentDetails
+title: Shipping data and payment
+description: >-
+  Shipping form, payment method, coupon field, order summary and confirmation of
+  the order.
+id: 0dc967e9-93e4-1643-8b96-8675b53fdd55
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 1484.5
+        'y': 602.5
+children:
+  - id: 76e19cd0-c70a-6bb1-41ea-8de1761fdb21
+    type: route-guard
+  - id: 319d2033-dcf5-49f3-5b8c-ee3042b50204
+    type: state
+  - id: 9145cfb6-b851-7c1a-28ec-da3e0ebec510
+    type: state
+  - id: 67f06b17-4440-5eb4-246b-e154b0e73584
+    type: state

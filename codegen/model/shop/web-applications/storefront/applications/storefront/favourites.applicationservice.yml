@@ -1,0 +1,14 @@
+type: application-service
+name: Favourites
+description: >-
+  Favourites held in browser local storage: toggle, count, persistence across
+  reloads.
+scope: root
+id: 225696a6-0d35-f323-56b2-7024da37c3ad
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5b4fd28e-bd71-0b5a-c16e-81b3eca978ee:
+        x: 170.5
+        'y': -140

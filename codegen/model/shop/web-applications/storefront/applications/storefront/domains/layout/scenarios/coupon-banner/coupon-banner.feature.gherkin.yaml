@@ -1,0 +1,242 @@
+version: 1
+document:
+  sourceFeature: coupon-banner.feature
+  generatedAt: '2026-12-03T15:19:23.339Z'
+  copilotSessionId: e05f499221934e892cf8d39838172e59
+feature:
+  id: c9c45850-9c38-4d0a-9dbc-22218f520a8e
+  createdAt: '2026-12-03T15:19:23.327Z'
+  updatedAt: '2026-12-03T15:19:23.327Z'
+  title: Coupon message in the top bar
+  description:
+    - As a customer
+    - I want see and copy the first-purchase coupon code
+    - So that I can paste it at payment and save 10 percent
+  comments:
+    - >-
+      The top bar message "Primo acquisto: -10% con <code>" with a code button that copies the code; the code comes from
+      the Orders coupon info.
+    - Il messaggio dello sconto in alto, con il codice da copiare.
+    - 'Source: features/couponcode.feature (CPN-DI-SCNT-QAD-020..040, CPNC-*). Mockup: nightshift_discount_languageshift.'
+  tags:
+    - c4-id:b3aacce7-2f5b-c49d-213c-ba1f9a77823f
+    - c4-related(9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e)
+  scenarios:
+    - id: LYT-CPN-BNNR-768NH5
+      title: Show the coupon message in the top bar
+      comments:
+        - >-
+          The message "Primo acquisto: -10% con" followed by the code is in the centre of the top bar whatever the cart
+          subtotal.
+        - Il messaggio sta al centro, con qualunque carrello.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:19:23.327Z'
+        updatedAt: '2026-12-03T15:19:23.327Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the home page
+        - keyword: When
+          text: I look at the top bar
+        - keyword: Then
+          text: 'I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code'
+        - keyword: And
+          text: the message is there whatever the cart subtotal
+    - id: LYT-CPN-BNNR-6P3GWZ
+      title: The code shown is the one the checkout accepts
+      comments:
+        - The code is read from the Orders coupon info, so it is the same one the payment field accepts.
+        - Il codice in alto è quello che accetta il pagamento.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:19:23.327Z'
+        updatedAt: '2026-12-03T15:19:23.327Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the site knows a single coupon code
+        - keyword: When
+          text: I look at the code in the top bar
+        - keyword: Then
+          text: it is the same code the field "Inserisci qui il tuo codice sconto" accepts at payment
+    - id: LYT-CPN-BNNR-9AQAGJ
+      title: The code is a dashed-underlined button
+      comments:
+        - The code is a button underlined with a dashed line and there is no other "Copia codice" button on the page.
+        - Il codice è un pulsante sottolineato a tratti.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:19:23.327Z'
+        updatedAt: '2026-12-03T15:19:23.327Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the home page
+        - keyword: When
+          text: I look at the code in the top bar
+        - keyword: Then
+          text: the code is a button underlined with a dashed line
+        - keyword: And
+          text: there is no other "Copia codice" button on the page
+    - id: LYT-CPN-BNNR-8B2X28
+      title: The Copia codice tip appears on hover and focus
+      comments:
+        - >-
+          Hovering or focusing the code shows a tip "Copia codice" below it, dark background, white 12-pixel text, arrow
+          pointing up.
+        - 'Passo il mouse o uso la tastiera: appare ''Copia codice''.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:19:23.327Z'
+        updatedAt: '2026-12-03T15:19:23.327Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the home page
+        - keyword: When
+          text: I move the mouse over the code or reach it with the keyboard
+        - keyword: Then
+          text: below the code a tip appears with the text "Copia codice"
+        - keyword: And
+          text: the tip has a dark background, white 12-pixel text and an arrow pointing up
+    - id: LYT-CPN-BNNR-8AFABW
+      title: Copy the code
+      comments:
+        - >-
+          Tapping the code copies it to the clipboard, the tip shows a tick and "Copiato", and an announcement says
+          "Codice copiato".
+        - 'Tocco il codice: copiato, con spunta e annuncio.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:19:23.327Z'
+        updatedAt: '2026-12-03T15:19:23.327Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the home page
+        - keyword: When
+          text: I tap the code in the top bar
+        - keyword: Then
+          text: the code is copied to the clipboard
+        - keyword: And
+          text: the tip below the code shows a tick and "Copiato"
+        - keyword: And
+          text: an announcement for people who cannot see says "Codice copiato"
+    - id: LYT-CPN-BNNR-4BJ9PS
+      title: Copy with Enter, Space, click or touch
+      comments:
+        - >-
+          With focus on the code, Enter, Space, click or touch copy it, using an alternative method when the clipboard
+          is not available.
+        - 'Invio, Spazio, clic o tocco: copia, anche senza appunti.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:19:23.327Z'
+        updatedAt: '2026-12-03T15:19:23.327Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the code in the top bar has focus
+        - keyword: When
+          text: I press Enter or Space, or click or touch it
+        - keyword: Then
+          text: the code is copied to the clipboard, with an alternative method if the clipboard is not available
+    - id: LYT-CPN-BNNR-59CTKZ
+      title: Copy failed
+      comments:
+        - >-
+          If the clipboard refuses and the alternative fails the tip says "Copia non riuscita" and the code does not
+          change.
+        - 'Copia non riuscita: lo dice e il codice resta.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:19:23.327Z'
+        updatedAt: '2026-12-03T15:19:23.327Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the clipboard refuses the copy and the alternative method does not work
+        - keyword: When
+          text: I tap the code in the top bar
+        - keyword: Then
+          text: the tip below the code shows "Copia non riuscita"
+        - keyword: And
+          text: the site code does not change

@@ -1,0 +1,24 @@
+type: method
+name: validateShippingAddress
+description: >-
+  Required fields, 5-digit postal code, European phone prefix, phone digits and
+  email format.
+mode: sync
+id: c7663e83-3bc2-f533-bce2-c6e51ebaa9dc
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      51b6c419-6afe-bbb6-86ff-32db48eec2c0:
+        x: 217.5
+        'y': 150
+parameters:
+  - name: address
+    type: ShippingAddress
+    description: Data to check
+    direction: in
+  - name: errors
+    type: FieldError
+    description: One entry per invalid field
+    direction: retval
+    isArray: true

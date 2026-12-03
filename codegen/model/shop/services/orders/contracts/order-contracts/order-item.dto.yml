@@ -1,0 +1,46 @@
+type: dto
+name: OrderItem
+description: >-
+  One order line: a catalogue product snapshot (name and unit price at purchase
+  time) with its quantity.
+dtoType: entity
+id: 0d726659-6fdc-1215-0260-aa4004f7a7b3
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 2987.5
+        'y': 274
+fields:
+  - name: productSlug
+    type: string
+    description: Catalog product slug
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: productName
+    type: string
+    description: Product name at purchase time
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: unitPriceCents
+    type: integer
+    description: Unit price in euro cents at purchase time
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: quantity
+    type: integer
+    description: The quantity of the OrderItem.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: orderId
+    type: uuid
+    description: Owning order
+    isPublic: true
+    enumerable: true
+    annotations: []
+enableSchemaGeneration: true

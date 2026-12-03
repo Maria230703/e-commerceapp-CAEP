@@ -1,0 +1,42 @@
+type: method
+name: placeOrder
+description: >-
+  Validates, reprices from the Catalog, authorizes the payment, persists the
+  order and returns its confirmation. Card data is never stored.
+mode: async
+id: 62e4081e-263b-f751-f45b-0fd84cdf0732
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      293ee5c7-88da-9556-bb12-1387715017d0:
+        x: 217.5
+        'y': -150
+parameters:
+  - name: lines
+    type: OrderLineInput
+    description: Cart lines
+    direction: in
+    isArray: true
+  - name: address
+    type: ShippingAddress
+    description: Shipping data
+    direction: in
+  - name: paymentMethod
+    type: PaymentMethod
+    description: Chosen method
+    direction: in
+  - name: couponCode
+    type: string
+    description: Coupon typed by the customer
+    direction: in
+    isOptional: true
+  - name: card
+    type: CardDetails
+    description: Required when the method is Card
+    direction: in
+    isOptional: true
+  - name: confirmation
+    type: OrderConfirmation
+    description: Outcome
+    direction: retval

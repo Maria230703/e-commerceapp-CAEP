@@ -1,0 +1,121 @@
+type: dto
+name: Order
+description: >-
+  A placed order: shipping data, payment method, amounts in euro cents, status
+  and lines. No card data is ever stored.
+dtoType: entity
+auditable: true
+id: cee19cd2-eb3d-2caa-a59c-85889db1f912
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 3600.6459858793824
+        'y': 628
+fields:
+  - name: number
+    type: string
+    description: Order number ORD-YYYYMMDD-XXXXXXXX
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: status
+    type: OrderStatus
+    description: The status of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: paymentMethod
+    type: PaymentMethod
+    description: The paymentMethod of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: couponCode
+    type: string
+    description: The couponCode of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isOptional: true
+  - name: discountCents
+    type: integer
+    description: The discountCents of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: subtotalCents
+    type: integer
+    description: The subtotalCents of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: shippingCents
+    type: integer
+    description: The shippingCents of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: totalCents
+    type: integer
+    description: The totalCents of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: name
+    type: string
+    description: Customer first name
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: surname
+    type: string
+    description: The surname of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: address
+    type: string
+    description: Street address
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: postalCode
+    type: string
+    description: The postalCode of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: city
+    type: string
+    description: The city of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: phonePrefix
+    type: string
+    description: The phonePrefix of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: phone
+    type: string
+    description: The phone of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: email
+    type: string
+    description: The email of the Order.
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: items
+    type: OrderItem
+    description: The order lines
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isArray: true
+enableSchemaGeneration: true

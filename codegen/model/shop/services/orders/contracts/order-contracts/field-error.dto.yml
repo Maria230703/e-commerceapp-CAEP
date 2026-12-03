@@ -1,0 +1,25 @@
+type: dto
+name: FieldError
+dtoType: interface
+description: A validation message tied to one input field.
+id: d0859e38-ec3c-66e3-7e52-092281c61ed8
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 2279.499999999999
+        'y': -952.2919717587647
+fields:
+  - name: field
+    type: string
+    description: Field name
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: message
+    type: string
+    description: Italian message
+    isPublic: true
+    enumerable: true
+    annotations: []

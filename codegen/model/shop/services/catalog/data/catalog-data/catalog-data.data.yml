@@ -1,0 +1,17 @@
+type: data
+name: CatalogData
+title: Catalog data
+description: The entities Catalog keeps in its database.
+id: 671964e8-225c-50d2-eab6-0e571c356dfa
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      b137290f-5344-d1c4-33e8-00889978ecd0:
+        x: 120.5
+        'y': 345.5
+children:
+  - id: 02ac9664-84ab-622d-cf2c-af76c5512e0c
+    type: entity
+  - id: 338f2c1c-5b8e-d344-ef97-51eae72aa48a
+    type: entity

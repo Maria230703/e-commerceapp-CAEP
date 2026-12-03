@@ -1,0 +1,37 @@
+type: gateway
+name: ApiGateway
+title: API gateway
+description: Routes the API calls of the web application to the services.
+proxy: envoy
+id: e5d86d4d-a9ec-3fe5-ecb8-fbb7a476a98b
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      842e08f2-f819-e693-bd6c-4aef9687ef2e:
+        x: 291
+        'y': 390
+      b137290f-5344-d1c4-33e8-00889978ecd0:
+        x: 626.375
+        'y': 1406.5
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: 952.5
+        'y': 1277
+port: 10000
+interactions:
+  - targetId: bcc50801-8201-7073-1328-3e13d11cc0c3
+    type: nexus
+    level: container
+    description: routes the Form Designer calls of the web application to Nexus
+  - targetId: b137290f-5344-d1c4-33e8-00889978ecd0
+    type: service
+    level: container
+    description: >-
+      routes /catalog/* to Catalog: product list, filter by category, product
+      detail
+  - targetId: 5bda9bff-28ed-a89d-8759-2d99f6f45fef
+    type: service
+    level: container
+    description: >-
+      routes /orders/* to Orders: cart quote, coupon info, order placement and
+      lookup

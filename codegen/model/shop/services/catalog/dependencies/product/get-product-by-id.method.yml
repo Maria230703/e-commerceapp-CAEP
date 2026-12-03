@@ -1,0 +1,21 @@
+type: method
+name: getProductById
+description: Reads a Product by its id.
+mode: async
+id: 2165c0c1-b466-dc89-098e-3d735bd17f11
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      9e46642f-38bf-26f7-3303-749ad6e07398:
+        x: -217.5
+        'y': -186
+parameters:
+  - name: id
+    type: uuid
+    description: The id of the Product.
+    direction: in
+  - name: product
+    type: Product
+    description: The Product.
+    direction: retval

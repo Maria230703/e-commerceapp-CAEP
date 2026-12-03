@@ -1,0 +1,63 @@
+version: 1
+document:
+  sourceFeature: money-display.feature
+  generatedAt: '2026-12-03T15:19:23.371Z'
+  copilotSessionId: ac2a374cf792fa8867d9e3c77c6d4487
+feature:
+  id: 096da94c-6e86-4f96-b19f-ed03c32ca41a
+  createdAt: '2026-12-03T15:19:23.356Z'
+  updatedAt: '2026-12-03T15:19:23.356Z'
+  title: Money display
+  description:
+    - As a customer
+    - I want read prices and totals in the Italian euro format
+    - So that amounts look the same on every page
+  comments:
+    - The pure view transformer formats euro cents for display.
+    - Gli importi in centesimi diventano '34,00 €'.
+    - 'Source: old catalog-logic.js formatCurrencyCents (it-IT, EUR).'
+  tags:
+    - c4-id:cef0354c-df22-1d73-525c-997ad43614df
+  scenarios:
+    - id: MNY-DSPL-2YYSSE
+      title: Euro cents are shown in Italian format
+      comments:
+        - Cents become euros with a decimal comma and the euro sign.
+        - Centesimi in euro con la virgola.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:19:23.356Z'
+        updatedAt: '2026-12-03T15:19:23.371Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: an amount of <cents> cents
+        - keyword: When
+          text: it is displayed
+        - keyword: Then
+          text: it reads "<text>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| cents | text |'
+        - keyword: __raw__
+          text: '| 3400 | 34,00 € |'
+        - keyword: __raw__
+          text: '| 11900 | 119,00 € |'
+        - keyword: __raw__
+          text: '| 490 | 4,90 € |'
+        - keyword: __raw__
+          text: '| 0 | 0,00 € |'
+        - keyword: __raw__
+          text: '| 5440 | 54,40 € |'

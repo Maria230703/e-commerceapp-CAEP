@@ -1,0 +1,66 @@
+type: service
+name: Orders
+title: Orders, pricing rules and simulated payment
+description: >-
+  Applies shipping and coupon rules, simulates payment, persists orders (and
+  later returns).
+namespace: EShop.Store.Orders
+sidecar: false
+id: 5bda9bff-28ed-a89d-8759-2d99f6f45fef
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      842e08f2-f819-e693-bd6c-4aef9687ef2e:
+        x: 461.5
+        'y': 691.5
+      b137290f-5344-d1c4-33e8-00889978ecd0:
+        x: 1107.875
+        'y': 793
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: -1013
+        'y': -347
+  - namespace: c4modeler
+    name: boundary
+    value:
+      x: 762
+      'y': 535
+      width: 1138.75
+      height: 948
+target:
+  framework: net
+  version: 10
+generationMode: default
+data:
+  orm: EntityFrameworkCore
+mapperProvider: mapster
+interactions:
+  - targetId: b6eb6371-5278-7c26-86ab-ae89de59a802
+    type: database
+    level: container
+    description: reads and writes the Orders data
+  - targetId: b137290f-5344-d1c4-33e8-00889978ecd0
+    type: service
+    level: container
+    description: >-
+      invokes Catalog over HTTP to read the authoritative product prices when
+      quoting and placing an order
+  - targetId: ce081eeb-a5cf-0872-1a9a-1a58f4ada5c9
+    type: controller
+    level: component
+    description: calls Product through its typed client
+children:
+  - id: bd8b0f49-1381-2a56-1e15-aadef25c01b8
+    type: data
+  - id: f0118b27-76d8-e840-8c1c-77a2ea9759e5
+    type: mappings
+  - id: 42843cd2-9eb4-4d4d-339f-d3c289831063
+    type: contracts
+  - id: 293ee5c7-88da-9556-bb12-1387715017d0
+    type: dependency
+  - id: 5244153f-7d4f-60ed-81d7-a8302aba2c3e
+    type: controller
+  - id: 51b6c419-6afe-bbb6-86ff-32db48eec2c0
+    type: dependency
+  - id: 68de33ed-af4b-3054-3c96-8f9145a94d7c
+    type: dependency

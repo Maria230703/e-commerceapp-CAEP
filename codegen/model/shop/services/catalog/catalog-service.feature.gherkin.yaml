@@ -1,0 +1,340 @@
+version: 1
+document:
+  sourceFeature: catalog-service.feature
+  generatedAt: '2026-12-03T15:15:41.568Z'
+  copilotSessionId: da8481f5ef81c59fad2bad5237746648
+feature:
+  id: 052d7495-8517-4ff0-86b4-ca5f3a78c83e
+  createdAt: '2026-12-03T15:15:41.453Z'
+  updatedAt: '2026-12-03T15:15:41.492Z'
+  title: Catalog service
+  description:
+    - As a storefront or order service
+    - I want read the six catalogue products with their details and images
+    - So that the shop shows and prices products from one authoritative source
+  comments:
+    - The Catalog service owns the product data and serves it read-only.
+    - Il catalogo è la fonte unica dei 6 prodotti, in sola lettura.
+    - 'Source: analysis-notes/source-requirements (catalogo, scheda_prodotto, galleria_immagini).'
+  tags:
+    - c4-id:b137290f-5344-d1c4-33e8-00889978ecd0
+    - c4-related(671964e8-225c-50d2-eab6-0e571c356dfa)
+    - c4-related(62e36307-84cd-243f-9e82-5ddc15507f87)
+    - c4-related(00d44ded-1d04-42c4-9069-26e57e64c79d)
+    - c4-related(9e46642f-38bf-26f7-3303-749ad6e07398)
+    - c4-related(ce081eeb-a5cf-0872-1a9a-1a58f4ada5c9)
+  scenarios:
+    - id: CTLG-SRVC-43SHQF
+      title: The catalogue holds the six products in featured order
+      comments:
+        - The product list returns the six products in featured order with category and price in cents.
+        - Sei prodotti, nell'ordine di vetrina, con categoria e prezzo.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-container
+      metadata:
+        createdAt: '2026-12-03T15:15:41.453Z'
+        updatedAt: '2026-12-03T15:15:41.568Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded
+        - keyword: When
+          text: a client reads the product list without filters
+        - keyword: Then
+          text: it returns 6 products in featured order
+        - keyword: And
+          text: the product "<name>" has slug "<slug>", category "<category>" and price <priceCents> cents
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| slug | name | category | priceCents |'
+        - keyword: __raw__
+          text: '| lampada-lume | Lampada Lume | Arredo | 8900 |'
+        - keyword: __raw__
+          text: '| specchio-orbita | Specchio Orbita | Arredo | 11900 |'
+        - keyword: __raw__
+          text: '| portavaso-trama | Portavaso Trama | Arredo | 4500 |'
+        - keyword: __raw__
+          text: '| vaso-duna | Vaso Duna | Oggettistica | 3400 |'
+        - keyword: __raw__
+          text: '| candela-vaniglia | Candela Vaniglia | Oggettistica | 2200 |'
+        - keyword: __raw__
+          text: '| cornice-atelier | Cornice Atelier | Cornici | 2900 |'
+    - id: CTLG-SRVC-8B5GES
+      title: Filter the list by category
+      comments:
+        - Reading the list with a category returns only that category's products.
+        - 'Filtro per categoria: Cornici ne dà 1, Arredo 3, Oggettistica 2.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-container
+      metadata:
+        createdAt: '2026-12-03T15:15:41.453Z'
+        updatedAt: '2026-12-03T15:15:41.568Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded
+        - keyword: When
+          text: a client reads the product list with category "<category>"
+        - keyword: Then
+          text: it returns <count> products
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| category | count |'
+        - keyword: __raw__
+          text: '| Arredo | 3 |'
+        - keyword: __raw__
+          text: '| Oggettistica | 2 |'
+        - keyword: __raw__
+          text: '| Cornici | 1 |'
+    - id: CTLG-SRVC-6U5BVS
+      title: Search products by text
+      comments:
+        - The optional search text matches name or description, ignoring case.
+        - La ricerca guarda nome e descrizione, senza badare alle maiuscole.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-container
+      metadata:
+        createdAt: '2026-12-03T15:15:41.453Z'
+        updatedAt: '2026-12-03T15:15:41.568Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded
+        - keyword: When
+          text: a client reads the product list with search "<search>"
+        - keyword: Then
+          text: 'it returns exactly: <names>'
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| search | names |'
+        - keyword: __raw__
+          text: '| lume | Lampada Lume |'
+        - keyword: __raw__
+          text: '| CERAMICA | Vaso Duna |'
+        - keyword: __raw__
+          text: '| rattan | Portavaso Trama |'
+        - keyword: __raw__
+          text: '| zzz | nothing |'
+    - id: CTLG-SRVC-5HUGDG
+      title: Product information fields
+      comments:
+        - Each product carries description, dimensions, materials, origin and, where it exists, colour.
+        - Ogni prodotto ha descrizione, dimensioni, materiali, provenienza e a volte il colore.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-container
+      metadata:
+        createdAt: '2026-12-03T15:15:41.453Z'
+        updatedAt: '2026-12-03T15:15:41.568Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded
+        - keyword: When
+          text: a client reads the product "<slug>"
+        - keyword: Then
+          text: >-
+            description is "<description>", dimensions "<dimensions>", materials "<materials>", color "<color>" and
+            origin "Made in Italy"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| slug | description | dimensions | materials | color |'
+        - keyword: __raw__
+          text: >-
+            | lampada-lume | Paralume in lino e base in metallo. Luce calda e diffusa. | altezza 45 cm, diametro
+            paralume 28 cm, diametro base 16 cm | lino, metallo, porta lampadina in acciaio inox | none |
+        - keyword: __raw__
+          text: >-
+            | specchio-orbita | Specchio tondo con bordo sottile in metallo. | diametro 100 cm | metallo, vetro, retro
+            in truciolato | none |
+        - keyword: __raw__
+          text: >-
+            | portavaso-trama | Intreccio in rattan naturale con fondo impermeabile. | diametro esterno 34 cm, diametro
+            interno 27 cm, altezza 33 cm | rattan naturale, fondo impermeabile | none |
+        - keyword: __raw__
+          text: >-
+            | vaso-duna | Ceramica smaltata a mano con finitura opaca. | altezza 30 cm, diametro pancia 22 cm,
+            imboccatura 13 cm, base 11 cm | ceramica smaltata | bianco latte e arancione |
+        - keyword: __raw__
+          text: >-
+            | candela-vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | altezza 10 cm, diametro 8,5 cm,
+            peso della cera 275 g | cera vegetale, vasetto in vetro | none |
+        - keyword: __raw__
+          text: >-
+            | cornice-atelier | Profilo in plastica con vetro antiriflesso. | 40 x 60 cm | plastica, vetro antiriflesso,
+            retro in sughero, ganci in acciaio | none |
+    - id: CTLG-SRVC-6MKQSC
+      title: Product gallery photos
+      comments:
+        - Each product lists its ordered gallery photos, the first being the main one.
+        - 'Ogni prodotto ha le sue foto in ordine: 4 per la Lampada, 2 per specchio e cornice, 3 per gli altri.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-container
+      metadata:
+        createdAt: '2026-12-03T15:15:41.453Z'
+        updatedAt: '2026-12-03T15:15:41.568Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded
+        - keyword: When
+          text: a client reads the product "<slug>"
+        - keyword: Then
+          text: it lists <photos> image URLs in gallery order
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| slug | photos |'
+        - keyword: __raw__
+          text: '| lampada-lume | 4 |'
+        - keyword: __raw__
+          text: '| specchio-orbita | 2 |'
+        - keyword: __raw__
+          text: '| portavaso-trama | 3 |'
+        - keyword: __raw__
+          text: '| vaso-duna | 3 |'
+        - keyword: __raw__
+          text: '| candela-vaniglia | 3 |'
+        - keyword: __raw__
+          text: '| cornice-atelier | 2 |'
+    - id: CTLG-SRVC-7TNSEP
+      title: Unknown product slug
+      comments:
+        - Reading a slug that does not exist answers not found and no data.
+        - Uno slug che non esiste dà 'non trovato'.
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+      metadata:
+        createdAt: '2026-12-03T15:15:41.453Z'
+        updatedAt: '2026-12-03T15:15:41.453Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded
+        - keyword: When
+          text: a client reads the product "divano-che-non-esiste"
+        - keyword: Then
+          text: the answer is not found
+        - keyword: And
+          text: no product data is returned
+    - id: CTLG-SRVC-8PVAFR
+      title: Seeding does not duplicate products
+      comments:
+        - Starting the service again leaves exactly six products.
+        - Se riavvio il servizio i prodotti restano 6, non si raddoppiano.
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+      metadata:
+        createdAt: '2026-12-03T15:15:41.453Z'
+        updatedAt: '2026-12-03T15:15:41.453Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue was already seeded
+        - keyword: When
+          text: the Catalog service starts again
+        - keyword: Then
+          text: the catalogue still holds exactly 6 products
+    - id: CTLG-SRVC-6X8SRB
+      title: The catalogue is read-only and public
+      comments:
+        - The Catalog API exposes no operation that creates, changes or deletes products and needs no login.
+        - 'Il catalogo si legge e basta: nessuna scrittura, nessun login.'
+      type: scenario
+      tags:
+        - non-functional
+        - c4-container
+      metadata:
+        createdAt: '2026-12-03T15:15:41.453Z'
+        updatedAt: '2026-12-03T15:15:41.453Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: any anonymous client
+        - keyword: When
+          text: it calls the Catalog API
+        - keyword: Then
+          text: it can only read products
+        - keyword: And
+          text: no create, update or delete operation exists
