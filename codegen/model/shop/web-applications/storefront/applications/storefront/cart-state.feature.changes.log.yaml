@@ -1,0 +1,59 @@
+version: 1
+document:
+  sourceFeature: cart-state.feature
+  updatedAt: '2026-12-09T20:33:09.749Z'
+changes:
+  - changedAt: '2026-12-09T20:33:09.256Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-3M5BW4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:33:09.376Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-9WNYMW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:33:09.599Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-29SES6
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:33:09.652Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-389BX9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:33:09.702Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-9SRGSD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:33:09.749Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-7QPBXM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome

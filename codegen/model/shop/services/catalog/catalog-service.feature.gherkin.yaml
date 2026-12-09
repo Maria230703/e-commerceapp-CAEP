@@ -38,14 +38,16 @@ feature:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.349Z'
+        aiEndedAt: '2026-12-09T20:57:01.450Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -85,14 +87,16 @@ feature:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.382Z'
+        aiEndedAt: '2026-12-09T20:57:01.627Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -124,14 +128,16 @@ feature:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.395Z'
+        aiEndedAt: '2026-12-09T20:57:01.679Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -165,14 +171,16 @@ feature:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.461Z'
+        aiEndedAt: '2026-12-09T20:57:01.715Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -224,14 +232,16 @@ feature:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.472Z'
+        aiEndedAt: '2026-12-09T20:57:01.744Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -269,14 +279,16 @@ feature:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.453Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.481Z'
+        aiEndedAt: '2026-12-09T20:57:01.778Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -300,14 +312,16 @@ feature:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.453Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.491Z'
+        aiEndedAt: '2026-12-09T20:57:01.811Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the catalogue was already seeded
@@ -329,14 +343,16 @@ feature:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.453Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.501Z'
+        aiEndedAt: '2026-12-09T20:57:01.839Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: any anonymous client

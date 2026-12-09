@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: order-rules.feature
-  updatedAt: '2026-12-09T18:33:59.273Z'
+  updatedAt: '2026-12-09T20:57:01.637Z'
 changes:
   - changedAt: '2026-12-03T15:16:03.528Z'
     ref: ORDR-ORDR-RLS-2P3MWS
@@ -136,3 +136,21 @@ changes:
     before: '  @id(ORDR-ORDR-RLS-43X38H) @functional @c4-component'
     after: '  @id(ORDR-ORDR-RLS-43X38H) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T20:57:01.449Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: ORDR-ORDR-RLS-2P3MWS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:57:01.637Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: ORDR-ORDR-RLS-2KDT4R
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome

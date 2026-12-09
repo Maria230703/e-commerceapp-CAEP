@@ -20,6 +20,9 @@ using System.Collections.Generic;
 using EShop.Store.Orders.Domain.Services;
 // <custom:using>
 using System;
+using EShop.Store.Orders.Application.Abstractions.Services;
+using EShop.Store.Orders.Domain.Exceptions;
+using Microsoft.AspNetCore.Http;
 // </custom:using>
 namespace EShop.Store.Orders.Controllers
 {
@@ -31,11 +34,13 @@ namespace EShop.Store.Orders.Controllers
   {
     private readonly IMapper _mapper;
     // <custom:parameters>
+    private readonly IOrderService _orderService;
     // </custom:parameters>
     // <custom:constructor>
-    public OrderController(IMapper mapper)
+    public OrderController(IMapper mapper, IOrderService orderService)
     {
       _mapper = mapper;
+      _orderService = orderService;
     }
     // </custom:constructor>
     // @c4-id: ddd39770-2b47-cf07-1488-4bb8dfb531e3 (operation)
@@ -81,7 +86,20 @@ namespace EShop.Store.Orders.Controllers
     public async Task<ActionResult<QuoteOrderResponse>> QuoteOrder(QuoteOrderRequest request, CancellationToken requestAborted)
     {
       // <custom:QuoteOrder>
-      throw new NotImplementedException();
+      // Requirements: §REQ:ORDR-ORDR-API-23VS4U (anonymous: no authorization), §REQ:ORDR-ORDR-RLS-2P3MWS.
+      try
+      {
+        Quote quote = await _orderService.QuoteOrder(request.Lines ?? new List<OrderLineInput>(), request.CouponCode, requestAborted);
+        return Ok(new QuoteOrderResponse { Quote = quote });
+      }
+      catch (InvalidOrderLineException ex)
+      {
+        return BadRequest(new { message = ex.Message });
+      }
+      catch (ServiceUnavailableException ex)
+      {
+        return StatusCode(StatusCodes.Status503ServiceUnavailable, new { message = ex.Message });
+      }
       // </custom:QuoteOrder>
     }
 

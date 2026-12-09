@@ -33,14 +33,16 @@ feature:
         createdAt: '2026-12-03T15:16:41.416Z'
         updatedAt: '2026-12-03T15:16:41.416Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.541Z'
+        aiEndedAt: '2026-12-09T20:57:01.451Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the Catalog holds "vaso-duna" at 3400 cents
@@ -62,14 +64,16 @@ feature:
         createdAt: '2026-12-03T15:16:41.416Z'
         updatedAt: '2026-12-03T15:16:41.416Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.555Z'
+        aiEndedAt: '2026-12-09T20:57:01.626Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the Catalog does not hold "divano-che-non-esiste"
@@ -91,14 +95,16 @@ feature:
         createdAt: '2026-12-03T15:16:41.416Z'
         updatedAt: '2026-12-03T15:16:41.416Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.564Z'
+        aiEndedAt: '2026-12-09T20:57:01.668Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the Catalog service does not answer

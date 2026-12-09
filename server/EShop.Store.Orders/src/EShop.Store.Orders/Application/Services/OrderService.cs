@@ -20,6 +20,9 @@ using CodeArchitects.Platform.Data;
 using EShop.Store.Orders.Domain.Repositories;
 // <custom:using>
 using System;
+using EShop.Store.Orders.Domain.Exceptions;
+using EShop.Store.Orders.Domain.Services;
+using EShop.Store.Orders.Infrastructure.Services;
 // </custom:using>
 namespace EShop.Store.Orders.Application.Services
 {
@@ -28,13 +31,21 @@ namespace EShop.Store.Orders.Application.Services
   public class OrderService : IOrderService
   {
     // <custom:parameters>
+    private const int MinQuantity = 1;
+    private const int MaxQuantity = 100;
+    private readonly ICatalogClientService _catalogClient;
+    private readonly IOrderRulesService _rules;
     // </custom:parameters>
     public OrderService(
     // <custom:constructorParameters>
+    ICatalogClientService catalogClient,
+    IOrderRulesService rules
     // </custom:constructorParameters>
     )
     {
       // <custom:constructorBody>
+      _catalogClient = catalogClient;
+      _rules = rules;
       // </custom:constructorBody>
     }
 
@@ -61,7 +72,26 @@ namespace EShop.Store.Orders.Application.Services
     public async Task<Quote> QuoteOrder(IEnumerable<OrderLineInput> lines, string? couponCode, CancellationToken cancellationToken)
     {
       // <custom:QuoteOrder>
-      throw new NotImplementedException();
+      // Requirements: §REQ:ORDR-ORDR-RLS-2P3MWS, §REQ:ORDR-ORDR-RLS-2KDT4R, §REQ:ORDR-CTLG-CLNT-93A8J3.
+      List<OrderLineInput> inputs = lines.ToList();
+      if (inputs.Count == 0)
+      {
+        return new Quote();
+      }
+
+      OrderLineInput? invalid = inputs.FirstOrDefault(l => l.Quantity < MinQuantity || l.Quantity > MaxQuantity);
+      if (invalid != null)
+      {
+        throw new InvalidOrderLineException("Quantità non valida");
+      }
+
+      var items = new List<OrderItem>();
+      foreach (OrderLineInput line in inputs)
+      {
+        items.Add(await _catalogClient.PriceLine(line.ProductSlug, line.Quantity, cancellationToken));
+      }
+
+      return _rules.CalculateQuote(items, couponCode);
       // </custom:QuoteOrder>
     }
 

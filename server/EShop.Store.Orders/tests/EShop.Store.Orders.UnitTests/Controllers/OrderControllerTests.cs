@@ -14,6 +14,19 @@ using System.Threading.Tasks;
 using Xunit;
 // <custom:using>
 using System;
+using System.Collections.Generic;
+using System.Threading;
+using EShop.Store.Orders.Application.Abstractions.Services;
+using EShop.Store.Orders.Controllers;
+using EShop.Store.Orders.Domain.Exceptions;
+using EShop.Store.Orders.Dto;
+using EShop.Store.Orders.Dto.OrderEnvelopes;
+using FluentAssertions;
+using Mapster;
+using MapsterMapper;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Moq;
 // </custom:using>
 namespace EShop.Store.Orders.UnitTests.Controllers
 {
@@ -61,7 +74,29 @@ namespace EShop.Store.Orders.UnitTests.Controllers
     public override async Task QuoteOrder_Test()
     {
       // <custom:QuoteOrder_Test>
-      throw new NotImplementedException();
+      // Requirements: §REQ:ORDR-ORDR-API-23VS4U, §REQ:ORDR-ORDR-RLS-2P3MWS.
+      var lines = new List<OrderLineInput> { new OrderLineInput { ProductSlug = "vaso-duna", Quantity = 2 } };
+      var expected = new Quote { SubtotalCents = 6800, ShippingCents = 490, TotalCents = 7290, FreeShippingRemainingCents = 1100 };
+      var service = new Mock<IOrderService>();
+      service.Setup(s => s.QuoteOrder(lines, null, It.IsAny<CancellationToken>())).ReturnsAsync(expected);
+      service.Setup(s => s.QuoteOrder(It.Is<IEnumerable<OrderLineInput>>(l => l != lines), null, It.IsAny<CancellationToken>()))
+        .ThrowsAsync(new InvalidOrderLineException("Articolo non valido"));
+      var controller = new OrderController(new Mapper(new TypeAdapterConfig()), service.Object);
+
+      var ok = await controller.QuoteOrder(new QuoteOrderRequest { Lines = lines }, CancellationToken.None);
+      var refused = await controller.QuoteOrder(
+        new QuoteOrderRequest { Lines = new List<OrderLineInput> { new OrderLineInput { ProductSlug = "x", Quantity = 1 } } }, CancellationToken.None);
+
+      ok.Result.Should().BeOfType<OkObjectResult>().Which.Value.Should().BeOfType<QuoteOrderResponse>().Which.Quote.Should().BeSameAs(expected);
+      refused.Result.Should().BeOfType<BadRequestObjectResult>();
+      var unavailable = new Mock<IOrderService>();
+      unavailable.Setup(s => s.QuoteOrder(It.IsAny<IEnumerable<OrderLineInput>>(), null, It.IsAny<CancellationToken>()))
+        .ThrowsAsync(new ServiceUnavailableException("Catalog"));
+      var down = await new OrderController(new Mapper(new TypeAdapterConfig()), unavailable.Object)
+        .QuoteOrder(new QuoteOrderRequest { Lines = lines }, CancellationToken.None);
+      down.Result.Should().BeOfType<ObjectResult>().Which.StatusCode.Should().Be(503);
+      typeof(OrderController).GetMethod("QuoteOrder")!.GetCustomAttributes(typeof(AuthorizeAttribute), true).Should().BeEmpty();
+      typeof(OrderController).GetCustomAttributes(typeof(AuthorizeAttribute), true).Should().BeEmpty();
       // </custom:QuoteOrder_Test>
     }
 

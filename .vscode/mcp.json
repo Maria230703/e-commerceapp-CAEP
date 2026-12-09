@@ -35,6 +35,30 @@
     "caip-vscode": {
       "type": "http",
       "url": "http://127.0.0.1:52117/mcp"
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/.caep/scripts/playwright-mcp.cjs"
+      ]
+    },
+    "caep-mcp-ng-ui-kit": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "client/node_modules/@caep/mcp-ng-ui-kit/dist/server.js"
+      ]
+    },
+    "caep-mcp-ng-form-designer": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "client/node_modules/@caep/mcp-ng-form-designer/dist/server.js"
+      ],
+      "env": {
+        "BRIDGE_PORT": "3799"
+      }
     }
   }
 }

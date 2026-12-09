@@ -14,6 +14,20 @@ using System.Threading.Tasks;
 using Xunit;
 // <custom:using>
 using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using System.Threading;
+using EShop.Store.Catalog.Application.Abstractions.Services;
+using EShop.Store.Catalog.Controllers;
+using EShop.Store.Catalog.Dto;
+using EShop.Store.Catalog.Dto.ProductEnvelopes;
+using FluentAssertions;
+using Mapster;
+using MapsterMapper;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Moq;
 // </custom:using>
 namespace EShop.Store.Catalog.UnitTests.Controllers
 {
@@ -43,7 +57,19 @@ namespace EShop.Store.Catalog.UnitTests.Controllers
     public override async Task GetProductById_Test()
     {
       // <custom:GetProductById_Test>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-7TNSEP.
+      var known = SampleProduct();
+      var service = new Mock<IProductService>();
+      service.Setup(s => s.GetProductById(known.Id, It.IsAny<CancellationToken>())).ReturnsAsync(known);
+      Guid unknownId = Guid.NewGuid();
+      service.Setup(s => s.GetProductById(unknownId, It.IsAny<CancellationToken>())).ThrowsAsync(new KeyNotFoundException());
+      var controller = new ProductController(new Mapper(new TypeAdapterConfig()), service.Object);
+
+      var found = await controller.GetProductById(known.Id, CancellationToken.None);
+      var missing = await controller.GetProductById(unknownId, CancellationToken.None);
+
+      found.Result.Should().BeOfType<OkObjectResult>().Which.Value.Should().BeOfType<GetProductByIdResponse>().Which.Product.Should().BeSameAs(known);
+      missing.Result.Should().BeOfType<NotFoundResult>();
       // </custom:GetProductById_Test>
     }
 
@@ -52,7 +78,18 @@ namespace EShop.Store.Catalog.UnitTests.Controllers
     public override async Task GetProductBySlug_Test()
     {
       // <custom:GetProductBySlug_Test>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-7TNSEP.
+      var known = SampleProduct();
+      var service = new Mock<IProductService>();
+      service.Setup(s => s.GetProductBySlug("vaso-duna", It.IsAny<CancellationToken>())).ReturnsAsync(known);
+      service.Setup(s => s.GetProductBySlug("divano-che-non-esiste", It.IsAny<CancellationToken>())).ThrowsAsync(new KeyNotFoundException());
+      var controller = new ProductController(new Mapper(new TypeAdapterConfig()), service.Object);
+
+      var found = await controller.GetProductBySlug("vaso-duna", CancellationToken.None);
+      var missing = await controller.GetProductBySlug("divano-che-non-esiste", CancellationToken.None);
+
+      found.Result.Should().BeOfType<OkObjectResult>().Which.Value.Should().BeOfType<GetProductBySlugResponse>().Which.Product.Should().BeSameAs(known);
+      missing.Result.Should().BeOfType<NotFoundResult>();
       // </custom:GetProductBySlug_Test>
     }
 
@@ -61,11 +98,45 @@ namespace EShop.Store.Catalog.UnitTests.Controllers
     public override async Task GetProducts_Test()
     {
       // <custom:GetProducts_Test>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-43SHQF, §REQ:CTLG-SRVC-8B5GES, §REQ:CTLG-SRVC-6U5BVS.
+      var list = new List<Product> { SampleProduct() };
+      var service = new Mock<IProductService>();
+      service.Setup(s => s.GetProducts(ProductCategory.Oggettistica, "duna", It.IsAny<CancellationToken>())).ReturnsAsync(list);
+      var controller = new ProductController(new Mapper(new TypeAdapterConfig()), service.Object);
+
+      var result = await controller.GetProducts(ProductCategory.Oggettistica, "duna", CancellationToken.None);
+
+      result.Result.Should().BeOfType<OkObjectResult>().Which.Value.Should().BeOfType<GetProductsResponse>().Which.Products.Should().Equal(list);
       // </custom:GetProducts_Test>
     }
 
     // <custom:methods>
+    private static Product SampleProduct() => new Product
+    {
+      Slug = "vaso-duna",
+      Name = "Vaso Duna",
+      Category = ProductCategory.Oggettistica,
+      Description = "d",
+      Dimensions = "d",
+      Materials = "m",
+      Origin = "Made in Italy",
+      ImageUrls = new List<string>()
+    };
+
+    /// <summary>
+    /// Requirements: §REQ:CTLG-SRVC-6X8SRB. The catalogue API is public and read-only.
+    /// </summary>
+    [Fact(DisplayName = "controller:CatalogProduct::read-only and public")]
+    public void Controller_IsReadOnlyAndPublic()
+    {
+      MethodInfo[] actions = typeof(ProductController).GetMethods(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly);
+
+      actions.Should().NotBeEmpty();
+      actions.Should().OnlyContain(m => m.GetCustomAttributes<HttpGetAttribute>().Any());
+      actions.Should().NotContain(m => m.GetCustomAttributes<HttpPostAttribute>().Any() || m.GetCustomAttributes<HttpPutAttribute>().Any() || m.GetCustomAttributes<HttpDeleteAttribute>().Any() || m.GetCustomAttributes<HttpPatchAttribute>().Any());
+      typeof(ProductController).GetCustomAttributes<AuthorizeAttribute>().Should().BeEmpty();
+      actions.Should().NotContain(m => m.GetCustomAttributes<AuthorizeAttribute>().Any());
+    }
     // </custom:methods>
   }
 

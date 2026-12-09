@@ -10,5 +10,22 @@
 <!-- #begin-template web-applications/caep-v6/src/app/applications/domains/scenarios/states/state.component.html.ejs
 @c4-id: d4bcb709-c01c-8e5a-c618-d0532753b702 (state)-->
   <!--  <custom:ui>-->
-  <h1>cart</h1>
+  <section class="cart-page">
+    <caep-button class="back" data-test="back" text="← Torna al catalogo" fillMode="outlined" (clicked)="onBackToCatalog()" />
+    <h1 class="title">Il tuo carrello</h1>
+    <storefront-cart-summary
+      [lines]="lineViews()"
+      [quote]="quote()"
+      [quoteError]="quoteError()"
+      (quantityChange)="onQuantityChange($event)"
+      (remove)="cart.remove($event)"
+      (saveToFavourites)="onSaveToFavourites($event)"
+      (checkout)="onCheckout()" />
+    @if (cart.moveNotice(); as notice) {
+      <div class="move-notice" role="status" data-test="move-notice">
+        <span>{{ notice.message }}</span>
+        <caep-button data-test="undo" [text]="notice.undoLabel" mode="secondary" (clicked)="onUndo()" />
+      </div>
+    }
+  </section>
   <!--  </custom:ui>-->

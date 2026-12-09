@@ -39,14 +39,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.040Z'
+        aiEndedAt: '2026-12-09T20:33:09.254Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I have added nothing
@@ -70,14 +72,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.128Z'
+        aiEndedAt: '2026-12-09T20:33:09.514Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the Scopri page
@@ -101,14 +105,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.147Z'
+        aiEndedAt: '2026-12-09T20:33:09.610Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the Scopri page
@@ -134,14 +140,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.166Z'
+        aiEndedAt: '2026-12-09T20:33:09.676Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -163,14 +171,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.227Z'
+        aiEndedAt: '2026-12-09T20:33:09.715Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -194,14 +204,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.239Z'
+        aiEndedAt: '2026-12-09T20:33:09.755Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -223,14 +235,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.373Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.252Z'
+        aiEndedAt: '2026-12-09T20:33:09.786Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart subtotal is <subtotal> euro
@@ -266,14 +280,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.373Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.264Z'
+        aiEndedAt: '2026-12-09T20:33:09.811Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "<product>"
@@ -303,14 +319,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.276Z'
+        aiEndedAt: '2026-12-09T20:33:09.838Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna" and the total is 38,90 euro
@@ -332,14 +350,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.289Z'
+        aiEndedAt: '2026-12-09T20:33:09.867Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna" and the Orders service does not answer
@@ -365,14 +385,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.300Z'
+        aiEndedAt: '2026-12-09T20:33:09.896Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds "Vaso Duna" twice and it is not a favourite
@@ -398,14 +420,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.315Z'
+        aiEndedAt: '2026-12-09T20:33:09.921Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I just moved the line "Vaso Duna" with quantity 2 to the favourites
@@ -429,14 +453,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.363Z'
+        aiEndedAt: '2026-12-09T20:33:09.949Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds "Vaso Duna" and it is already a favourite

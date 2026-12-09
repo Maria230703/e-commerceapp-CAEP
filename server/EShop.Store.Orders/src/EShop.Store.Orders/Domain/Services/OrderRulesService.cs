@@ -27,6 +27,8 @@ namespace EShop.Store.Orders.Domain.Services
   public class OrderRulesService : IOrderRulesService
   {
     // <custom:parameters>
+    private const int FreeShippingThresholdCents = 7900;
+    private const int ShippingCents = 490;
     // </custom:parameters>
     public OrderRulesService(
     // <custom:constructorParameters>
@@ -51,7 +53,19 @@ namespace EShop.Store.Orders.Domain.Services
     public Quote CalculateQuote(IEnumerable<OrderItem> items, string? couponCode)
     {
       // <custom:CalculateQuote>
-      throw new NotImplementedException();
+      // Requirements: §REQ:ORDR-ORDR-RLS-2P3MWS, §REQ:ORDR-ORDR-RLS-2KDT4R.
+      int subtotal = items.Sum(i => i.UnitPriceCents * i.Quantity);
+      int shipping = subtotal == 0 || subtotal >= FreeShippingThresholdCents ? 0 : ShippingCents;
+      int discount = 0;
+      return new Quote
+      {
+        SubtotalCents = subtotal,
+        ShippingCents = shipping,
+        DiscountCents = discount,
+        TotalCents = subtotal + shipping - discount,
+        FreeShippingRemainingCents = Math.Max(0, FreeShippingThresholdCents - subtotal),
+        CouponApplied = false
+      };
       // </custom:CalculateQuote>
     }
 

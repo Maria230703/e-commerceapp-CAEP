@@ -38,14 +38,16 @@ feature:
         createdAt: '2026-12-03T15:16:03.251Z'
         updatedAt: '2026-12-03T15:16:03.360Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.514Z'
+        aiEndedAt: '2026-12-09T20:57:01.449Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: a cart with subtotal <subtotalCents> cents
@@ -83,14 +85,16 @@ feature:
         createdAt: '2026-12-03T15:16:03.251Z'
         updatedAt: '2026-12-03T15:16:03.360Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:52:04.530Z'
+        aiEndedAt: '2026-12-09T20:57:01.637Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: a cart with subtotal <subtotalCents> cents

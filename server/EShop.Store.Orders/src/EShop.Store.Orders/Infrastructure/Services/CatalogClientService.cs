@@ -19,6 +19,10 @@ using CodeArchitects.Platform.Data;
 using EShop.Store.Orders.Domain.Repositories;
 // <custom:using>
 using System;
+using System.Net;
+using System.Net.Http;
+using EShop.Store.Orders.Domain.Exceptions;
+using CatalogProductService = EShop.Store.Orders.Domain.Services.Catalog.Product.IProductService;
 // </custom:using>
 namespace EShop.Store.Orders.Infrastructure.Services
 {
@@ -27,13 +31,16 @@ namespace EShop.Store.Orders.Infrastructure.Services
   public class CatalogClientService : ICatalogClientService
   {
     // <custom:parameters>
+    private readonly CatalogProductService _catalog;
     // </custom:parameters>
     public CatalogClientService(
     // <custom:constructorParameters>
+    CatalogProductService catalog
     // </custom:constructorParameters>
     )
     {
       // <custom:constructorBody>
+      _catalog = catalog;
       // </custom:constructorBody>
     }
 
@@ -42,7 +49,30 @@ namespace EShop.Store.Orders.Infrastructure.Services
     public async Task<OrderItem> PriceLine(string productSlug, int quantity, CancellationToken cancellationToken)
     {
       // <custom:PriceLine>
-      throw new NotImplementedException();
+      // Requirements: §REQ:ORDR-CTLG-CLNT-93A8J3, §REQ:ORDR-CTLG-CLNT-79TMEX, §REQ:ORDR-CTLG-CLNT-7GKPK2.
+      try
+      {
+        var response = await _catalog.GetProductBySlugAsync(productSlug, cancellationToken);
+        return new OrderItem
+        {
+          ProductSlug = response.Product.Slug,
+          ProductName = response.Product.Name,
+          UnitPriceCents = response.Product.PriceCents,
+          Quantity = quantity
+        };
+      }
+      catch (HttpRequestException ex) when (ex.StatusCode == HttpStatusCode.NotFound)
+      {
+        throw new InvalidOrderLineException("Articolo non valido");
+      }
+      catch (HttpRequestException ex)
+      {
+        throw new ServiceUnavailableException("Catalog", ex);
+      }
+      catch (TaskCanceledException ex) when (!cancellationToken.IsCancellationRequested)
+      {
+        throw new ServiceUnavailableException("Catalog", ex);
+      }
       // </custom:PriceLine>
     }
 

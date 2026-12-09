@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-client.feature
-  updatedAt: '2026-12-09T18:33:59.388Z'
+  updatedAt: '2026-12-09T20:57:01.668Z'
 changes:
   - changedAt: '2026-12-09T18:33:59.295Z'
     ref: ORDR-CTLG-CLNT-93A8J3
@@ -24,3 +24,30 @@ changes:
     before: '  @id(ORDR-CTLG-CLNT-7GKPK2) @non-functional @c4-component'
     after: '  @id(ORDR-CTLG-CLNT-7GKPK2) @non-functional @c4-component @wiki(entity-68de33ed-af4b-3054-3c96-8f9145a94d7c)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T20:57:01.451Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: ORDR-CTLG-CLNT-93A8J3
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:57:01.626Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: ORDR-CTLG-CLNT-79TMEX
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:57:01.668Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: ORDR-CTLG-CLNT-7GKPK2
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome

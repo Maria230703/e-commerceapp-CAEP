@@ -60,6 +60,7 @@
   // --endinject:ca-scarface
   "caep.aiChat.externalMcpServers": [
     "caep-mcp-ng-ui-kit",
-    "caep-mcp-ng-form-designer"
+    "caep-mcp-ng-form-designer",
+    "playwright"
   ]
 }

@@ -22,8 +22,12 @@ import { Pipe, PipeTransform } from '@angular/core';
  */
 export class MoneyDisplayPipe implements PipeTransform {
   // <custom:implementation>
+  private static readonly format = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' });
+
+  /** §REQ:MNY-DSPL-2YYSSE Euro cents to Italian currency, e.g. 3400 gives "34,00 €". */
   transform(value: any, ...args: any[]): any {
-    return value;
+    const cents = Number(value);
+    return Number.isFinite(cents) ? MoneyDisplayPipe.format.format(cents / 100) : '';
   }
   // </custom:implementation>
 }

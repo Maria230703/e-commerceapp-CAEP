@@ -19,6 +19,7 @@ using System.Threading.Tasks;
 using System.Collections.Generic;
 // <custom:using>
 using System;
+using EShop.Store.Catalog.Application.Abstractions.Services;
 // </custom:using>
 namespace EShop.Store.Catalog.Controllers
 {
@@ -30,11 +31,13 @@ namespace EShop.Store.Catalog.Controllers
   {
     private readonly IMapper _mapper;
     // <custom:parameters>
+    private readonly IProductService _productService;
     // </custom:parameters>
     // <custom:constructor>
-    public ProductController(IMapper mapper)
+    public ProductController(IMapper mapper, IProductService productService)
     {
       _mapper = mapper;
+      _productService = productService;
     }
     // </custom:constructor>
     // @c4-id: ead34bbe-efac-3ca2-c08e-20925da8de22 (operation)
@@ -49,7 +52,15 @@ namespace EShop.Store.Catalog.Controllers
     public async Task<ActionResult<GetProductByIdResponse>> GetProductById(Guid id, CancellationToken requestAborted)
     {
       // <custom:GetProductById>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-7TNSEP, §REQ:CTLG-SRVC-6X8SRB.
+      try
+      {
+        return Ok(new GetProductByIdResponse { Product = await _productService.GetProductById(id, requestAborted) });
+      }
+      catch (KeyNotFoundException)
+      {
+        return NotFound();
+      }
       // </custom:GetProductById>
     }
 
@@ -65,7 +76,15 @@ namespace EShop.Store.Catalog.Controllers
     public async Task<ActionResult<GetProductBySlugResponse>> GetProductBySlug(string slug, CancellationToken requestAborted)
     {
       // <custom:GetProductBySlug>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-5HUGDG, §REQ:CTLG-SRVC-6MKQSC, §REQ:CTLG-SRVC-7TNSEP, §REQ:CTLG-SRVC-6X8SRB.
+      try
+      {
+        return Ok(new GetProductBySlugResponse { Product = await _productService.GetProductBySlug(slug, requestAborted) });
+      }
+      catch (KeyNotFoundException)
+      {
+        return NotFound();
+      }
       // </custom:GetProductBySlug>
     }
 
@@ -82,7 +101,8 @@ namespace EShop.Store.Catalog.Controllers
     public async Task<ActionResult<GetProductsResponse>> GetProducts(ProductCategory? category, string? search, CancellationToken requestAborted)
     {
       // <custom:GetProducts>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-43SHQF, §REQ:CTLG-SRVC-8B5GES, §REQ:CTLG-SRVC-6U5BVS, §REQ:CTLG-SRVC-6X8SRB.
+      return Ok(new GetProductsResponse { Products = await _productService.GetProducts(category, search, requestAborted) });
       // </custom:GetProducts>
     }
 

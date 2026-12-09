@@ -34,14 +34,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.378Z'
+        aiEndedAt: '2026-12-09T20:33:09.256Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart is empty and I am on the page of "Vaso Duna"
@@ -64,14 +66,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.393Z'
+        aiEndedAt: '2026-12-09T20:33:09.376Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -94,14 +98,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.402Z'
+        aiEndedAt: '2026-12-09T20:33:09.599Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -124,14 +130,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.411Z'
+        aiEndedAt: '2026-12-09T20:33:09.652Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the Scopri page and the cart is empty
@@ -162,14 +170,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.424Z'
+        aiEndedAt: '2026-12-09T20:33:09.702Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: '"Lampada Lume" is in the cart'
@@ -192,14 +202,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-09T20:29:21.435Z'
+        aiEndedAt: '2026-12-09T20:33:09.749Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <unfinished> the turn ended without an outcome
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: '"Lampada Lume" is in the cart'

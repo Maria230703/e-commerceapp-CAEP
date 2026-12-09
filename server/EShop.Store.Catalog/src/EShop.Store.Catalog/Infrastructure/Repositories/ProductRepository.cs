@@ -17,6 +17,10 @@ using CodeArchitects.Platform.Data.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 // --inject:USING--
 using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
 
 // --inject:CLASS_DEFINITION_1--
 namespace EShop.Store.Catalog.Infrastructure.Repositories
@@ -26,6 +30,14 @@ namespace EShop.Store.Catalog.Infrastructure.Repositories
     // --inject:CLASS_DEFINITION_1--
     public ProductRepository(IDataContext context) : base(context)
     { }
+
+    /// <inheritdoc />
+    public async Task<IReadOnlyList<Product>> GetAllOrderedAsync(CancellationToken cancellationToken = default)
+      => await Entities.AsNoTracking().OrderBy(p => p.SortOrder).ToListAsync(cancellationToken);
+
+    /// <inheritdoc />
+    public async Task<Product?> FindBySlugAsync(string slug, CancellationToken cancellationToken = default)
+      => await Entities.AsNoTracking().FirstOrDefaultAsync(p => p.Slug == slug, cancellationToken);
 
     // --inject:CLASS_DEFINITION_2--
   }

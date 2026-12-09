@@ -11,6 +11,8 @@
 import { CartDelegatesService } from '../../../services/cart.delegates';
 // <custom:imports>
 import { Injectable, inject } from '@angular/core';
+import { ProductDelegates } from 'src/app/applications/storefront/services/catalog/product.delegates';
+import { OrderDelegates } from 'src/app/applications/storefront/services/orders/order.delegates';
 // </custom:imports>
 /**
  * Base Delegates service for the CartOverview scenario
@@ -18,6 +20,10 @@ import { Injectable, inject } from '@angular/core';
 @Injectable()
 export class CartOverviewDelegatesService extends CartDelegatesService {
   // <custom:properties>
+  /** Catalog microservice client: names, prices and images of the cart lines. */
+  public product = inject(ProductDelegates);
+  /** Orders microservice client: the server quote of the cart. */
+  public order = inject(OrderDelegates);
   // </custom:properties>
   constructor() {
     super();

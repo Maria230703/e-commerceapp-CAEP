@@ -20,6 +20,8 @@ using CodeArchitects.Platform.Data;
 using EShop.Store.Catalog.Domain.Repositories;
 // <custom:using>
 using System;
+using MapsterMapper;
+using DomainProduct = EShop.Store.Catalog.Domain.Model.Product;
 // </custom:using>
 namespace EShop.Store.Catalog.Application.Services
 {
@@ -28,13 +30,19 @@ namespace EShop.Store.Catalog.Application.Services
   public class ProductService : IProductService
   {
     // <custom:parameters>
+    private readonly IProductRepository _products;
+    private readonly IMapper _mapper;
     // </custom:parameters>
     public ProductService(
     // <custom:constructorParameters>
+    IProductRepository products,
+    IMapper mapper
     // </custom:constructorParameters>
     )
     {
       // <custom:constructorBody>
+      _products = products;
+      _mapper = mapper;
       // </custom:constructorBody>
     }
 
@@ -43,7 +51,10 @@ namespace EShop.Store.Catalog.Application.Services
     public async Task<Product> GetProductById(Guid id, CancellationToken cancellationToken)
     {
       // <custom:GetProductById>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-7TNSEP.
+      DomainProduct entity = await _products.FindAsync(id, cancellationToken)
+        ?? throw new KeyNotFoundException($"Product {id} not found");
+      return _mapper.Map<Product>(entity);
       // </custom:GetProductById>
     }
 
@@ -52,7 +63,10 @@ namespace EShop.Store.Catalog.Application.Services
     public async Task<Product> GetProductBySlug(string slug, CancellationToken cancellationToken)
     {
       // <custom:GetProductBySlug>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-5HUGDG, §REQ:CTLG-SRVC-6MKQSC, §REQ:CTLG-SRVC-7TNSEP.
+      DomainProduct entity = await _products.FindBySlugAsync(slug, cancellationToken)
+        ?? throw new KeyNotFoundException($"Product '{slug}' not found");
+      return _mapper.Map<Product>(entity);
       // </custom:GetProductBySlug>
     }
 
@@ -61,7 +75,23 @@ namespace EShop.Store.Catalog.Application.Services
     public async Task<IEnumerable<Product>> GetProducts(ProductCategory? category, string? search, CancellationToken cancellationToken)
     {
       // <custom:GetProducts>
-      throw new NotImplementedException();
+      // Requirements: §REQ:CTLG-SRVC-43SHQF, §REQ:CTLG-SRVC-8B5GES, §REQ:CTLG-SRVC-6U5BVS.
+      IEnumerable<DomainProduct> products = await _products.GetAllOrderedAsync(cancellationToken);
+      if (category.HasValue)
+      {
+        string wanted = category.Value.ToString();
+        products = products.Where(p => p.Category.ToString() == wanted);
+      }
+
+      string? term = search?.Trim();
+      if (!string.IsNullOrEmpty(term))
+      {
+        products = products.Where(p =>
+          p.Name.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+          p.Description.Contains(term, StringComparison.OrdinalIgnoreCase));
+      }
+
+      return products.Select(p => _mapper.Map<Product>(p)).ToList();
       // </custom:GetProducts>
     }
 
