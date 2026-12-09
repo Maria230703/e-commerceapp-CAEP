@@ -1,6 +1,6 @@
 type: dto
 name: ShippingAddress
-dtoType: interface
+dtoType: entity
 description: Shipping and contact data entered at checkout.
 id: 5e8b2d20-c45c-6ea0-d549-777642f05c21
 annotations:
@@ -59,3 +59,4 @@ fields:
     isPublic: true
     enumerable: true
     annotations: []
+noInheritance: true

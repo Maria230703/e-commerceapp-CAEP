@@ -1,6 +1,6 @@
 type: dto
 name: PaymentResult
-dtoType: interface
+dtoType: entity
 description: Outcome of the simulated card authorization.
 id: 2236ecb9-fee6-836a-ae13-e8092ff6c6bc
 annotations:
@@ -24,3 +24,4 @@ fields:
     enumerable: true
     annotations: []
     isOptional: true
+noInheritance: true

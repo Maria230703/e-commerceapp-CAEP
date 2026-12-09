@@ -1,0 +1,15 @@
+#begin-template service/docker-compose-vs-debug.ejs
+# @c4-id: bcc50801-8201-7073-1328-3e13d11cc0c3 (nexus)
+version: '3.4'
+
+services:
+  swagger-aggregator:
+    image: swaggerapi/swagger-ui
+    environment:
+      - CONFIG_URL=./swagger-config.json
+    volumes:
+      - ./Swagger/swagger-config.json:/usr/share/nginx/html/swagger-config.json
+    ports:
+      - 20000:8080
+
+#end-template service/docker-compose-vs-debug.ejs

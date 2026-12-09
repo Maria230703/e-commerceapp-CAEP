@@ -1,6 +1,6 @@
 type: dto
 name: OrderLineInput
-dtoType: interface
+dtoType: entity
 description: >-
   A cart line sent by the storefront: product slug and quantity. Prices are
   never sent.
@@ -25,3 +25,4 @@ fields:
     isPublic: true
     enumerable: true
     annotations: []
+noInheritance: true

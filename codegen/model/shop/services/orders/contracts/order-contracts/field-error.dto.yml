@@ -1,6 +1,6 @@
 type: dto
 name: FieldError
-dtoType: interface
+dtoType: entity
 description: A validation message tied to one input field.
 id: d0859e38-ec3c-66e3-7e52-092281c61ed8
 annotations:
@@ -23,3 +23,4 @@ fields:
     isPublic: true
     enumerable: true
     annotations: []
+noInheritance: true

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: storefront.feature
-  generatedAt: '2026-12-03T15:19:23.413Z'
+  generatedAt: '2026-12-09T18:33:58.027Z'
   copilotSessionId: 642d1f5359c3fd0482037eac4fdf060c
 feature:
   id: 179023b6-389c-44ed-a9fa-b94031829850
@@ -32,6 +32,7 @@ feature:
       tags:
         - functional
         - c4-container
+        - wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)
       metadata:
         createdAt: '2026-12-03T15:19:23.397Z'
         updatedAt: '2026-12-03T15:19:23.397Z'
@@ -62,6 +63,7 @@ feature:
       tags:
         - non-functional
         - c4-container
+        - wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)
       metadata:
         createdAt: '2026-12-03T15:19:23.397Z'
         updatedAt: '2026-12-03T15:19:23.397Z'
@@ -90,6 +92,7 @@ feature:
       tags:
         - non-functional
         - c4-container
+        - wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)
       metadata:
         createdAt: '2026-12-03T15:19:23.397Z'
         updatedAt: '2026-12-03T15:19:23.397Z'

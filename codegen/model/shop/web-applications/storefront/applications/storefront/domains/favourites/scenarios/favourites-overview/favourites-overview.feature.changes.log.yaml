@@ -1,0 +1,68 @@
+version: 1
+document:
+  sourceFeature: favourites-overview.feature
+  updatedAt: '2026-12-09T18:33:58.389Z'
+changes:
+  - changedAt: '2026-12-09T18:33:58.211Z'
+    ref: FVRT-OVRV-3F4AEB
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-3F4AEB) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-3F4AEB) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.230Z'
+    ref: FVRT-OVRV-2D6AW4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-2D6AW4) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-2D6AW4) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.249Z'
+    ref: FVRT-OVRV-27WDEA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-27WDEA) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-27WDEA) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.267Z'
+    ref: FVRT-OVRV-2KD263
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-2KD263) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-2KD263) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.285Z'
+    ref: FVRT-OVRV-8HFCGK
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-8HFCGK) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-8HFCGK) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.303Z'
+    ref: FVRT-OVRV-2GBJR9
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-2GBJR9) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-2GBJR9) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.320Z'
+    ref: FVRT-OVRV-37KPMZ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-37KPMZ) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-37KPMZ) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.336Z'
+    ref: FVRT-OVRV-7WXJ7G
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-7WXJ7G) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-7WXJ7G) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.389Z'
+    ref: FVRT-OVRV-73GJ8E
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-73GJ8E) @non-functional @c4-component'
+    after: '  @id(FVRT-OVRV-73GJ8E) @non-functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

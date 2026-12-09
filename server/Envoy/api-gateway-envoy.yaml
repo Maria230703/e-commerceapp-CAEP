@@ -1,0 +1,103 @@
+static_resources:
+  listeners:
+  - name: listener_0
+    address:
+      socket_address:
+        protocol: TCP
+        address: 0.0.0.0
+        port_value: 10000
+    filter_chains:
+    - filters:
+      - name: envoy.filters.network.http_connection_manager
+        typed_config:
+          "@type": type.googleapis.com/envoy.config.filter.network.http_connection_manager.v2.HttpConnectionManager
+          stat_prefix: ingress_http
+          route_config:
+            name: local_route
+            virtual_hosts:
+            - name: local_service
+              domains: ["*"]
+              routes:
+              - match:
+                  prefix: /api/eshop/store/catalog
+                route:
+                  cluster: catalog_service
+              - match:
+                  prefix: /hub/eshop/store/catalog
+                route:
+                  cluster: catalog_service
+                  upgrade_configs:
+                    upgrade_type: websocket
+                    enabled: true
+
+              - match:
+                  prefix: /api/eshop/store/orders
+                route:
+                  cluster: orders_service
+              - match:
+                  prefix: /hub/eshop/store/orders
+                route:
+                  cluster: orders_service
+                  upgrade_configs:
+                    upgrade_type: websocket
+                    enabled: true
+
+              - match:
+                  prefix: /api/forms
+                route:
+                  cluster: nexus
+
+              - match:
+                  prefix: /api/upgrade
+                route:
+                  cluster: nexus
+
+          http_filters:
+          - name: envoy.filters.http.router
+  clusters:
+  - name: catalog_service
+    connect_timeout: 0.25s
+    type: LOGICAL_DNS
+    # Comment out the following line to test on v6 networks
+    dns_lookup_family: V4_ONLY
+    lb_policy: ROUND_ROBIN
+    load_assignment:
+      cluster_name: catalog_service
+      endpoints:
+      - lb_endpoints:
+        - endpoint:
+            address:
+              socket_address:
+                address: host.docker.internal
+                port_value: 63098
+  - name: orders_service
+    connect_timeout: 0.25s
+    type: LOGICAL_DNS
+    # Comment out the following line to test on v6 networks
+    dns_lookup_family: V4_ONLY
+    lb_policy: ROUND_ROBIN
+    load_assignment:
+      cluster_name: orders_service
+      endpoints:
+      - lb_endpoints:
+        - endpoint:
+            address:
+              socket_address:
+                address: host.docker.internal
+                port_value: 64552
+
+  - name: nexus
+    connect_timeout: 0.25s
+    type: LOGICAL_DNS
+    # Comment out the following line to test on v6 networks
+    dns_lookup_family: V4_ONLY
+    lb_policy: ROUND_ROBIN
+    load_assignment:
+      cluster_name: nexus
+      endpoints:
+      - lb_endpoints:
+        - endpoint:
+            address:
+              socket_address:
+                address: host.docker.internal
+                port_value: 3000

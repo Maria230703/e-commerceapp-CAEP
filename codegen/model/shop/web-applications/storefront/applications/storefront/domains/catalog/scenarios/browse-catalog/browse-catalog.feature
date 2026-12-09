@@ -10,7 +10,7 @@ Feature: Scopri: browse the catalogue
 
   # The Scopri page shows one card per catalogue product with image, name, price, "Aggiungi" and a heart.
   # Scopri mostra tutti i 6 articoli, ognuno con foto, prezzo, Aggiungi e cuore.
-  @id(CTLG-BRWS-CTLG-8EWAEE) @functional @c4-component
+  @id(CTLG-BRWS-CTLG-8EWAEE) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
   Scenario: See all products
     Given the shop has 6 products
     When I open the Scopri page
@@ -19,7 +19,7 @@ Feature: Scopri: browse the catalogue
 
   # Choosing a category shows only its products and "Tutti" shows them all again.
   # Scelgo la categoria: Cornici ne mostra 1.
-  @id(CTLG-BRWS-CTLG-46UA9Y) @functional @c4-component
+  @id(CTLG-BRWS-CTLG-46UA9Y) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
   Scenario Outline: Filter by category
     Given the shop has 6 products and I am on the Scopri page
     When I choose the category "<category>"
@@ -33,7 +33,7 @@ Feature: Scopri: browse the catalogue
 
   # On the Scopri page the visible products follow the search text as I type, matching name or description.
   # Nella pagina iniziale i risultati cambiano mentre scrivo.
-  @id(CTLG-BRWS-CTLG-8NZVCV) @functional @c4-component
+  @id(CTLG-BRWS-CTLG-8NZVCV) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
   Scenario: Search updates the results while typing
     Given I am on the Scopri page
     When I type "lume" in the search field
@@ -41,7 +41,7 @@ Feature: Scopri: browse the catalogue
 
   # Tapping the heart of a card makes it active, black without a tick, and adds the product to favourites.
   # Tocco il cuore sulla card: diventa attivo, nero pece senza spunta.
-  @id(CTLG-BRWS-CTLG-7TQ9AK) @functional @c4-component
+  @id(CTLG-BRWS-CTLG-7TQ9AK) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
   Scenario: Heart on a card
     Given I am on the Scopri page and have no favourites
     When I tap the heart of "Vaso Duna"
@@ -50,7 +50,7 @@ Feature: Scopri: browse the catalogue
 
   # "Aggiungi" on a card puts the product in the cart and the card then shows "Aggiunto".
   # Aggiungi sulla card mette nel carrello e diventa Aggiunto.
-  @id(CTLG-BRWS-CTLG-3FB7KA) @functional @c4-component
+  @id(CTLG-BRWS-CTLG-3FB7KA) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
   Scenario: Add to cart from a card
     Given I am on the Scopri page and the cart is empty
     When I tap "Aggiungi" on "Lampada Lume"
@@ -60,7 +60,7 @@ Feature: Scopri: browse the catalogue
 
   # If the Catalog service does not answer, the page shows an error message instead of an empty grid and lets me retry.
   # Se il catalogo non risponde vedo un errore e posso riprovare.
-  @id(CTLG-BRWS-CTLG-9X3JGH) @non-functional @c4-component
+  @id(CTLG-BRWS-CTLG-9X3JGH) @non-functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
   Scenario: The catalogue cannot be loaded
     Given the Catalog service does not answer
     When I open the Scopri page

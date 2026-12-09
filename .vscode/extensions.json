@@ -1,0 +1,10 @@
+// #begin-template project/vscode/extensions.json.ejs
+{
+  //  <custom:extensions>
+  //  </custom:extensions>
+  "recommendations": [
+    "angular.ng-template",
+    //  <custom:reccomendations>
+    //  </custom:reccomendations>
+  ]
+}

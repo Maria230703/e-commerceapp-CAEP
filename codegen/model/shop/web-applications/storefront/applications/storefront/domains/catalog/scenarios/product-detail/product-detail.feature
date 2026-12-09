@@ -10,7 +10,7 @@ Feature: Product page with image gallery
 
   # The page shows the product name, price and description from the Catalog.
   # Apro un articolo e vedo nome, prezzo e descrizione.
-  @id(CTLG-PRDC-DTL-9S33AH) @functional @c4-component
+  @id(CTLG-PRDC-DTL-9S33AH) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario Outline: Open a product page
     Given I am on the Scopri page
     When I tap the product "<name>"
@@ -27,7 +27,7 @@ Feature: Product page with image gallery
 
   # The information block lists Dimensioni, Materiali, Provenienza and, where it exists, Colore.
   # Le informazioni: Dimensioni, Materiali, Provenienza e a volte Colore.
-  @id(CTLG-PRDC-DTL-69R8ZY) @functional @c4-component
+  @id(CTLG-PRDC-DTL-69R8ZY) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario Outline: Read the product information
     Given I am on the page of "<name>"
     When I read the product information
@@ -42,7 +42,7 @@ Feature: Product page with image gallery
 
   # "← Torna al catalogo" returns to the Scopri page.
   # Torno al catalogo.
-  @id(CTLG-PRDC-DTL-5NH7E7) @functional @c4-component
+  @id(CTLG-PRDC-DTL-5NH7E7) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Back to the catalogue
     Given I am on the page of "Lampada Lume"
     When I tap "← Torna al catalogo"
@@ -50,7 +50,7 @@ Feature: Product page with image gallery
 
   # Going back keeps the category I had chosen.
   # Tornando al catalogo il filtro resta.
-  @id(CTLG-PRDC-DTL-6MNHRZ) @functional @c4-component
+  @id(CTLG-PRDC-DTL-6MNHRZ) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Back to the catalogue keeps the filter
     Given I chose the category "Cornici"
     And I am on the page of "Cornice Atelier"
@@ -59,7 +59,7 @@ Feature: Product page with image gallery
 
   # From 900 pixels wide the gallery takes about 55 percent on the left and the details the right; narrower windows use one column.
   # Schermo largo: galleria a sinistra (55%), dettagli a destra; stretto: una colonna.
-  @id(CTLG-PRDC-DTL-38EEGF) @functional @c4-component
+  @id(CTLG-PRDC-DTL-38EEGF) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Two columns on wide screens
     Given I am on the page of "Lampada Lume" with a window at least 900 pixels wide
     When I look at the page
@@ -69,7 +69,7 @@ Feature: Product page with image gallery
 
   # Below the title come the price, then "Aggiungi" (or "Aggiunto") with the heart, and the information last.
   # Titolo, prezzo, Aggiungi col cuore, e poi le informazioni.
-  @id(CTLG-PRDC-DTL-3FFCKK) @functional @c4-component
+  @id(CTLG-PRDC-DTL-3FFCKK) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Order of the details
     Given I am on the page of "Vaso Duna"
     When I look at the page
@@ -79,7 +79,7 @@ Feature: Product page with image gallery
 
   # At 1440 by 900 pixels title, price and "Aggiungi" fit on screen.
   # Titolo, prezzo e Aggiungi si vedono senza scorrere.
-  @id(CTLG-PRDC-DTL-88UNEJ) @functional @c4-component
+  @id(CTLG-PRDC-DTL-88UNEJ) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Title, price and Aggiungi are visible without scrolling
     Given the browser window is 1440 by 900 pixels
     When I open a product page
@@ -87,7 +87,7 @@ Feature: Product page with image gallery
 
   # A page for a slug the Catalog does not know shows a not-found message with a way back to the catalogue.
   # Un articolo che non esiste: messaggio e link al catalogo.
-  @id(CTLG-PRDC-DTL-4GKM3W) @functional @c4-component
+  @id(CTLG-PRDC-DTL-4GKM3W) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Unknown product
     Given the Catalog does not know the product "divano-che-non-esiste"
     When I open its page
@@ -96,7 +96,7 @@ Feature: Product page with image gallery
 
   # The first photo is shown with arrows and one thumbnail per photo: 4 for Lampada Lume, 2 for Specchio Orbita and Cornice Atelier, 3 for the others.
   # Si apre sulla foto 1, con frecce e le miniature di tutte le foto.
-  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component
+  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario Outline: The gallery opens on the first photo
     Given I am on the page of "<name>"
     When I look at the gallery
@@ -113,7 +113,7 @@ Feature: Product page with image gallery
 
   # The right arrow moves forward one photo.
   # Freccia a destra: foto successiva.
-  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component
+  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario Outline: Next photo
     Given I am looking at photo <from> of "<name>"
     When I tap the right arrow
@@ -128,7 +128,7 @@ Feature: Product page with image gallery
 
   # From the last photo the right arrow returns to photo 1 and keeps the order.
   # Dopo l'ultima si riparte dalla prima.
-  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component
+  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario Outline: Wrap to the first photo after the last
     Given I am looking at photo <last> of <last> of "<name>"
     When I tap the right arrow
@@ -142,7 +142,7 @@ Feature: Product page with image gallery
 
   # The left arrow moves back one photo.
   # Freccia a sinistra: foto precedente.
-  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component
+  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario Outline: Previous photo
     Given I am looking at photo 2 of "<name>"
     When I tap the left arrow
@@ -156,7 +156,7 @@ Feature: Product page with image gallery
 
   # Tapping a thumbnail shows that photo in the main frame; the selected thumbnail is at 50 percent transparency.
   # Tocco una miniatura e la foto va nel riquadro grande.
-  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component
+  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Pick a photo from the thumbnails
     Given I am looking at photo 2 of "Lampada Lume"
     When I tap the thumbnail of photo 1
@@ -165,7 +165,7 @@ Feature: Product page with image gallery
 
   # Arrows are black, each inside a cream circle at 50 percent transparency, and are real buttons with an accessible name.
   # Frecce nere in cerchi panna al 50%, con un nome per chi non vede.
-  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component
+  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Arrows are black in cream circles
     Given I am looking at a photo of any product
     When I look at the navigation arrows

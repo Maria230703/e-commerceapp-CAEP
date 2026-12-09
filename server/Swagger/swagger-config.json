@@ -1,0 +1,17 @@
+{
+  "urls": [
+
+  {
+      "name": "Catalog",
+      "url": "http://localhost:63098/swagger/v1/swagger.json"
+    },
+
+  {
+      "name": "Orders",
+      "url": "http://localhost:64552/swagger/v1/swagger.json"
+    }
+  ],
+  "spec": {
+    "openapi": "3.0.1"
+  }
+}

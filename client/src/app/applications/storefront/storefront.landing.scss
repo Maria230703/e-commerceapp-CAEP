@@ -1,0 +1,181 @@
+/**********************************************************\
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+\**********************************************************/
+
+// #begin-template web-applications/caep-v6/src/app/applications/application.landing.component.scss.ejs
+// @c4-id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee (application)
+
+.caep-app-landing {
+  // Element: container
+  &__container {
+    width: 100%;
+    height: 100%;
+    padding: 5rem 7rem;
+  }
+
+  // Element: day-number
+  &__day-number {
+    span {
+      font-size: 7rem;
+      font-weight: 400;
+      line-height: 1;
+    }
+  }
+
+  // Element: day-name
+  &__day-name {
+    span {
+      font-size: 2rem;
+      font-weight: 300;
+    }
+  }
+
+  // Element: month-name
+  &__month-name {
+    span {
+      font-size: 2rem;
+      font-weight: 300;
+      letter-spacing: 0.05em;
+    }
+  }
+
+  // Element: year
+  &__year {
+    span {
+      font-size: 1.3rem;
+      font-weight: 300;
+      margin-top: 0.3rem;
+      display: inline-block;
+    }
+  }
+
+  // Element: welcome-title
+  &__welcome-title {
+    span {
+      font-size: 2.5rem;
+      text-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  // Element: app-name
+  &__app-name {
+    span {
+      font-size: 5rem;
+      text-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  // Media query for large screens (large desktops)
+  @media (min-width: 1400px) {
+    &__container {
+      padding: 5rem 10rem !important;
+    }
+  }
+
+  // Media query for extra large screens (ultra-wide displays)
+  @media (min-width: 1920px) {
+    &__container {
+      padding: 5rem 12rem !important;
+    }
+  }
+
+  // Media query for narrow screens (tablets and mobile)
+  @media (max-width: 768px) {
+    &__container {
+      align-items: center !important;
+      justify-content: center !important;
+    }
+
+    &__date-section,
+    &__title-section {
+      width: 100%;
+      justify-content: center !important;
+      align-items: center !important;
+    }
+
+    &__date-display {
+      align-items: center !important;
+      gap: 1rem !important;
+    }
+
+    &__day-number {
+      span {
+        font-size: 4rem !important;
+      }
+    }
+
+    &__day-name {
+      span {
+        font-size: 1.5rem !important;
+      }
+    }
+
+    &__month-name {
+      span {
+        font-size: 1.5rem !important;
+      }
+    }
+
+    &__year {
+      span {
+        font-size: 1rem !important;
+      }
+    }
+
+    &__welcome-title {
+      span {
+        font-size: 1.5rem !important;
+        text-align: center !important;
+      }
+    }
+
+    &__app-name {
+      span {
+        font-size: 3rem !important;
+        text-align: center !important;
+      }
+    }
+  }
+
+  // Media query for very narrow screens (small mobile)
+  @media (max-width: 480px) {
+    &__container {
+      padding: 1.5rem 1rem !important;
+    }
+
+    &__day-number {
+      span {
+        font-size: 3rem !important;
+      }
+    }
+
+    &__day-name,
+    &__month-name {
+      span {
+        font-size: 1.2rem !important;
+      }
+    }
+
+    &__year {
+      span {
+        font-size: 0.9rem !important;
+      }
+    }
+
+    &__welcome-title {
+      span {
+        font-size: 1.2rem !important;
+      }
+    }
+
+    &__app-name {
+      span {
+        font-size: 2.5rem !important;
+      }
+    }
+  }
+}

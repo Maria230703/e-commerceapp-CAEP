@@ -10,7 +10,7 @@ Feature: Catalog service
 
   # The product list returns the six products in featured order with category and price in cents.
   # Sei prodotti, nell'ordine di vetrina, con categoria e prezzo.
-  @id(CTLG-SRVC-43SHQF) @functional @c4-container
+  @id(CTLG-SRVC-43SHQF) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario Outline: The catalogue holds the six products in featured order
     Given the catalogue is seeded
     When a client reads the product list without filters
@@ -27,7 +27,7 @@ Feature: Catalog service
 
   # Reading the list with a category returns only that category's products.
   # Filtro per categoria: Cornici ne dà 1, Arredo 3, Oggettistica 2.
-  @id(CTLG-SRVC-8B5GES) @functional @c4-container
+  @id(CTLG-SRVC-8B5GES) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario Outline: Filter the list by category
     Given the catalogue is seeded
     When a client reads the product list with category "<category>"
@@ -40,7 +40,7 @@ Feature: Catalog service
 
   # The optional search text matches name or description, ignoring case.
   # La ricerca guarda nome e descrizione, senza badare alle maiuscole.
-  @id(CTLG-SRVC-6U5BVS) @functional @c4-container
+  @id(CTLG-SRVC-6U5BVS) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario Outline: Search products by text
     Given the catalogue is seeded
     When a client reads the product list with search "<search>"
@@ -54,7 +54,7 @@ Feature: Catalog service
 
   # Each product carries description, dimensions, materials, origin and, where it exists, colour.
   # Ogni prodotto ha descrizione, dimensioni, materiali, provenienza e a volte il colore.
-  @id(CTLG-SRVC-5HUGDG) @functional @c4-container
+  @id(CTLG-SRVC-5HUGDG) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario Outline: Product information fields
     Given the catalogue is seeded
     When a client reads the product "<slug>"
@@ -70,7 +70,7 @@ Feature: Catalog service
 
   # Each product lists its ordered gallery photos, the first being the main one.
   # Ogni prodotto ha le sue foto in ordine: 4 per la Lampada, 2 per specchio e cornice, 3 per gli altri.
-  @id(CTLG-SRVC-6MKQSC) @functional @c4-container
+  @id(CTLG-SRVC-6MKQSC) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario Outline: Product gallery photos
     Given the catalogue is seeded
     When a client reads the product "<slug>"
@@ -86,7 +86,7 @@ Feature: Catalog service
 
   # Reading a slug that does not exist answers not found and no data.
   # Uno slug che non esiste dà 'non trovato'.
-  @id(CTLG-SRVC-7TNSEP) @functional @c4-container
+  @id(CTLG-SRVC-7TNSEP) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario: Unknown product slug
     Given the catalogue is seeded
     When a client reads the product "divano-che-non-esiste"
@@ -95,7 +95,7 @@ Feature: Catalog service
 
   # Starting the service again leaves exactly six products.
   # Se riavvio il servizio i prodotti restano 6, non si raddoppiano.
-  @id(CTLG-SRVC-8PVAFR) @functional @c4-container
+  @id(CTLG-SRVC-8PVAFR) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario: Seeding does not duplicate products
     Given the catalogue was already seeded
     When the Catalog service starts again
@@ -103,7 +103,7 @@ Feature: Catalog service
 
   # The Catalog API exposes no operation that creates, changes or deletes products and needs no login.
   # Il catalogo si legge e basta: nessuna scrittura, nessun login.
-  @id(CTLG-SRVC-6X8SRB) @non-functional @c4-container
+  @id(CTLG-SRVC-6X8SRB) @non-functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario: The catalogue is read-only and public
     Given any anonymous client
     When it calls the Catalog API

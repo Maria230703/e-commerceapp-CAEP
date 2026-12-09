@@ -1,0 +1,32 @@
+/**********************************************************\
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+\**********************************************************/
+
+// #begin-template web-applications/caep-v6/src/app/applications/components/weather/weather.component.scss.ejs
+// @c4-id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee (application)
+
+:host {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+.weather-details--horizontal {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.weather-details--vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+}

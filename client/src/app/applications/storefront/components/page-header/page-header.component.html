@@ -1,0 +1,94 @@
+<!-- ******************************************************
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+******************************************************* -->
+
+<!-- #begin-template web-applications/caep-v6/src/app/applications/components/page-header/page-header.component.html.ejs
+@c4-id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee (application) -->
+@if (isVisible && hasContent) {
+<caep-banner
+  [title]="isSlim() ? '' : headerConfig.title"
+  [subtitle]="isSlim() ? '' : headerConfig.subtitle"
+  [background]="headerConfig.background ?? ''"
+  [style]="{ color: headerConfig.color || 'var(--caep-text-color)' }"
+  [graphics]="headerConfig.graphics"
+  [overlay]="overlayValue"
+  [class.page-header-banner--slim]="isSlim()">
+
+  <!-- Graphics icon in start slot (small in slim mode) -->
+  @if(headerConfig.icon && (!headerConfig.icon.position || headerConfig.icon.position === 'start')) {
+    <div start class="page-header-icon" [class.page-header-icon-slim]="isSlim()">
+      <caep-icon
+        [icon]="headerConfig.icon.name"
+        [style]="headerConfig.icon.style" />
+    </div>
+  }
+
+  @if(headerConfig.image && headerConfig.image.position === 'start') {
+     <!-- Graphics image in start slot (small in slim mode) -->
+     <div start class="page-header-image" [class.page-header-image-slim]="isSlim()">
+      <img [style]="headerConfig.image.style" [src]="headerConfig.image.src" [alt]="headerConfig.image.alt || 'Header Image'" />
+    </div>
+  }
+
+  <ng-content start select="[start]" />
+
+  <!-- Breadcrumb and actions in default content area -->
+  <caep-h-layout [style]="{width: '100%'}" grow="start" verticalAlignment="center">
+
+    <!-- Breadcrumb section -->
+    @if (showBreadcrumb) {
+      <div start class="page-header-breadcrumb">
+        <caep-shell-breadcrumb />
+      </div>
+    }
+
+    <!-- Actions section with chevron toggle -->
+    <caep-h-layout end [spacing]="2" verticalAlignment="center">
+      @if (headerConfig.actions && headerConfig.actions.length > 0) {
+        @for (action of headerConfig.actions; track action.id) {
+          <caep-button
+            [text]="action.label"
+            [icon]="action.icon"
+            [disabled]="action.disabled ?? false"
+            [loading]="action.properties?.['loading']"
+            [style]="action.properties?.['style'] || {}"
+            [fillMode]="action.properties?.['fillMode']"
+            [badge]="action.properties?.['badge']"
+            [mode]="action.properties?.['mode']"
+            (clicked)="executeAction(action)"
+          ></caep-button>
+        }
+      }
+      <!-- Toggle slim mode button -->
+      <caep-button
+        [icon]="chevronIcon"
+        fillMode="outlined"
+        [rounded]="true"
+        [tooltip]="isSlim() ? 'Expand header' : 'Collapse header'"
+        (clicked)="toggleSlimMode()"
+        class="page-header-toggle"
+      ></caep-button>
+    </caep-h-layout>
+  </caep-h-layout>
+
+  @if(headerConfig.icon && headerConfig.icon.position === 'end' && !isSlim()) {
+    <!-- Graphics icon in end slot (hidden in slim mode) -->
+    <div end class="page-header-icon">
+      <caep-icon
+        [icon]="headerConfig.icon.name"
+        [style]="headerConfig.icon.style" />
+    </div>
+  }
+
+  @if(headerConfig.image && headerConfig.image.position === 'end' && !isSlim()) {
+     <!-- Graphics image in end slot (hidden in slim mode) -->
+     <div end class="page-header-image">
+      <img [style]="headerConfig.image.style" [src]="headerConfig.image.src" [alt]="headerConfig.image.alt || 'Header Image'" />
+    </div>
+  }
+</caep-banner>
+}

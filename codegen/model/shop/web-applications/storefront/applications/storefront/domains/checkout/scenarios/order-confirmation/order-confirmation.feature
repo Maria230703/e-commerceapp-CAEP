@@ -10,7 +10,7 @@ Feature: Order outcome
 
   # A valid test card confirms the order with its number and empties the cart.
   # Carta buona: 'Ordine confermato', numero d'ordine, carrello vuoto.
-  @id(CHCK-ORDR-CNFR-9WHU7R) @functional @c4-component
+  @id(CHCK-ORDR-CNFR-9WHU7R) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
   Scenario: Card payment succeeds
     Given I filled in the shipping data correctly and chose "Carta di credito"
     When I enter the test number "4242 4242 4242 4242", expiry "12/30" and CVV "123"
@@ -21,7 +21,7 @@ Feature: Order outcome
 
   # A refused card shows the message, confirms nothing and keeps the cart.
   # Carta rifiutata: messaggio, carrello intatto.
-  @id(CHCK-ORDR-CNFR-8JY279) @functional @c4-component
+  @id(CHCK-ORDR-CNFR-8JY279) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
   Scenario: Card refused
     Given I filled in the shipping data correctly and chose "Carta di credito"
     When I enter the test number "4000 0000 0000 0002", expiry "12/30" and CVV "123"
@@ -32,7 +32,7 @@ Feature: Order outcome
 
   # An expired card shows its message and confirms nothing.
   # Carta scaduta: messaggio.
-  @id(CHCK-ORDR-CNFR-326WV9) @functional @c4-component
+  @id(CHCK-ORDR-CNFR-326WV9) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
   Scenario: Expired card
     Given I filled in the shipping data correctly and chose "Carta di credito"
     When I enter the test number "4242 4242 4242 4242", expiry "01/20" and CVV "123"
@@ -42,7 +42,7 @@ Feature: Order outcome
 
   # After approving on the simulated PayPal screen I see "Ordine confermato" with an order number.
   # Approvo su PayPal finto e l'ordine è confermato.
-  @id(CHCK-ORDR-CNFR-49T39B) @functional @c4-component
+  @id(CHCK-ORDR-CNFR-49T39B) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
   Scenario: PayPal approval confirms the order
     Given I chose "PayPal" and see the simulated PayPal screen
     When I approve the payment
@@ -50,7 +50,7 @@ Feature: Order outcome
 
   # With "Bonifico bancario" I see the test IBAN and a reference with the order number, and the status "In attesa di pagamento".
   # Bonifico: IBAN di prova, causale col numero e stato 'In attesa di pagamento'.
-  @id(CHCK-ORDR-CNFR-2VQTNA) @functional @c4-component
+  @id(CHCK-ORDR-CNFR-2VQTNA) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
   Scenario: Bank transfer shows the test IBAN
     Given I filled in the shipping data correctly and chose "Bonifico bancario"
     When I tap "Conferma ordine"
@@ -59,7 +59,7 @@ Feature: Order outcome
 
   # Reopening the payment page shows empty card fields.
   # I dati della carta non restano.
-  @id(CHCK-ORDR-CNFR-9K7T9S) @non-functional @c4-component
+  @id(CHCK-ORDR-CNFR-9K7T9S) @non-functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
   Scenario: Card data is not kept
     Given I paid by card
     When I open the payment page again

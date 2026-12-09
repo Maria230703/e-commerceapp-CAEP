@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-overview.feature
-  updatedAt: '2026-12-03T15:18:13.481Z'
+  updatedAt: '2026-12-09T18:33:57.599Z'
 changes:
   - changedAt: '2026-12-03T15:18:13.481Z'
     ref: CART-OVRV-4KMT42
@@ -16,4 +16,95 @@ changes:
     offset: 5
     before: ''
     after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.296Z'
+    ref: CART-OVRV-4MHMRA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-4MHMRA) @functional @c4-component'
+    after: '  @id(CART-OVRV-4MHMRA) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.318Z'
+    ref: CART-OVRV-7AJTE5
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-7AJTE5) @functional @c4-component'
+    after: '  @id(CART-OVRV-7AJTE5) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.338Z'
+    ref: CART-OVRV-65FQ5E
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-65FQ5E) @functional @c4-component'
+    after: '  @id(CART-OVRV-65FQ5E) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.362Z'
+    ref: CART-OVRV-7VMC2M
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-7VMC2M) @functional @c4-component'
+    after: '  @id(CART-OVRV-7VMC2M) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.415Z'
+    ref: CART-OVRV-9VN4JS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-9VN4JS) @functional @c4-component'
+    after: '  @id(CART-OVRV-9VN4JS) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.434Z'
+    ref: CART-OVRV-5KRDPK
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-5KRDPK) @functional @c4-component'
+    after: '  @id(CART-OVRV-5KRDPK) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.451Z'
+    ref: CART-OVRV-4KMT42
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-4KMT42) @functional @c4-component'
+    after: '  @id(CART-OVRV-4KMT42) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.468Z'
+    ref: CART-OVRV-77VZC9
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-77VZC9) @functional @c4-component'
+    after: '  @id(CART-OVRV-77VZC9) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.486Z'
+    ref: CART-OVRV-6H2TA2
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-6H2TA2) @functional @c4-component'
+    after: '  @id(CART-OVRV-6H2TA2) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.504Z'
+    ref: CART-OVRV-2XKDDH
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-2XKDDH) @non-functional @c4-component'
+    after: '  @id(CART-OVRV-2XKDDH) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.522Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-5FS6DD) @functional @c4-component'
+    after: '  @id(CART-OVRV-5FS6DD) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.580Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-63W3MV) @functional @c4-component'
+    after: '  @id(CART-OVRV-63W3MV) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.599Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-8EA7NN) @functional @c4-component'
+    after: '  @id(CART-OVRV-8EA7NN) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
     author: Maria230703 <maria.morgese.03@gmail.com>

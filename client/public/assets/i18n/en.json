@@ -1,0 +1,63 @@
+{
+  "today": "Today",
+  "day-labels": {
+    "mo": "Mon",
+    "tu": "Tue",
+    "we": "Wed",
+    "th": "Thu",
+    "fr": "Fri",
+    "sa": "Sat",
+    "su": "Sun"
+  },
+  "month-labels": {
+    "1": "Jan",
+    "2": "Feb",
+    "3": "Mar",
+    "4": "Apr",
+    "5": "May",
+    "6": "Jun",
+    "7": "Jul",
+    "8": "Aug",
+    "9": "Sep",
+    "10": "Oct",
+    "11": "Nov",
+    "12": "Dec"
+  },
+  "Yes": "Yes",
+  "No": "No",
+  "Cancel": "Cancel",
+  "Clear": "Clear",
+  "Done": "Done",
+  "Loading": "Loading...",
+  "Select": "Select...",
+  "Search": "Search",
+  "Back": "Back",
+  "OK": "OK",
+  "mainMenu": {
+    "home": "Home",
+    "users": "Account",
+    "settings": "Settings",
+    "help": "Help",
+    "exit": "Exit"
+  },
+  "landing": {
+    "welcome": "Welcome to",
+    "app-name": "Storefront",
+    "get-started-button": "Get Started",
+    "rights-reserved": "All rights reserved"
+  },
+  "shell": {
+    "chooseLanguage": "Choose Language",
+    "lightmode": "Light Mode",
+    "darkmode": "Dark Mode"
+  },
+  "theme": {
+    "selectTooltip": "Select a theme"
+  },
+  "logout": {
+    "seeYouSoon": "See you soon!"
+  },
+  "app": {
+    "version": "Storefront — version {{version}}"
+  }
+}

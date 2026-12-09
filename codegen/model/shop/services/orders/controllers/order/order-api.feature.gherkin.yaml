@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: order-api.feature
-  generatedAt: '2026-12-03T15:16:41.349Z'
+  generatedAt: '2026-12-09T18:33:58.453Z'
   copilotSessionId: 8a371a595976b2e97b2ac36cae44373a
 feature:
   id: 9af3ed51-0fbc-406c-8333-09b4330e147e
@@ -31,6 +31,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-5244153f-7d4f-60ed-81d7-a8302aba2c3e)
       metadata:
         createdAt: '2026-12-03T15:16:41.294Z'
         updatedAt: '2026-12-03T15:16:41.294Z'
@@ -61,6 +62,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-5244153f-7d4f-60ed-81d7-a8302aba2c3e)
       metadata:
         createdAt: '2026-12-03T15:16:41.294Z'
         updatedAt: '2026-12-03T15:16:41.294Z'
@@ -93,6 +95,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-5244153f-7d4f-60ed-81d7-a8302aba2c3e)
       metadata:
         createdAt: '2026-12-03T15:16:41.294Z'
         updatedAt: '2026-12-03T15:16:41.294Z'
@@ -123,6 +126,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-5244153f-7d4f-60ed-81d7-a8302aba2c3e)
       metadata:
         createdAt: '2026-12-03T15:16:41.294Z'
         updatedAt: '2026-12-03T15:16:41.294Z'

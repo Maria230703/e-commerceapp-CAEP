@@ -1,0 +1,59 @@
+<!-- ******************************************************
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+******************************************************* -->
+
+<!-- #begin-template web-applications/caep-v6/src/app/applications/application.index.component.html.ejs
+@c4-id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee (application) -->
+<caep-shell  mode="compact" class="caep-app-shell">
+  <div topbar class="caep-app-shell__topbar">
+    <caep-h-layout [style]="{width: '100%', height: '100%'}" grow="center" horizontalAlignment="start" verticalAlignment="center" [spacing]="2" [wrap]="false">
+      <caep-shell-breadcrumb />
+      @if (!isLandingPage()) {
+        <eshop-weather
+          end
+          [weatherIconSize]="'1.5rem'"
+          [detailIconSize]="'0.9rem'"
+          [detailTextSize]="'0.9rem'"
+          [orientation]="'horizontal'"
+          color="var(--caep-primary)"
+        />
+      }
+      <eshop-theme-selector end />
+      <caep-button end fillMode="flat" [icon]="lightDarkService.isDarkMode() ? 'moon fa-light' : 'sun-bright fa-light'" [tooltip]="lightDarkService.isDarkMode() ? ('shell.lightmode' | i18n) : ('shell.darkmode' | i18n)" (clicked)="lightDarkService.toggleTheme()" />
+      <caep-select end [ngModel]="selectedLanguage()" [options]="languages" [showClear]="false" (ngModelChange)="onLanguageChange($event)" [tooltip]="'shell.chooseLanguage' | i18n"/>
+    </caep-h-layout>
+  </div>
+  <div toolbar>
+    <eshop-page-header />
+  </div>
+  <div class="caep-app-shell__sidebar" sidebar>
+    <caep-v-layout horizontalAlignment="center" [spacing]="3" [style]="{height: '100%'}" [grow]="[0,1,0]" [verticalAlignment]="['start','start','start']">
+      <div class="caep-app-shell__logo" style="padding: 5px 0">
+        <img start [src]="logoPath" alt="Storefront" style="width: 40px;" (click)="home()" />
+      </div>
+
+      <caep-side-menu class="caep-app-shell__menu" />
+
+      <ng-content end>
+        <caep-v-layout class="caep-app-shell__actions" [spacing]="4" [style]="{padding: '10px 0'}">
+          <caep-icon class="caep-app-shell__action" size="large" icon="question-circle fa-light" [selectable]="true" [selectionFeedback]="false" [tooltip]="'mainMenu.help' | i18n" />
+          <caep-icon class="caep-app-shell__action" size="large" icon="cog fa-light" [selectable]="true" [selectionFeedback]="false" [tooltip]="'mainMenu.settings' | i18n" />
+          <caep-icon class="caep-app-shell__action" size="large" icon="right-from-bracket fa-light" [selectable]="true" [selectionFeedback]="false" [tooltip]="'mainMenu.exit' | i18n" (clicked)="exit()"/>
+        </caep-v-layout>
+      </ng-content>
+    </caep-v-layout>
+  </div>
+  <div main class="caep-app-shell__main">
+    <caep-messages class="caep-app-shell__messages" />
+    <router-outlet></router-outlet>
+  </div>
+
+  <div footer class="caep-app-shell__footer">
+    <small class="caep-app-shell__footer-text">{{ 'app.version' | i18n: { version: version } }}</small>
+  </div>
+</caep-shell>
+<caep-message-dialog />

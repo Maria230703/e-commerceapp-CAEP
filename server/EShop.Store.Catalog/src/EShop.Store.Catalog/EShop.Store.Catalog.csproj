@@ -1,0 +1,59 @@
+<!-- ******************************************************
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+******************************************************* -->
+
+<!-- #begin-template microservice-root/csproj.ejs
+@c4-id: b137290f-5344-d1c4-33e8-00889978ecd0 (service) -->
+
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    <DockerfileContext>..\..\..</DockerfileContext>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CodeArchitects.Platform.Data" Version="5.1.2" />
+    <PackageReference Include="CodeArchitects.Platform.Data.EntityFrameworkCore.DependencyInjection" Version="5.1.2" />
+    <PackageReference Include="CodeArchitects.Platform.Infrastructure.Dapr.AspNetCore" Version="5.1.2" />
+    <PackageReference Include="CodeArchitects.Platform.Messaging.Dapr.AspNetCore" Version="5.1.2" />
+    <PackageReference Include="CodeArchitects.Platform.Application" Version="5.1.2" />
+    <PackageReference Include="CodeArchitects.Platform.Common" Version="5.1.2" />
+    <PackageReference Include="CodeArchitects.Platform.Data.Mapster" Version="5.1.2"/>
+    <PackageReference Include="Mapster" Version="10.0.7"/>
+    <PackageReference Include="Mapster.DependencyInjection" Version="10.0.7"/>
+    <PackageReference Include="System.Linq.Dynamic.Core" Version="1.6.0.2"/>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.5" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.2" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Protocols.NewtonsoftJson" Version="10.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.21.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.2.0" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.2" />
+    <PackageReference Include="CodeArchitects.Platform.Data.AdoNet.PostgreSQL" Version="5.1.2"/>
+
+  </ItemGroup>
+
+  <ItemGroup Label="Test project options">
+		<InternalsVisibleTo Include="EShop.Store.Catalog.IntegrationTests" />
+	</ItemGroup>
+</Project>
+
+<!-- #end-template microservice-root/csproj.ejs  -->

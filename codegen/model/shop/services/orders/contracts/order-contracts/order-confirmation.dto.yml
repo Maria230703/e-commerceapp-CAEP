@@ -1,6 +1,6 @@
 type: dto
 name: OrderConfirmation
-dtoType: interface
+dtoType: entity
 description: >-
   What the customer sees after placing an order: number, status, amount and, for
   bank transfer, the test IBAN and reference.
@@ -51,3 +51,4 @@ fields:
     enumerable: true
     annotations: []
     isOptional: true
+noInheritance: true

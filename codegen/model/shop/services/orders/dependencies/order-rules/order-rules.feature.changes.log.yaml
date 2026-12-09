@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: order-rules.feature
-  updatedAt: '2026-12-03T15:16:03.528Z'
+  updatedAt: '2026-12-09T18:33:59.273Z'
 changes:
   - changedAt: '2026-12-03T15:16:03.528Z'
     ref: ORDR-ORDR-RLS-2P3MWS
@@ -65,4 +65,74 @@ changes:
     offset: 5
     before: ''
     after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.043Z'
+    ref: ORDR-ORDR-RLS-2P3MWS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-2P3MWS) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-2P3MWS) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.107Z'
+    ref: ORDR-ORDR-RLS-2KDT4R
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-2KDT4R) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-2KDT4R) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.128Z'
+    ref: ORDR-ORDR-RLS-6KMFSS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-6KMFSS) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-6KMFSS) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.147Z'
+    ref: ORDR-ORDR-RLS-6WZD4V
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-6WZD4V) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-6WZD4V) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.168Z'
+    ref: ORDR-ORDR-RLS-4Z4NAD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-4Z4NAD) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-4Z4NAD) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.187Z'
+    ref: ORDR-ORDR-RLS-34JRC5
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-34JRC5) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-34JRC5) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.209Z'
+    ref: ORDR-ORDR-RLS-544P9V
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-544P9V) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-544P9V) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.230Z'
+    ref: ORDR-ORDR-RLS-7CXUKA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-7CXUKA) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-7CXUKA) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.253Z'
+    ref: ORDR-ORDR-RLS-2Y7PV9
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-2Y7PV9) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-2Y7PV9) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.273Z'
+    ref: ORDR-ORDR-RLS-43X38H
+    constructType: Scenario
+    offset: 0
+    before: '  @id(ORDR-ORDR-RLS-43X38H) @functional @c4-component'
+    after: '  @id(ORDR-ORDR-RLS-43X38H) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)'
     author: Maria230703 <maria.morgese.03@gmail.com>

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: payment-details.feature
-  updatedAt: '2026-12-03T15:18:50.083Z'
+  updatedAt: '2026-12-09T18:33:57.967Z'
 changes:
   - changedAt: '2026-12-03T15:18:50.083Z'
     ref: CHCK-PYMN-DTLS-7SGGEP
@@ -23,4 +23,102 @@ changes:
     offset: 6
     before: ''
     after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.619Z'
+    ref: CHCK-PYMN-DTLS-3FJT4M
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-3FJT4M) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-3FJT4M) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.638Z'
+    ref: CHCK-PYMN-DTLS-5HEQMR
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-5HEQMR) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-5HEQMR) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.658Z'
+    ref: CHCK-PYMN-DTLS-7SGGEP
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-7SGGEP) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-7SGGEP) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.678Z'
+    ref: CHCK-PYMN-DTLS-2UA7HJ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-2UA7HJ) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-2UA7HJ) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.696Z'
+    ref: CHCK-PYMN-DTLS-8M7U95
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-8M7U95) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-8M7U95) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.754Z'
+    ref: CHCK-PYMN-DTLS-6Q8USQ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-6Q8USQ) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-6Q8USQ) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.773Z'
+    ref: CHCK-PYMN-DTLS-6Y9Y5T
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-6Y9Y5T) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-6Y9Y5T) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.793Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.816Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.840Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.861Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.924Z'
+    ref: CHCK-PYMN-DTLS-54ZA23
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-54ZA23) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-54ZA23) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.944Z'
+    ref: CHCK-PYMN-DTLS-9JRMPB
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-9JRMPB) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-9JRMPB) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.967Z'
+    ref: CHCK-PYMN-DTLS-38MER9
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-38MER9) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-38MER9) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
     author: Maria230703 <maria.morgese.03@gmail.com>

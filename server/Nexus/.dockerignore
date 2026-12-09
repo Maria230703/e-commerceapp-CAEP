@@ -1,0 +1,16 @@
+# #begin-template nexus/dockerignore.ejs
+node_modules
+npm-debug.log
+.git
+.gitignore
+README.md
+.DS_Store
+*.log
+dist
+build
+coverage
+.vscode
+.idea
+.eslintcache
+yarn.lock
+package-lock.json

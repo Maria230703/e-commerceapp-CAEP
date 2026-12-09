@@ -1,0 +1,47 @@
+version: 1
+document:
+  sourceFeature: order-confirmation.feature
+  updatedAt: '2026-12-09T18:33:58.191Z'
+changes:
+  - changedAt: '2026-12-09T18:33:58.052Z'
+    ref: CHCK-ORDR-CNFR-9WHU7R
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-ORDR-CNFR-9WHU7R) @functional @c4-component'
+    after: '  @id(CHCK-ORDR-CNFR-9WHU7R) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.071Z'
+    ref: CHCK-ORDR-CNFR-8JY279
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-ORDR-CNFR-8JY279) @functional @c4-component'
+    after: '  @id(CHCK-ORDR-CNFR-8JY279) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.091Z'
+    ref: CHCK-ORDR-CNFR-326WV9
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-ORDR-CNFR-326WV9) @functional @c4-component'
+    after: '  @id(CHCK-ORDR-CNFR-326WV9) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.108Z'
+    ref: CHCK-ORDR-CNFR-49T39B
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-ORDR-CNFR-49T39B) @functional @c4-component'
+    after: '  @id(CHCK-ORDR-CNFR-49T39B) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.173Z'
+    ref: CHCK-ORDR-CNFR-2VQTNA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-ORDR-CNFR-2VQTNA) @functional @c4-component'
+    after: '  @id(CHCK-ORDR-CNFR-2VQTNA) @functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.191Z'
+    ref: CHCK-ORDR-CNFR-9K7T9S
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-ORDR-CNFR-9K7T9S) @non-functional @c4-component'
+    after: '  @id(CHCK-ORDR-CNFR-9K7T9S) @non-functional @c4-component @wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

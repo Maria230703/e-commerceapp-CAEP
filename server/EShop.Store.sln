@@ -1,0 +1,50 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31321.278
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{692CE2D9-473C-4513-B1F2-DFA510BDBA95}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Shop.AppHost", "Shop.AppHost\Shop.AppHost.csproj", "{64F2553A-B6EF-CC33-9F05-BF04669CC5CD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EShop.Store.Catalog", "EShop.Store.Catalog\src\EShop.Store.Catalog\EShop.Store.Catalog.csproj", "{D7FFD570-C93C-209E-D3C4-F40A32106530}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EShop.Store.Orders", "EShop.Store.Orders\src\EShop.Store.Orders\EShop.Store.Orders.csproj", "{F6BC0379-48F9-54E2-9ABF-820A0D054B10}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Envoy", "Envoy", "{48056600-4624-4ABB-A033-4EB0C727369F}"
+	ProjectSection(SolutionItems) = preProject
+		Envoy\api-gateway-envoy.yaml = Envoy\api-gateway-envoy.yaml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Dapr", "Dapr", "{7A780541-975C-45B8-8BA4-10DC78C0F59F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Components", "Components", "{F50547CE-E8E0-47B8-8BF8-110D900DA64B}"
+	ProjectSection(SolutionItems) = preProject
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Swagger", "Swagger", "{D433B783-C01B-485A-B531-DCDFBF73E692}"
+	ProjectSection(SolutionItems) = preProject
+		Swagger\swagger-config.json = Swagger\swagger-config.json
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F50547CE-E8E0-47B8-8BF8-110D900DA64B} = {7A780541-975C-45B8-8BA4-10DC78C0F59F}
+		{4D6A90CB-B958-4556-AB51-06C63D88213E} = {E0208B80-12DF-4975-91F6-189C885B50A3}
+		{BB27F7BB-6EA2-4E3B-A63B-D7B11809EFE6} = {E0208B80-12DF-4975-91F6-189C885B50A3}
+		{C90E648F-2F9A-4091-B5F7-038B9351CA2B} = {E0208B80-12DF-4975-91F6-189C885B50A3}
+		{7C41F225-8572-4755-9499-92D905821687} = {E0208B80-12DF-4975-91F6-189C885B50A3}
+		{A7CDD7BF-4EAB-44C4-931E-CAAAD6798C56} = {E0208B80-12DF-4975-91F6-189C885B50A3}
+		{15ED72E6-EEA1-4803-A2D8-AE24989CDCBA} = {E0208B80-12DF-4975-91F6-189C885B50A3}
+		{F478D60C-207B-451A-9C1F-FC47E4C90F69} = {E0208B80-12DF-4975-91F6-189C885B50A3}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {10656473-3ACE-23E7-ABD4-6165EFF90546}
+	EndGlobalSection
+EndGlobal

@@ -10,7 +10,7 @@ Feature: Preferiti page
 
   # Each favourite shows its image next to the name, the price and "Aggiungi", which becomes "Aggiunto" when it is in the cart.
   # L'elenco: foto accanto al nome, prezzo e Aggiungi.
-  @id(FVRT-OVRV-3F4AEB) @functional @c4-component
+  @id(FVRT-OVRV-3F4AEB) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: See the favourites list
     Given I have "Vaso Duna" and "Cornice Atelier" among my favourites
     When I open the Preferiti page
@@ -21,7 +21,7 @@ Feature: Preferiti page
 
   # Adding from here shows the confirmation "Aggiunto al carrello" with "Vedi carrello" for 3 seconds, keeps the product among the favourites and keeps me on the page.
   # Aggiungo dai preferiti: conferma e resto qui, l'articolo resta nei preferiti.
-  @id(FVRT-OVRV-2D6AW4) @functional @c4-component
+  @id(FVRT-OVRV-2D6AW4) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: Add to cart from the favourites
     Given "Vaso Duna" is a favourite and is not in the cart
     When I tap "Aggiungi" on "Vaso Duna" in the Preferiti page
@@ -32,7 +32,7 @@ Feature: Preferiti page
 
   # "Aggiungi tutti al carrello" adds only the missing products and confirms how many.
   # Aggiungi tutti: solo quelli che mancano nel carrello.
-  @id(FVRT-OVRV-27WDEA) @functional @c4-component
+  @id(FVRT-OVRV-27WDEA) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: Add all favourites to the cart
     Given "Vaso Duna", "Lampada Lume" and "Cornice Atelier" are favourites and "Vaso Duna" is in the cart
     When I tap "Aggiungi tutti al carrello" above the list
@@ -42,7 +42,7 @@ Feature: Preferiti page
 
   # If every favourite is already in the cart the button "Aggiungi tutti al carrello" is not shown.
   # Se sono già tutti nel carrello il pulsante non c'è.
-  @id(FVRT-OVRV-2KD263) @functional @c4-component
+  @id(FVRT-OVRV-2KD263) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: Add all is hidden when everything is in the cart
     Given every favourite is already in the cart
     When I open the Preferiti page
@@ -50,7 +50,7 @@ Feature: Preferiti page
 
   # Tapping a product opens its page.
   # Tocco un articolo e apro la sua scheda.
-  @id(FVRT-OVRV-8HFCGK) @functional @c4-component
+  @id(FVRT-OVRV-8HFCGK) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: Open a product from the favourites
     Given "Vaso Duna" is a favourite
     When I tap "Vaso Duna" in the Preferiti page
@@ -58,7 +58,7 @@ Feature: Preferiti page
 
   # A page opened from the favourites offers "← Torna ai preferiti".
   # Dalla scheda torno ai preferiti.
-  @id(FVRT-OVRV-2GBJR9) @functional @c4-component
+  @id(FVRT-OVRV-2GBJR9) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: Back to the favourites from a product page
     Given I opened the page of "Vaso Duna" from the Preferiti page
     When I tap "← Torna ai preferiti"
@@ -66,7 +66,7 @@ Feature: Preferiti page
 
   # Tapping the black heart on the list makes it transparent and removes the product at once, without confirmation; the cart is unchanged.
   # Tocco il cuore e l'articolo sparisce subito, senza conferma.
-  @id(FVRT-OVRV-37KPMZ) @functional @c4-component
+  @id(FVRT-OVRV-37KPMZ) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: Remove from the list with the heart
     Given "Vaso Duna" is a favourite and I am on the Preferiti page
     When I tap the heart of "Vaso Duna"
@@ -77,7 +77,7 @@ Feature: Preferiti page
 
   # An empty list shows the invitation message.
   # Nessun preferito: messaggio di invito.
-  @id(FVRT-OVRV-7WXJ7G) @functional @c4-component
+  @id(FVRT-OVRV-7WXJ7G) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: No favourites
     Given I have no favourites
     When I open the Preferiti page
@@ -85,7 +85,7 @@ Feature: Preferiti page
 
   # Each action button has a full accessible label such as "Aggiungi Vaso Duna al carrello".
   # I pulsanti hanno etichette complete per gli screen reader.
-  @id(FVRT-OVRV-73GJ8E) @non-functional @c4-component
+  @id(FVRT-OVRV-73GJ8E) @non-functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: Buttons have complete labels
     Given I am on the Preferiti page with "Vaso Duna" among the favourites
     When a screen reader reads the add button

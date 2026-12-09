@@ -10,7 +10,7 @@ Feature: Pricing, coupon and payment rules
 
   # Shipping is 490 cents when the subtotal is below 7900 and 0 from 7900 upwards; an empty cart has no shipping.
   # Spedizione 4,90 sotto i 79,00, gratis da 79,00 in su.
-  @id(ORDR-ORDR-RLS-2P3MWS) @functional @c4-component
+  @id(ORDR-ORDR-RLS-2P3MWS) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: Shipping costs 4.90 euro below 79.00 and is free from 79.00
     Given a cart with subtotal <subtotalCents> cents
     When the quote is calculated
@@ -26,7 +26,7 @@ Feature: Pricing, coupon and payment rules
 
   # The quote says how many cents are missing for free shipping, or that it is unlocked.
   # Quanto manca per la spedizione gratuita, oppure 'sbloccata'.
-  @id(ORDR-ORDR-RLS-2KDT4R) @functional @c4-component
+  @id(ORDR-ORDR-RLS-2KDT4R) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: Free-shipping progress
     Given a cart with subtotal <subtotalCents> cents
     When the quote is calculated
@@ -40,7 +40,7 @@ Feature: Pricing, coupon and payment rules
 
   # The coupon is accepted only when the subtotal is strictly greater than 5000 cents.
   # Il coupon vale solo sopra i 50,00: Lampada e Specchio sì, gli altri no.
-  @id(ORDR-ORDR-RLS-6KMFSS) @functional @c4-component
+  @id(ORDR-ORDR-RLS-6KMFSS) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: Coupon FirstPurchase is available only above 50.00 euro
     Given a cart holding only "<product>" at subtotal <subtotalCents> cents
     When the coupon "FirstPurchase" is validated
@@ -56,7 +56,7 @@ Feature: Pricing, coupon and payment rules
 
   # The 50.00 euro limit is exclusive: 5000 refused, 5001 accepted.
   # Esattamente 50,00 non basta, serve di più.
-  @id(ORDR-ORDR-RLS-6WZD4V) @functional @c4-component
+  @id(ORDR-ORDR-RLS-6WZD4V) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: A subtotal of exactly 50.00 euro does not get the coupon
     Given a cart with subtotal <subtotalCents> cents
     When the coupon "FirstPurchase" is validated
@@ -69,7 +69,7 @@ Feature: Pricing, coupon and payment rules
 
   # The discount is 10% of the subtotal rounded to the cent; shipping is still decided on the undiscounted subtotal.
   # Sconto del 10% sul subtotale; la spedizione si calcola sul subtotale pieno.
-  @id(ORDR-ORDR-RLS-4Z4NAD) @functional @c4-component
+  @id(ORDR-ORDR-RLS-4Z4NAD) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: The coupon takes 10 percent off the subtotal, not off shipping
     Given a cart with subtotal <subtotalCents> cents and the valid coupon "FirstPurchase"
     When the quote is calculated
@@ -84,7 +84,7 @@ Feature: Pricing, coupon and payment rules
 
   # A code other than FirstPurchase, ignoring case and spaces around it, is refused; a blank code asks for one.
   # Codice sbagliato o vuoto: rifiutato. 'firstpurchase' in minuscolo va bene.
-  @id(ORDR-ORDR-RLS-34JRC5) @functional @c4-component
+  @id(ORDR-ORDR-RLS-34JRC5) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: Unknown or empty coupon code
     Given a cart with subtotal 8900 cents
     When the coupon "<code>" is validated
@@ -99,7 +99,7 @@ Feature: Pricing, coupon and payment rules
 
   # The advertised coupon is FirstPurchase, 10 percent, minimum subtotal 5000 cents exclusive; it is the same code the checkout accepts.
   # Un solo coupon: FirstPurchase, 10%, sopra 50,00.
-  @id(ORDR-ORDR-RLS-544P9V) @functional @c4-component
+  @id(ORDR-ORDR-RLS-544P9V) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario: The site knows a single coupon
     Given the Orders service is running
     When the coupon info is read
@@ -107,7 +107,7 @@ Feature: Pricing, coupon and payment rules
 
   # Only the test card 4242 4242 4242 4242 is approved; expired, malformed or other cards are refused with their message.
   # Passa solo la 4242...; scaduta o con dati sbagliati no.
-  @id(ORDR-ORDR-RLS-7CXUKA) @functional @c4-component
+  @id(ORDR-ORDR-RLS-7CXUKA) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: Simulated card authorization
     Given the current date is 2026-12-03
     When the card "<number>" with expiry "<expiry>" and code "<code>" is authorized
@@ -126,7 +126,7 @@ Feature: Pricing, coupon and payment rules
 
   # A missing required field is reported with its message and the data is not valid.
   # Ogni campo obbligatorio vuoto ha il suo messaggio.
-  @id(ORDR-ORDR-RLS-2Y7PV9) @functional @c4-component
+  @id(ORDR-ORDR-RLS-2Y7PV9) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: Required shipping data
     Given complete valid shipping data except "<field>" which is blank
     When the shipping data is validated
@@ -143,7 +143,7 @@ Feature: Pricing, coupon and payment rules
 
   # Postal code must have 5 digits, the phone 6 to 15 digits after removing separators, the email a valid shape and the prefix a European one.
   # CAP a 5 cifre, telefono di 6-15 cifre, email valida, prefisso europeo.
-  @id(ORDR-ORDR-RLS-43X38H) @functional @c4-component
+  @id(ORDR-ORDR-RLS-43X38H) @functional @c4-component @wiki(entity-51b6c419-6afe-bbb6-86ff-32db48eec2c0)
   Scenario Outline: Malformed shipping data
     Given complete valid shipping data except "<field>" set to "<value>"
     When the shipping data is validated

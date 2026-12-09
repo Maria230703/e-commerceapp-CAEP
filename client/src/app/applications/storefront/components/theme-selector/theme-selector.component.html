@@ -1,0 +1,19 @@
+<!-- ******************************************************
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+******************************************************* -->
+
+<!-- #begin-template web-applications/caep-v6/src/app/applications/components/theme-selector/theme-selector.component.html.ejs
+@c4-id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee (application) -->
+<caep-button fillMode="flat" [icon]="'paint-roller fa-light'" [caepOverlay]="themeOverlay" caepOverlayPosition="bottom" [tooltip]="'theme.selectTooltip' | i18n" />
+<ng-template #themeOverlay>
+  <div class="theme-selector">
+    @for (theme of themes; track $index) {
+      @let isThemeSelected = theme === selectedTheme;
+      <caep-button [fillMode]="isThemeSelected ? 'raised' : 'flat'" [text]="theme.name" [autofocus]="$index === 0" (clicked)="onThemeChange(theme)"/>
+    }
+  </div>
+</ng-template>

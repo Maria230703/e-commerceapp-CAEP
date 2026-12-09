@@ -1,6 +1,6 @@
 type: dto
 name: CardDetails
-dtoType: interface
+dtoType: entity
 description: >-
   Test card data for the simulated payment. Used only to authorize, never stored
   or logged.
@@ -31,3 +31,4 @@ fields:
     isPublic: true
     enumerable: true
     annotations: []
+noInheritance: true

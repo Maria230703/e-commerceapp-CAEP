@@ -10,7 +10,7 @@ Feature: Storefront web application
 
   # The app starts on the Scopri page inside the custom E SHOP layout; none of the CAEP shell navigation is shown.
   # Si apre su Scopri con il nostro layout, senza la shell di CAEP.
-  @id(STRF-2J88RH) @functional @c4-container
+  @id(STRF-2J88RH) @functional @c4-container @wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)
   Scenario: The storefront opens on Scopri with its own layout
     Given I open the storefront address
     When the first page loads
@@ -19,7 +19,7 @@ Feature: Storefront web application
 
   # Browsing, cart, favourites and checkout need no login.
   # Nessun login per comprare.
-  @id(STRF-5NFH47) @non-functional @c4-container
+  @id(STRF-5NFH47) @non-functional @c4-container @wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)
   Scenario: The storefront is public
     Given I am an anonymous visitor
     When I browse, fill the cart and pay
@@ -27,7 +27,7 @@ Feature: Storefront web application
 
   # All UI texts are in Italian and amounts are in euro; other languages arrive in a later phase.
   # Per ora tutto in italiano ed euro.
-  @id(STRF-38EZAM) @non-functional @c4-container
+  @id(STRF-38EZAM) @non-functional @c4-container @wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)
   Scenario: Texts are in Italian for now
     Given I use the storefront
     When I read any label, message or amount

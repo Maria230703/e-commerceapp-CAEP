@@ -1,0 +1,33 @@
+<!-- ******************************************************
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+******************************************************* -->
+
+<!-- #begin-template aspire/app-host.csproj.ejs
+@c4-id: 842e08f2-f819-e693-bd6c-4aef9687ef2e (software-system) -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <Sdk Name="Aspire.AppHost.Sdk" Version="13.4.6" />
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsAspireHost>true</IsAspireHost>
+  </PropertyGroup>
+
+  <ItemGroup Label="Core">
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="13.4.6" />
+    <PackageReference Include="Aspire.Hosting.Azure" Version="13.4.6" />
+    <PackageReference Include="Aspire.Hosting.Azure.Storage" Version="13.4.6" />
+  </ItemGroup>
+  <ItemGroup Label="Infrastructure">
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="13.4.6" />
+  </ItemGroup>
+  <ItemGroup Label="Services">
+    <ProjectReference Include="..\EShop.Store.Catalog\src\EShop.Store.Catalog\EShop.Store.Catalog.csproj" />
+    <ProjectReference Include="..\EShop.Store.Orders\src\EShop.Store.Orders\EShop.Store.Orders.csproj" />
+  </ItemGroup>
+</Project>

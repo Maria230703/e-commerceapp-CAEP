@@ -1,6 +1,6 @@
 type: dto
 name: Quote
-dtoType: interface
+dtoType: entity
 description: >-
   Amounts of a cart in euro cents, with free-shipping progress and coupon
   outcome.
@@ -56,3 +56,4 @@ fields:
     enumerable: true
     annotations: []
     isOptional: true
+noInheritance: true

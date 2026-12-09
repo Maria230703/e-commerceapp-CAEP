@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-client.feature
-  generatedAt: '2026-12-03T15:16:41.459Z'
+  generatedAt: '2026-12-09T18:33:59.383Z'
   copilotSessionId: ae8a51f90357704a95d2ec193374773f
 feature:
   id: 6863b307-763f-4f0c-b5d7-ef60175822d0
@@ -28,6 +28,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-68de33ed-af4b-3054-3c96-8f9145a94d7c)
       metadata:
         createdAt: '2026-12-03T15:16:41.416Z'
         updatedAt: '2026-12-03T15:16:41.416Z'
@@ -56,6 +57,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-68de33ed-af4b-3054-3c96-8f9145a94d7c)
       metadata:
         createdAt: '2026-12-03T15:16:41.416Z'
         updatedAt: '2026-12-03T15:16:41.416Z'
@@ -84,6 +86,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-68de33ed-af4b-3054-3c96-8f9145a94d7c)
       metadata:
         createdAt: '2026-12-03T15:16:41.416Z'
         updatedAt: '2026-12-03T15:16:41.416Z'

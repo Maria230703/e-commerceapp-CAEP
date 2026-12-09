@@ -1,6 +1,6 @@
 type: dto
 name: CouponInfo
-dtoType: interface
+dtoType: entity
 description: 'The single coupon the site knows: code, percentage and minimum subtotal.'
 id: d5bf9732-04cf-9685-01cc-cb5d07ead6ee
 annotations:
@@ -29,3 +29,4 @@ fields:
     isPublic: true
     enumerable: true
     annotations: []
+noInheritance: true

@@ -1,0 +1,106 @@
+/**********************************************************\
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+ * Do not change injection points please.                 *
+\**********************************************************/
+
+// #begin-template web-applications/caep-v6/src/styles.scss.ejs
+// @c4-id: 08187148-a2fc-d37f-f2ea-005c29b1865d (web-application)
+
+//  --inject:styles--
+//  --inject:styles--
+
+html, body {
+  font-size: 14px;
+}
+
+/* under 1536px font-size: 12px */
+@media screen and (max-width: 1536px) {
+  html, body {
+    &:has(caep-form-designer) { font-size: 12px; }
+  }
+}
+
+/* between 1536px and 1920px font-size: 13px */
+@media screen and (min-width: 1536px) and (max-width: 1920px) {
+  html, body {
+    &:has(caep-form-designer) { font-size: 13px; }
+  }
+}
+
+@media screen and (min-width: 1921px) and (max-width: 3840px) {
+  html, body {
+    &:has(caep-form-designer) { font-size: 14px; }
+  }
+}
+
+/* above 3840px font-size: 16px */
+@media screen and (min-width: 3840px) {
+  html, body {
+    &:has(caep-form-designer) { font-size: 16px; }
+  }
+}
+
+body {
+  font-family: Poppins
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.full-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  padding: 0;
+  .p-card {
+    border-radius: 0;
+  }
+  z-index: 1000
+}
+
+.caep-shell {
+  &__context {
+    display: none;
+  }
+
+  caep-form-designer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    z-index: 1000;
+  }
+}
+
+.caep-shell__topbar, .caep-shell__toolbar, .caep-shell__footer {
+  position: inherit !important;
+}
+
+.caep-breadcrumb {
+  .p-breadcrumb .p-breadcrumb-item {
+    padding-block: 0 !important;
+    padding-inline: 0 !important;
+  }
+
+  &__item-content {
+    &:not(:has(.caep-breadcrumb__label)) {
+      padding: 0.35rem 0.45rem 0.35rem 0 !important;
+    }
+  }
+
+  .caep-selectable-visual-feedback:hover, .caep-selectable-visual-feedback:focus {
+    box-shadow: none !important;
+  }
+
+  .caep-selectable-visual-feedback:hover {
+    color: light-dark(var(--caep-primary-400), var(--caep-primary)) !important;
+  }
+}

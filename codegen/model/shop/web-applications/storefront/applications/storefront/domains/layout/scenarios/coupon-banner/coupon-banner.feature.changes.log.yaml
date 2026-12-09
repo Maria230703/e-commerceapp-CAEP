@@ -1,0 +1,54 @@
+version: 1
+document:
+  sourceFeature: coupon-banner.feature
+  updatedAt: '2026-12-09T18:33:59.023Z'
+changes:
+  - changedAt: '2026-12-09T18:33:58.894Z'
+    ref: LYT-CPN-BNNR-768NH5
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-CPN-BNNR-768NH5) @functional @c4-component'
+    after: '  @id(LYT-CPN-BNNR-768NH5) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.911Z'
+    ref: LYT-CPN-BNNR-6P3GWZ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-CPN-BNNR-6P3GWZ) @functional @c4-component'
+    after: '  @id(LYT-CPN-BNNR-6P3GWZ) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.929Z'
+    ref: LYT-CPN-BNNR-9AQAGJ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-CPN-BNNR-9AQAGJ) @functional @c4-component'
+    after: '  @id(LYT-CPN-BNNR-9AQAGJ) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.946Z'
+    ref: LYT-CPN-BNNR-8B2X28
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-CPN-BNNR-8B2X28) @functional @c4-component'
+    after: '  @id(LYT-CPN-BNNR-8B2X28) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.970Z'
+    ref: LYT-CPN-BNNR-8AFABW
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-CPN-BNNR-8AFABW) @functional @c4-component'
+    after: '  @id(LYT-CPN-BNNR-8AFABW) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.000Z'
+    ref: LYT-CPN-BNNR-4BJ9PS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-CPN-BNNR-4BJ9PS) @functional @c4-component'
+    after: '  @id(LYT-CPN-BNNR-4BJ9PS) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.023Z'
+    ref: LYT-CPN-BNNR-59CTKZ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-CPN-BNNR-59CTKZ) @functional @c4-component'
+    after: '  @id(LYT-CPN-BNNR-59CTKZ) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: browse-catalog.feature
-  updatedAt: '2026-12-03T15:17:31.987Z'
+  updatedAt: '2026-12-09T18:33:59.774Z'
 changes:
   - changedAt: '2026-12-03T15:17:31.987Z'
     ref: CTLG-BRWS-CTLG-46UA9Y
@@ -9,4 +9,46 @@ changes:
     offset: 5
     before: ''
     after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.687Z'
+    ref: CTLG-BRWS-CTLG-8EWAEE
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-8EWAEE) @functional @c4-component'
+    after: '  @id(CTLG-BRWS-CTLG-8EWAEE) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.702Z'
+    ref: CTLG-BRWS-CTLG-46UA9Y
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-46UA9Y) @functional @c4-component'
+    after: '  @id(CTLG-BRWS-CTLG-46UA9Y) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.720Z'
+    ref: CTLG-BRWS-CTLG-8NZVCV
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-8NZVCV) @functional @c4-component'
+    after: '  @id(CTLG-BRWS-CTLG-8NZVCV) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.737Z'
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-7TQ9AK) @functional @c4-component'
+    after: '  @id(CTLG-BRWS-CTLG-7TQ9AK) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.756Z'
+    ref: CTLG-BRWS-CTLG-3FB7KA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-3FB7KA) @functional @c4-component'
+    after: '  @id(CTLG-BRWS-CTLG-3FB7KA) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.774Z'
+    ref: CTLG-BRWS-CTLG-9X3JGH
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-9X3JGH) @non-functional @c4-component'
+    after: '  @id(CTLG-BRWS-CTLG-9X3JGH) @non-functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
     author: Maria230703 <maria.morgese.03@gmail.com>

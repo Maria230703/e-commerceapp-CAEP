@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-service.feature
-  generatedAt: '2026-12-03T15:15:41.568Z'
+  generatedAt: '2026-12-09T18:33:58.639Z'
   copilotSessionId: da8481f5ef81c59fad2bad5237746648
 feature:
   id: 052d7495-8517-4ff0-86b4-ca5f3a78c83e
@@ -33,6 +33,7 @@ feature:
       tags:
         - functional
         - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
@@ -79,6 +80,7 @@ feature:
       tags:
         - functional
         - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
@@ -117,6 +119,7 @@ feature:
       tags:
         - functional
         - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
@@ -157,6 +160,7 @@ feature:
       tags:
         - functional
         - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
@@ -215,6 +219,7 @@ feature:
       tags:
         - functional
         - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.568Z'
@@ -259,6 +264,7 @@ feature:
       tags:
         - functional
         - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.453Z'
@@ -289,6 +295,7 @@ feature:
       tags:
         - functional
         - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.453Z'
@@ -317,6 +324,7 @@ feature:
       tags:
         - non-functional
         - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
         updatedAt: '2026-12-03T15:15:41.453Z'

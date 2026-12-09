@@ -1,0 +1,104 @@
+/**********************************************************\
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+\**********************************************************/
+
+// #begin-template web-applications/caep-v6/src/app/applications/application.index.component.scss.ejs
+// @c4-id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee (application)
+
+.caep-app-index {
+  width: 100vw;
+  height: 100vh;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.8) 0%, rgba(217, 228, 228, 0.6) 100%), url('/assets/images/background_waves_silver.jpg');
+}
+
+.caep-app-shell {
+  // CSS custom property for header height adjustment
+  --header-height-offset: 235px;
+
+  // caep-shell (mode="full") always renders a structural
+  // .caep-shell__toolbar section around whatever is projected into the
+  // "toolbar" slot, even with empty content. <todo-page-header> renders
+  // nothing (see .page-header--empty) when no page has called
+  // PageHeaderService.setHeaderConfig(...) — in that case collapse the
+  // wrapper too, so it takes no space; when a page DOES set a config,
+  // the wrapper (and the offset below) come back automatically.
+  ::ng-deep .caep-shell__toolbar:has(.page-header--empty) {
+    display: none;
+  }
+
+  // Element: sidebar
+  &__sidebar {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    padding: 5px;
+  }
+
+  // Element: logo
+  &__logo {
+    cursor: pointer;
+  }
+
+  // Element: toolbar — the wrapper we project into caep-shell's "toolbar"
+  // slot (.caep-shell__toolbar is display:flex, flex-direction:row). Without
+  // an explicit width/flex-basis this div shrinks to its content, leaving
+  // <todo-page-header>'s right-aligned actions stuck next to the title
+  // instead of at the far right of the bar.
+  &__toolbar {
+    width: 100%;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  // Element: menu
+  &__menu {
+    flex: 1;
+  }
+
+  // Element: actions
+  &__actions {
+    // No specific styles needed, inherits from layout
+  }
+
+  // Element: action
+  &__action {
+    // Individual action items
+  }
+
+  // Element: main - responsive to header height
+  &__main {
+    height: calc(100% - var(--header-height-offset));
+    transition: height 0.3s ease-in-out;
+  }
+
+  // Element: messages
+  &__messages {
+    // Message container
+    padding: 0 0.75rem
+  }
+
+  // Element: footer
+  &__footer {
+    text-align: center;
+    font-size: 0.875rem;
+  }
+
+  // Element: footer-text
+  &__footer-text {
+    // Inherits from parent
+  }
+
+  // When header is in slim mode, adjust main content height
+  &:has(.page-header--slim) &__main {
+    --header-height-offset: 108px;
+  }
+
+  // When header is in slim mode, adjust main content height
+  &:not(:has(.eshop-page-header)) &__main {
+    --header-height-offset: 0px;
+  }
+}

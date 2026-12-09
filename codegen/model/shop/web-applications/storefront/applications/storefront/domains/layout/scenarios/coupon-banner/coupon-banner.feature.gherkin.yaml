@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: coupon-banner.feature
-  generatedAt: '2026-12-03T15:19:23.339Z'
+  generatedAt: '2026-12-09T18:33:59.018Z'
   copilotSessionId: e05f499221934e892cf8d39838172e59
 feature:
   id: c9c45850-9c38-4d0a-9dbc-22218f520a8e
@@ -33,6 +33,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
@@ -63,6 +64,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
@@ -91,6 +93,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
@@ -123,6 +126,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
@@ -155,6 +159,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
@@ -189,6 +194,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
@@ -219,6 +225,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'

@@ -1,6 +1,6 @@
 type: dto
 name: CouponCheck
-dtoType: interface
+dtoType: entity
 description: Outcome of validating a coupon code against a subtotal.
 id: aa2af15f-14be-a017-2d5f-f31066e907c4
 annotations:
@@ -24,3 +24,4 @@ fields:
     enumerable: true
     annotations: []
     isOptional: true
+noInheritance: true

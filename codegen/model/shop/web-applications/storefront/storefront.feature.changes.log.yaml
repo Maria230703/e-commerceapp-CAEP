@@ -1,0 +1,26 @@
+version: 1
+document:
+  sourceFeature: storefront.feature
+  updatedAt: '2026-12-09T18:33:58.033Z'
+changes:
+  - changedAt: '2026-12-09T18:33:57.994Z'
+    ref: STRF-2J88RH
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STRF-2J88RH) @functional @c4-container'
+    after: '  @id(STRF-2J88RH) @functional @c4-container @wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.014Z'
+    ref: STRF-5NFH47
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STRF-5NFH47) @non-functional @c4-container'
+    after: '  @id(STRF-5NFH47) @non-functional @c4-container @wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.033Z'
+    ref: STRF-38EZAM
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STRF-38EZAM) @non-functional @c4-container'
+    after: '  @id(STRF-38EZAM) @non-functional @c4-container @wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

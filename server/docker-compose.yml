@@ -1,0 +1,65 @@
+version: '3.4'
+
+#  --inject:NETWORK--
+#  --inject:NETWORK--
+
+services:
+
+#  --inject:MICRO_SERVICES--
+
+  postgres:
+    image: postgres:14.1-alpine
+
+  store-catalog:
+    image: ${DOCKER_REGISTRY-}storecatalog
+    build:
+      context: ..
+      dockerfile: server/EShop.Store.Catalog/src/EShop.Store.Catalog/Dockerfile
+    depends_on:
+      - postgres
+
+  store-orders:
+    image: ${DOCKER_REGISTRY-}storeorders
+    build:
+      context: ..
+      dockerfile: server/EShop.Store.Orders/src/EShop.Store.Orders/Dockerfile
+    depends_on:
+      - postgres
+
+  nexus:
+    image: nexus
+    build:
+      context: ./Nexus
+      dockerfile: Dockerfile
+      secrets:
+        - npmrc
+#  --inject:MICRO_SERVICES--
+
+#  --inject:PLACEMENT--
+
+#  --inject:PLACEMENT--
+
+#  --inject:BFF--
+  store-api-gateway-gateway:
+    image: envoyproxy/envoy:v1.14.2
+
+  #  --inject:BFF--
+
+#  --inject:VOLUMES--
+volumes:
+  postgresvolume:
+    driver: local
+  formsdata:
+    name: storefront
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../client/forms
+#  --inject:VOLUMES--
+
+#  --inject:SECRETS--
+secrets:
+  npmrc:
+    file: ${USERPROFILE}/.npmrc
+#  --inject:SECRETS--

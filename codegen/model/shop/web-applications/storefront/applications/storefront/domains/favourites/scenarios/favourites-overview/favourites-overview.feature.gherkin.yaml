@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: favourites-overview.feature
-  generatedAt: '2026-12-03T15:18:12.926Z'
+  generatedAt: '2026-12-09T18:33:58.366Z'
   copilotSessionId: a589a6aa335343848b82a3a359873753
 feature:
   id: f33b55df-20a9-4a11-93b9-de76c67d851a
@@ -32,6 +32,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
@@ -68,6 +69,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
@@ -102,6 +104,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
@@ -134,6 +137,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
@@ -162,6 +166,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
@@ -190,6 +195,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
@@ -220,6 +226,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
@@ -254,6 +261,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
@@ -282,6 +290,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'

@@ -1,0 +1,35 @@
+<!-- ******************************************************
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+******************************************************* -->
+
+<!-- #begin-template web-applications/caep-v6/src/app/applications/application.landing.component.html.ejs
+@c4-id: 5b4fd28e-bd71-0b5a-c16e-81b3eca978ee (application) -->
+<caep-v-layout class="caep-app-landing__container" grow="start" verticalAlignment="start" grow="center">
+  <caep-h-layout class="caep-app-landing__date-section" grow="end" start>
+    <caep-v-layout end horizontalAlignment="center" [spacing]="3">
+      <!-- Graphical Date Display -->
+      <caep-h-layout class="caep-app-landing__date-display" verticalAlignment="center" [spacing]="3" [wrap]="false">
+        <!-- Day number and weekday -->
+        <caep-text class="caep-app-landing__day-number" start mode="primary">{{dayNumber()}}</caep-text>
+        <caep-v-layout grow="center" spacing="0">
+          <caep-text class="caep-app-landing__day-name" mode="primary">{{dayName()}}</caep-text>
+          <caep-h-layout verticalAlignment="start">
+            <caep-text class="caep-app-landing__month-name" mode="primary">{{monthName()}}</caep-text>
+            <caep-text class="caep-app-landing__year" end mode="primary">{{year()}}</caep-text>
+          </caep-h-layout>
+        </caep-v-layout>
+      </caep-h-layout>
+
+      <eshop-weather color="light-dark(var(--caep-gray-400), var(--caep-gray-400))"/>
+    </caep-v-layout>
+  </caep-h-layout>
+  <span></span>
+  <caep-v-layout class="caep-app-landing__title-section" spacing="0" end>
+    <caep-text class="caep-app-landing__welcome-title" mode="primary" start>{{ 'landing.welcome' | i18n }}</caep-text>
+    <caep-text class="caep-app-landing__app-name" mode="primary" start>{{ 'landing.app-name' | i18n }}</caep-text>
+  </caep-v-layout>
+</caep-v-layout>

@@ -1,0 +1,114 @@
+<!-- ******************************************************
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+******************************************************* -->
+
+<!-- #begin-template web-applications/caep-v6/src/index.html.ejs
+@c4-id: 08187148-a2fc-d37f-f2ea-005c29b1865d (web-application) -->
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Storefront</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+  <eshop-root></eshop-root>
+<!-- caip:cockpit v6 — CAIP Cockpit hook, written by the CAIP VS Code extension.
+     Inert outside a development workstation; bound to its owning workspace. -->
+<script>
+(function () {
+  if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || window.__caipCockpitHook) { return; }
+  window.__caipCockpitHook = true;
+  var version = 6;
+  var owner = "";
+  var project = "ECommerceappCaep-e-commerceapp-caep";
+  function showStatus(message) {
+    var status = document.createElement('div');
+    status.id = 'caip-cockpit-unavailable'; status.setAttribute('role', 'status');
+    status.textContent = message;
+    status.style.cssText = 'position:fixed;right:16px;bottom:16px;max-width:320px;padding:10px 14px;background:#fff;color:#333;border:1px solid #999;border-radius:8px;font:13px/1.4 system-ui,sans-serif;z-index:2147483645;box-shadow:0 2px 8px #0002';
+    if (document.body) { document.body.appendChild(status); }
+  }
+  if (!owner && !project) {
+    showStatus('CAIP disconnected: workspace binding missing. Run CAIP Cockpit: inject hook in the owning workspace.');
+    console.warn('[CAIP] cockpit hook v' + version + ': owning workspace unavailable. Refresh this block with the "CAIP Cockpit: inject hook" command in the owning workspace.');
+    return;
+  }
+  var base = 6125, probes = 10;
+  var dir = "http://127.0.0.1:6120/caip/fleets";
+  function load(origin) {
+    if (window.__caipCockpitPort) { return; }
+    window.__caipCockpitPort = origin;
+    var s = document.createElement('script');
+    s.src = origin + '/cockpit.js'; s.async = true; document.body.appendChild(s);
+  }
+  function owns(b) { return owner ? b.workspace === owner : !!b.workspace && b.project === project; }
+  function probe(origin) {
+    var ctl = new AbortController(); setTimeout(function () { ctl.abort(); }, 1500);
+    return fetch(origin + '/health', { signal: ctl.signal })
+      .then(function (r) { return r.json(); })
+      .then(function (b) { return b && b.ok && b.server === 'caip-vscode' && owns(b) ? { origin: origin, workspace: b.workspace } : null; })
+      .catch(function () { return null; });
+  }
+  function windows(tried) {
+    return Promise.all(tried).then(function (hits) {
+      var found = [], seen = [];
+      for (var i = 0; i < hits.length; i++) {
+        if (hits[i] && seen.indexOf(hits[i].workspace) === -1) { seen.push(hits[i].workspace); found.push(hits[i]); }
+      }
+      return found;
+    });
+  }
+  function scan() {
+    var tried = [];
+    for (var i = 0; i < probes; i++) { tried.push(probe('http://127.0.0.1:' + (base + i))); }
+    return windows(tried);
+  }
+  function unavailable() {
+    if (window.__caipCockpitPort) { return; }
+    showStatus('CAIP disconnected: owning workspace is unavailable. Open it in VS Code, then refresh this page.');
+    console.warn('[CAIP] cockpit hook v' + version + ': owning workspace unavailable (' + (owner || project) + '). No matching CAIP window answered. Asked ' + dir
+      + ', then 127.0.0.1:' + base + '-' + (base + probes - 1)
+      + '. Open the owning workspace in VS Code, or refresh this block with the "CAIP Cockpit: inject hook" command.');
+  }
+  function ambiguous(found) {
+    showStatus('CAIP disconnected: this project is open in more than one VS Code window. Close one, then refresh this page.');
+    console.warn('[CAIP] cockpit hook v' + version + ': project ' + project + ' is open in ' + found.length + ' windows: '
+      + found.map(function (hit) { return hit.workspace; }).join(', ') + '. Nothing loaded: this page cannot tell which one serves it.');
+  }
+  function settle(found) {
+    if (found.length > 1) { ambiguous(found); return; }
+    if (!found.length) { unavailable(); return; }
+    window.__caipCockpitWorkspace = found[0].workspace;
+    load(found[0].origin);
+  }
+  var ctl0 = new AbortController(); setTimeout(function () { ctl0.abort(); }, 1500);
+  fetch(dir, { signal: ctl0.signal })
+    .then(function (r) { return r.json(); })
+    .then(function (fleets) {
+      var tried = [];
+      for (var i = 0; i < (fleets || []).length; i++) {
+        if (!fleets[i] || (owner && fleets[i].workspaceRoot !== owner)) { continue; }
+        var url = fleets[i].servers && fleets[i].servers['caip-vscode'];
+        if (typeof url === 'string' && url) { tried.push(probe(url.slice(-4) === '/mcp' ? url.slice(0, -4) : url)); }
+      }
+      if (!tried.length) { return scan(); }
+      return windows(tried).then(function (found) { return found.length ? found : scan(); });
+    })
+    .catch(scan)
+    .then(settle);
+})();
+</script>
+<!-- /caip:cockpit -->
+</body>
+
+</html>

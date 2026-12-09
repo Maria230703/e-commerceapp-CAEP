@@ -1,0 +1,75 @@
+version: 1
+document:
+  sourceFeature: header-and-layout.feature
+  updatedAt: '2026-12-09T18:33:58.879Z'
+changes:
+  - changedAt: '2026-12-09T18:33:58.661Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-5UXHU7) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-5UXHU7) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.681Z'
+    ref: LYT-HDR-AND-LYT-6WEX7B
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-6WEX7B) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-6WEX7B) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.700Z'
+    ref: LYT-HDR-AND-LYT-55U9UT
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-55U9UT) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-55U9UT) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.718Z'
+    ref: LYT-HDR-AND-LYT-5WYKV4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-5WYKV4) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-5WYKV4) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.737Z'
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-6H562R) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-6H562R) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.758Z'
+    ref: LYT-HDR-AND-LYT-6T94DY
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-6T94DY) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-6T94DY) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.776Z'
+    ref: LYT-HDR-AND-LYT-7YBETJ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-7YBETJ) @non-functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-7YBETJ) @non-functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.799Z'
+    ref: LYT-HDR-AND-LYT-6CV63V
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-6CV63V) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-6CV63V) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.819Z'
+    ref: LYT-HDR-AND-LYT-9P8YU2
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-9P8YU2) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-9P8YU2) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.879Z'
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-HDR-AND-LYT-35G6TP) @functional @c4-component'
+    after: '  @id(LYT-HDR-AND-LYT-35G6TP) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

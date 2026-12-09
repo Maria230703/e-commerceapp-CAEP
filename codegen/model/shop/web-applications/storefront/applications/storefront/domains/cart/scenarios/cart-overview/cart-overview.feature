@@ -10,7 +10,7 @@ Feature: Cart page
 
   # With nothing added the cart page says it is empty and offers no way to pay.
   # Carrello vuoto: messaggio e niente 'Vai al pagamento'.
-  @id(CART-OVRV-4MHMRA) @functional @c4-component
+  @id(CART-OVRV-4MHMRA) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Empty cart
     Given I have added nothing
     When I open the cart
@@ -19,7 +19,7 @@ Feature: Cart page
 
   # The cart summary appears only after tapping the cart button; the button stays visible in the header.
   # Su Scopri non c'è il riepilogo, solo il pulsante Carrello.
-  @id(CART-OVRV-7AJTE5) @functional @c4-component
+  @id(CART-OVRV-7AJTE5) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: The summary is not on the Scopri page
     Given I am on the Scopri page
     When I have not tapped the cart button
@@ -28,7 +28,7 @@ Feature: Cart page
 
   # The cart button opens the cart page with the summary, the total and "← Torna al catalogo".
   # Dal pulsante Carrello apro la pagina del carrello.
-  @id(CART-OVRV-65FQ5E) @functional @c4-component
+  @id(CART-OVRV-65FQ5E) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Open the cart from the button
     Given I am on the Scopri page
     When I tap the cart button
@@ -38,7 +38,7 @@ Feature: Cart page
 
   # Raising a quantity updates the line amount.
   # Aumento la quantità e la riga si aggiorna.
-  @id(CART-OVRV-7VMC2M) @functional @c4-component
+  @id(CART-OVRV-7VMC2M) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Increase the quantity
     Given the cart holds 1 "Vaso Duna"
     When I raise the quantity of "Vaso Duna" to 3
@@ -46,7 +46,7 @@ Feature: Cart page
 
   # Decreasing from 1 removes the product and shows the empty message.
   # Diminuisco da 1: l'articolo esce.
-  @id(CART-OVRV-9VN4JS) @functional @c4-component
+  @id(CART-OVRV-9VN4JS) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Lowering the quantity to zero removes the line
     Given the cart holds 1 "Vaso Duna"
     When I decrease the quantity of "Vaso Duna"
@@ -55,7 +55,7 @@ Feature: Cart page
 
   # "+" sits above "-" on each line.
   # Il + sta sopra il -.
-  @id(CART-OVRV-5KRDPK) @functional @c4-component
+  @id(CART-OVRV-5KRDPK) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Quantity buttons are stacked
     Given the cart holds 1 "Vaso Duna"
     When I open the cart
@@ -63,7 +63,7 @@ Feature: Cart page
 
   # The page shows the shipping and total returned by the Orders quote, never computed in the browser.
   # Spedizione e totale li calcola il server.
-  @id(CART-OVRV-4KMT42) @functional @c4-component
+  @id(CART-OVRV-4KMT42) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario Outline: Shipping and total come from the server quote
     Given the cart subtotal is <subtotal> euro
     When I look at the cart summary
@@ -78,7 +78,7 @@ Feature: Cart page
 
   # Below 79,00 euro the summary shows how much is missing; from 79,00 it says free shipping is unlocked.
   # Barra: 'Ti mancano 45,00 euro' oppure 'sbloccata'.
-  @id(CART-OVRV-77VZC9) @functional @c4-component
+  @id(CART-OVRV-77VZC9) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario Outline: Free-shipping bar
     Given the cart holds 1 "<product>"
     When I look at the cart summary
@@ -90,7 +90,7 @@ Feature: Cart page
 
   # "Vai al pagamento" opens the payment page when the cart has lines.
   # Con articoli nel carrello, Vai al pagamento apre il pagamento.
-  @id(CART-OVRV-6H2TA2) @functional @c4-component
+  @id(CART-OVRV-6H2TA2) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Go to payment
     Given the cart holds 1 "Vaso Duna" and the total is 38,90 euro
     When I tap "Vai al pagamento"
@@ -98,7 +98,7 @@ Feature: Cart page
 
   # If the Orders service does not answer the page says the total cannot be calculated and does not offer payment.
   # Se il server non risponde non posso pagare e lo dice.
-  @id(CART-OVRV-2XKDDH) @non-functional @c4-component
+  @id(CART-OVRV-2XKDDH) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: The quote cannot be loaded
     Given the cart holds 1 "Vaso Duna" and the Orders service does not answer
     When I open the cart
@@ -107,7 +107,7 @@ Feature: Cart page
 
   # "Salva nei preferiti" moves the line out of the cart into the favourites and offers "Annulla" for 5 seconds; header counts update at once.
   # Salvo nei preferiti: la riga lascia il carrello, 5 secondi per annullare.
-  @id(CART-OVRV-5FS6DD) @functional @c4-component
+  @id(CART-OVRV-5FS6DD) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Save a cart line to the favourites
     Given the cart holds "Vaso Duna" twice and it is not a favourite
     When I tap "Salva nei preferiti" on its line
@@ -117,7 +117,7 @@ Feature: Cart page
 
   # Tapping "Annulla" within 5 seconds restores the line with its quantity.
   # Annulla entro 5 secondi: la riga torna con la sua quantità.
-  @id(CART-OVRV-63W3MV) @functional @c4-component
+  @id(CART-OVRV-63W3MV) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Undo the move to favourites
     Given I just moved the line "Vaso Duna" with quantity 2 to the favourites
     When within 5 seconds I tap "Annulla"
@@ -126,7 +126,7 @@ Feature: Cart page
 
   # The line button reads "Già nei preferiti" and is disabled; "Rimuovi" is unchanged.
   # Se è già nei preferiti il pulsante è spento.
-  @id(CART-OVRV-8EA7NN) @functional @c4-component
+  @id(CART-OVRV-8EA7NN) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: A product already among the favourites
     Given the cart holds "Vaso Duna" and it is already a favourite
     When I look at its line

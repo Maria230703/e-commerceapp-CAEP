@@ -1,0 +1,57 @@
+version: '3.4'
+
+services:
+
+#  --inject:COMPONENTS--
+
+  postgres:
+    restart: always
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgresvolume:/var/lib/postgresql/data
+
+#  --inject:COMPONENTS--
+
+#  --inject:MICRO_SERVICES--
+  store-catalog:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+
+    ports:
+      - 63098:8080
+      - 63099:8443
+    volumes:
+      - ${APPDATA}/ASP.NET/Https:/root/.aspnet/https:ro
+
+  store-orders:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+
+    ports:
+      - 64552:8080
+      - 64553:8443
+    volumes:
+      - ${APPDATA}/ASP.NET/Https:/root/.aspnet/https:ro
+
+  nexus:
+    ports:
+      - "3000:3000"
+    volumes:
+      - formsdata:/app/forms
+#  --inject:MICRO_SERVICES--
+#  --inject:PLACEMENT--
+
+#  --inject:PLACEMENT--
+
+#  --inject:BFF--
+  store-api-gateway-gateway:
+    volumes:
+      - ./Envoy/api-gateway-envoy.yaml:/etc/envoy/envoy.yaml
+    ports:
+      - 10000:10000
+
+  #  --inject:BFF--

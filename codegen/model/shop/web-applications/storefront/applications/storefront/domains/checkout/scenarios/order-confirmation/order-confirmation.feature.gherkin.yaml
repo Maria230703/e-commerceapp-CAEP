@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: order-confirmation.feature
-  generatedAt: '2026-12-03T15:18:50.128Z'
+  generatedAt: '2026-12-09T18:33:58.186Z'
   copilotSessionId: bb723fe61d4f91dbdf1df79f90593bf5
 feature:
   id: 3e378de8-1f05-4bd0-80db-df41f8ee7eaa
@@ -31,6 +31,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
       metadata:
         createdAt: '2026-12-03T15:18:50.096Z'
         updatedAt: '2026-12-03T15:18:50.096Z'
@@ -65,6 +66,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
       metadata:
         createdAt: '2026-12-03T15:18:50.096Z'
         updatedAt: '2026-12-03T15:18:50.096Z'
@@ -99,6 +101,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
       metadata:
         createdAt: '2026-12-03T15:18:50.096Z'
         updatedAt: '2026-12-03T15:18:50.096Z'
@@ -131,6 +134,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
       metadata:
         createdAt: '2026-12-03T15:18:50.096Z'
         updatedAt: '2026-12-03T15:18:50.096Z'
@@ -161,6 +165,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
       metadata:
         createdAt: '2026-12-03T15:18:50.096Z'
         updatedAt: '2026-12-03T15:18:50.096Z'
@@ -191,6 +196,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-dda68ea8-1b8d-bab5-b1da-3abc1ba97889)
       metadata:
         createdAt: '2026-12-03T15:18:50.096Z'
         updatedAt: '2026-12-03T15:18:50.096Z'

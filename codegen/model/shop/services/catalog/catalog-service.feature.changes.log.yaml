@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-service.feature
-  updatedAt: '2026-12-03T15:15:41.819Z'
+  updatedAt: '2026-12-09T18:33:58.645Z'
 changes:
   - changedAt: '2026-12-03T15:15:41.819Z'
     ref: CTLG-SRVC-43SHQF
@@ -37,4 +37,60 @@ changes:
     offset: 5
     before: ''
     after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.475Z'
+    ref: CTLG-SRVC-43SHQF
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-43SHQF) @functional @c4-container'
+    after: '  @id(CTLG-SRVC-43SHQF) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.498Z'
+    ref: CTLG-SRVC-8B5GES
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-8B5GES) @functional @c4-container'
+    after: '  @id(CTLG-SRVC-8B5GES) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.516Z'
+    ref: CTLG-SRVC-6U5BVS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-6U5BVS) @functional @c4-container'
+    after: '  @id(CTLG-SRVC-6U5BVS) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.536Z'
+    ref: CTLG-SRVC-5HUGDG
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-5HUGDG) @functional @c4-container'
+    after: '  @id(CTLG-SRVC-5HUGDG) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.555Z'
+    ref: CTLG-SRVC-6MKQSC
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-6MKQSC) @functional @c4-container'
+    after: '  @id(CTLG-SRVC-6MKQSC) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.608Z'
+    ref: CTLG-SRVC-7TNSEP
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-7TNSEP) @functional @c4-container'
+    after: '  @id(CTLG-SRVC-7TNSEP) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.626Z'
+    ref: CTLG-SRVC-8PVAFR
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-8PVAFR) @functional @c4-container'
+    after: '  @id(CTLG-SRVC-8PVAFR) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:58.645Z'
+    ref: CTLG-SRVC-6X8SRB
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-6X8SRB) @non-functional @c4-container'
+    after: '  @id(CTLG-SRVC-6X8SRB) @non-functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
     author: Maria230703 <maria.morgese.03@gmail.com>
