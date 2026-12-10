@@ -1,5 +1,4 @@
 import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
-import { CaepButtonComponent } from '@caep/ng-ui-kit';
 import { MoneyDisplayPipe } from 'src/app/applications/storefront/pipes/money-display.pipe';
 import { Quote } from 'src/app/applications/storefront/models/orders/quote.interface';
 
@@ -17,6 +16,7 @@ export interface ICartLineView {
 
 /**
  * Cart page body: lines with quantity buttons, free-shipping message, server quote and payment button.
+ * Plain buttons on purpose: the page must match mockup/yourkart.png pixel for pixel (borders, radii, cream palette).
  * §REQ:CART-OVRV-4MHMRA §REQ:CART-OVRV-7VMC2M §REQ:CART-OVRV-9VN4JS §REQ:CART-OVRV-5KRDPK
  * §REQ:CART-OVRV-4KMT42 §REQ:CART-OVRV-77VZC9 §REQ:CART-OVRV-6H2TA2 §REQ:CART-OVRV-2XKDDH
  * §REQ:CART-OVRV-5FS6DD §REQ:CART-OVRV-8EA7NN
@@ -24,41 +24,38 @@ export interface ICartLineView {
 @Component({
   selector: 'storefront-cart-summary',
   standalone: true,
-  imports: [CaepButtonComponent, MoneyDisplayPipe],
+  imports: [MoneyDisplayPipe],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     @if (lines().length === 0) {
-      <p class="empty" data-test="empty">Il carrello è vuoto</p>
+      <p class="empty-cart" data-test="empty">Il carrello è vuoto</p>
     } @else {
-      <ul class="lines">
+      <div class="cart-items">
         @for (line of lines(); track line.slug) {
-          <li class="line" data-test="line">
-            <div class="info">
-              <strong class="name">{{ line.name }}</strong>
-              <span class="qty-label">Qtà: {{ line.quantity }}</span>
+          <article class="cart-item" data-test="line">
+            <div class="cart-item-name">
+              <strong>{{ line.name }}</strong>
+              <span>Qtà: {{ line.quantity }}</span>
             </div>
-            <div class="actions">
-              <span class="line-total" data-test="line-total">{{ line.unitCents * line.quantity | moneyDisplay }}</span>
-              <div class="qty-stack">
-                <caep-button data-test="qty-up" text="+" fillMode="outlined" ariaLabel="Aumenta la quantità"
-                  (clicked)="quantityChange.emit({ slug: line.slug, quantity: line.quantity + 1 })" />
-                <caep-button data-test="qty-down" text="-" fillMode="outlined" ariaLabel="Diminuisci la quantità"
-                  (clicked)="quantityChange.emit({ slug: line.slug, quantity: line.quantity - 1 })" />
-              </div>
-              <caep-button data-test="save-favourite" fillMode="outlined" [disabled]="line.isFavourite"
-                [text]="line.isFavourite ? 'Già nei preferiti' : 'Salva nei preferiti'"
-                (clicked)="saveToFavourites.emit(line.slug)" />
-              <caep-button data-test="remove" text="Rimuovi" mode="secondary" (clicked)="remove.emit(line.slug)" />
+            <div class="cart-item-price">
+              <strong data-test="line-total">{{ line.unitCents * line.quantity | moneyDisplay }}</strong>
+              <button type="button" class="cart-quantity-button" data-test="qty-up" aria-label="Aumenta la quantità"
+                (click)="quantityChange.emit({ slug: line.slug, quantity: line.quantity + 1 })">+</button>
+              <button type="button" class="cart-quantity-button" data-test="qty-down" aria-label="Diminuisci la quantità"
+                (click)="quantityChange.emit({ slug: line.slug, quantity: line.quantity - 1 })">-</button>
+              <button type="button" class="cart-save-button" data-test="save-favourite" [disabled]="line.isFavourite"
+                (click)="saveToFavourites.emit(line.slug)">{{ line.isFavourite ? 'Già nei preferiti' : 'Salva nei preferiti' }}</button>
+              <button type="button" class="cart-remove-button" data-test="remove" (click)="remove.emit(line.slug)">Rimuovi</button>
             </div>
-          </li>
+          </article>
         }
-      </ul>
+      </div>
 
       @if (quoteError()) {
         <p class="quote-error" data-test="quote-error" role="alert">Impossibile calcolare il totale. Riprova tra poco.</p>
       } @else if (quote(); as q) {
-        <section class="totals">
-          <p class="free-shipping" data-test="free-shipping">
+        <div class="totals">
+          <p class="free-shipping-bar" [class.is-unlocked]="q.freeShippingRemainingCents === 0" data-test="free-shipping" role="status">
             @if (q.freeShippingRemainingCents > 0) {
               Ti mancano {{ q.freeShippingRemainingCents | moneyDisplay }} per la spedizione gratuita
             } @else {
@@ -67,29 +64,33 @@ export interface ICartLineView {
           </p>
           <div class="row"><span>Subtotale</span><strong data-test="subtotal">{{ q.subtotalCents | moneyDisplay }}</strong></div>
           <div class="row"><span>Spedizione</span><strong data-test="shipping">{{ q.shippingCents | moneyDisplay }}</strong></div>
-          <div class="row total"><span>Totale</span><strong data-test="total">{{ q.totalCents | moneyDisplay }}</strong></div>
-        </section>
-        <caep-button class="checkout" data-test="checkout" text="Vai al pagamento" fillMode="outlined" size="large"
-          (clicked)="checkout.emit()" />
+          <div class="row total-row"><span>Totale</span><strong data-test="total">{{ q.totalCents | moneyDisplay }}</strong></div>
+        </div>
+        <button type="button" class="checkout-button" data-test="checkout" (click)="checkout.emit()">Vai al pagamento</button>
       }
     }
   `,
   styles: `
-    :host { display: block; color: #1f1b16; }
-    .empty { font-size: 1.1rem; }
-    .lines { list-style: none; margin: 0 0 1.5rem; padding: 0; }
-    .line { display: flex; justify-content: space-between; gap: 1rem; padding: 1.25rem; border: 1px solid #e6dfd0; border-radius: 1.25rem; }
-    .info { display: flex; flex-direction: column; gap: .35rem; }
-    .qty-label { font-size: .85rem; color: #6b6558; }
-    .actions { display: flex; flex-direction: column; align-items: flex-end; gap: .6rem; }
-    .line-total { font-weight: 700; }
-    .qty-stack { display: flex; flex-direction: column; gap: .6rem; }
-    .totals { border-top: 1px solid #e6dfd0; padding-top: 1rem; margin-bottom: 1.5rem; }
-    .free-shipping { color: #6b4f3a; font-size: .95rem; margin: 0 0 .75rem; }
-    .row { display: flex; justify-content: space-between; padding: .35rem 0; }
-    .row.total { border-top: 1px solid #e6dfd0; margin-top: .5rem; padding-top: 1rem; font-size: 1.15rem; }
-    .quote-error { background: #f6e9e4; border-radius: .75rem; padding: .9rem 1.1rem; font-weight: 600; }
-    .checkout { display: block; width: 100%; }
+    :host { display: block; }
+    .empty-cart { margin: 0; color: var(--muted); border: 1px dashed var(--border); border-radius: 12px; padding: 14px; text-align: center; }
+    .cart-items { display: flex; flex-direction: column; gap: 12px; min-height: 120px; }
+    .cart-item { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 12px 10px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); }
+    .cart-item-name { display: flex; flex-direction: column; gap: 6px; }
+    .cart-item-name strong { font-size: .96rem; }
+    .cart-item-name span { color: var(--muted); font-size: .8rem; }
+    .cart-item-price { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 6px; }
+    .cart-quantity-button, .cart-save-button { min-width: 44px; min-height: 44px; padding: 4px 10px; border: 1.5px solid var(--button-border); border-radius: 6px; background: transparent; color: var(--button-text); font-weight: 700; cursor: pointer; }
+    .cart-save-button:hover:not(:disabled) { background: var(--cream-hover); color: var(--ink); }
+    .cart-save-button:disabled { border-style: dashed; color: var(--muted); cursor: default; }
+    .cart-remove-button { min-width: 44px; min-height: 44px; padding: 4px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel-alt); color: var(--text); cursor: pointer; }
+    .quote-error { margin: 20px 0 0; padding: 14px; border-radius: 12px; background: #f6e9e4; font-weight: 700; }
+    .totals { margin-top: 20px; border-top: 1px solid var(--border); padding-top: 14px; }
+    .free-shipping-bar { margin: 0 0 8px; font-size: .9rem; color: var(--free-shipping, #6b5b4b); }
+    .free-shipping-bar.is-unlocked { color: var(--ink); font-weight: 700; }
+    .row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .total-row { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 1.1rem; }
+    .checkout-button { display: inline-flex; align-items: center; justify-content: center; width: 100%; margin-top: 12px; min-height: 44px; padding: 12px 16px; border: 1.5px solid var(--button-border); border-radius: 12px; background: transparent; color: var(--button-text); font-weight: 700; cursor: pointer; transition: background-color .15s ease, transform .15s ease; }
+    .checkout-button:hover { background: var(--cream-hover); color: var(--ink); transform: translateY(-1px); }
   `,
 })
 export class CartSummaryComponent {

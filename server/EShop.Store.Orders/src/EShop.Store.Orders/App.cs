@@ -123,6 +123,7 @@ public static class App
     builder.Services.AddScoped<Infrastructure.Services.ICatalogClientService, Infrastructure.Services.CatalogClientService>();
     builder.Services.AddScoped<Domain.Services.IOrderRulesService, Domain.Services.OrderRulesService>();
     builder.Services.AddScoped<Application.Abstractions.Services.IOrderService, Application.Services.OrderService>();
+    builder.Services.AddScoped<Application.Abstractions.Services.IReturnService, Application.Services.ReturnService>();
 
     builder.Services.AddScoped<IOrderItemRepository, OrderItemRepository>();
     builder.Services.AddScoped<IOrderRepository, OrderRepository>();

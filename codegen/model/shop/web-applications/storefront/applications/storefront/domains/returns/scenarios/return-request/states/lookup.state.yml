@@ -1,0 +1,14 @@
+type: state
+name: lookup
+description: The lookup step of ReturnRequest.
+id: 445faae4-ad7e-a1e9-6a88-6ed4024f6dff
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      13cba259-fb5d-4e8c-472e-cbf3bc4936db:
+        x: 90.5
+        'y': 285
+transitions:
+  - target: 73548d12-849e-6300-aabb-fc1ba6a7d57d
+    name: items

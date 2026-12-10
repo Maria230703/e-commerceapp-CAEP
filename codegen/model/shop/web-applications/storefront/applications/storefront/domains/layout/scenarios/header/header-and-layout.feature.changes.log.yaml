@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: header-and-layout.feature
-  updatedAt: '2026-12-09T18:33:58.879Z'
+  updatedAt: '2026-12-10T17:16:40.648Z'
 changes:
   - changedAt: '2026-12-09T18:33:58.661Z'
     ref: LYT-HDR-AND-LYT-5UXHU7
@@ -73,3 +73,424 @@ changes:
     before: '  @id(LYT-HDR-AND-LYT-35G6TP) @functional @c4-component'
     after: '  @id(LYT-HDR-AND-LYT-35G6TP) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T08:51:00.866Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.018Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-55U9UT
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.043Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.067Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-6T94DY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.097Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-7YBETJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.130Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T09:09:00.896Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:00.945Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-55U9UT
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:00.974Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:01.003Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-6T94DY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:01.030Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-7YBETJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:01.057Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:23:39.322Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Top bar: message in the centre, language and theme on the right'
+    after: '  Scenario: Top bar: message in the centre, inert language and theme buttons on the right'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.322Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see the top bar with the message "Primo acquisto: -10% con" and the code centred'
+    after: '    Then I see the top bar with the message "Primo acquisto: -10% con" and the code "FirstPurchase" centred'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.322Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 5
+    before: '    And on the right I see the language button and the day/night button'
+    after: '    And on the right I see the button "ITA" and the sun button for day and night'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.322Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And in this release those two buttons are present but inert: tapping them changes neither the language nor the theme'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.345Z'
+    ref: feature:top-bar-header-and-footer
+    constructType: Feature
+    offset: 10
+    before: '  # The first row is the top bar with the coupon message centred and the language and day/night buttons on the right.'
+    after: '  # The first row is the top bar: coupon message centred, "ITA" and sun buttons on the right, both inert for now.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.345Z'
+    ref: feature:top-bar-header-and-footer
+    constructType: Feature
+    offset: 11
+    before: '  # Prima riga: messaggio al centro, lingua e giorno/notte a destra.'
+    after: '  # Prima riga: messaggio al centro, ITA e sole a destra, ma per ora non fanno nulla.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.377Z'
+    ref: LYT-HDR-AND-LYT-55U9UT
+    constructType: Scenario
+    offset: 4
+    before: '    Then on the left I see the logo "E" with the text "Shop"'
+    after: '    Then on the left I see the logo "E" in a rounded square with the small text "SHOP" beside it'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.437Z'
+    ref: LYT-HDR-AND-LYT-6WEX7B
+    constructType: Scenario
+    offset: 7
+    before: '  # On the left the logo "E" with "Shop" leads to the home page; logo, search, favourites and cart are laid out the same on every page.'
+    after: '  # On the left the "E" logo with the small "SHOP" text leads home; the header layout is the same on every page.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.437Z'
+    ref: LYT-HDR-AND-LYT-6WEX7B
+    constructType: Scenario
+    offset: 8
+    before: '  # Il logo a sinistra porta alla home, uguale in ogni pagina.'
+    after: '  # Il logo E con SHOP piccolo a sinistra porta alla home, uguale ovunque.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.469Z'
+    ref: LYT-HDR-AND-LYT-5WYKV4
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And while it is empty it shows the hint "Es. lampada, vaso..."'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.493Z'
+    ref: LYT-HDR-AND-LYT-55U9UT
+    constructType: Scenario
+    offset: 8
+    before: '  # The search field fills the free space between the logo and the right buttons; from inner pages Enter leads to the catalogue with the results.'
+    after: '  # The search field fills the space between logo and right buttons with the hint "Es. lampada, vaso..."; Enter on inner pages leads to the catalogue.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.493Z'
+    ref: LYT-HDR-AND-LYT-55U9UT
+    constructType: Scenario
+    offset: 9
+    before: '  # La ricerca al centro; dalle pagine interne con Invio vado al catalogo.'
+    after: '  # Ricerca al centro con il suggerimento "Es. lampada, vaso..."; dalle pagine interne con Invio vado al catalogo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.527Z'
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see "Preferiti" as a round button with a heart icon'
+    after: '    Then I see "Preferiti" as a round button with a heart icon, named "Preferiti" for screen readers'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.527Z'
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 5
+    before: '    And the number dot appears only when I have more than 0 favourites'
+    after: '    And the number dot appears only when I have more than 0 favourites, and no dot is shown with 0'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.527Z'
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the number follows the favourites immediately'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.527Z'
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And tapping the button opens the Preferiti page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.550Z'
+    ref: LYT-HDR-AND-LYT-5WYKV4
+    constructType: Scenario
+    offset: 9
+    before: '  # "Preferiti" is a round button with a heart icon; the number dot shows only when there are favourites.'
+    after: '  # "Preferiti" is a round heart button that opens the favourites page; its number dot shows only above 0.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.550Z'
+    ref: LYT-HDR-AND-LYT-5WYKV4
+    constructType: Scenario
+    offset: 10
+    before: '  # Preferiti: bottone tondo col cuore; il pallino compare solo se ce ne sono.'
+    after: '  # Preferiti: tondo col cuore, apre la pagina dei preferiti; il pallino solo se ce n''è almeno uno.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.600Z'
+    ref: LYT-HDR-AND-LYT-6T94DY
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see "Carrello" as a pill button with an icon, the text and a dot with the number of articles'
+    after: '    Then I see "Carrello" as a pill button with a cart icon, the text and a dark round dot with the number of articles'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.600Z'
+    ref: LYT-HDR-AND-LYT-6T94DY
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the number is the total quantity of articles in the cart and follows it immediately'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.600Z'
+    ref: LYT-HDR-AND-LYT-6T94DY
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And tapping the button opens the cart page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.636Z'
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 9
+    before: '  # "Carrello" is a pill button with an icon, the text and a dot with the number of articles.'
+    after: '  # "Carrello" is a pill with cart icon, text and a dot with the article count; it opens the cart page.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.636Z'
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 10
+    before: '  # Carrello: pulsante a pillola con icona, testo e numero.'
+    after: '  # Carrello: pillola con icona, testo e numero; apre la pagina del carrello.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.666Z'
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 4
+    before: '    Then I read: "Il sito è stato realizzato a scopo formativo e di creazione di un portfolio personale. Ogni articolo è stato creato tramite generazione di immagini con Gemini. Nessun acquisto reale può essere effettuato."'
+    after: '    Then I see the footer with the links "Resi e recesso" and "Richiedi un reso"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.666Z'
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And below them I read: "Il sito è stato realizzato a scopo formativo e di creazione di un portfolio personale. Ogni articolo è stato creato tramite generazione di immagini con Gemini. Nessun acquisto reale può essere effettuato."'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.689Z'
+    ref: LYT-HDR-AND-LYT-9P8YU2
+    constructType: Scenario
+    offset: 7
+    before: '  # At the bottom of the home page the notice about the educational purpose of the site is shown; other pages show only the link "Resi e recesso" in the footer.'
+    after: '  # The home page ends with the footer links "Resi e recesso" and "Richiedi un reso" and the educational purpose notice; other pages keep only "Resi e recesso".'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.689Z'
+    ref: LYT-HDR-AND-LYT-9P8YU2
+    constructType: Scenario
+    offset: 8
+    before: '  # In fondo alla home l''avviso sullo scopo formativo del sito.'
+    after: '  # In fondo alla home i due link dei resi e l''avviso sullo scopo formativo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:44:05.989Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 3
+  - changedAt: '2026-12-10T09:44:06.191Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-55U9UT
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 3
+  - changedAt: '2026-12-10T09:44:06.392Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-6H562R
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 3
+  - changedAt: '2026-12-10T09:44:06.508Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-6T94DY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 3
+  - changedAt: '2026-12-10T09:44:06.609Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 3
+  - changedAt: '2026-12-10T09:44:06.944Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-5WYKV4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:31:06.160Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Top bar: message in the centre, inert language and theme buttons on the right'
+    after: '  Scenario: Top bar: message in the centre, language and theme buttons on the right'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.160Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 5
+    before: '    And on the right I see the button "ITA" and the sun button for day and night'
+    after: '    And on the right I see the language button ("ITA", "ENG" or "ESP") and, after it, the sun or moon button for day and night'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.160Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 6
+    before: '    And in this release those two buttons are present but inert: tapping them changes neither the language nor the theme'
+    after: '    And both buttons work as the language switcher and theme toggle requirements describe'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.160Z'
+    ref: LYT-HDR-AND-LYT-5UXHU7
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And the top bar is cream in day and in night mode'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.231Z'
+    ref: feature:top-bar-header-and-footer
+    constructType: Feature
+    offset: 10
+    before: '  # The first row is the top bar: coupon message centred, "ITA" and sun buttons on the right, both inert for now.'
+    after: '  # The first row is the top bar: coupon message centred, language and day/night buttons on the right, both working, bar always cream.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.231Z'
+    ref: feature:top-bar-header-and-footer
+    constructType: Feature
+    offset: 11
+    before: '  # Prima riga: messaggio al centro, ITA e sole a destra, ma per ora non fanno nulla.'
+    after: '  # Prima riga: messaggio al centro, lingua e sole/luna a destra, ora funzionano; la barra resta panna.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T15:27:43.353Z'
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 7
+    before: '    And the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso"'
+    after: '    And the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except the Preferiti page, which also shows "Richiedi un reso"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T15:33:40.275Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 4
+  - changedAt: '2026-12-10T17:10:11.969Z'
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 7
+    before: '    And the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except the Preferiti page, which also shows "Richiedi un reso"'
+    after: '    And the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except the Preferiti page and the "Richiedi un reso" page, which also show "Richiedi un reso"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:16:40.648Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 5

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: payment-details.feature
-  generatedAt: '2026-12-09T18:33:57.962Z'
+  generatedAt: '2026-12-10T16:18:13.007Z'
   copilotSessionId: 41f15cf6a060955c1e0af8a440e66919
 feature:
   id: 8a9f23fe-56cd-44e8-ab19-db1afc23d6f4
@@ -41,15 +41,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:15.187Z'
+        aiStartedAt: '2026-12-10T17:03:15.187Z'
+        aiEndedAt: '2026-12-10T17:03:15.187Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna" and the total is 38,90 euro
@@ -74,15 +76,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:49.275Z'
+        aiStartedAt: '2026-12-10T17:03:49.275Z'
+        aiEndedAt: '2026-12-10T17:03:49.275Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -103,15 +107,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.926Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:15.608Z'
+        aiStartedAt: '2026-12-10T17:03:15.608Z'
+        aiEndedAt: '2026-12-10T17:03:15.608Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -154,15 +160,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:15.849Z'
+        aiStartedAt: '2026-12-10T17:03:15.849Z'
+        aiEndedAt: '2026-12-10T17:03:15.849Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -185,15 +193,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:15.984Z'
+        aiStartedAt: '2026-12-10T17:03:15.984Z'
+        aiEndedAt: '2026-12-10T17:03:15.984Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -214,15 +224,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:16.122Z'
+        aiStartedAt: '2026-12-10T17:03:16.122Z'
+        aiEndedAt: '2026-12-10T17:03:16.122Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -243,15 +255,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:16.319Z'
+        aiStartedAt: '2026-12-10T17:03:16.319Z'
+        aiEndedAt: '2026-12-10T17:03:16.319Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I filled in the shipping data correctly
@@ -261,156 +275,6 @@ feature:
           text: I see the message "Scegli un metodo di pagamento"
         - keyword: And
           text: the order is not confirmed
-    - id: CHCK-PYMN-DTLS-3QTPN4
-      title: Order summary
-      comments:
-        - The summary shows each line, shipping and total from the server quote.
-        - 'Il riepilogo: righe, spedizione e totale.'
-      type: scenario
-      tags:
-        - functional
-        - c4-component
-        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
-      metadata:
-        createdAt: '2026-12-03T15:18:49.762Z'
-        updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
-        aiEnabled: true
-        errorMessage: null
-        aiErrorCount: 0
-        aiErrorTotal: 0
-        aiRevisionCount: 0
-        author: Maria230703 <maria.morgese.03@gmail.com>
-      steps:
-        - keyword: Given
-          text: the cart holds 1 "Vaso Duna"
-        - keyword: When
-          text: I am on the payment page
-        - keyword: Then
-          text: I see the summary with "Vaso Duna" at 34,00 euro, shipping 4,90 euro and total 38,90 euro
-    - id: CHCK-PYMN-DTLS-8MEHPS
-      title: Apply the coupon
-      comments:
-        - >-
-          Entering "FirstPurchase" in "Inserisci qui il tuo codice sconto" and applying it shows a discount of 10
-          percent of the subtotal and the new total.
-        - 'Applico FirstPurchase: sconto del 10% e nuovo totale.'
-      type: scenario
-      tags:
-        - functional
-        - c4-component
-        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
-      metadata:
-        createdAt: '2026-12-03T15:18:49.762Z'
-        updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
-        aiEnabled: true
-        errorMessage: null
-        aiErrorCount: 0
-        aiErrorTotal: 0
-        aiRevisionCount: 0
-        author: Maria230703 <maria.morgese.03@gmail.com>
-      steps:
-        - keyword: Given
-          text: I am on the payment page and the cart holds "Lampada Lume"
-        - keyword: When
-          text: I enter "FirstPurchase" in "Inserisci qui il tuo codice sconto"
-        - keyword: And
-          text: I apply the coupon
-        - keyword: Then
-          text: I see a discount equal to 10 percent of the subtotal
-        - keyword: And
-          text: the new total is shown in the order summary
-    - id: CHCK-PYMN-DTLS-5F39H4
-      title: The coupon is available only above 50,00 euro
-      comments:
-        - >-
-          With a subtotal not above 50,00 euro the coupon is not applied and the total is unchanged; Lampada Lume and
-          Specchio Orbita qualify.
-        - Con meno di 50,00 il coupon non si applica.
-      type: scenarioOutline
-      tags:
-        - functional
-        - c4-component
-        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
-      metadata:
-        createdAt: '2026-12-03T15:18:49.762Z'
-        updatedAt: '2026-12-03T15:18:49.926Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
-        aiEnabled: true
-        errorMessage: null
-        aiErrorCount: 0
-        aiErrorTotal: 0
-        aiRevisionCount: 0
-        author: Maria230703 <maria.morgese.03@gmail.com>
-      steps:
-        - keyword: Given
-          text: the cart holds "<product>"
-        - keyword: When
-          text: I open the payment page and apply "FirstPurchase"
-        - keyword: Then
-          text: the coupon <availability> be applied
-        - keyword: __raw__
-          text: 'Examples:'
-        - keyword: __raw__
-          text: '| product | availability |'
-        - keyword: __raw__
-          text: '| Lampada Lume | can |'
-        - keyword: __raw__
-          text: '| Specchio Orbita | can |'
-        - keyword: __raw__
-          text: '| Portavaso Trama | cannot |'
-        - keyword: __raw__
-          text: '| Vaso Duna | cannot |'
-        - keyword: __raw__
-          text: '| Candela Vaniglia | cannot |'
-        - keyword: __raw__
-          text: '| Cornice Atelier | cannot |'
-    - id: CHCK-PYMN-DTLS-9RV2CS
-      title: Refused coupon codes show the server message
-      comments:
-        - An unknown or blank code shows the message from the server and leaves the total unchanged.
-        - 'Codice sbagliato: messaggio e totale invariato.'
-      type: scenarioOutline
-      tags:
-        - functional
-        - c4-component
-        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
-      metadata:
-        createdAt: '2026-12-03T15:18:49.762Z'
-        updatedAt: '2026-12-03T15:18:49.926Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
-        aiEnabled: true
-        errorMessage: null
-        aiErrorCount: 0
-        aiErrorTotal: 0
-        aiRevisionCount: 0
-        author: Maria230703 <maria.morgese.03@gmail.com>
-      steps:
-        - keyword: Given
-          text: I am on the payment page and the cart holds "Lampada Lume"
-        - keyword: When
-          text: I apply the code "<code>"
-        - keyword: Then
-          text: I see "<message>"
-        - keyword: And
-          text: the total is unchanged
-        - keyword: __raw__
-          text: 'Examples:'
-        - keyword: __raw__
-          text: '| code | message |'
-        - keyword: __raw__
-          text: '| SCONTO20 | Codice coupon non valido |'
-        - keyword: __raw__
-          text: '| none | Inserisci un coupon |'
     - id: CHCK-PYMN-DTLS-54ZA23
       title: PayPal shows the simulated screen
       comments:
@@ -425,14 +289,18 @@ feature:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T17:03:19.145Z'
+        aiEndedAt: '2026-12-10T17:03:19.145Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: >-
+          <blocked> La schermata simulata di PayPal (stato paypal-approval) non è ancora costruita: il tocco su
+          «Conferma ordine» con PayPal porta a uno scaffold vuoto.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I filled in the shipping data correctly and chose "PayPal"
@@ -455,15 +323,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:16.440Z'
+        aiStartedAt: '2026-12-10T17:03:16.440Z'
+        aiEndedAt: '2026-12-10T17:03:16.440Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the cart page, the payment page or after the order confirmation
@@ -492,15 +362,17 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
         updatedAt: '2026-12-03T15:18:49.762Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T17:03:16.630Z'
+        aiStartedAt: '2026-12-10T17:03:16.630Z'
+        aiEndedAt: '2026-12-10T17:03:16.630Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -512,3 +384,239 @@ feature:
           text: as soon as I enter data or choose a method "Carrello" stops being a link
         - keyword: And
           text: after the order is confirmed no step is a link
+    - id: CHCK-PYMN-DTLS-8U9XCM
+      title: The payment page layout follows the prototype
+      comments:
+        - >-
+          The page sits in the white rounded panel of cart and favourites: back button, title, steps, then the summary,
+          discount code, shipping and payment method cards, "Resi e recesso" and the full-width "Conferma ordine".
+        - 'Il pagamento come nel prototipo: pannello bianco, passi, quattro riquadri, link resi e pulsante largo.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-3FJT4M)
+        - traces(LYT-HDR-AND-LYT-6CV63V)
+        - traces(LYT-HDR-AND-LYT-9P8YU2)
+        - traces(CHCK-PYMN-DTLS-9JRMPB)
+        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+      metadata:
+        createdAt: '2026-12-10T16:18:05.768Z'
+        updatedAt: '2026-12-10T16:18:05.768Z'
+        aiGeneratedAt: '2026-12-10T17:03:16.753Z'
+        aiStartedAt: '2026-12-10T17:03:16.753Z'
+        aiEndedAt: '2026-12-10T17:03:16.753Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the payment page with 1 "Portavaso Trama" in the cart
+        - keyword: When
+          text: I look at the panel from top to bottom
+        - keyword: Then
+          text: I see "← Torna al carrello", the title "Pagamento" and the steps "Carrello → Dati e pagamento → Conferma"
+        - keyword: And
+          text: >-
+            I see the cards "Riepilogo dell'ordine", "Codice sconto" and "Dati di spedizione", then the group "Metodo di
+            pagamento" titled by its legend
+        - keyword: And
+          text: >-
+            "Dati di spedizione" has the labelled fields "Nome", "Cognome", "Indirizzo", "Città", "CAP", "Numero di
+            telefono" and "Email"
+        - keyword: And
+          text: '"Numero di telefono" has a prefix list showing "Italia (+39)" and a number field side by side'
+        - keyword: And
+          text: I see the link "Resi e recesso" and below it the full-width button "Conferma ordine"
+        - keyword: And
+          text: no field is filled in, except the prefix, and no method is selected
+    - id: CHCK-PYMN-DTLS-3V9PV7
+      title: The returns link sits above the confirmation button
+      comments:
+        - >-
+          On the payment page the only footer content is the link "Resi e recesso", inside the panel just above
+          "Conferma ordine", with no purpose notice.
+        - Nel pagamento il piede è solo il link Resi e recesso, dentro il pannello sopra il pulsante.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-35G6TP)
+        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+      metadata:
+        createdAt: '2026-12-10T16:18:05.768Z'
+        updatedAt: '2026-12-10T16:18:05.768Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:03:49.353Z'
+        aiEndedAt: '2026-12-10T17:03:49.353Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Visto dal vivo (link «Resi e recesso» sopra «Conferma ordine»), ma nessun test lo cita: la pagina
+          non ha uno spec di stato. Il link non apre ancora la pagina «Resi e recesso» (da costruire).
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the payment page
+        - keyword: When
+          text: I look at the bottom of the panel
+        - keyword: Then
+          text: I see the link "Resi e recesso" just above the button "Conferma ordine"
+        - keyword: And
+          text: the page has no other footer link and no purpose notice
+        - keyword: And
+          text: tapping the link opens the page "Resi e recesso"
+    - id: CHCK-PYMN-DTLS-2HCARD
+      title: Malformed phone number
+      comments:
+        - A phone number that is not 6 to 15 digits shows its message as I type.
+        - 'Telefono sbagliato: messaggio mentre scrivo.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-2UA7HJ)
+        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+      metadata:
+        createdAt: '2026-12-10T16:18:05.768Z'
+        updatedAt: '2026-12-10T16:18:05.787Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:03:49.398Z'
+        aiEndedAt: '2026-12-10T17:03:49.398Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Etichette, nome del gruppo, aree da 44 px verificati dal vivo, ma nessun test lo cita: la pagina non
+          ha uno spec di stato.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the payment page
+        - keyword: When
+          text: I enter the phone number "<number>"
+        - keyword: Then
+          text: I see the message "<message>"
+        - keyword: And
+          text: no message is shown for "3331234567"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| number | message |'
+        - keyword: __raw__
+          text: '| 12ab | Inserisci un numero di telefono valido |'
+        - keyword: __raw__
+          text: '| 12345 | Inserisci un numero di telefono valido |'
+    - id: CHCK-PYMN-DTLS-8H4UFW
+      title: Fields and methods are labelled and easy to touch
+      comments:
+        - >-
+          Every field has a visible label, the prefix list and the methods have accessible names, and every control is
+          at least 44 pixels.
+        - Campi con etichetta, nomi per gli screen reader e bersagli da almeno 44 pixel.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-7YBETJ)
+        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+      metadata:
+        createdAt: '2026-12-10T16:18:05.768Z'
+        updatedAt: '2026-12-10T16:18:05.768Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:03:19.178Z'
+        aiEndedAt: '2026-12-10T17:03:19.178Z'
+        aiEnabled: true
+        errorMessage: <blocked> Dipende dal cambio lingua EN/ES, non ancora implementato.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the payment page
+        - keyword: When
+          text: I use the page with a keyboard and a screen reader
+        - keyword: Then
+          text: every field has its visible label linked to it, and the prefix list is named "Prefisso internazionale"
+        - keyword: And
+          text: the methods are a group named "Metodo di pagamento" of radio buttons I can reach with the arrow keys
+        - keyword: And
+          text: every button, link, field, list and radio button is at least 44 pixels high and wide to touch
+        - keyword: And
+          text: the order of the focus follows the order of the page
+    - id: CHCK-PYMN-DTLS-6Q7RFD
+      title: Every text of the payment page is translated
+      comments:
+        - >-
+          In English or Spanish all fixed texts of the payment page, including placeholders, labels, screen reader names
+          and messages from Orders, are translated; names, codes and amounts are not.
+        - Pagamento tradotto in inglese e spagnolo, anche i messaggi del server.
+      type: scenarioOutline
+      tags:
+        - non-functional
+        - c4-component
+        - traces(LNGG-STT-8DN3DY)
+        - traces(LNGG-STT-9JBSY7)
+        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+      metadata:
+        createdAt: '2026-12-10T16:18:05.768Z'
+        updatedAt: '2026-12-10T16:18:05.787Z'
+        aiGeneratedAt: '2026-12-10T17:03:16.977Z'
+        aiStartedAt: '2026-12-10T17:03:16.977Z'
+        aiEndedAt: '2026-12-10T17:03:16.977Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in English or Spanish
+        - keyword: When
+          text: I open the payment page and trigger its messages
+        - keyword: Then
+          text: no fixed text, placeholder, label, aria-label or message stays in Italian
+        - keyword: And
+          text: the messages sent by Orders in Italian are translated by the client dictionary keyed by the Italian text
+        - keyword: And
+          text: the code "FirstPurchase", product names and amounts such as "49,90 €" stay unchanged
+        - keyword: And
+          text: '"<italian>" reads "<english>" in English and "<spanish>" in Spanish'
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| italian | english | spanish |'
+        - keyword: __raw__
+          text: '| Pagamento | Payment | Pago |'
+        - keyword: __raw__
+          text: '| Torna al carrello | Back to cart | Volver al carrito |'
+        - keyword: __raw__
+          text: '| Riepilogo dell''ordine | Order summary | Resumen del pedido |'
+        - keyword: __raw__
+          text: '| Applica coupon | Apply coupon | Aplicar cupón |'
+        - keyword: __raw__
+          text: '| Dati di spedizione | Shipping details | Datos de envío |'
+        - keyword: __raw__
+          text: '| Conferma ordine | Confirm order | Confirmar pedido |'
+        - keyword: __raw__
+          text: '| Inserisci il nome | Enter your first name | Introduce el nombre |'
+        - keyword: __raw__
+          text: '| Codice coupon non valido | Invalid coupon code | Código de cupón no válido |'

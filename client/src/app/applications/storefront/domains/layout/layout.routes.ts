@@ -73,6 +73,22 @@ export const LAYOUT_ROUTES: Routes = [
           import('./scenarios/header/header.routes')
             .then(m => m.HEADER_ROUTES)
       },
+      {
+        path: 'language-switcher',
+        // <custom:LanguageSwitcherRouteMetadata>
+        // </custom:LanguageSwitcherRouteMetadata>
+        loadChildren: () =>
+          import('./scenarios/language-switcher/language-switcher.routes')
+            .then(m => m.LANGUAGE_SWITCHER_ROUTES)
+      },
+      {
+        path: 'theme-toggle',
+        // <custom:ThemeToggleRouteMetadata>
+        // </custom:ThemeToggleRouteMetadata>
+        loadChildren: () =>
+          import('./scenarios/theme-toggle/theme-toggle.routes')
+            .then(m => m.THEME_TOGGLE_ROUTES)
+      },
     ],
     ...NavigationManagerService.instance.getRoutesByMeta({
       application: 'storefront',

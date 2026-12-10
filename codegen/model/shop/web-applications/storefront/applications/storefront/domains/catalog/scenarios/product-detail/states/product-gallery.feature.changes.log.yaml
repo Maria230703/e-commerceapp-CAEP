@@ -1,0 +1,810 @@
+version: 1
+document:
+  sourceFeature: product-gallery.feature
+  updatedAt: '2026-12-10T16:18:13.322Z'
+changes:
+  - changedAt: '2026-12-10T10:29:32.970Z'
+    ref: CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-03T15:17:32.191Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-03T15:17:32.191Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-03T15:17:32.191Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-03T15:17:32.191Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:59.986Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component'
+    after: '  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:34:00.013Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component'
+    after: '  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:34:00.043Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component'
+    after: '  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:34:00.070Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component'
+    after: '  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:34:00.096Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component'
+    after: '  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:34:00.120Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component'
+    after: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.009Z'
+    author: caip-composer
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 0
+    before: document 'product-detail'
+    after: 'moved from ''product-detail'' to ''product-gallery'' (C4 level: component)'
+  - changedAt: '2026-12-10T10:29:33.009Z'
+    author: caip-composer
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 0
+    before: document 'product-detail'
+    after: 'moved from ''product-detail'' to ''product-gallery'' (C4 level: component)'
+  - changedAt: '2026-12-10T10:29:33.009Z'
+    author: caip-composer
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 0
+    before: document 'product-detail'
+    after: 'moved from ''product-detail'' to ''product-gallery'' (C4 level: component)'
+  - changedAt: '2026-12-10T10:29:33.009Z'
+    author: caip-composer
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 0
+    before: document 'product-detail'
+    after: 'moved from ''product-detail'' to ''product-gallery'' (C4 level: component)'
+  - changedAt: '2026-12-10T10:29:33.009Z'
+    author: caip-composer
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 0
+    before: document 'product-detail'
+    after: 'moved from ''product-detail'' to ''product-gallery'' (C4 level: component)'
+  - changedAt: '2026-12-10T10:29:33.009Z'
+    author: caip-composer
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 0
+    before: document 'product-detail'
+    after: 'moved from ''product-detail'' to ''product-gallery'' (C4 level: component)'
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '  # The first photo is shown with arrows and one thumbnail per photo: 4 for Lampada Lume, 2 for Specchio Orbita and Cornice Atelier, 3 for the others.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '  # Si apre sulla foto 1, con frecce e le miniature di tutte le foto.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: The gallery opens on the first photo'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the page of "<name>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I look at the gallery'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see photo 1'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And I see the navigation arrows and <photos> thumbnails'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    | name | photos |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | Lampada Lume | 4 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | Specchio Orbita | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | Portavaso Trama | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '    | Vaso Duna | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '    | Candela Vaniglia | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '    | Cornice Atelier | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 15
+    before: null
+    after: '  # The right arrow moves forward one photo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 16
+    before: null
+    after: '  # Freccia a destra: foto successiva.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Next photo'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am looking at photo <from> of "<name>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I tap the right arrow'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the carousel slides forward'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And photo <to> is shown'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    | name | from | to |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | Lampada Lume | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | Lampada Lume | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | Vaso Duna | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '    | Cornice Atelier | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '  # From the last photo the right arrow returns to photo 1 and keeps the order.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: '  # Dopo l''ultima si riparte dalla prima.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Wrap to the first photo after the last'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am looking at photo <last> of <last> of "<name>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I tap the right arrow'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see photo 1 of <last>'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    | name | last |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    | Lampada Lume | 4 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | Specchio Orbita | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | Portavaso Trama | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | Cornice Atelier | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '  # The left arrow moves back one photo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '  # Freccia a sinistra: foto precedente.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Previous photo'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am looking at photo 2 of "<name>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I tap the left arrow'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the carousel slides backwards'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And photo 1 is shown'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    | name |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | Lampada Lume |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | Specchio Orbita |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | Cornice Atelier |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '  # Tapping a thumbnail shows that photo in the main frame; the selected thumbnail is at 50 percent transparency.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '  # Tocco una miniatura e la foto va nel riquadro grande.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Pick a photo from the thumbnails'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am looking at photo 2 of "Lampada Lume"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I tap the thumbnail of photo 1'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then photo 1 appears in the main frame replacing photo 2'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the thumbnail of photo 1 is selected with 50 percent transparency'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # Arrows are black, each inside a cream circle at 50 percent transparency, and are real buttons with an accessible name.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Frecce nere in cerchi panna al 50%, con un nome per chi non vede.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Arrows are black in cream circles'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am looking at a photo of any product'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I look at the navigation arrows'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the arrows are black'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And each arrow is inside a cream circle with 50 percent transparency'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And each arrow is a button with an accessible name'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.103Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.171Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 5
+    before: '    And the thumbnail of photo 1 is selected with 50 percent transparency'
+    after: '    And the thumbnail of photo 1 is the selected one, framed by a visible light border, and the other thumbnails have no frame'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:33.171Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the selected thumbnail also shows through aria-pressed that it is selected'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.748Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 12
+    before: '  # Tapping a thumbnail shows that photo in the main frame; the selected thumbnail is at 50 percent transparency.'
+    after: '  # Tapping a thumbnail shows that photo in the main frame; the selected thumbnail is framed by a light border, as in the prototype.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.748Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 13
+    before: '  # Tocco una miniatura e la foto va nel riquadro grande.'
+    after: '  # Tocco una miniatura e la foto va nel riquadro grande; quella scelta ha la cornice chiara.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:36:25.649Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.751Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.821Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.882Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.952Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.030Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.116Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:18:13.185Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    after: '  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.212Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    after: '  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.244Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    after: '  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.274Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    after: '  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.297Z'
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    after: '  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.322Z'
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    after: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>

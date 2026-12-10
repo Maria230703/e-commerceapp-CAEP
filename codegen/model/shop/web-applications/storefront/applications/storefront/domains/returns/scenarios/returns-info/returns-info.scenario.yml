@@ -1,0 +1,19 @@
+type: scenario
+name: ReturnsInfo
+title: Returns and withdrawal page
+description: >-
+  Information page: return period, how to request, custom frames, costs, refund
+  and the prototype notice.
+id: f26cdd57-7702-27f0-4bbe-84be19eb550b
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 1894.25
+        'y': 1116.5
+children:
+  - id: 4084abda-4e75-a3d6-876f-4a4fee0b97e3
+    type: state
+  - id: 4f53fc70-f9b0-df46-dc81-7a2c676079e2
+    type: state

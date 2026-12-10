@@ -1,0 +1,15 @@
+type: state
+name: start
+start: true
+description: The entry of ReturnRequest.
+id: 9c6c569a-4fe3-09aa-fc16-d6320f3ac450
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      13cba259-fb5d-4e8c-472e-cbf3bc4936db:
+        x: 90.5
+        'y': 20
+transitions:
+  - target: 445faae4-ad7e-a1e9-6a88-6ed4024f6dff
+    name: lookup

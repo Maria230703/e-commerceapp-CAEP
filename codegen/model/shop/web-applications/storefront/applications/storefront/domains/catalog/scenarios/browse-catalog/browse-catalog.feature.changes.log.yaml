@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: browse-catalog.feature
-  updatedAt: '2026-12-09T18:33:59.774Z'
+  updatedAt: '2026-12-10T10:28:21.094Z'
 changes:
   - changedAt: '2026-12-03T15:17:31.987Z'
     ref: CTLG-BRWS-CTLG-46UA9Y
@@ -51,4 +51,578 @@ changes:
     offset: 0
     before: '  @id(CTLG-BRWS-CTLG-9X3JGH) @non-functional @c4-component'
     after: '  @id(CTLG-BRWS-CTLG-9X3JGH) @non-functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.619Z'
+    ref: CTLG-BRWS-CTLG-8EWAEE
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: See all products'
+    after: '  Scenario: See all products in the catalogue order'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.619Z'
+    ref: CTLG-BRWS-CTLG-8EWAEE
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see 6 products'
+    after: '    Then I see the title "Scopri" above the products'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.619Z'
+    ref: CTLG-BRWS-CTLG-8EWAEE
+    constructType: Scenario
+    offset: 5
+    before: '    And each card shows its image, name, price in euro, the button "Aggiungi" and a heart'
+    after: '    And I see 6 product cards in the Catalog order: "Lampada Lume", "Specchio Orbita", "Portavaso Trama", "Vaso Duna", "Candela Vaniglia", "Cornice Atelier"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.619Z'
+    ref: CTLG-BRWS-CTLG-8EWAEE
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the filter "Tutti" is selected'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.667Z'
+    ref: feature:scopri-browse-the-catalogue
+    constructType: Feature
+    offset: 10
+    before: '  # The Scopri page shows one card per catalogue product with image, name, price, "Aggiungi" and a heart.'
+    after: '  # Scopri shows the title and one card per catalogue product, in the Catalog featured order.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.667Z'
+    ref: feature:scopri-browse-the-catalogue
+    constructType: Feature
+    offset: 11
+    before: '  # Scopri mostra tutti i 6 articoli, ognuno con foto, prezzo, Aggiungi e cuore.'
+    after: '  # Scopri mostra il titolo e i 6 articoli nell''ordine del catalogo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.704Z'
+    ref: CTLG-BRWS-CTLG-46UA9Y
+    constructType: Scenario
+    offset: 3
+    before: '    When I choose the category "<category>"'
+    after: '    When I choose the filter "<category>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.704Z'
+    ref: CTLG-BRWS-CTLG-46UA9Y
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see <count> products'
+    after: '    Then the chip "<category>" is selected and shown in bold, the others are not'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.704Z'
+    ref: CTLG-BRWS-CTLG-46UA9Y
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And I see <count> products'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.723Z'
+    ref: CTLG-BRWS-CTLG-8EWAEE
+    constructType: Scenario
+    offset: 8
+    before: '  # Choosing a category shows only its products and "Tutti" shows them all again.'
+    after: '  # Four chips Tutti, Arredo, Oggettistica, Cornici; the chosen one is bold and only its products show.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.723Z'
+    ref: CTLG-BRWS-CTLG-8EWAEE
+    constructType: Scenario
+    offset: 9
+    before: '  # Scelgo la categoria: Cornici ne mostra 1.'
+    after: '  # Quattro chip; quello scelto è in grassetto e mostra solo i suoi articoli.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.750Z'
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 4
+    before: '    Then the heart of "Vaso Duna" is active'
+    after: '    Then "Vaso Duna" is added to the favourites'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.750Z'
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 5
+    before: '    And the heart is pitch black without a tick'
+    after: '    And the heart of "Vaso Duna" is active, pitch black without a tick'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.750Z'
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the count dot in the header shows 1'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.750Z'
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And tapping the heart again removes it from the favourites and the heart is no longer active'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.770Z'
+    ref: CTLG-BRWS-CTLG-8NZVCV
+    constructType: Scenario
+    offset: 6
+    before: '  # Tapping the heart of a card makes it active, black without a tick, and adds the product to favourites.'
+    after: '  # The heart on a card toggles the product in the favourites and the header count follows (cites FVRT-STT-84FR7Y, FVRT-STT-6CYGXU).'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.770Z'
+    ref: CTLG-BRWS-CTLG-8NZVCV
+    constructType: Scenario
+    offset: 7
+    before: '  # Tocco il cuore sulla card: diventa attivo, nero pece senza spunta.'
+    after: '  # Il cuore sulla card aggiunge o toglie dai preferiti e il numero in testata si aggiorna.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.792Z'
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-7TQ9AK) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    after: '  @id(CTLG-BRWS-CTLG-7TQ9AK) @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392) @functional @c4-component @traces(FVRT-STT-84FR7Y) @traces(FVRT-STT-6CYGXU)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.862Z'
+    ref: CTLG-BRWS-CTLG-3FB7KA
+    constructType: Scenario
+    offset: 4
+    before: '    Then the cart holds 1 "Lampada Lume"'
+    after: '    Then the cart holds 1 "Lampada Lume" at 89,00 euro, kept in the browser cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.862Z'
+    ref: CTLG-BRWS-CTLG-3FB7KA
+    constructType: Scenario
+    offset: 5
+    before: '    And the button of "Lampada Lume" shows "Aggiunto"'
+    after: '    And the button of "Lampada Lume" turns cream and reads "Aggiunto" with a check'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.862Z'
+    ref: CTLG-BRWS-CTLG-3FB7KA
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the cart count in the header shows 1'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.880Z'
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 9
+    before: '  # "Aggiungi" on a card puts the product in the cart and the card then shows "Aggiunto".'
+    after: '  # "Aggiungi" on a card puts the product in the browser cart and the button becomes the cream "Aggiunto" with a check (the "Aggiunto al carrello / Vedi carrello" confirmation is CART-STT-389BX9).'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.880Z'
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 10
+    before: '  # Aggiungi sulla card mette nel carrello e diventa Aggiunto.'
+    after: '  # Aggiungi mette nel carrello e diventa Aggiunto crema con la spunta; la conferma è già in CART-STT-389BX9.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:57.899Z'
+    ref: CTLG-BRWS-CTLG-3FB7KA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-3FB7KA) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    after: '  @id(CTLG-BRWS-CTLG-3FB7KA) @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392) @functional @c4-component @traces(CART-STT-389BX9) @traces(CART-STT-3M5BW4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-9X3JGH
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # Every card shows the product image, its badge, name, description and price formatted like "34,00 €", then "Aggiungi" and a heart.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-9X3JGH
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Ogni card: foto, badge, nome, descrizione, prezzo tipo "34,00 €", Aggiungi e cuore.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-BRWS-CTLG-7QYPVD) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Each card shows image, badge, name, description and price'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the Scopri page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I look at the card of "<name>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then it shows the first image of the product, the badge "<badge>", the name, the description "<description>" and the price "<price>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And it shows the button "Aggiungi" and a heart button'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | name | badge | description | price |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | Lampada Lume | Design | Paralume in lino e base in metallo. Luce calda e diffusa. | 89,00 € |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | Specchio Orbita | Novità | Specchio tondo con bordo sottile in metallo. | 119,00 € |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '    | Portavaso Trama | Artigianale | Intreccio in rattan naturale con fondo impermeabile. | 45,00 € |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '    | Vaso Duna | Naturale | Ceramica smaltata a mano con finitura opaca. | 34,00 € |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '    | Candela Vaniglia | Profumata | Cera vegetale in vasetto di vetro riutilizzabile. | 22,00 € |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: '    | Cornice Atelier | Elegante | Profilo in plastica con vetro antiriflesso. | 29,00 € |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 15
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 16
+    before: null
+    after: '  # The "Ordina per" select offers In evidenza, Prezzo: basso - alto, Prezzo: alto - basso and Nome, and reorders the visible products.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 17
+    before: null
+    after: '  # Il menu "Ordina per" riordina gli articoli visibili.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-BRWS-CTLG-956ETM) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Sort the products with Ordina per'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the Scopri page with the filter "Tutti" and the select "Ordina per" offers "In evidenza", "Prezzo: basso - alto", "Prezzo: alto - basso" and "Nome", with "In evidenza" selected at first'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I choose "<sort>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see the products in this order: <order>'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And a chosen filter still limits the products shown'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | sort | order |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | In evidenza | Lampada Lume, Specchio Orbita, Portavaso Trama, Vaso Duna, Candela Vaniglia, Cornice Atelier |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | Prezzo: basso - alto | Candela Vaniglia, Cornice Atelier, Vaso Duna, Portavaso Trama, Lampada Lume, Specchio Orbita |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '    | Prezzo: alto - basso | Specchio Orbita, Lampada Lume, Portavaso Trama, Vaso Duna, Cornice Atelier, Candela Vaniglia |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '    | Nome | Candela Vaniglia, Cornice Atelier, Lampada Lume, Portavaso Trama, Specchio Orbita, Vaso Duna |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: '  # Tapping the cream "Aggiunto" button of a card again takes the product out of the cart and restores "Aggiungi" (cites CART-STT-9SRGSD).'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 15
+    before: null
+    after: '  # Secondo tocco su Aggiunto: lo tolgo dal carrello e torna Aggiungi.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-BRWS-CTLG-5EWA87) @functional @c4-component @traces(CART-STT-9SRGSD)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: A second tap on Aggiunto removes the product'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the Scopri page and "Lampada Lume" is in the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I tap "Aggiunto" on "Lampada Lume"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then "Lampada Lume" is no longer in the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And its button reads "Aggiungi" again'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the cart count in the header goes down by its quantity'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.317Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.326Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:24:07.326Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:44:07.071Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-8EWAEE
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T09:44:07.216Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-46UA9Y
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T09:44:07.409Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-8NZVCV
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T09:44:07.521Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-7TQ9AK
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T09:44:07.694Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-3FB7KA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T09:44:07.820Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T09:44:07.932Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T09:44:08.077Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T09:52:11.646Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-9X3JGH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:28:21.050Z'
+    ref: CTLG-BRWS-CTLG-7QYPVD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-7QYPVD) @functional @c4-component'
+    after: '  @id(CTLG-BRWS-CTLG-7QYPVD) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:28:21.074Z'
+    ref: CTLG-BRWS-CTLG-956ETM
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-956ETM) @functional @c4-component'
+    after: '  @id(CTLG-BRWS-CTLG-956ETM) @functional @c4-component @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:28:21.094Z'
+    ref: CTLG-BRWS-CTLG-5EWA87
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-BRWS-CTLG-5EWA87) @functional @c4-component @traces(CART-STT-9SRGSD)'
+    after: '  @id(CTLG-BRWS-CTLG-5EWA87) @functional @c4-component @traces(CART-STT-9SRGSD) @wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)'
     author: Maria230703 <maria.morgese.03@gmail.com>

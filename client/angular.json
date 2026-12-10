@@ -214,8 +214,5 @@
         }
       }
     }
-  },
-  "cli": {
-    "analytics": false
   }
 }

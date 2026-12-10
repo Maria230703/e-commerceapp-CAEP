@@ -135,7 +135,24 @@ namespace EShop.Store.Catalog.UnitTests.Services
       Dto.Product product = await CreateService().GetProductBySlug(slug, CancellationToken.None);
 
       product.ImageUrls.Should().HaveCount(photos);
-      product.ImageUrls.Should().Equal(Enumerable.Range(1, photos).Select(n => $"/assets/product-images/{slug}-{n}.svg"));
+      product.ImageUrls.Should().Equal(Enumerable.Range(1, photos).Select(n => $"/assets/product-images/{slug}-{n}.jpg"));
+    }
+
+    // §REQ:CTLG-SRVC-9ESTH5
+    [Theory(DisplayName = "service:ProductService::product badges in the list and in the single read")]
+    [InlineData("lampada-lume", "Design")]
+    [InlineData("specchio-orbita", "Novità")]
+    [InlineData("portavaso-trama", "Artigianale")]
+    [InlineData("vaso-duna", "Naturale")]
+    [InlineData("candela-vaniglia", "Profumata")]
+    [InlineData("cornice-atelier", "Elegante")]
+    public async Task Products_CarryTheirBadge_InListAndSingleRead(string slug, string badge)
+    {
+      Dto.Product single = await CreateService().GetProductBySlug(slug, CancellationToken.None);
+      var list = (await CreateService().GetProducts(null, null, CancellationToken.None)).ToList();
+
+      single.Badge.Should().Be(badge);
+      list.Single(p => p.Slug == slug).Badge.Should().Be(badge);
     }
 
     // §REQ:CTLG-SRVC-7TNSEP

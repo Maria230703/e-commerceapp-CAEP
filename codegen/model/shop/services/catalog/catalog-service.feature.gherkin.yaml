@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-service.feature
-  generatedAt: '2026-12-09T18:33:58.639Z'
+  generatedAt: '2026-12-10T10:28:21.020Z'
   copilotSessionId: da8481f5ef81c59fad2bad5237746648
 feature:
   id: 052d7495-8517-4ff0-86b4-ca5f3a78c83e
@@ -45,9 +45,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -94,9 +94,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -135,9 +135,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -178,9 +178,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -221,8 +221,8 @@ feature:
     - id: CTLG-SRVC-6MKQSC
       title: Product gallery photos
       comments:
-        - Each product lists its ordered gallery photos, the first being the main one.
-        - 'Ogni prodotto ha le sue foto in ordine: 4 per la Lampada, 2 per specchio e cornice, 3 per gli altri.'
+        - A product lists its gallery photos in order as JPEG URLs "/assets/product-images/<slug>-<n>.jpg", n from 1.
+        - Le foto della galleria sono JPEG in /assets/product-images, numerate da 1.
       type: scenarioOutline
       tags:
         - functional
@@ -230,18 +230,18 @@ feature:
         - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
       metadata:
         createdAt: '2026-12-03T15:15:41.453Z'
-        updatedAt: '2026-12-03T15:15:41.568Z'
+        updatedAt: '2026-12-10T09:25:09.691Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:52:04.472Z'
-        aiEndedAt: '2026-12-09T20:57:01.744Z'
+        aiStartedAt: '2026-12-10T09:25:20.642Z'
+        aiEndedAt: '2026-12-10T09:44:08.340Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -249,6 +249,10 @@ feature:
           text: a client reads the product "<slug>"
         - keyword: Then
           text: it lists <photos> image URLs in gallery order
+        - keyword: And
+          text: >-
+            the URLs are "/assets/product-images/<slug>-1.jpg", "/assets/product-images/<slug>-2.jpg" and so on,
+            numbered from 1 up to <photos>
         - keyword: __raw__
           text: 'Examples:'
         - keyword: __raw__
@@ -286,9 +290,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the catalogue is seeded
@@ -319,9 +323,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the catalogue was already seeded
@@ -350,9 +354,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: any anonymous client
@@ -362,3 +366,50 @@ feature:
           text: it can only read products
         - keyword: And
           text: no create, update or delete operation exists
+    - id: CTLG-SRVC-9ESTH5
+      title: Product badges
+      comments:
+        - Each product carries its badge, returned both in the list and in the single-product read.
+        - Ogni prodotto ha il suo badge, sia nella lista sia nella lettura del singolo.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
+      metadata:
+        createdAt: '2026-12-10T09:25:07.132Z'
+        updatedAt: '2026-12-10T09:25:07.164Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.655Z'
+        aiEndedAt: '2026-12-10T09:44:08.606Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded
+        - keyword: When
+          text: a client reads the product list and the product "<slug>"
+        - keyword: Then
+          text: the product has the badge "<badge>" in both answers
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| slug | badge |'
+        - keyword: __raw__
+          text: '| lampada-lume | Design |'
+        - keyword: __raw__
+          text: '| specchio-orbita | Novità |'
+        - keyword: __raw__
+          text: '| portavaso-trama | Artigianale |'
+        - keyword: __raw__
+          text: '| vaso-duna | Naturale |'
+        - keyword: __raw__
+          text: '| candela-vaniglia | Profumata |'
+        - keyword: __raw__
+          text: '| cornice-atelier | Elegante |'

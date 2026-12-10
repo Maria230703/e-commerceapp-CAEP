@@ -1,0 +1,107 @@
+version: 1
+document:
+  sourceFeature: language-state.feature
+  updatedAt: '2026-12-10T10:36:26.233Z'
+changes:
+  - changedAt: '2026-12-10T10:30:29.830Z'
+    ref: LNGG-STT-9W3XHW
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:30:29.830Z'
+    ref: LNGG-STT-8DN3DY
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:30:29.830Z'
+    ref: LNGG-STT-4GTG63
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:36:25.652Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-2S5G8U
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.754Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-7KKDCJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.803Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-597NRA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.869Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-9W3XHW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.945Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-8DN3DY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.031Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-4GTG63
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.108Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-3QZFSC
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.176Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-84QFZY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.233Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome

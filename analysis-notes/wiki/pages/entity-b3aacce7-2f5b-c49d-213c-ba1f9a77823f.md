@@ -4,8 +4,8 @@ kind: entity
 title: CouponBanner
 summary: The C4 component CouponBanner.
 createdAt: '2026-12-09T18:33:57.113Z'
-updatedAt: '2026-12-09T18:33:57.113Z'
-revision: 1
+updatedAt: '2026-12-10T10:28:20.937Z'
+revision: 2
 sources: []
 requirements:
   - LYT-CPN-BNNR-4BJ9PS
@@ -25,7 +25,7 @@ Requirements anchored to it:
 - (req LYT-CPN-BNNR-4BJ9PS @2026-12-03T15:19:23.327Z)
 - (req LYT-CPN-BNNR-59CTKZ @2026-12-03T15:19:23.327Z)
 - (req LYT-CPN-BNNR-6P3GWZ @2026-12-03T15:19:23.327Z)
-- (req LYT-CPN-BNNR-768NH5 @2026-12-03T15:19:23.327Z)
+- (req LYT-CPN-BNNR-768NH5 @2026-12-10T09:23:39.709Z)
 - (req LYT-CPN-BNNR-8AFABW @2026-12-03T15:19:23.327Z)
 - (req LYT-CPN-BNNR-8B2X28 @2026-12-03T15:19:23.327Z)
 - (req LYT-CPN-BNNR-9AQAGJ @2026-12-03T15:19:23.327Z)

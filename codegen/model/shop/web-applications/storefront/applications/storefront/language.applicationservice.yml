@@ -1,0 +1,15 @@
+type: application-service
+name: Language
+description: >-
+  Site language held in browser local storage (key e-commerce-language): current
+  language, translation of every built text through a dictionary keyed by the
+  Italian text, html lang.
+scope: root
+id: 67c9b951-d9c6-5f33-8af0-7a2ebcad70ad
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5b4fd28e-bd71-0b5a-c16e-81b3eca978ee:
+        x: 341
+        'y': -140

@@ -68,13 +68,14 @@ Feature: Catalog service
     | candela-vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | cera vegetale, vasetto in vetro | none |
     | cornice-atelier | Profilo in plastica con vetro antiriflesso. | 40 x 60 cm | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | none |
 
-  # Each product lists its ordered gallery photos, the first being the main one.
-  # Ogni prodotto ha le sue foto in ordine: 4 per la Lampada, 2 per specchio e cornice, 3 per gli altri.
+  # A product lists its gallery photos in order as JPEG URLs "/assets/product-images/<slug>-<n>.jpg", n from 1.
+  # Le foto della galleria sono JPEG in /assets/product-images, numerate da 1.
   @id(CTLG-SRVC-6MKQSC) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
   Scenario Outline: Product gallery photos
     Given the catalogue is seeded
     When a client reads the product "<slug>"
     Then it lists <photos> image URLs in gallery order
+    And the URLs are "/assets/product-images/<slug>-1.jpg", "/assets/product-images/<slug>-2.jpg" and so on, numbered from 1 up to <photos>
     Examples:
     | slug | photos |
     | lampada-lume | 4 |
@@ -109,3 +110,19 @@ Feature: Catalog service
     When it calls the Catalog API
     Then it can only read products
     And no create, update or delete operation exists
+
+  # Each product carries its badge, returned both in the list and in the single-product read.
+  # Ogni prodotto ha il suo badge, sia nella lista sia nella lettura del singolo.
+  @id(CTLG-SRVC-9ESTH5) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)
+  Scenario Outline: Product badges
+    Given the catalogue is seeded
+    When a client reads the product list and the product "<slug>"
+    Then the product has the badge "<badge>" in both answers
+    Examples:
+    | slug | badge |
+    | lampada-lume | Design |
+    | specchio-orbita | Novità |
+    | portavaso-trama | Artigianale |
+    | vaso-duna | Naturale |
+    | candela-vaniglia | Profumata |
+    | cornice-atelier | Elegante |

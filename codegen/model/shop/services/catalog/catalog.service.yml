@@ -13,11 +13,11 @@ annotations:
         x: 251
         'y': 948.5
       5bda9bff-28ed-a89d-8759-2d99f6f45fef:
-        x: -17.875
+        x: 195.25
         'y': 149.5
       08187148-a2fc-d37f-f2ea-005c29b1865d:
-        x: -1013
-        'y': -544
+        x: -1217.875
+        'y': -672.5
   - namespace: c4modeler
     name: boundary
     value:

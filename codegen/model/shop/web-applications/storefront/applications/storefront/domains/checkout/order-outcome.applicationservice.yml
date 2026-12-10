@@ -1,0 +1,15 @@
+type: application-service
+name: OrderOutcome
+description: >-
+  Hands the outcome of a placed order (number, status, amount, bank-transfer
+  instructions) from the payment page to the order confirmation page; held in
+  memory only, never card or personal data.
+scope: root
+id: 56ffd8d1-a4f5-abf2-ab1e-df544aa1d0d2
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      13d4d975-d0bd-b603-0054-235caf4c61f0:
+        x: 0
+        'y': 0

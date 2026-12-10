@@ -38,14 +38,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.040Z'
-        aiEndedAt: '2026-12-09T20:33:09.254Z'
+        aiGeneratedAt: '2026-12-10T09:08:47.953Z'
+        aiStartedAt: '2026-12-10T09:08:47.953Z'
+        aiEndedAt: '2026-12-10T09:08:47.953Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -72,13 +72,13 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.128Z'
-        aiEndedAt: '2026-12-09T20:33:09.514Z'
+        aiStartedAt: '2026-12-10T09:08:55.949Z'
+        aiEndedAt: '2026-12-10T09:08:55.949Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: <blocked> Richiede la pagina Scopri/catalogo, che è ancora un segnaposto (blocco successivo).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -105,13 +105,15 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.147Z'
-        aiEndedAt: '2026-12-09T20:33:09.610Z'
+        aiStartedAt: '2026-12-10T09:08:55.921Z'
+        aiEndedAt: '2026-12-10T09:08:55.921Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> La pagina si apre dal bottone Carrello, ma riepilogo e totale dipendono dal preventivo (backend giù)
+          e il ritorno al catalogo porta a una pagina Catalogo ancora segnaposto.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -140,13 +142,15 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.166Z'
-        aiEndedAt: '2026-12-09T20:33:09.676Z'
+        aiStartedAt: '2026-12-10T09:08:55.799Z'
+        aiEndedAt: '2026-12-10T09:08:55.799Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Il backend non è raggiungibile (gateway 10000 rifiuta le connessioni): prezzo e nome vengono dal
+          Catalog (migrazione Initial non applicata): la riga mostra 0,00 € invece di 102,00 €.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -170,14 +174,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.227Z'
-        aiEndedAt: '2026-12-09T20:33:09.715Z'
+        aiGeneratedAt: '2026-12-10T09:08:48.295Z'
+        aiStartedAt: '2026-12-10T09:08:48.295Z'
+        aiEndedAt: '2026-12-10T09:08:48.295Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -203,14 +207,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.239Z'
-        aiEndedAt: '2026-12-09T20:33:09.755Z'
+        aiGeneratedAt: '2026-12-10T09:08:48.185Z'
+        aiStartedAt: '2026-12-10T09:08:48.185Z'
+        aiEndedAt: '2026-12-10T09:08:48.185Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -235,13 +239,15 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.373Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.252Z'
-        aiEndedAt: '2026-12-09T20:33:09.786Z'
+        aiStartedAt: '2026-12-10T09:08:55.846Z'
+        aiEndedAt: '2026-12-10T09:08:55.846Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Il backend non è raggiungibile (gateway 10000 rifiuta le connessioni): spedizione e totale vengono
+          dal preventivo di Orders, non verificabili dal vivo.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -280,13 +286,15 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.373Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.264Z'
-        aiEndedAt: '2026-12-09T20:33:09.811Z'
+        aiStartedAt: '2026-12-10T09:08:55.891Z'
+        aiEndedAt: '2026-12-10T09:08:55.891Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Il backend non è raggiungibile (gateway 10000 rifiuta le connessioni): il messaggio di spedizione
+          gratuita dipende dal preventivo di Orders.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -319,13 +327,15 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.276Z'
-        aiEndedAt: '2026-12-09T20:33:09.838Z'
+        aiStartedAt: '2026-12-10T09:08:55.981Z'
+        aiEndedAt: '2026-12-10T09:08:55.981Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Richiede la pagina Dati e pagamento, non ancora implementata (blocco successivo) e il totale dal
+          preventivo.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -349,14 +359,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.289Z'
-        aiEndedAt: '2026-12-09T20:33:09.867Z'
+        aiGeneratedAt: '2026-12-10T09:08:48.410Z'
+        aiStartedAt: '2026-12-10T09:08:48.410Z'
+        aiEndedAt: '2026-12-10T09:08:48.410Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -384,14 +394,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.300Z'
-        aiEndedAt: '2026-12-09T20:33:09.896Z'
+        aiGeneratedAt: '2026-12-10T09:08:48.541Z'
+        aiStartedAt: '2026-12-10T09:08:48.541Z'
+        aiEndedAt: '2026-12-10T09:08:48.541Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -419,14 +429,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.315Z'
-        aiEndedAt: '2026-12-09T20:33:09.921Z'
+        aiGeneratedAt: '2026-12-10T09:08:48.656Z'
+        aiStartedAt: '2026-12-10T09:08:48.656Z'
+        aiEndedAt: '2026-12-10T09:08:48.656Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -452,14 +462,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.363Z'
-        aiEndedAt: '2026-12-09T20:33:09.949Z'
+        aiGeneratedAt: '2026-12-10T09:08:48.765Z'
+        aiStartedAt: '2026-12-10T09:08:48.765Z'
+        aiEndedAt: '2026-12-10T09:08:48.765Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5

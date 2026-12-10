@@ -14,7 +14,7 @@
 //  --inject:styles--
 
 html, body {
-  font-size: 14px;
+  font-size: 16px;
 }
 
 /* under 1536px font-size: 12px */
@@ -44,12 +44,67 @@ html, body {
   }
 }
 
-body {
-  font-family: Poppins
+/* E Shop palette and font, taken from the prototype (cream palette, Caladea/Cambria serif). */
+:root {
+  --font-base: Cambria, Caladea, Georgia, serif;
+  --cream: #EFE6D2;
+  --cream-border: #D8CBAE;
+  --cream-hover: #E3D6BB;
+  --ink: #2A2620;
+  --count-bg: #2A2620;
+  --count-text: #EFE6D2;
+  --button-border: #8A7F68;
+  --button-text: var(--ink);
+  --focus-ring: #2A2620;
+  --bg: #F3F1EC;
+  --panel: #ffffff;
+  --panel-alt: var(--cream-hover);
+  --text: #1F1E1B;
+  --muted: #6B675F;
+  --border: #E2DED6;
+  --shadow: 0 8px 24px rgba(31, 30, 27, 0.06);
 }
+
+/* Night mode (§REQ:THM-STT-9UGP28): only the page palette changes; the cream top bar, logo and cart pill stay as they are. */
+html[data-theme='dark'] {
+  --bg: #141310;
+  --panel: #1D1B17;
+  --panel-alt: #2B2823;
+  --text: #ECEAE3;
+  --muted: #A9A89F;
+  --border: #3A362E;
+  --focus-ring: #ECEAE3;
+  --button-border: #A99E86;
+  --button-text: #ECEAE3;
+  --free-shipping: #CDBBA7;
+  --error-text: #FF9B91;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-base);
+  font-weight: 400;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+h1, h2, h3, strong, b, legend {
+  font-weight: 700;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
 }
 
 .full-screen {

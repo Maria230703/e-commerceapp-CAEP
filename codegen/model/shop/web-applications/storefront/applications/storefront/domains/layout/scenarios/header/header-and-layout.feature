@@ -8,14 +8,16 @@ Feature: Top bar, header and footer
   I want always find logo, search, favourites and cart in a tidy header
   So that I search and reach the main controls without losing them while scrolling
 
-  # The first row is the top bar with the coupon message centred and the language and day/night buttons on the right.
-  # Prima riga: messaggio al centro, lingua e giorno/notte a destra.
+  # The first row is the top bar: coupon message centred, language and day/night buttons on the right, both working, bar always cream.
+  # Prima riga: messaggio al centro, lingua e sole/luna a destra, ora funzionano; la barra resta panna.
   @id(LYT-HDR-AND-LYT-5UXHU7) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
-  Scenario: Top bar: message in the centre, language and theme on the right
+  Scenario: Top bar: message in the centre, language and theme buttons on the right
     Given I am on the home page
     When I look at the first row
-    Then I see the top bar with the message "Primo acquisto: -10% con" and the code centred
-    And on the right I see the language button and the day/night button
+    Then I see the top bar with the message "Primo acquisto: -10% con" and the code "FirstPurchase" centred
+    And on the right I see the language button ("ITA", "ENG" or "ESP") and, after it, the sun or moon button for day and night
+    And both buttons work as the language switcher and theme toggle requirements describe
+    And the top bar is cream in day and in night mode
 
   # On scrolling the top bar leaves the screen and the second row stays fixed at the top.
   # Scorro: la barra sopra va via, la testata resta.
@@ -26,42 +28,47 @@ Feature: Top bar, header and footer
     Then the top bar with the discount message scrolls away
     And the second-row header stays fixed at the top
 
-  # On the left the logo "E" with "Shop" leads to the home page; logo, search, favourites and cart are laid out the same on every page.
-  # Il logo a sinistra porta alla home, uguale in ogni pagina.
+  # On the left the "E" logo with the small "SHOP" text leads home; the header layout is the same on every page.
+  # Il logo E con SHOP piccolo a sinistra porta alla home, uguale ovunque.
   @id(LYT-HDR-AND-LYT-55U9UT) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
   Scenario: The E Shop logo leads home
     Given I am on any page of the site
     When I look at the header
-    Then on the left I see the logo "E" with the text "Shop"
+    Then on the left I see the logo "E" in a rounded square with the small text "SHOP" beside it
     And tapping it takes me to the home page
     And logo, search, favourites and cart have the same layout on every page, aligned to the content margins below
 
-  # The search field fills the free space between the logo and the right buttons; from inner pages Enter leads to the catalogue with the results.
-  # La ricerca al centro; dalle pagine interne con Invio vado al catalogo.
+  # The search field fills the space between logo and right buttons with the hint "Es. lampada, vaso..."; Enter on inner pages leads to the catalogue.
+  # Ricerca al centro con il suggerimento "Es. lampada, vaso..."; dalle pagine interne con Invio vado al catalogo.
   @id(LYT-HDR-AND-LYT-5WYKV4) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
   Scenario: Search sits in the centre of the header
     Given I am on any page: Scopri, product page, cart, favourites or payment
     When I look at the header
     Then the search bar is in the centre and fills the space between the logo and the right buttons
+    And while it is empty it shows the hint "Es. lampada, vaso..."
     And from inner pages typing a search and pressing Enter takes me to the catalogue with those results
     And on the home page the results update while I type
 
-  # "Preferiti" is a round button with a heart icon; the number dot shows only when there are favourites.
-  # Preferiti: bottone tondo col cuore; il pallino compare solo se ce ne sono.
+  # "Preferiti" is a round heart button that opens the favourites page; its number dot shows only above 0.
+  # Preferiti: tondo col cuore, apre la pagina dei preferiti; il pallino solo se ce n'è almeno uno.
   @id(LYT-HDR-AND-LYT-6H562R) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
   Scenario: Favourites is a round heart button with a count dot
     Given I am on any page of the site
     When I look at the right edge of the header
-    Then I see "Preferiti" as a round button with a heart icon
-    And the number dot appears only when I have more than 0 favourites
+    Then I see "Preferiti" as a round button with a heart icon, named "Preferiti" for screen readers
+    And the number dot appears only when I have more than 0 favourites, and no dot is shown with 0
+    And the number follows the favourites immediately
+    And tapping the button opens the Preferiti page
 
-  # "Carrello" is a pill button with an icon, the text and a dot with the number of articles.
-  # Carrello: pulsante a pillola con icona, testo e numero.
+  # "Carrello" is a pill with cart icon, text and a dot with the article count; it opens the cart page.
+  # Carrello: pillola con icona, testo e numero; apre la pagina del carrello.
   @id(LYT-HDR-AND-LYT-6T94DY) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
   Scenario: Cart is a pill button with icon, text and count
     Given I am on any page of the site
     When I look at the right edge of the header
-    Then I see "Carrello" as a pill button with an icon, the text and a dot with the number of articles
+    Then I see "Carrello" as a pill button with a cart icon, the text and a dark round dot with the number of articles
+    And the number is the total quantity of articles in the cart and follows it immediately
+    And tapping the button opens the cart page
 
   # Each control of the top bar and header is a button or link with an accessible name and a touch area of at least 44 by 44 pixels, language and theme included.
   # Tutti i controlli sono veri pulsanti, con nome e area da 44 pixel.
@@ -92,12 +99,13 @@ Feature: Top bar, header and footer
     Then there is a single main title
     And the same text is not repeated in a second heading inside the page
 
-  # At the bottom of the home page the notice about the educational purpose of the site is shown; other pages show only the link "Resi e recesso" in the footer.
-  # In fondo alla home l'avviso sullo scopo formativo del sito.
+  # The home page ends with the footer links "Resi e recesso" and "Richiedi un reso" and the educational purpose notice; other pages keep only "Resi e recesso".
+  # In fondo alla home i due link dei resi e l'avviso sullo scopo formativo.
   @id(LYT-HDR-AND-LYT-35G6TP) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
   Scenario: The purpose notice closes the home page
     Given I am on the home page
     When I scroll to the bottom
-    Then I read: "Il sito è stato realizzato a scopo formativo e di creazione di un portfolio personale. Ogni articolo è stato creato tramite generazione di immagini con Gemini. Nessun acquisto reale può essere effettuato."
+    Then I see the footer with the links "Resi e recesso" and "Richiedi un reso"
+    And below them I read: "Il sito è stato realizzato a scopo formativo e di creazione di un portfolio personale. Ogni articolo è stato creato tramite generazione di immagini con Gemini. Nessun acquisto reale può essere effettuato."
     And the text uses the same font as the rest of the site
-    And the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso"
+    And the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except the Preferiti page and the "Richiedi un reso" page, which also show "Richiedi un reso"

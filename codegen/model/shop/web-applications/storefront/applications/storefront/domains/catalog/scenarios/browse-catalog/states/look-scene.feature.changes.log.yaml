@@ -1,0 +1,114 @@
+version: 1
+document:
+  sourceFeature: look-scene.feature
+  updatedAt: '2026-12-10T10:00:50.423Z'
+changes:
+  - changedAt: '2026-12-10T09:57:23.912Z'
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-8KTQT8
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:57:23.912Z'
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:00:43.485Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-245W3Z
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:00:43.834Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-8KTQT8
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:00:44.139Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-7GCNM7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:00:44.352Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-5KQ3FG
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:00:44.472Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-377B7K
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:00:44.626Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-5JB8M5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:00:44.813Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-87NSG4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:00:44.997Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-5ZQZ7D
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:00:45.016Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Il tocco sul
+      nome porta alla route della scheda (/storefront/catalog/product-detail/product/<slug>), ma la scheda prodotto è
+      ancora un segnaposto (blocco successivo): nome e prezzo non si possono verificare.
+  - changedAt: '2026-12-10T10:00:45.032Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-3HV2PN
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Richiede la
+      scheda prodotto, non ancora implementata (blocco successivo).
+  - changedAt: '2026-12-10T10:00:50.399Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-2ZKGQC
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Requisito di
+      pagina senza test unitario: si chiude osservandolo dal vivo con i prodotti veri del Catalog (visto solo con
+      risposta simulata nel browser). Serve la migrazione del Catalog.
+  - changedAt: '2026-12-10T10:00:50.423Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-467F43
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Requisito di
+      pagina senza test unitario: si chiude osservandolo dal vivo con i prodotti veri del Catalog (visto solo con
+      risposta simulata nel browser). Serve la migrazione del Catalog.

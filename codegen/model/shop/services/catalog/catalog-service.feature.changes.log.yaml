@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-service.feature
-  updatedAt: '2026-12-09T20:57:01.839Z'
+  updatedAt: '2026-12-10T10:28:21.026Z'
 changes:
   - changedAt: '2026-12-03T15:15:41.819Z'
     ref: CTLG-SRVC-43SHQF
@@ -166,3 +166,178 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
       ended without an outcome
+  - changedAt: '2026-12-10T09:25:07.082Z'
+    ref: CTLG-SRVC-6MKQSC
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the URLs are "/assets/product-images/<slug>-<n>.jpg", with n counting from 1 in gallery order'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.121Z'
+    ref: CTLG-SRVC-5HUGDG
+    constructType: Scenario
+    offset: 14
+    before: '  # Each product lists its ordered gallery photos, the first being the main one.'
+    after: '  # A product lists its gallery photos in order as JPEG URLs "/assets/product-images/<slug>-<n>.jpg", n from 1.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.121Z'
+    ref: CTLG-SRVC-5HUGDG
+    constructType: Scenario
+    offset: 15
+    before: '  # Ogni prodotto ha le sue foto in ordine: 4 per la Lampada, 2 per specchio e cornice, 3 per gli altri.'
+    after: '  # Le foto della galleria sono JPEG in /assets/product-images, numerate da 1.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-6X8SRB
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # Each product carries its badge, returned both in the list and in the single-product read.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-6X8SRB
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Ogni prodotto ha il suo badge, sia nella lista sia nella lettura del singolo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-SRVC-9ESTH5) @functional @c4-container'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Product badges'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the catalogue is seeded'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When a client reads the product list and the product "<slug>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the product has the badge "<badge>" in both answers'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    | slug | badge |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | lampada-lume | Design |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | specchio-orbita | Novità |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | portavaso-trama | Artigianale |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '    | vaso-duna | Naturale |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '    | candela-vaniglia | Profumata |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '    | cornice-atelier | Elegante |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.180Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:07.187Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:25:09.700Z'
+    ref: CTLG-SRVC-6MKQSC
+    constructType: Scenario
+    offset: 5
+    before: '    And the URLs are "/assets/product-images/<slug>-<n>.jpg", with n counting from 1 in gallery order'
+    after: '    And the URLs are "/assets/product-images/<slug>-1.jpg", "/assets/product-images/<slug>-2.jpg" and so on, numbered from 1 up to <photos>'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:44:08.340Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-SRVC-6MKQSC
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:44:08.606Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T10:28:21.026Z'
+    ref: CTLG-SRVC-9ESTH5
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-SRVC-9ESTH5) @functional @c4-container'
+    after: '  @id(CTLG-SRVC-9ESTH5) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

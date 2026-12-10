@@ -1,0 +1,28 @@
+type: method
+name: findOrderForReturn
+mode: async
+description: >-
+  Finds the order with that number and email (email compared without case or
+  spaces) and tells whether a return can be requested: 14 days from the order
+  date and not awaiting payment. Any mismatch gives the same generic error.
+id: 4240c721-5e7f-b791-151d-15b25c26b2ad
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      a3a32dfe-1b53-befe-bebe-e309a58adc07:
+        x: 0
+        'y': 0
+parameters:
+  - name: orderNumber
+    type: string
+    description: Order number typed by the customer
+    direction: in
+  - name: email
+    type: string
+    description: Email used for the purchase
+    direction: in
+  - name: order
+    type: ReturnLookup
+    description: The order found
+    direction: retval

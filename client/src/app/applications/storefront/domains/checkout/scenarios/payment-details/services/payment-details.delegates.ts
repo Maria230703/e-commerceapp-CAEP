@@ -11,6 +11,8 @@
 import { CheckoutDelegatesService } from '../../../services/checkout.delegates';
 // <custom:imports>
 import { Injectable, inject } from '@angular/core';
+import { OrderDelegates } from 'src/app/applications/storefront/services/orders/order.delegates';
+import { ProductDelegates } from 'src/app/applications/storefront/services/catalog/product.delegates';
 // </custom:imports>
 /**
  * Base Delegates service for the PaymentDetails scenario
@@ -18,6 +20,10 @@ import { Injectable, inject } from '@angular/core';
 @Injectable()
 export class PaymentDetailsDelegatesService extends CheckoutDelegatesService {
   // <custom:properties>
+  /** Orders service client: quote with coupon and order placement. */
+  public order = inject(OrderDelegates);
+  /** Catalog service client: product names of the summary. */
+  public product = inject(ProductDelegates);
   // </custom:properties>
   constructor() {
     super();

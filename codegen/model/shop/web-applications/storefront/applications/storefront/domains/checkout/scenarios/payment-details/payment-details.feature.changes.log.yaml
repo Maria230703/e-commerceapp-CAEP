@@ -1,26 +1,12 @@
 version: 1
 document:
   sourceFeature: payment-details.feature
-  updatedAt: '2026-12-09T18:33:57.967Z'
+  updatedAt: '2026-12-10T17:03:49.398Z'
 changes:
   - changedAt: '2026-12-03T15:18:50.083Z'
     ref: CHCK-PYMN-DTLS-7SGGEP
     constructType: Scenario
     offset: 7
-    before: ''
-    after: null
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-03T15:18:50.083Z'
-    ref: CHCK-PYMN-DTLS-5F39H4
-    constructType: Scenario
-    offset: 5
-    before: ''
-    after: null
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-03T15:18:50.083Z'
-    ref: CHCK-PYMN-DTLS-9RV2CS
-    constructType: Scenario
-    offset: 6
     before: ''
     after: null
     author: Maria230703 <maria.morgese.03@gmail.com>
@@ -73,34 +59,6 @@ changes:
     before: '  @id(CHCK-PYMN-DTLS-6Y9Y5T) @functional @c4-component'
     after: '  @id(CHCK-PYMN-DTLS-6Y9Y5T) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
     author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:33:57.793Z'
-    ref: CHCK-PYMN-DTLS-3QTPN4
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component'
-    after: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:33:57.816Z'
-    ref: CHCK-PYMN-DTLS-8MEHPS
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component'
-    after: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:33:57.840Z'
-    ref: CHCK-PYMN-DTLS-5F39H4
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component'
-    after: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:33:57.861Z'
-    ref: CHCK-PYMN-DTLS-9RV2CS
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component'
-    after: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
-    author: Maria230703 <maria.morgese.03@gmail.com>
   - changedAt: '2026-12-09T18:33:57.924Z'
     ref: CHCK-PYMN-DTLS-54ZA23
     constructType: Scenario
@@ -122,3 +80,792 @@ changes:
     before: '  @id(CHCK-PYMN-DTLS-38MER9) @functional @c4-component'
     after: '  @id(CHCK-PYMN-DTLS-38MER9) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-38MER9
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # The page sits in the white rounded panel of cart and favourites: back button, title, steps, then the summary, discount code, shipping and payment method cards, "Resi e recesso" and the full-width "Conferma ordine".'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-38MER9
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # Il pagamento come nel prototipo: pannello bianco, passi, quattro riquadri, link resi e pulsante largo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-8U9XCM) @functional @c4-component @traces(CHCK-PYMN-DTLS-3FJT4M) @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @traces(CHCK-PYMN-DTLS-9JRMPB)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: The payment page layout follows the prototype'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the payment page with 1 "Portavaso Trama" in the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I look at the panel from top to bottom'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see "← Torna al carrello", the title "Pagamento" and the steps "Carrello → Dati e pagamento → Conferma"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And I see the cards "Riepilogo dell''ordine", "Codice sconto" and "Dati di spedizione", then the group "Metodo di pagamento" titled by its legend'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And "Dati di spedizione" has the labelled fields "Nome", "Cognome", "Indirizzo", "Città", "CAP", "Numero di telefono" and "Email"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And "Numero di telefono" has a prefix list showing "Italia (+39)" and a number field side by side'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    And I see the link "Resi e recesso" and below it the full-width button "Conferma ordine"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    And no field is filled in, except the prefix, and no method is selected'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '  # On the payment page the only footer content is the link "Resi e recesso", inside the panel just above "Conferma ordine", with no purpose notice.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '  # Nel pagamento il piede è solo il link Resi e recesso, dentro il pannello sopra il pulsante.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-3V9PV7) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: The returns link sits above the confirmation button'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the payment page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I look at the bottom of the panel'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see the link "Resi e recesso" just above the button "Conferma ordine"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the page has no other footer link and no purpose notice'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And tapping the link opens the page "Resi e recesso"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # A phone number that is not 6 to 15 digits shows its message as I type.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # Telefono sbagliato: messaggio mentre scrivo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-2HCARD) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Malformed phone number'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the payment page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I enter the phone number "<number>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see the message "<message>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And no message is shown for "3331234567"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | number | message |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | 12ab | Inserisci un numero di telefono valido |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | 12345 | Inserisci un numero di telefono valido |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '  # Every field has a visible label, the prefix list and the methods have accessible names, and every control is at least 44 pixels.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '  # Campi con etichetta, nomi per gli screen reader e bersagli da almeno 44 pixel.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-8H4UFW) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Fields and methods are labelled and easy to touch'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the payment page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I use the page with a keyboard and a screen reader'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then every field has its visible label linked to it, and the prefix list is named "Prefisso internazionale"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the methods are a group named "Metodo di pagamento" of radio buttons I can reach with the arrow keys'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And every button, link, field, list and radio button is at least 44 pixels high and wide to touch'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And the order of the focus follows the order of the page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # In English or Spanish all fixed texts of the payment page, including placeholders, labels, screen reader names and messages from Orders, are translated; names, codes and amounts are not.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '  # Pagamento tradotto in inglese e spagnolo, anche i messaggi del server.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-6Q7RFD) @non-functional @c4-component @traces(LNGG-STT-8DN3DY) @traces(LNGG-STT-9JBSY7)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Every text of the payment page is translated'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the site is in English or Spanish'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I open the payment page and trigger its messages'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then no fixed text, placeholder, label, aria-label or message stays in Italian'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the messages sent by Orders in Italian are translated by the client dictionary keyed by the Italian text'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the code "FirstPurchase", product names and amounts such as "49,90 €" stay unchanged'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And "<italian>" reads "<english>" in English and "<spanish>" in Spanish'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | italian | english | spanish |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '    | Pagamento | Payment | Pago |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '    | Torna al carrello | Back to cart | Volver al carrito |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '    | Riepilogo dell''ordine | Order summary | Resumen del pedido |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: '    | Applica coupon | Apply coupon | Aplicar cupón |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 15
+    before: null
+    after: '    | Dati di spedizione | Shipping details | Datos de envío |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 16
+    before: null
+    after: '    | Conferma ordine | Confirm order | Confirmar pedido |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 17
+    before: null
+    after: '    | Inserisci il nome | Enter your first name | Introduce el nombre |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 18
+    before: null
+    after: '    | Codice coupon non valido | Invalid coupon code | Código de cupón no válido |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.805Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 19
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.820Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.820Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 8
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:12.794Z'
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-8U9XCM) @functional @c4-component @traces(CHCK-PYMN-DTLS-3FJT4M) @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @traces(CHCK-PYMN-DTLS-9JRMPB)'
+    after: '  @id(CHCK-PYMN-DTLS-8U9XCM) @functional @c4-component @traces(CHCK-PYMN-DTLS-3FJT4M) @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @traces(CHCK-PYMN-DTLS-9JRMPB) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:12.884Z'
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-3V9PV7) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP)'
+    after: '  @id(CHCK-PYMN-DTLS-3V9PV7) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:12.935Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-2HCARD) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ)'
+    after: '  @id(CHCK-PYMN-DTLS-2HCARD) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:12.974Z'
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-8H4UFW) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ)'
+    after: '  @id(CHCK-PYMN-DTLS-8H4UFW) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.022Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-6Q7RFD) @non-functional @c4-component @traces(LNGG-STT-8DN3DY) @traces(LNGG-STT-9JBSY7)'
+    after: '  @id(CHCK-PYMN-DTLS-6Q7RFD) @non-functional @c4-component @traces(LNGG-STT-8DN3DY) @traces(LNGG-STT-9JBSY7) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:49:26.655Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-3FJT4M
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.777Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-5HEQMR
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.832Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-7SGGEP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.884Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-2UA7HJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.009Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-8M7U95
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.058Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-6Q8USQ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.112Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-6Y9Y5T
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.184Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-54ZA23
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.575Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-9JRMPB
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.614Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-38MER9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.667Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.704Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.747Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.803Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.918Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T17:03:15.187Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-3FJT4M
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:15.608Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-7SGGEP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:15.849Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-2UA7HJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:15.984Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-8M7U95
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:16.122Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-6Q8USQ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:16.319Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-6Y9Y5T
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:16.440Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-9JRMPB
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:16.630Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-38MER9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:16.753Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-8U9XCM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:16.977Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:19.145Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-54ZA23
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> La schermata
+      simulata di PayPal (stato paypal-approval) non è ancora costruita: il tocco su «Conferma ordine» con PayPal porta
+      a uno scaffold vuoto.
+  - changedAt: '2026-12-10T17:03:19.178Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-8H4UFW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Dipende dal
+      cambio lingua EN/ES, non ancora implementato.
+  - changedAt: '2026-12-10T17:03:49.275Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-5HEQMR
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:49.353Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-3V9PV7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Visto dal
+      vivo (link «Resi e recesso» sopra «Conferma ordine»), ma nessun test lo cita: la pagina non ha uno spec di stato.
+      Il link non apre ancora la pagina «Resi e recesso» (da costruire).
+  - changedAt: '2026-12-10T17:03:49.398Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Etichette,
+      nome del gruppo, aree da 44 px verificati dal vivo, ma nessun test lo cita: la pagina non ha uno spec di stato.

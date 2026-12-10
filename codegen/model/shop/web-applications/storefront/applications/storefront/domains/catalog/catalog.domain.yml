@@ -8,7 +8,7 @@ annotations:
     name: position
     value:
       08187148-a2fc-d37f-f2ea-005c29b1865d:
-        x: 632
+        x: 697.25
         'y': 345.5
 interactions:
   - targetId: fc64e2c7-19aa-903e-9861-c5e37709d392

@@ -1,0 +1,12 @@
+type: scenario
+name: ThemeToggle
+title: Day and night button in the top bar
+description: Sun/moon button that switches between the day and the night palette.
+id: 75101dd6-c4d3-a753-ec5f-1ca3a2aa4626
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 1081.75
+        'y': 1116.5

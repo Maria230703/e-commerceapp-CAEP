@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-state.feature
-  updatedAt: '2026-12-09T20:33:09.749Z'
+  updatedAt: '2026-12-10T09:08:56.156Z'
 changes:
   - changedAt: '2026-12-09T20:33:09.256Z'
     author: AI:anthropic/claude-sonnet-5-5
@@ -57,3 +57,57 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
       ended without an outcome
+  - changedAt: '2026-12-10T09:08:56.017Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-3M5BW4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede la
+      scheda prodotto e il Catalog (blocco successivo).
+  - changedAt: '2026-12-10T09:08:56.056Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-9WNYMW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede la
+      scheda prodotto (blocco successivo).
+  - changedAt: '2026-12-10T09:08:56.083Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-29SES6
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede di
+      aggiungere dalla scheda prodotto (blocco successivo); la persistenza in localStorage è coperta solo da unit test.
+  - changedAt: '2026-12-10T09:08:56.108Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-389BX9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede la
+      pagina Scopri e i bottoni Aggiungi (blocco successivo).
+  - changedAt: '2026-12-10T09:08:56.132Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-9SRGSD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede la
+      pagina Scopri (blocco successivo).
+  - changedAt: '2026-12-10T09:08:56.156Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-STT-7QPBXM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede la
+      pagina Scopri (blocco successivo).

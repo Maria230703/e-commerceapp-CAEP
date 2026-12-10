@@ -1,0 +1,447 @@
+version: 1
+document:
+  sourceFeature: look-scene.feature
+  generatedAt: '2026-12-10T09:57:23.822Z'
+  copilotSessionId: 0fe23ef8d56765d27137ac4f751817c2
+feature:
+  id: 6e32daa1-6583-4d6a-860f-1f4ff81cf0c4
+  createdAt: '2026-12-10T09:57:23.801Z'
+  updatedAt: '2026-12-10T09:57:23.802Z'
+  title: 'Compra il look: shoppable room scene on Scopri'
+  description:
+    - As a shop customer
+    - I want to see the products arranged in a room and reach the ones I like
+    - So that I find inspiration and get to the product pages from the picture
+  comments:
+    - The Scopri page opens with a shoppable room scene; its points show a product name and lead to the product page.
+    - 'La scena sopra Scopri: tocchi un punto, vedi il nome, tocchi il nome e vai alla scheda.'
+  tags:
+    - c4-id:90f61fac-1e1f-aab4-a5ac-0b64014d8311
+    - c4-related(fc64e2c7-19aa-903e-9861-c5e37709d392)
+    - c4-related(7fc46fb7-9952-0257-efac-d28eb6ee69c4)
+  scenarios:
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-245W3Z
+      title: The scene comes before the catalogue
+      comments:
+        - The Scopri page shows the scene above the product list, with its four points.
+        - Prima la scena con i 4 punti, poi l'elenco.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.770Z'
+        aiEndedAt: '2026-12-10T10:00:43.485Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the shop has 6 products
+        - keyword: When
+          text: I open the Scopri page
+        - keyword: Then
+          text: I see the scene "Compra il look" with the label "Angolo soggiorno" and a room photo with 4 clickable points
+        - keyword: And
+          text: a hint below the photo reads "Tocca i punti per scoprire gli oggetti della scena."
+        - keyword: And
+          text: the scene appears above the list of products
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-2ZKGQC
+      title: The title sits below the scene and before the sort field
+      comments:
+        - '"Scopri" is shown below the scene and before "Ordina per"; search lives only in the fixed header.'
+        - Il titolo Scopri sta sotto la scena; la ricerca resta nella testata.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.784Z'
+        aiEndedAt: '2026-12-10T10:00:50.399Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Requisito di pagina senza test unitario: si chiude osservandolo dal vivo con i prodotti veri del
+          Catalog (visto solo con risposta simulata nel browser). Serve la migrazione del Catalog.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the shop has 6 products
+        - keyword: When
+          text: I open the Scopri page
+        - keyword: Then
+          text: I see "Scopri" below the scene "Compra il look"
+        - keyword: And
+          text: I see "Scopri" before the field "Ordina per"
+        - keyword: And
+          text: the search is in the fixed header at the top, not under the title
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-8KTQT8
+      title: A tap on a point shows the product name
+      comments:
+        - Tapping a point shows a pill with the product name and "›"; nothing opens yet and hover alone does nothing.
+        - 'Primo tocco: compare il nome, la scheda non si apre.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.822Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.794Z'
+        aiEndedAt: '2026-12-10T10:00:43.834Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page
+        - keyword: When
+          text: I tap, click, or press Enter or Space on the point of "<name>" in the scene
+        - keyword: Then
+          text: >-
+            next to the point a pill button appears with the name "<name>" and the arrow "›", and the point turns from
+            "+" to "×"
+        - keyword: And
+          text: the product page has not opened yet, and hovering alone opens nothing
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name |'
+        - keyword: __raw__
+          text: '| Cornice Atelier |'
+        - keyword: __raw__
+          text: '| Lampada Lume |'
+        - keyword: __raw__
+          text: '| Vaso Duna |'
+        - keyword: __raw__
+          text: '| Portavaso Trama |'
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB
+      title: Tapping the name opens the product page
+      comments:
+        - 'The second step: tapping the pill opens the product page of that product.'
+        - 'Secondo tocco, sul nome: si apre la scheda.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(CTLG-PRDC-DTL-9S33AH)
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.822Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.805Z'
+        aiEndedAt: '2026-12-10T10:00:45.016Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Il tocco sul nome porta alla route della scheda (/storefront/catalog/product-detail/product/<slug>),
+          ma la scheda prodotto è ancora un segnaposto (blocco successivo): nome e prezzo non si possono verificare.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the name of "<name>" is open on the scene
+        - keyword: When
+          text: I tap the pill with the name
+        - keyword: Then
+          text: I see the product page with name "<name>" and price <price> euro
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | price |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 29 |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 89 |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 34 |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 45 |'
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-3HV2PN
+      title: Back from the product page to the scene
+      comments:
+        - Going back from a product opened from the scene lands on Scopri with the scene visible.
+        - Torno indietro e ritrovo la scena.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.825Z'
+        aiEndedAt: '2026-12-10T10:00:45.032Z'
+        aiEnabled: true
+        errorMessage: <blocked> Richiede la scheda prodotto, non ancora implementata (blocco successivo).
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I opened the product page of "Lampada Lume" from the scene
+        - keyword: When
+          text: I go back
+        - keyword: Then
+          text: I am on the Scopri page with the scene visible
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-467F43
+      title: The scene does not change the catalogue
+      comments:
+        - The scene adds no products to the list below it.
+        - La scena non tocca il catalogo.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.849Z'
+        aiEndedAt: '2026-12-10T10:00:50.423Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Requisito di pagina senza test unitario: si chiude osservandolo dal vivo con i prodotti veri del
+          Catalog (visto solo con risposta simulata nel browser). Serve la migrazione del Catalog.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the shop has 6 products
+        - keyword: When
+          text: I open the Scopri page
+        - keyword: Then
+          text: below the scene I still see 6 products
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-7GCNM7
+      title: A second tap on the same point closes the name
+      comments:
+        - Tapping the open point again closes its pill and the point returns to "+".
+        - 'Secondo tocco sullo stesso punto: si chiude.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.870Z'
+        aiEndedAt: '2026-12-10T10:00:44.139Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the name of "Lampada Lume" is open on the scene
+        - keyword: When
+          text: I tap the point of "Lampada Lume" again
+        - keyword: Then
+          text: the name closes and the point returns to "+"
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-5KQ3FG
+      title: Opening another point closes the previous name
+      comments:
+        - Only one name is open at a time.
+        - Un nome alla volta.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.880Z'
+        aiEndedAt: '2026-12-10T10:00:44.352Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the name of "Lampada Lume" is open on the scene
+        - keyword: When
+          text: I tap the point of "Vaso Duna"
+        - keyword: Then
+          text: the name of "Vaso Duna" opens and the name of "Lampada Lume" closes
+        - keyword: And
+          text: only one name is open at a time
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-377B7K
+      title: Tapping outside the points closes the name
+      comments:
+        - A tap anywhere outside the points and the pill closes the open name.
+        - Tocco fuori e il nome si chiude.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.891Z'
+        aiEndedAt: '2026-12-10T10:00:44.472Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the name of "Cornice Atelier" is open on the scene
+        - keyword: When
+          text: I tap outside the points and the name
+        - keyword: Then
+          text: the name closes
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-5JB8M5
+      title: Esc closes the name and focus returns to the point
+      comments:
+        - Keyboard users close the pill with Esc and keep their place on the point.
+        - Esc chiude il nome e il focus torna sul punto.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.902Z'
+        aiEndedAt: '2026-12-10T10:00:44.626Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the name of "Portavaso Trama" is open on the scene
+        - keyword: When
+          text: I press Esc
+        - keyword: Then
+          text: the name closes
+        - keyword: And
+          text: the focus returns to the point of "Portavaso Trama"
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-87NSG4
+      title: The name appears on the side with more room without covering anything
+      comments:
+        - >-
+          The pill goes on the roomier side, stays inside the image and off other points, with a light shadow and a 150
+          ms fade (none with reduced motion).
+        - Il nome sta dal lato con più spazio, dentro l'immagine.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.911Z'
+        aiEndedAt: '2026-12-10T10:00:44.813Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the name of a product is open on the scene
+        - keyword: When
+          text: I look at where it appears
+        - keyword: Then
+          text: it appears on the side of the point with more room
+        - keyword: And
+          text: it does not leave the image and does not cover the other points
+        - keyword: And
+          text: it has a light shadow to stay readable on light and dark parts of the photo
+        - keyword: And
+          text: it appears in 150 milliseconds, and without animation when the reduced-motion preference is on
+    - id: CTLG-BRWS-CTLG-LOOK-SCN-5ZQZ7D
+      title: Points are accessible buttons and the name is reachable with Tab
+      comments:
+        - >-
+          Each point is a labelled button that reports open/closed; Tab reaches the pill; the open state is not
+          colour-only; names come from product data.
+        - Ogni punto è un pulsante con etichetta; Tab arriva al nome.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T09:57:23.801Z'
+        updatedAt: '2026-12-10T09:57:23.801Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:57:47.922Z'
+        aiEndedAt: '2026-12-10T10:00:44.997Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the scene
+        - keyword: When
+          text: I inspect the points with a screen reader or the keyboard
+        - keyword: Then
+          text: >-
+            each point is a button whose label includes the product name, for example "Mostra Lampada Lume", and it
+            states whether it is open
+        - keyword: And
+          text: pressing Tab after the open point reaches the pill button with the name
+        - keyword: And
+          text: the open state is recognisable by the symbol "×", not only by colour
+        - keyword: And
+          text: the names come from the product data

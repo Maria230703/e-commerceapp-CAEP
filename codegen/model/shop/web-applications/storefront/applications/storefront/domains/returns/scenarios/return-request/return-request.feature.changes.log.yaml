@@ -1,0 +1,178 @@
+version: 1
+document:
+  sourceFeature: return-request.feature
+  updatedAt: '2026-12-10T17:17:51.613Z'
+changes:
+  - changedAt: '2026-12-10T17:08:17.329Z'
+    ref: RTRN-RTRN-RQST-5RU7EQ
+    constructType: Scenario
+    offset: 8
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:17.329Z'
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:17.329Z'
+    ref: RTRN-RTRN-RQST-6UE26V
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:56.649Z'
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 2
+    before: '    Given the server found my order and answered that a return cannot be requested because <reason>'
+    after: '    Given the server found my order <number> with status <status> and answered that a return cannot be requested because <reason>'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:56.649Z'
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 8
+    before: '    | reason | message |'
+    after: '      | number | status | reason | message |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:56.649Z'
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 9
+    before: '    | the 14 days from the order date have passed | Il termine di 14 giorni per il reso è scaduto. |'
+    after: '      | ORD-20261101-AB12CD34 | Confermato | the 14 days from the order date have passed | Il termine di 14 giorni per il reso è scaduto. |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:56.649Z'
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 10
+    before: '    | the order is awaiting payment | Questo ordine non risulta ancora pagato: non è possibile richiedere un reso. |'
+    after: '      | ORD-20261208-EF56GH78 | In attesa di pagamento | the order is awaiting payment | Questo ordine non risulta ancora pagato: non è possibile richiedere un reso. |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:56.655Z'
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 8
+    before: '      | number | status | reason | message |'
+    after: '    | number | status | reason | message |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:56.655Z'
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 9
+    before: '      | ORD-20261101-AB12CD34 | Confermato | the 14 days from the order date have passed | Il termine di 14 giorni per il reso è scaduto. |'
+    after: '    | ORD-20261101-AB12CD34 | Confermato | the 14 days from the order date have passed | Il termine di 14 giorni per il reso è scaduto. |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:08:56.655Z'
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 10
+    before: '      | ORD-20261208-EF56GH78 | In attesa di pagamento | the order is awaiting payment | Questo ordine non risulta ancora pagato: non è possibile richiedere un reso. |'
+    after: '    | ORD-20261208-EF56GH78 | In attesa di pagamento | the order is awaiting payment | Questo ordine non risulta ancora pagato: non è possibile richiedere un reso. |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:16:39.319Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-97GJWS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:39.488Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-7FR54D
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:39.716Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-5RU7EQ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:39.911Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-7TRPUE
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:40.135Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-4BW6SC
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:40.307Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-42NKA3
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:40.431Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-7NJWSG
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:41.257Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-6UE26V
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Dipende dal
+      selettore di lingua non ancora costruito.
+  - changedAt: '2026-12-10T17:17:38.863Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-7PV4Z4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:17:39.028Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-6GUDEJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:17:39.122Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-5TZWAX
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Verificato
+      dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test automatico lo cita: il progetto
+      non ha un test di componente per le pagine di stato. Decidere se aggiungere un banco di prova per i componenti di
+      stato.
+  - changedAt: '2026-12-10T17:17:39.157Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-5W3PGH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Verificato
+      dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test automatico lo cita: il progetto
+      non ha un test di componente per le pagine di stato. Decidere se aggiungere un banco di prova per i componenti di
+      stato.
+  - changedAt: '2026-12-10T17:17:51.613Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-RTRN-RQST-6UYDME
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome

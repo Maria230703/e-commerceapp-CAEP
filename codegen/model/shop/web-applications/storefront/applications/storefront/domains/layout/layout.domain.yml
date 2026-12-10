@@ -8,7 +8,7 @@ annotations:
     name: position
     value:
       08187148-a2fc-d37f-f2ea-005c29b1865d:
-        x: 889.5
+        x: 976.5
         'y': 859.5
 interactions:
   - targetId: 17d5ff0e-0d76-63c8-7def-98b48df95bd4
@@ -19,3 +19,11 @@ interactions:
     type: scenario
     level: component
     description: offers the CouponBanner journey
+  - targetId: 4dc026ed-b582-bbd1-cfac-167b7b6b6c6b
+    type: scenario
+    level: component
+    description: offers the LanguageSwitcher journey
+  - targetId: 75101dd6-c4d3-a753-ec5f-1ca3a2aa4626
+    type: scenario
+    level: component
+    description: offers the ThemeToggle journey

@@ -1,0 +1,379 @@
+version: 1
+document:
+  sourceFeature: language-state.feature
+  generatedAt: '2026-12-10T10:30:29.700Z'
+  copilotSessionId: 3d0b0c89507e5a85b54e7f1502d5b6c3
+feature:
+  id: 24756f12-3997-4ed7-acae-f091bae03708
+  createdAt: '2026-12-10T10:30:29.665Z'
+  updatedAt: '2026-12-10T10:30:29.667Z'
+  title: Site language in the browser
+  description:
+    - As a customer
+    - I want have the whole shop in Italian, English or Spanish and keep my choice
+    - So that I read every text in the language I understand, on every visit
+  comments:
+    - >-
+      The Language service: current language, persistence in the browser, html lang and the translation of every built
+      text. Pages not built yet (Preferiti, Pagamento, order confirmation, Resi e recesso) are out of scope of this
+      release.
+    - >-
+      Il servizio lingua: lingua attuale, memoria nel browser e traduzione di tutti i testi già costruiti; le pagine non
+      ancora fatte restano fuori.
+  tags:
+    - c4-id:67c9b951-d9c6-5f33-8af0-7a2ebcad70ad
+  scenarios:
+    - id: LNGG-STT-2S5G8U
+      title: The site starts in Italian
+      comments:
+        - With no stored choice the site is in Italian.
+        - 'Prima volta: italiano.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.665Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.251Z'
+        aiEndedAt: '2026-12-10T10:36:25.652Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: nothing is stored for the language
+        - keyword: When
+          text: I open the site
+        - keyword: Then
+          text: the site is in Italian, the button shows "ITA" and the html lang is "it"
+    - id: LNGG-STT-7KKDCJ
+      title: The chosen language is remembered
+      comments:
+        - >-
+          The choice lives in local storage under "e-commerce-language" (ita, eng, esp) and survives reloads and page
+          changes.
+        - La lingua scelta resta dopo il ricaricamento, nella chiave e-commerce-language.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.665Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.295Z'
+        aiEndedAt: '2026-12-10T10:36:25.754Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I chose "Spagnolo"
+        - keyword: When
+          text: I reload the page or open the cart or a product page
+        - keyword: Then
+          text: the site stays in Spanish and the button shows "ESP"
+        - keyword: And
+          text: >-
+            the choice is stored in the browser local storage under the key "e-commerce-language" with the value "ita",
+            "eng" or "esp"
+    - id: LNGG-STT-597NRA
+      title: An unreadable stored language is ignored
+      comments:
+        - A wrong value or blocked storage falls back to Italian without errors; choosing still works for the visit.
+        - 'Valore sbagliato o memoria bloccata: italiano, senza errori.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.665Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.313Z'
+        aiEndedAt: '2026-12-10T10:36:25.803Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the stored language is not "ita", "eng" or "esp", or the browser storage is not available
+        - keyword: When
+          text: the page loads and when I choose a language
+        - keyword: Then
+          text: the site is in Italian when nothing valid can be read
+        - keyword: And
+          text: the page works normally and the language still changes for the visit
+    - id: LNGG-STT-9W3XHW
+      title: The page language and the title follow the site language
+      comments:
+        - The html lang is it, en or es with the language, and the tab title is translated too.
+        - Il lang della pagina e il titolo della scheda seguono la lingua.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.700Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.359Z'
+        aiEndedAt: '2026-12-10T10:36:25.869Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in <language>
+        - keyword: When
+          text: I look at the html element and the browser tab title
+        - keyword: Then
+          text: the html lang is "<lang>"
+        - keyword: And
+          text: the tab title is translated into the same language
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| language | lang |'
+        - keyword: __raw__
+          text: '| Italian | it |'
+        - keyword: __raw__
+          text: '| English | en |'
+        - keyword: __raw__
+          text: '| Spanish | es |'
+    - id: LNGG-STT-8DN3DY
+      title: Every text of the built pages is translated
+      comments:
+        - Every fixed text of the built pages, including attributes read by screen readers, follows the chosen language.
+        - Tutti i testi fissi delle pagine fatte si traducono, anche quelli per lo screen reader.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.700Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.381Z'
+        aiEndedAt: '2026-12-10T10:36:25.945Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in English or Spanish
+        - keyword: When
+          text: I open the Scopri page, the product page or the cart
+        - keyword: Then
+          text: >-
+            no fixed word or sentence of header, top bar message and tooltip, scene, Scopri, product cards, cart,
+            product page, footer and notices stays in Italian
+        - keyword: And
+          text: this includes placeholders, screen reader names (aria-label), image descriptions (alt) and title attributes
+        - keyword: And
+          text: for example "<italian>" reads "<english>" in English and "<spanish>" in Spanish
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| italian | english | spanish |'
+        - keyword: __raw__
+          text: '| Torna al catalogo | Back to catalog | Volver al catálogo |'
+        - keyword: __raw__
+          text: '| Aggiungi | Add | Añadir |'
+        - keyword: __raw__
+          text: '| Aggiunto | Added | Añadido |'
+        - keyword: __raw__
+          text: '| Descrizione | Description | Descripción |'
+        - keyword: __raw__
+          text: '| Provenienza | Origin | Procedencia |'
+        - keyword: __raw__
+          text: '| Reso gratuito entro 14 giorni | Free returns within 14 days | Devolución gratuita en 14 días |'
+        - keyword: __raw__
+          text: '| Primo acquisto: -10% con | First purchase: -10% with | Primera compra: -10% con |'
+        - keyword: __raw__
+          text: '| Copia codice | Copy code | Copiar código |'
+        - keyword: __raw__
+          text: '| Compra il look | Shop the look | Compra el look |'
+        - keyword: __raw__
+          text: '| Passa alla modalità notte | Switch to night mode | Cambiar al modo noche |'
+    - id: LNGG-STT-4GTG63
+      title: Names, codes and amounts do not change; descriptions do
+      comments:
+        - >-
+          Product names, the code and amounts never change; descriptions and information values are translated by a
+          client dictionary keyed by the Italian text the Catalog sends.
+        - Nomi, codice e importi restano uguali; descrizioni e valori si traducono con un dizionario nel client.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.700Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.392Z'
+        aiEndedAt: '2026-12-10T10:36:26.031Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in English or Spanish
+        - keyword: When
+          text: I see a product, for example "Candela Vaniglia"
+        - keyword: Then
+          text: >-
+            the product name, the coupon code "FirstPurchase", "Made in Italy", numbers and amounts such as "22,00 €"
+            stay unchanged
+        - keyword: And
+          text: >-
+            the description, materials, dimensions and colour that the Catalog sends in Italian are translated by a
+            client dictionary keyed by the Italian text, not by the slug and not by the Catalog
+        - keyword: And
+          text: '"<italian>" reads "<english>" in English and "<spanish>" in Spanish'
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| italian | english | spanish |'
+        - keyword: __raw__
+          text: >-
+            | Cera vegetale in vasetto di vetro riutilizzabile. | Vegetable wax in a reusable glass jar. | Cera vegetal
+            en un tarro de vidrio reutilizable. |
+        - keyword: __raw__
+          text: >-
+            | Paralume in lino e base in metallo. Luce calda e diffusa. | Linen lampshade and metal base. Warm, diffused
+            light. | Pantalla de lino y base de metal. Luz cálida y difusa. |
+        - keyword: __raw__
+          text: '| bianco latte e arancione | milk white and orange | blanco leche y naranja |'
+    - id: LNGG-STT-3QZFSC
+      title: A text without a translation stays in Italian
+      comments:
+        - Unknown text is shown as received instead of failing; nothing is translated by the Catalog.
+        - Un testo che non conosciamo resta in italiano, senza rompere nulla.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.665Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.403Z'
+        aiEndedAt: '2026-12-10T10:36:26.108Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in English or Spanish
+        - keyword: When
+          text: a text arrives that the dictionary does not know, for example a new description from the Catalog
+        - keyword: Then
+          text: that text is shown as received, in Italian, and nothing breaks
+    - id: LNGG-STT-84QFZY
+      title: The switch is immediate and covers what appears later
+      comments:
+        - Switching changes the page in place and also texts that show up later.
+        - Cambio lingua al volo, senza ricaricare e senza perdere nulla.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.665Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.415Z'
+        aiEndedAt: '2026-12-10T10:36:26.176Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the cart or a product page
+        - keyword: When
+          text: I choose another language
+        - keyword: Then
+          text: >-
+            the texts already on the page change at once, without reloading and without losing the cart, the favourites,
+            the chosen category or the photo shown
+        - keyword: And
+          text: >-
+            texts that appear afterwards, such as a product loaded later or a cart line added, appear in the chosen
+            language
+    - id: LNGG-STT-9JBSY7
+      title: Pages not built yet are out of scope for this release
+      comments:
+        - >-
+          This release translates the built pages only; the favourites, payment and returns pages will be covered when
+          they exist.
+        - 'Preferiti, pagamento e resi non sono ancora tradotti: li faremo con le loro pagine.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:29.665Z'
+        updatedAt: '2026-12-10T10:30:29.665Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.426Z'
+        aiEndedAt: '2026-12-10T10:36:26.233Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in English or Spanish
+        - keyword: When
+          text: 'I reach a page that is not built yet: Preferiti, payment, order outcome or the returns pages'
+        - keyword: Then
+          text: its texts are not part of this requirement and may stay in Italian until the page is built
+        - keyword: And
+          text: the header, the footer and the buttons shown on those pages are still translated

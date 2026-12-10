@@ -1,0 +1,26 @@
+type: controller
+name: Return
+title: Return API
+description: >-
+  The HTTP API of the returns: order lookup by number and email, sent in a POST
+  body, never in the URL.
+authPolicies: false
+version: 1
+id: fc0b5149-33e9-327d-bd03-2a411d121c99
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5bda9bff-28ed-a89d-8759-2d99f6f45fef:
+        x: 832.6666666666665
+        'y': 602.5
+interactions:
+  - targetId: 42843cd2-9eb4-4d4d-339f-d3c289831063
+    type: contracts
+    level: component
+  - targetId: a3a32dfe-1b53-befe-bebe-e309a58adc07
+    type: dependency
+    level: component
+children:
+  - id: 247f0441-c7e2-44b8-34fd-ee4280ca85aa
+    type: operation

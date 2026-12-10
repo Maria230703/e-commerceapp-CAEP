@@ -18,14 +18,14 @@ annotations:
         x: 1107.875
         'y': 793
       08187148-a2fc-d37f-f2ea-005c29b1865d:
-        x: -1013
-        'y': -347
+        x: -1217.875
+        'y': -475.5
   - namespace: c4modeler
     name: boundary
     value:
-      x: 762
+      x: 952.5
       'y': 535
-      width: 1138.75
+      width: 1093.5
       height: 948
 target:
   framework: net
@@ -64,3 +64,7 @@ children:
     type: dependency
   - id: 68de33ed-af4b-3054-3c96-8f9145a94d7c
     type: dependency
+  - id: a3a32dfe-1b53-befe-bebe-e309a58adc07
+    type: dependency
+  - id: fc0b5149-33e9-327d-bd03-2a411d121c99
+    type: controller

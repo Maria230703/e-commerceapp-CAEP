@@ -1,0 +1,360 @@
+version: 1
+document:
+  sourceFeature: theme-state.feature
+  generatedAt: '2026-12-10T10:31:06.103Z'
+  copilotSessionId: 5c3100996a514be76f227d276141a80e
+feature:
+  id: 23bcd439-f0cf-4602-a340-73c19649df6e
+  createdAt: '2026-12-10T10:30:56.085Z'
+  updatedAt: '2026-12-10T10:30:56.085Z'
+  title: Day and night palette in the browser
+  description:
+    - As a customer
+    - I want read the shop in a light or a dark palette and keep my choice
+    - So that the shop is comfortable to read at any hour, on every visit
+  comments:
+    - >-
+      The Theme service: current mode, persistence, application before the first paint and the night palette of every
+      built page.
+    - 'Il servizio tema: modalità attuale, memoria nel browser, applicata prima del primo disegno, e la tavolozza notte.'
+  tags:
+    - c4-id:dae8c412-d165-ac89-b962-8223d4468a96
+    - c4-related(75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
+  scenarios:
+    - id: THM-STT-9UGP28
+      title: The site starts in day mode
+      comments:
+        - With no stored choice the site is in day mode.
+        - 'Prima volta: modalità giorno.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.085Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.877Z'
+        aiEndedAt: '2026-12-10T10:36:25.655Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: nothing is stored for the mode
+        - keyword: When
+          text: I open the site
+        - keyword: Then
+          text: the site is in day mode and the button shows the sun
+    - id: THM-STT-56VW2P
+      title: The chosen mode is remembered
+      comments:
+        - The mode lives in local storage under "e-commerce-theme" (light, dark) and survives reloads and page changes.
+        - La modalità resta dopo il ricaricamento, nella chiave e-commerce-theme.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.085Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.891Z'
+        aiEndedAt: '2026-12-10T10:36:25.774Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I chose night mode
+        - keyword: When
+          text: I reload the page or open the cart or a product page
+        - keyword: Then
+          text: the site stays in night mode and the button shows the moon
+        - keyword: And
+          text: >-
+            the choice is stored in the browser local storage under the key "e-commerce-theme" with the value "light" or
+            "dark"
+    - id: THM-STT-5FB49E
+      title: An unreadable stored mode is ignored
+      comments:
+        - A wrong value or blocked storage falls back to day mode without errors.
+        - 'Valore sbagliato o memoria bloccata: giorno, senza errori.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.085Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.907Z'
+        aiEndedAt: '2026-12-10T10:36:25.845Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the stored mode is not "light" or "dark", or the browser storage is not available
+        - keyword: When
+          text: the page loads and when I tap the button
+        - keyword: Then
+          text: the site is in day mode when nothing valid can be read
+        - keyword: And
+          text: the page works normally and the mode still changes for the visit
+    - id: THM-STT-4AY49C
+      title: Night mode is applied before the first paint
+      comments:
+        - >-
+          The stored mode is set on the html element from the page head, before the app renders, so there is no light
+          flash.
+        - La modalità notte c'è già al primo disegno, senza lampo chiaro.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.085Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.929Z'
+        aiEndedAt: '2026-12-10T10:36:25.914Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I chose night mode
+        - keyword: When
+          text: I reload any page
+        - keyword: Then
+          text: the page is dark from the very first frame, with no flash of the day palette
+        - keyword: And
+          text: >-
+            this is done by a small script in the page head that reads "e-commerce-theme" and sets the mode on the html
+            element before the application starts
+    - id: THM-STT-3D3BDD
+      title: The night palette
+      comments:
+        - >-
+          Night mode key colours: page #141310, panels #1D1B17, text #ECEAE3, muted #A9A89F, borders #3A362E and the
+          others in the table.
+        - 'I colori della notte: sfondo #141310, pannelli #1D1B17, testo #ECEAE3 e gli altri in tabella.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.100Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:45.050Z'
+        aiEndedAt: '2026-12-10T10:36:26.005Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in night mode
+        - keyword: When
+          text: I look at any built page
+        - keyword: Then
+          text: the <element> is <colour>
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| element | colour |'
+        - keyword: __raw__
+          text: '| page background | #141310 |'
+        - keyword: __raw__
+          text: '| panels and cards | #1D1B17 |'
+        - keyword: __raw__
+          text: '| alternative panels | #2B2823 |'
+        - keyword: __raw__
+          text: '| text | #ECEAE3 |'
+        - keyword: __raw__
+          text: '| muted text | #A9A89F |'
+        - keyword: __raw__
+          text: '| borders | #3A362E |'
+        - keyword: __raw__
+          text: '| button text | #ECEAE3 |'
+        - keyword: __raw__
+          text: '| button borders | #A99E86 |'
+        - keyword: __raw__
+          text: '| focus outline | #ECEAE3 |'
+        - keyword: __raw__
+          text: '| heart buttons | round with background #ECEAE3 and heart #1F1E1B |'
+        - keyword: __raw__
+          text: '| free-shipping bar text | #CDBBA7 |'
+        - keyword: __raw__
+          text: '| error messages | #FF9B91 |'
+    - id: THM-STT-9AVWJ8
+      title: Every built page follows the palette
+      comments:
+        - All built pages, cart and product page included, take the night colours; day mode keeps the day ones.
+        - Tutte le pagine fatte, carrello e scheda inclusi, seguono la notte.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.085Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:45.098Z'
+        aiEndedAt: '2026-12-10T10:36:26.069Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in night mode
+        - keyword: When
+          text: >-
+            I look at the Scopri page and the scene, the product cards, the cart, the product page, the search field,
+            the menus and the footer
+        - keyword: Then
+          text: every background, text, border, input and button uses the night colours
+        - keyword: And
+          text: no light panel or dark-on-dark text is left behind
+        - keyword: And
+          text: >-
+            day mode shows the day colours: page #F3F1EC, panels #FFFFFF, text #1F1E1B, muted text #6B675F, borders
+            #E2DED6
+    - id: THM-STT-953A2R
+      title: Text stays readable in both modes
+      comments:
+        - Contrast of at least 4.5:1 for all texts in both modes; photos are not recoloured.
+        - 'Si legge bene in entrambe le modalità: contrasto almeno 4,5 a 1.'
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.085Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:45.112Z'
+        aiEndedAt: '2026-12-10T10:36:26.164Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in day or night mode
+        - keyword: When
+          text: I compare each text colour with the background behind it
+        - keyword: Then
+          text: normal text has a contrast ratio of at least 4.5 to 1, muted text included
+        - keyword: And
+          text: product photos and illustrations keep their own colours
+    - id: THM-STT-3MSPHT
+      title: The top bar stays cream in both modes
+      comments:
+        - 'Cream elements are the same in both modes: top bar, logo, cart pill, count dots, Aggiunto.'
+        - La barra in alto, logo e pillola carrello restano panna anche di notte.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.085Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:45.126Z'
+        aiEndedAt: '2026-12-10T10:36:26.216Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in night mode
+        - keyword: When
+          text: I look at the top bar and the cream elements of the header
+        - keyword: Then
+          text: >-
+            the top bar keeps the cream background #EFE6D2 with its border #D8CBAE and the dark ink #2A2620 for its
+            texts and buttons
+        - keyword: And
+          text: the logo, the Carrello pill, the count dots and the Aggiunto button keep their cream palette with dark text
+        - keyword: And
+          text: only the page below the top bar turns dark
+    - id: THM-STT-4NK7KE
+      title: The Copia codice tip is readable in night mode
+      comments:
+        - >-
+          The coupon tip keeps its dark background, white text and up arrow in night mode and stands out from the dark
+          page.
+        - Di notte la nuvoletta Copia codice si vede ancora bene sul fondo scuro.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - c4-related(b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
+      metadata:
+        createdAt: '2026-12-10T10:30:56.085Z'
+        updatedAt: '2026-12-10T10:30:56.085Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:45.140Z'
+        aiEndedAt: '2026-12-10T10:36:26.255Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in night mode
+        - keyword: When
+          text: I hover or focus the coupon code in the top bar
+        - keyword: Then
+          text: >-
+            below the code a tip "Copia codice" appears with an arrow pointing up, a dark background and white 12-pixel
+            text
+        - keyword: And
+          text: >-
+            the tip stays distinguishable from the dark page it overlaps, and the same holds for "Copiato" and "Copia
+            non riuscita"

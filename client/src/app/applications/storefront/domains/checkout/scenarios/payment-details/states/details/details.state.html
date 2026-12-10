@@ -10,5 +10,120 @@
 <!-- #begin-template web-applications/caep-v6/src/app/applications/domains/scenarios/states/state.component.html.ejs
 @c4-id: 9145cfb6-b851-7c1a-28ec-da3e0ebec510 (state)-->
   <!--  <custom:ui>-->
-  <h1>details</h1>
+  <section class="payment-page">
+    <button type="button" class="page-back" data-test="back" (click)="onBackToCart()">← Torna al carrello</button>
+    <h1 class="title" data-test="title">Pagamento</h1>
+    <storefront-checkout-steps current="payment" [canGoBack]="!entered()" (goToCart)="onBackToCart()" />
+
+    <section class="card" aria-labelledby="summary-title" data-test="summary">
+      <h2 id="summary-title">Riepilogo dell'ordine</h2>
+      @if (quoteState() === 'loading') {
+        <p class="message" role="status" data-test="quote-loading">Calcolo del totale…</p>
+      } @else if (quoteState() === 'error') {
+        <div class="message-error" role="alert" data-test="quote-error">
+          <p>Non è stato possibile calcolare il totale</p>
+          <button type="button" class="outline-button" data-test="quote-retry" (click)="loadQuote()">Riprova</button>
+        </div>
+      } @else if (quote(); as q) {
+        @for (line of lines(); track $index) {
+          <div class="summary-row" data-test="summary-line"><span>{{ line }}</span><strong>{{ lineAmounts()[$index] | moneyDisplay }}</strong></div>
+        }
+        <div class="summary-row"><span>Subtotale</span><strong data-test="subtotal">{{ q.subtotalCents | moneyDisplay }}</strong></div>
+        <div class="summary-row"><span>Spedizione</span><strong data-test="shipping">{{ q.shippingCents | moneyDisplay }}</strong></div>
+        @if (q.discountCents > 0) {
+          <div class="summary-row" data-test="discount-row"><span>Sconto coupon</span><strong>−{{ q.discountCents | moneyDisplay }}</strong></div>
+        }
+        <div class="summary-row total-row"><span>Totale</span><strong data-test="total">{{ q.totalCents | moneyDisplay }}</strong></div>
+      }
+    </section>
+
+    <section class="card" aria-labelledby="coupon-title">
+      <h2 id="coupon-title">Codice sconto</h2>
+      <form class="coupon-form" novalidate (submit)="onApplyCoupon($event)">
+        <label class="field-label" for="coupon-input">Inserisci qui il tuo codice sconto</label>
+        <div class="coupon-entry">
+          <input id="coupon-input" name="couponCode" type="text" autocomplete="off" data-test="coupon-input"
+            placeholder="Inserisci qui il tuo codice sconto" aria-describedby="coupon-error"
+            [value]="couponInput()" (input)="couponInput.set($any($event.target).value)" />
+          <button type="submit" class="outline-button" data-test="coupon-apply" [disabled]="couponBusy()">{{ couponCode() ? 'Aggiorna coupon' : 'Applica coupon' }}</button>
+        </div>
+        <p id="coupon-error" class="field-error" role="alert" data-test="coupon-error" [hidden]="!couponError()">{{ couponError() }}</p>
+        @if (couponCode()) {
+          <p class="coupon-applied" role="status" data-test="coupon-applied">Coupon {{ couponCode() }} applicato</p>
+          <button type="button" class="outline-button coupon-remove" data-test="coupon-remove" (click)="onRemoveCoupon()">Rimuovi coupon</button>
+        }
+      </form>
+    </section>
+
+    <form id="payment-form" class="payment-form" novalidate (submit)="onConfirm($event)">
+      <section class="card" aria-labelledby="shipping-title">
+        <h2 id="shipping-title">Dati di spedizione</h2>
+        @for (f of textFields; track f.field) {
+          <div class="field">
+            <label class="field-label" [for]="'shipping-' + f.field">{{ f.label }}</label>
+            <input [id]="'shipping-' + f.field" [name]="f.field" [type]="f.type" [attr.autocomplete]="f.autocomplete"
+              [attr.inputmode]="f.inputmode" [attr.maxlength]="f.maxlength" [attr.data-test]="'field-' + f.field"
+              [attr.aria-invalid]="errors()[f.field] ? 'true' : null" [attr.aria-describedby]="'shipping-' + f.field + '-error'"
+              [value]="form()[f.field]" (input)="onField(f.field, $any($event.target).value)" />
+            <span class="field-error" role="alert" [id]="'shipping-' + f.field + '-error'" [attr.data-test]="'error-' + f.field" [hidden]="!errors()[f.field]">{{ errors()[f.field] }}</span>
+          </div>
+          @if (f.field === 'postalCode') {
+            <div class="field">
+              <label class="field-label" for="shipping-phone">Numero di telefono</label>
+              <div class="phone-fields">
+                <select id="shipping-phonePrefix" name="phonePrefix" autocomplete="tel-country-code" aria-label="Prefisso internazionale" data-test="field-phonePrefix"
+                  (change)="onField('phonePrefix', $any($event.target).value)">
+                  @for (p of prefixes; track p.value) {
+                    <option [value]="p.value" [selected]="p.value === form().phonePrefix">{{ p.country }} ({{ p.value }})</option>
+                  }
+                </select>
+                <input id="shipping-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" data-test="field-phone"
+                  [attr.aria-invalid]="errors().phone ? 'true' : null" aria-describedby="shipping-phone-error"
+                  [value]="form().phone" (input)="onField('phone', $any($event.target).value)" />
+              </div>
+              <span class="field-error" role="alert" id="shipping-phone-error" data-test="error-phone" [hidden]="!errors().phone">{{ errors().phone }}</span>
+              <span class="field-error" role="alert" data-test="error-phonePrefix" [hidden]="!errors().phonePrefix">{{ errors().phonePrefix }}</span>
+            </div>
+          }
+        }
+      </section>
+
+      <fieldset class="card methods" data-test="methods">
+        <legend>Metodo di pagamento</legend>
+        @for (m of methods; track m.value) {
+          <label class="method">
+            <input type="radio" name="paymentMethod" [value]="m.value" [id]="'method-' + m.value" [attr.data-test]="'method-' + m.value"
+              [checked]="method() === m.value" (change)="onMethod(m.value)" />
+            {{ m.label }}
+          </label>
+        }
+        <p class="field-error" role="alert" data-test="error-paymentMethod" [hidden]="!errors().paymentMethod">{{ errors().paymentMethod }}</p>
+      </fieldset>
+
+      @if (showCardFields()) {
+        <fieldset class="card card-fields" data-test="card-fields">
+          <legend>Dati della carta (simulazione)</legend>
+          <div class="field">
+            <label class="field-label" for="card-number">Numero carta</label>
+            <input id="card-number" name="cardNumber" type="text" autocomplete="off" inputmode="numeric" maxlength="19" data-test="card-number" [value]="cardNumber()" (input)="cardNumber.set($any($event.target).value)" />
+          </div>
+          <div class="field">
+            <label class="field-label" for="card-expiry">Scadenza (MM/AA)</label>
+            <input id="card-expiry" name="cardExpiry" type="text" autocomplete="off" inputmode="numeric" maxlength="5" data-test="card-expiry" [value]="cardExpiry()" (input)="cardExpiry.set($any($event.target).value)" />
+          </div>
+          <div class="field">
+            <label class="field-label" for="card-code">Codice CVV</label>
+            <input id="card-code" name="cardCode" type="password" autocomplete="off" inputmode="numeric" maxlength="4" data-test="card-code" [value]="cardCode()" (input)="cardCode.set($any($event.target).value)" />
+          </div>
+        </fieldset>
+      }
+      @if (method() === 'bank-transfer') {
+        <p class="note">Bonifico bancario simulato. L'ordine sarà in attesa di pagamento.</p>
+      }
+
+      <p class="returns-row"><a class="returns-link" href="/storefront" data-test="returns-link" (click)="$event.preventDefault()">Resi e recesso</a></p>
+      <button type="submit" class="confirm-button" data-test="confirm" [disabled]="quoteState() !== 'ready' || submitting()">Conferma ordine</button>
+      <p class="request-error" role="alert" data-test="request-error" [hidden]="!requestError()">{{ requestError() }}</p>
+    </form>
+  </section>
   <!--  </custom:ui>-->

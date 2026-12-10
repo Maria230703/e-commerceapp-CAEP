@@ -10,5 +10,41 @@
 <!-- #begin-template web-applications/caep-v6/src/app/applications/domains/scenarios/states/state.component.html.ejs
 @c4-id: 90f61fac-1e1f-aab4-a5ac-0b64014d8311 (state)-->
   <!--  <custom:ui>-->
-  <h1>catalog</h1>
+  <section class="catalog-page">
+    @if (lookSpots().length > 0) {
+      <storefront-look-scene [spots]="lookSpots()" (openProduct)="onOpenProduct($event)" />
+    }
+    <h1 class="catalog-title" data-test="title">Scopri</h1>
+    <div class="toolbar">
+      <div class="select-box">
+        <label for="sort-select">Ordina per</label>
+        <select id="sort-select" data-test="sort" (change)="onSort($any($event.target).value)">
+          @for (option of sortOptions; track option.value) {
+            <option [value]="option.value" [selected]="option.value === sort()">{{ option.label }}</option>
+          }
+        </select>
+      </div>
+    </div>
+    <div class="category-controls">
+      <div class="category-filters" role="group" aria-label="Filtri categoria">
+        @for (filter of categoryFilters; track filter.value) {
+          <button type="button" class="filter-chip" [class.active]="filter.value === category()" data-test="filter"
+            [attr.aria-pressed]="filter.value === category()" (click)="onCategory(filter.value)">{{ filter.label }}</button>
+        }
+      </div>
+    </div>
+    @if (loadError()) {
+      <div class="load-error" role="alert" data-test="load-error">
+        <p>Impossibile caricare i prodotti.</p>
+        <button type="button" class="retry-button" data-test="retry" (click)="loadProducts()">Riprova</button>
+      </div>
+    } @else {
+      <div class="product-list" aria-live="polite" data-test="product-list">
+        @for (card of cards(); track card.slug) {
+          <storefront-product-card [product]="card" [isAdded]="cart.has(card.slug)" [isFavourite]="favourites.has(card.slug)"
+            (addToggle)="onAddToggle($event)" (favouriteToggle)="onFavouriteToggle($event)" />
+        }
+      </div>
+    }
+  </section>
   <!--  </custom:ui>-->

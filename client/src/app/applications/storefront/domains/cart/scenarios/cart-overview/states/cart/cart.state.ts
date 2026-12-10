@@ -14,7 +14,6 @@ import { CartOverviewDelegatesService } from '../../services/cart-overview.deleg
 import { CartActivity } from './cart.activity';
 // --inject:imports--
 import { Component, signal, inject, computed, effect, untracked } from '@angular/core';
-import { CaepButtonComponent } from '@caep/ng-ui-kit';
 import { CartService } from 'src/app/applications/storefront/services/cart.service';
 import { FavouritesService } from 'src/app/applications/storefront/services/favourites.service';
 import { StoreNavigationService } from 'src/app/applications/storefront/services/store-navigation.service';
@@ -41,7 +40,6 @@ export interface ICartQueryParams { }
     // --inject:stateComponentImports--
     // --inject:stateComponentImports--
     CartSummaryComponent,
-    CaepButtonComponent,
   ],
   templateUrl: './cart.state.html',
   styleUrl: './cart.state.scss',

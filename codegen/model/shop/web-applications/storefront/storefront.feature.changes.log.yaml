@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: storefront.feature
-  updatedAt: '2026-12-09T18:33:58.033Z'
+  updatedAt: '2026-12-10T10:31:06.294Z'
 changes:
   - changedAt: '2026-12-09T18:33:57.994Z'
     ref: STRF-2J88RH
@@ -23,4 +23,46 @@ changes:
     offset: 0
     before: '  @id(STRF-38EZAM) @non-functional @c4-container'
     after: '  @id(STRF-38EZAM) @non-functional @c4-container @wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.270Z'
+    ref: STRF-38EZAM
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Texts are in Italian for now'
+    after: '  Scenario: Texts follow the chosen language and amounts are in euro'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.270Z'
+    ref: STRF-38EZAM
+    constructType: Scenario
+    offset: 3
+    before: '    When I read any label, message or amount'
+    after: '    When I read any label, message or amount on a built page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.270Z'
+    ref: STRF-38EZAM
+    constructType: Scenario
+    offset: 4
+    before: '    Then it is in Italian and in euro'
+    after: '    Then it is in the language I chose among Italian, English and Spanish, Italian being the default'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.270Z'
+    ref: STRF-38EZAM
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And amounts are always in euro in the Italian format, whatever the language'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.294Z'
+    ref: STRF-5NFH47
+    constructType: Scenario
+    offset: 6
+    before: '  # All UI texts are in Italian and amounts are in euro; other languages arrive in a later phase.'
+    after: '  # UI texts follow the chosen language (Italian by default) and amounts stay in euro, Italian format; the details are in the Language service requirements.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:31:06.294Z'
+    ref: STRF-5NFH47
+    constructType: Scenario
+    offset: 7
+    before: '  # Per ora tutto in italiano ed euro.'
+    after: '  # Testi nella lingua scelta (italiano di default), importi sempre in euro.'
     author: Maria230703 <maria.morgese.03@gmail.com>

@@ -1,0 +1,121 @@
+/**********************************************************\
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you. *
+\**********************************************************/
+
+// #begin-template web-applications/caep-v6/src/app/applications/domains/scenarios/states/state.component.scss.ejs
+// @c4-id: 445faae4-ad7e-a1e9-6a88-6ed4024f6dff (state)
+
+.return-page {
+  display: block;
+  color: var(--text);
+}
+
+.title {
+  margin: 0 0 18px;
+  font-size: 2rem;
+}
+
+.page-back {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  min-height: 44px;
+  margin: 0 0 14px;
+  padding: 10px 18px;
+  border: 1.5px solid var(--button-border);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--button-text);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color .15s ease;
+
+  &:hover {
+    background: var(--cream-hover);
+    color: var(--ink);
+  }
+}
+
+.lookup-form {
+  display: grid;
+  gap: 14px;
+  width: 60%;
+  min-width: 280px;
+  max-width: 100%;
+  margin-top: 40px;
+
+  h2 {
+    margin: 0 0 4px;
+    font-size: 1.6rem;
+  }
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field-label {
+  color: var(--muted);
+  font-size: .95rem;
+  font-weight: 700;
+}
+
+input[type='text'],
+input[type='email'] {
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.field-error {
+  margin: 0;
+  color: #b42318;
+}
+
+:host-context(html[data-theme='dark']) .field-error {
+  color: var(--error-text, #ff9b91);
+}
+
+.status-line {
+  margin: 0;
+  font-weight: 700;
+}
+
+.search-button {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 10px;
+  border: 2px solid var(--button-border);
+  border-radius: 16px;
+  background: transparent;
+  color: var(--button-text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background: var(--cream-hover);
+    color: var(--ink);
+  }
+
+  &:disabled {
+    opacity: .6;
+    cursor: wait;
+  }
+}
+
+@media (max-width: 700px) {
+  .lookup-form {
+    width: 100%;
+  }
+}

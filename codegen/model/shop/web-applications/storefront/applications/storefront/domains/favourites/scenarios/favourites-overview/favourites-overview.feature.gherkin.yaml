@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: favourites-overview.feature
-  generatedAt: '2026-12-09T18:33:58.366Z'
+  generatedAt: '2026-12-10T16:18:13.145Z'
   copilotSessionId: a589a6aa335343848b82a3a359873753
 feature:
   id: f33b55df-20a9-4a11-93b9-de76c67d851a
@@ -36,14 +36,16 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T15:33:38.690Z'
+        aiStartedAt: '2026-12-10T15:28:12.766Z'
+        aiEndedAt: '2026-12-10T15:33:38.690Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -73,14 +75,16 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T15:33:38.930Z'
+        aiStartedAt: '2026-12-10T15:28:12.813Z'
+        aiEndedAt: '2026-12-10T15:33:38.930Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -108,14 +112,16 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T15:33:39.053Z'
+        aiStartedAt: '2026-12-10T15:28:12.834Z'
+        aiEndedAt: '2026-12-10T15:33:39.053Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -141,14 +147,16 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T15:33:39.186Z'
+        aiStartedAt: '2026-12-10T15:28:12.859Z'
+        aiEndedAt: '2026-12-10T15:33:39.186Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -171,13 +179,17 @@ feature:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T15:28:12.881Z'
+        aiEndedAt: '2026-12-10T15:33:40.354Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: >-
+          <blocked> Il tocco sul nome apre /catalog/product-detail/product/<slug>, ma la scheda prodotto non è ancora
+          costruita (scaffold): non si può vedere «la pagina del prodotto».
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -200,13 +212,15 @@ feature:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T15:28:12.976Z'
+        aiEndedAt: '2026-12-10T15:33:40.392Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: <blocked> Richiede la scheda prodotto con «← Torna ai preferiti», non ancora costruita.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -230,14 +244,16 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T15:33:39.324Z'
+        aiStartedAt: '2026-12-10T15:28:12.998Z'
+        aiEndedAt: '2026-12-10T15:33:39.324Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -265,14 +281,16 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T15:34:10.973Z'
+        aiStartedAt: '2026-12-10T15:28:13.026Z'
+        aiEndedAt: '2026-12-10T15:34:10.973Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -294,14 +312,16 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T15:33:39.610Z'
+        aiStartedAt: '2026-12-10T15:28:13.062Z'
+        aiEndedAt: '2026-12-10T15:33:39.610Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -310,3 +330,199 @@ feature:
           text: a screen reader reads the add button
         - keyword: Then
           text: its label is "Aggiungi Vaso Duna al carrello"
+    - id: FVRT-OVRV-3VVU3B
+      title: Page structure of the Preferiti page
+      comments:
+        - >-
+          The page is a white rounded panel with shadow holding, top to bottom: the back button, the title "Preferiti",
+          "Aggiungi tutti al carrello" and one card per favourite.
+        - 'Pannello bianco: indietro, titolo, Aggiungi tutti, poi una riga per preferito.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+      metadata:
+        createdAt: '2026-12-10T15:27:43.191Z'
+        updatedAt: '2026-12-10T15:27:43.191Z'
+        aiGeneratedAt: '2026-12-10T15:33:39.736Z'
+        aiStartedAt: '2026-12-10T15:28:13.085Z'
+        aiEndedAt: '2026-12-10T15:33:39.736Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I have "Vaso Duna" among my favourites
+        - keyword: When
+          text: I open the Preferiti page
+        - keyword: Then
+          text: I see a white rounded panel with a soft shadow below the header
+        - keyword: And
+          text: >-
+            inside it, from the top: the outlined button "← Torna al catalogo", the single title "Preferiti" and the
+            outlined button "Aggiungi tutti al carrello"
+        - keyword: And
+          text: >-
+            below them one row card per favourite with its rounded image, its name in bold and its price, the black
+            heart and the "Aggiungi" or "✓ Aggiunto" button on the right
+        - keyword: And
+          text: tapping "← Torna al catalogo" opens the catalogue with the chosen filter still selected
+    - id: FVRT-OVRV-2XP7YN
+      title: Favourites no longer in the catalogue are skipped
+      comments:
+        - >-
+          A saved favourite whose product is no longer in the catalogue is not shown, not counted in the list and not
+          added to the cart.
+        - Un preferito che non esiste più nel catalogo viene saltato.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+      metadata:
+        createdAt: '2026-12-10T15:27:43.191Z'
+        updatedAt: '2026-12-10T15:27:43.191Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T15:28:13.103Z'
+        aiEndedAt: '2026-12-10T15:33:39.879Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: my favourites hold "Vaso Duna" and a product that is no longer in the catalogue
+        - keyword: When
+          text: I open the Preferiti page
+        - keyword: Then
+          text: I see only "Vaso Duna"
+        - keyword: And
+          text: '"Aggiungi tutti al carrello" considers only "Vaso Duna"'
+        - keyword: And
+          text: if no favourite is left in the catalogue I see the "No favourites" message
+    - id: FVRT-OVRV-5XWQYM
+      title: Loading and error of the products on the Preferiti page
+      comments:
+        - >-
+          While the products load a loading message is shown; if loading fails an error message with the "Riprova"
+          button appears, as in the catalogue, and Riprova loads them again.
+        - Caricamento ed errore come nel catalogo, con Riprova.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+      metadata:
+        createdAt: '2026-12-10T15:27:43.191Z'
+        updatedAt: '2026-12-10T15:27:43.191Z'
+        aiGeneratedAt: '2026-12-10T15:34:11.163Z'
+        aiStartedAt: '2026-12-10T15:28:13.121Z'
+        aiEndedAt: '2026-12-10T15:34:11.163Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I have favourites and the products are still loading
+        - keyword: When
+          text: I open the Preferiti page
+        - keyword: Then
+          text: I see the loading message instead of the list
+        - keyword: And
+          text: >-
+            when loading fails I see the same error message and the "Riprova" button as in the catalogue, and neither
+            the empty message nor "Aggiungi tutti al carrello"
+        - keyword: And
+          text: tapping "Riprova" loads the products again and shows the list when it succeeds
+    - id: FVRT-OVRV-977XFQ
+      title: The heart on the list is accessible
+      comments:
+        - >-
+          The heart on each row is a button named "Rimuovi <name> dai preferiti" with aria-pressed true; with the add
+          button, the back button and "Aggiungi tutti" it has a touch area of at least 44 by 44 pixels.
+        - Cuore con nome completo, aria-pressed e area da 44 pixel.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+      metadata:
+        createdAt: '2026-12-10T15:27:43.191Z'
+        updatedAt: '2026-12-10T15:27:43.191Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T15:28:13.143Z'
+        aiEndedAt: '2026-12-10T15:33:40.321Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Etichetta, aria-pressed e aree da 44 px verificati (test e dal vivo); la frase «ogni testo è
+          tradotto con la lingua del sito» dipende dal cambio lingua, non ancora implementato.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the Preferiti page with "Vaso Duna" among the favourites
+        - keyword: When
+          text: a screen reader reads the heart of "Vaso Duna"
+        - keyword: Then
+          text: its label is "Rimuovi Vaso Duna dai preferiti" and it is announced as pressed
+        - keyword: And
+          text: >-
+            the heart, the add button, the back button and "Aggiungi tutti al carrello" are real buttons of at least 44
+            pixels in height and width
+        - keyword: And
+          text: every text of the page, including the labels, is translated with the site language
+    - id: FVRT-OVRV-2TC9QW
+      title: The Preferiti page footer shows both return links
+      comments:
+        - >-
+          Under the panel, after a thin line, the footer of the Preferiti page shows the links "Resi e recesso" and
+          "Richiedi un reso", without the purpose sentence.
+        - Sotto il pannello i due link dei resi, senza l'avviso sullo scopo.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-35G6TP)
+        - wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+      metadata:
+        createdAt: '2026-12-10T15:27:43.191Z'
+        updatedAt: '2026-12-10T15:27:43.191Z'
+        aiGeneratedAt: '2026-12-10T15:33:40.140Z'
+        aiStartedAt: '2026-12-10T15:28:13.168Z'
+        aiEndedAt: '2026-12-10T15:33:40.140Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the Preferiti page
+        - keyword: When
+          text: I look under the panel
+        - keyword: Then
+          text: I see a thin line and below it the links "Resi e recesso" and "Richiedi un reso" centred
+        - keyword: And
+          text: the purpose sentence of the home page is not shown

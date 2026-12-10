@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: browse-catalog.feature
-  generatedAt: '2026-12-09T18:33:59.769Z'
+  generatedAt: '2026-12-10T10:28:21.089Z'
   copilotSessionId: 5871d38ce7de132c95d9df27fc965d61
 feature:
   id: 6e2e2842-6795-4e64-9ef6-1a693d2b60b0
@@ -27,10 +27,10 @@ feature:
     - c4-related(cef0354c-df22-1d73-525c-997ad43614df)
   scenarios:
     - id: CTLG-BRWS-CTLG-8EWAEE
-      title: See all products
+      title: See all products in the catalogue order
       comments:
-        - The Scopri page shows one card per catalogue product with image, name, price, "Aggiungi" and a heart.
-        - Scopri mostra tutti i 6 articoli, ognuno con foto, prezzo, Aggiungi e cuore.
+        - Scopri shows the title and one card per catalogue product, in the Catalog featured order.
+        - Scopri mostra il titolo e i 6 articoli nell'ordine del catalogo.
       type: scenario
       tags:
         - functional
@@ -38,15 +38,17 @@ feature:
         - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
       metadata:
         createdAt: '2026-12-03T15:17:31.653Z'
-        updatedAt: '2026-12-03T15:17:31.653Z'
+        updatedAt: '2026-12-10T09:23:57.603Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.666Z'
+        aiEndedAt: '2026-12-10T09:44:07.071Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -54,14 +56,18 @@ feature:
         - keyword: When
           text: I open the Scopri page
         - keyword: Then
-          text: I see 6 products
+          text: I see the title "Scopri" above the products
         - keyword: And
-          text: each card shows its image, name, price in euro, the button "Aggiungi" and a heart
+          text: >-
+            I see 6 product cards in the Catalog order: "Lampada Lume", "Specchio Orbita", "Portavaso Trama", "Vaso
+            Duna", "Candela Vaniglia", "Cornice Atelier"
+        - keyword: And
+          text: the filter "Tutti" is selected
     - id: CTLG-BRWS-CTLG-46UA9Y
       title: Filter by category
       comments:
-        - Choosing a category shows only its products and "Tutti" shows them all again.
-        - 'Scelgo la categoria: Cornici ne mostra 1.'
+        - Four chips Tutti, Arredo, Oggettistica, Cornici; the chosen one is bold and only its products show.
+        - Quattro chip; quello scelto è in grassetto e mostra solo i suoi articoli.
       type: scenarioOutline
       tags:
         - functional
@@ -69,22 +75,26 @@ feature:
         - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
       metadata:
         createdAt: '2026-12-03T15:17:31.653Z'
-        updatedAt: '2026-12-03T15:17:31.713Z'
+        updatedAt: '2026-12-10T09:23:57.696Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.677Z'
+        aiEndedAt: '2026-12-10T09:44:07.216Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the shop has 6 products and I am on the Scopri page
         - keyword: When
-          text: I choose the category "<category>"
+          text: I choose the filter "<category>"
         - keyword: Then
+          text: the chip "<category>" is selected and shown in bold, the others are not
+        - keyword: And
           text: I see <count> products
         - keyword: __raw__
           text: 'Examples:'
@@ -112,13 +122,15 @@ feature:
         createdAt: '2026-12-03T15:17:31.653Z'
         updatedAt: '2026-12-03T15:17:31.653Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.686Z'
+        aiEndedAt: '2026-12-10T09:44:07.409Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -130,24 +142,30 @@ feature:
     - id: CTLG-BRWS-CTLG-7TQ9AK
       title: Heart on a card
       comments:
-        - Tapping the heart of a card makes it active, black without a tick, and adds the product to favourites.
-        - 'Tocco il cuore sulla card: diventa attivo, nero pece senza spunta.'
+        - >-
+          The heart on a card toggles the product in the favourites and the header count follows (cites FVRT-STT-84FR7Y,
+          FVRT-STT-6CYGXU).
+        - Il cuore sulla card aggiunge o toglie dai preferiti e il numero in testata si aggiorna.
       type: scenario
       tags:
+        - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
         - functional
         - c4-component
-        - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
+        - traces(FVRT-STT-84FR7Y)
+        - traces(FVRT-STT-6CYGXU)
       metadata:
         createdAt: '2026-12-03T15:17:31.653Z'
-        updatedAt: '2026-12-03T15:17:31.653Z'
+        updatedAt: '2026-12-10T09:23:57.744Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.719Z'
+        aiEndedAt: '2026-12-10T09:44:07.521Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -155,30 +173,40 @@ feature:
         - keyword: When
           text: I tap the heart of "Vaso Duna"
         - keyword: Then
-          text: the heart of "Vaso Duna" is active
+          text: '"Vaso Duna" is added to the favourites'
         - keyword: And
-          text: the heart is pitch black without a tick
+          text: the heart of "Vaso Duna" is active, pitch black without a tick
+        - keyword: And
+          text: the count dot in the header shows 1
+        - keyword: And
+          text: tapping the heart again removes it from the favourites and the heart is no longer active
     - id: CTLG-BRWS-CTLG-3FB7KA
       title: Add to cart from a card
       comments:
-        - '"Aggiungi" on a card puts the product in the cart and the card then shows "Aggiunto".'
-        - Aggiungi sulla card mette nel carrello e diventa Aggiunto.
+        - >-
+          "Aggiungi" on a card puts the product in the browser cart and the button becomes the cream "Aggiunto" with a
+          check (the "Aggiunto al carrello / Vedi carrello" confirmation is CART-STT-389BX9).
+        - Aggiungi mette nel carrello e diventa Aggiunto crema con la spunta; la conferma è già in CART-STT-389BX9.
       type: scenario
       tags:
+        - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
         - functional
         - c4-component
-        - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
+        - traces(CART-STT-389BX9)
+        - traces(CART-STT-3M5BW4)
       metadata:
         createdAt: '2026-12-03T15:17:31.653Z'
-        updatedAt: '2026-12-03T15:17:31.653Z'
+        updatedAt: '2026-12-10T09:23:57.854Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.740Z'
+        aiEndedAt: '2026-12-10T09:44:07.694Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -186,9 +214,11 @@ feature:
         - keyword: When
           text: I tap "Aggiungi" on "Lampada Lume"
         - keyword: Then
-          text: the cart holds 1 "Lampada Lume"
+          text: the cart holds 1 "Lampada Lume" at 89,00 euro, kept in the browser cart
         - keyword: And
-          text: the button of "Lampada Lume" shows "Aggiunto"
+          text: the button of "Lampada Lume" turns cream and reads "Aggiunto" with a check
+        - keyword: And
+          text: the cart count in the header shows 1
         - keyword: And
           text: the other cards keep "Aggiungi"
     - id: CTLG-BRWS-CTLG-9X3JGH
@@ -206,14 +236,16 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:17:31.653Z'
         updatedAt: '2026-12-03T15:17:31.653Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiGeneratedAt: '2026-12-10T09:52:11.646Z'
+        aiStartedAt: '2026-12-10T09:25:20.750Z'
+        aiEndedAt: '2026-12-10T09:52:11.646Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -224,3 +256,149 @@ feature:
           text: I see an error message instead of products
         - keyword: And
           text: I can retry loading
+    - id: CTLG-BRWS-CTLG-7QYPVD
+      title: Each card shows image, badge, name, description and price
+      comments:
+        - >-
+          Every card shows the product image, its badge, name, description and price formatted like "34,00 €", then
+          "Aggiungi" and a heart.
+        - 'Ogni card: foto, badge, nome, descrizione, prezzo tipo "34,00 €", Aggiungi e cuore.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
+      metadata:
+        createdAt: '2026-12-10T09:24:07.254Z'
+        updatedAt: '2026-12-10T09:24:07.275Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.760Z'
+        aiEndedAt: '2026-12-10T09:44:07.820Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page
+        - keyword: When
+          text: I look at the card of "<name>"
+        - keyword: Then
+          text: >-
+            it shows the first image of the product, the badge "<badge>", the name, the description "<description>" and
+            the price "<price>"
+        - keyword: And
+          text: it shows the button "Aggiungi" and a heart button
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | badge | description | price |'
+        - keyword: __raw__
+          text: '| Lampada Lume | Design | Paralume in lino e base in metallo. Luce calda e diffusa. | 89,00 € |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | Novità | Specchio tondo con bordo sottile in metallo. | 119,00 € |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | Artigianale | Intreccio in rattan naturale con fondo impermeabile. | 45,00 € |'
+        - keyword: __raw__
+          text: '| Vaso Duna | Naturale | Ceramica smaltata a mano con finitura opaca. | 34,00 € |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | Profumata | Cera vegetale in vasetto di vetro riutilizzabile. | 22,00 € |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | Elegante | Profilo in plastica con vetro antiriflesso. | 29,00 € |'
+    - id: CTLG-BRWS-CTLG-956ETM
+      title: Sort the products with Ordina per
+      comments:
+        - >-
+          The "Ordina per" select offers In evidenza, Prezzo: basso - alto, Prezzo: alto - basso and Nome, and reorders
+          the visible products.
+        - Il menu "Ordina per" riordina gli articoli visibili.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
+      metadata:
+        createdAt: '2026-12-10T09:24:07.254Z'
+        updatedAt: '2026-12-10T09:24:07.275Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.768Z'
+        aiEndedAt: '2026-12-10T09:44:07.932Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: >-
+            I am on the Scopri page with the filter "Tutti" and the select "Ordina per" offers "In evidenza", "Prezzo:
+            basso - alto", "Prezzo: alto - basso" and "Nome", with "In evidenza" selected at first
+        - keyword: When
+          text: I choose "<sort>"
+        - keyword: Then
+          text: 'I see the products in this order: <order>'
+        - keyword: And
+          text: a chosen filter still limits the products shown
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| sort | order |'
+        - keyword: __raw__
+          text: >-
+            | In evidenza | Lampada Lume, Specchio Orbita, Portavaso Trama, Vaso Duna, Candela Vaniglia, Cornice Atelier
+            |
+        - keyword: __raw__
+          text: >-
+            | Prezzo: basso - alto | Candela Vaniglia, Cornice Atelier, Vaso Duna, Portavaso Trama, Lampada Lume,
+            Specchio Orbita |
+        - keyword: __raw__
+          text: >-
+            | Prezzo: alto - basso | Specchio Orbita, Lampada Lume, Portavaso Trama, Vaso Duna, Cornice Atelier, Candela
+            Vaniglia |
+        - keyword: __raw__
+          text: '| Nome | Candela Vaniglia, Cornice Atelier, Lampada Lume, Portavaso Trama, Specchio Orbita, Vaso Duna |'
+    - id: CTLG-BRWS-CTLG-5EWA87
+      title: A second tap on Aggiunto removes the product
+      comments:
+        - >-
+          Tapping the cream "Aggiunto" button of a card again takes the product out of the cart and restores "Aggiungi"
+          (cites CART-STT-9SRGSD).
+        - 'Secondo tocco su Aggiunto: lo tolgo dal carrello e torna Aggiungi.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(CART-STT-9SRGSD)
+        - wiki(entity-fc64e2c7-19aa-903e-9861-c5e37709d392)
+      metadata:
+        createdAt: '2026-12-10T09:24:07.254Z'
+        updatedAt: '2026-12-10T09:24:07.254Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.778Z'
+        aiEndedAt: '2026-12-10T09:44:08.077Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page and "Lampada Lume" is in the cart
+        - keyword: When
+          text: I tap "Aggiunto" on "Lampada Lume"
+        - keyword: Then
+          text: '"Lampada Lume" is no longer in the cart'
+        - keyword: And
+          text: its button reads "Aggiungi" again
+        - keyword: And
+          text: the cart count in the header goes down by its quantity

@@ -8,3 +8,231 @@
 
 // #begin-template web-applications/caep-v6/src/app/applications/domains/scenarios/states/state.component.scss.ejs
 // @c4-id: 9145cfb6-b851-7c1a-28ec-da3e0ebec510 (state)
+
+.payment-page {
+  display: grid;
+  gap: 18px;
+  color: var(--text);
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+.page-back,
+.outline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1.5px solid var(--button-border);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--button-text);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color .15s ease;
+
+  &:hover:not(:disabled) {
+    background: var(--cream-hover);
+    color: var(--ink);
+  }
+}
+
+.page-back {
+  margin: 0 0 4px;
+}
+
+.card {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 16px 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--panel);
+
+  h2 {
+    margin: 0 0 2px;
+    font-size: 1.6rem;
+  }
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 1.05rem;
+}
+
+.total-row {
+  margin-top: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.message {
+  margin: 0;
+  color: var(--muted);
+}
+
+.message-error {
+  p {
+    margin: 0 0 10px;
+    font-weight: 700;
+  }
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field-label {
+  color: var(--muted);
+  font-size: .95rem;
+  font-weight: 700;
+}
+
+input[type='text'],
+input[type='email'],
+input[type='tel'],
+input[type='password'],
+select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 1rem;
+
+  &::placeholder {
+    color: var(--muted);
+    opacity: .7;
+  }
+}
+
+.coupon-entry {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px;
+  align-items: center;
+
+  input {
+    min-height: 52px;
+  }
+}
+
+.coupon-applied {
+  margin: 0;
+  font-weight: 700;
+}
+
+.coupon-remove {
+  margin-top: 0;
+}
+
+.phone-fields {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) 2fr;
+  gap: 8px;
+}
+
+.field-error,
+.request-error {
+  margin: 0;
+  color: #b42318;
+}
+
+:host-context(html[data-theme='dark']) .field-error,
+:host-context(html[data-theme='dark']) .request-error {
+  color: var(--error-text, #ff9b91);
+}
+
+.methods {
+  padding: 8px 16px 12px;
+
+  legend {
+    padding: 0 6px;
+    font-size: 1.6rem;
+    font-weight: 700;
+  }
+}
+
+.method {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 64px;
+  font-weight: 700;
+
+  input {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    accent-color: var(--ink);
+  }
+}
+
+.card-fields legend {
+  padding: 0 4px;
+  font-weight: 700;
+}
+
+.note {
+  margin: 0;
+}
+
+.returns-row {
+  margin: 4px 0 0;
+}
+
+.returns-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: underline;
+}
+
+.payment-form {
+  display: grid;
+  gap: 18px;
+}
+
+.confirm-button {
+  width: 100%;
+  min-height: 52px;
+  border: 2px solid var(--button-border);
+  border-radius: 16px;
+  background: transparent;
+  color: var(--button-text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background: var(--cream-hover);
+    color: var(--ink);
+  }
+
+  &:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+  }
+}
+
+@media (max-width: 640px) {
+  .coupon-entry,
+  .phone-fields {
+    grid-template-columns: 1fr;
+  }
+}

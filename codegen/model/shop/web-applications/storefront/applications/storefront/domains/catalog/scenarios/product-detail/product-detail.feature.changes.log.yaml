@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-detail.feature
-  updatedAt: '2026-12-09T18:34:00.120Z'
+  updatedAt: '2026-12-10T16:18:13.425Z'
 changes:
   - changedAt: '2026-12-03T15:17:32.191Z'
     ref: CTLG-PRDC-DTL-9S33AH
@@ -14,34 +14,6 @@ changes:
     ref: CTLG-PRDC-DTL-69R8ZY
     constructType: Scenario
     offset: 7
-    before: ''
-    after: null
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-03T15:17:32.191Z'
-    ref: CTLG-PRDC-DTL-4ABQNA
-    constructType: Scenario
-    offset: 6
-    before: ''
-    after: null
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-03T15:17:32.191Z'
-    ref: CTLG-PRDC-DTL-6ARR7K
-    constructType: Scenario
-    offset: 6
-    before: ''
-    after: null
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-03T15:17:32.191Z'
-    ref: CTLG-PRDC-DTL-7Q8ZWM
-    constructType: Scenario
-    offset: 5
-    before: ''
-    after: null
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-03T15:17:32.191Z'
-    ref: CTLG-PRDC-DTL-9RHQCA
-    constructType: Scenario
-    offset: 6
     before: ''
     after: null
     author: Maria230703 <maria.morgese.03@gmail.com>
@@ -101,45 +73,629 @@ changes:
     before: '  @id(CTLG-PRDC-DTL-4GKM3W) @functional @c4-component'
     after: '  @id(CTLG-PRDC-DTL-4GKM3W) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
     author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:33:59.986Z'
-    ref: CTLG-PRDC-DTL-4ABQNA
+  - changedAt: '2026-12-10T10:29:54.847Z'
+    ref: CTLG-PRDC-DTL-9S33AH
     constructType: Scenario
-    offset: 0
-    before: '  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component'
-    after: '  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    offset: 4
+    before: '    Then I see the page with name "<name>", price <price> euro and description "<description>"'
+    after: '    Then the page is read from the Catalog by the product slug and I see the name "<name>", the price <price> euro in the Italian format (for example 22,00 €) and the description "<description>"'
     author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:34:00.013Z'
-    ref: CTLG-PRDC-DTL-6ARR7K
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component'
-    after: '  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+  - changedAt: '2026-12-10T10:29:54.880Z'
+    ref: feature:product-page-with-image-gallery
+    constructType: Feature
+    offset: 10
+    before: '  # The page shows the product name, price and description from the Catalog.'
+    after: '  # The page shows the product name, price and description read from the Catalog by slug; the price is in the Italian euro format.'
     author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:34:00.043Z'
-    ref: CTLG-PRDC-DTL-7Q8ZWM
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component'
-    after: '  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+  - changedAt: '2026-12-10T10:29:54.880Z'
+    ref: feature:product-page-with-image-gallery
+    constructType: Feature
+    offset: 11
+    before: '  # Apro un articolo e vedo nome, prezzo e descrizione.'
+    after: '  # Apro un articolo e vedo nome, prezzo (22,00 €) e descrizione, presi dal catalogo.'
     author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:34:00.070Z'
-    ref: CTLG-PRDC-DTL-9RHQCA
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
     constructType: Scenario
-    offset: 0
-    before: '  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component'
-    after: '  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    offset: 4
+    before: '    Then I see "Dimensioni": "<dimensions>"'
+    after: '    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:"'
     author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:34:00.096Z'
-    ref: CTLG-PRDC-DTL-48FXTE
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
     constructType: Scenario
-    offset: 0
-    before: '  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component'
-    after: '  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    offset: 5
+    before: '    And I see "Materiali": "<materials>"'
+    after: '    And each row is its label in bold followed by its value in muted text'
     author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:34:00.120Z'
-    ref: CTLG-PRDC-DTL-8DNBUA
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 6
+    before: '    And I see "Provenienza": "Made in Italy"'
+    after: '    And Descrizione is "<description>", Materiali "<materials>", Dimensioni "<dimensions>" and Provenienza "Made in Italy"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And the rows are at the bottom of the right column, below "Aggiungi" and the heart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 9
+    before: '    | name | dimensions | materials |'
+    after: '      | name | description | materials | dimensions |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 10
+    before: '    | Lampada Lume | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | lino, metallo, porta lampadina in acciaio inox |'
+    after: '      | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 11
+    before: '    | Vaso Duna | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | ceramica smaltata |'
+    after: '      | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 12
+    before: '    | Cornice Atelier | 40 x 60 cm | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio |'
+    after: '      | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.924Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '      | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.989Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 9
+    before: '      | name | description | materials | dimensions |'
+    after: '    | name | description | materials | dimensions |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.989Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 10
+    before: '      | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    after: '    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.989Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 11
+    before: '      | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    after: '    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.989Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 12
+    before: '      | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    after: '    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:54.989Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 13
+    before: '      | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    after: '    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.024Z'
+    ref: CTLG-PRDC-DTL-9S33AH
+    constructType: Scenario
+    offset: 15
+    before: '  # The information block lists Dimensioni, Materiali, Provenienza and, where it exists, Colore.'
+    after: '  # The information rows are Descrizione, Materiali, Dimensioni and Provenienza: bold label, muted value, values from the Catalog.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.024Z'
+    ref: CTLG-PRDC-DTL-9S33AH
+    constructType: Scenario
+    offset: 16
+    before: '  # Le informazioni: Dimensioni, Materiali, Provenienza e a volte Colore.'
+    after: '  # Le informazioni: etichetta in grassetto e valore in grigio, nell''ordine del prototipo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.056Z'
+    ref: CTLG-PRDC-DTL-3FFCKK
+    constructType: Scenario
+    offset: 5
+    before: '    And right below the price are "Aggiungi" and the heart'
+    after: '    And right below the price is the link "Reso gratuito entro 14 giorni"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.056Z'
+    ref: CTLG-PRDC-DTL-3FFCKK
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And right below the link are "Aggiungi" and the heart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.090Z'
+    ref: CTLG-PRDC-DTL-38EEGF
+    constructType: Scenario
+    offset: 8
+    before: '  # Below the title come the price, then "Aggiungi" (or "Aggiunto") with the heart, and the information last.'
+    after: '  # Below the title come the price, the free-returns link, then "Aggiungi" (or "Aggiunto") with the heart, and the information last.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.090Z'
+    ref: CTLG-PRDC-DTL-38EEGF
+    constructType: Scenario
+    offset: 9
+    before: '  # Titolo, prezzo, Aggiungi col cuore, e poi le informazioni.'
+    after: '  # Titolo, prezzo, link del reso, Aggiungi col cuore, e poi le informazioni.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.118Z'
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 3
+    before: '    When I open its page'
+    after: '    When I open the address of its page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.118Z'
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see a message that the product was not found'
+    after: '    Then the page shows the message "Articolo non trovato" in place of the product, without gallery, price, "Aggiungi", heart or information rows'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.118Z'
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 5
+    before: '    And I can go back to the catalogue'
+    after: '    And the button "← Torna al catalogo" is still there and takes me to the Scopri page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.118Z'
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the header, top bar and footer are shown as on every page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.168Z'
+    ref: CTLG-PRDC-DTL-88UNEJ
+    constructType: Scenario
+    offset: 6
+    before: '  # A page for a slug the Catalog does not know shows a not-found message with a way back to the catalogue.'
+    after: '  # A slug the Catalog does not know shows "Articolo non trovato" and the back button, nothing else of the product.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.168Z'
+    ref: CTLG-PRDC-DTL-88UNEJ
+    constructType: Scenario
+    offset: 7
+    before: '  # Un articolo che non esiste: messaggio e link al catalogo.'
+    after: '  # Articolo che non esiste: messaggio "Articolo non trovato" e il pulsante per tornare al catalogo.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # The "Reso gratuito entro 14 giorni" link is shown on every product page but does nothing yet; later it opens "Resi e recesso".'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # Il link del reso gratuito c''è ma per ora non porta da nessuna parte; poi aprirà Resi e recesso.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
     constructType: Scenario
     offset: 0
-    before: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component'
-    after: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-37BJAX) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: The free-returns link under the price is inert for now'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the page of "Candela Vaniglia"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I look right below the price'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I read "Reso gratuito entro 14 giorni" as an underlined link in the text colour'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And in this release tapping it changes nothing and I stay on the product page, because the returns pages are a later block'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And when those pages exist the link will open the page "Resi e recesso"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # The product page button adds to and removes from the cart and always shows the cart''s state; the cart rules are in the cart state requirements.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # Aggiungi/Aggiunto sulla scheda segue il carrello, come altrove.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-34MZ43) @functional @c4-component @traces(CART-STT-389BX9) @traces(CART-STT-9SRGSD)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Aggiungi and Aggiunto follow the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the page of "Candela Vaniglia" and it is not in the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I tap "Aggiungi"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the product is added to the cart and the button shows a tick and "Aggiunto"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the cart count in the header grows by 1'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And when I tap "Aggiunto" the product leaves the cart and the button reads "Aggiungi" again'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And opening the page of a product that is already in the cart shows "Aggiunto"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # The heart on the product page saves and removes the product from the favourites and reflects their state; the rules are in the favourites state requirements.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '  # Il cuore della scheda salva e toglie dai preferiti, come altrove.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-2ZGCPP) @functional @c4-component @traces(FVRT-STT-84FR7Y) @traces(FVRT-STT-6CYGXU)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: The heart follows the favourites'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the page of "Candela Vaniglia" and it is not a favourite'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I tap the heart next to "Aggiungi"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the product is a favourite and the heart is active'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the favourites count in the header changes immediately'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And when I tap the heart again the product is no longer a favourite'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And opening the page of a favourite product shows the active heart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # "Colore:" is shown only when the Catalog gives the product a colour (only Vaso Duna).'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '  # Il Colore compare solo se l''articolo ce l''ha: per ora solo il Vaso Duna.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-9GYCWP) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: The colour row appears only for products that have a colour'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the page of "Vaso Duna"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I read the product information'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see the row "Colore:" with "bianco latte e arancione", between "Dimensioni:" and "Provenienza:"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And on the page of "Candela Vaniglia", which has no colour, there is no "Colore:" row'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:29:55.189Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T10:36:25.651Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-9S33AH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.763Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.834Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-5NH7E7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:25.895Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-6MNHRZ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.000Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-38EEGF
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.063Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-3FFCKK
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.163Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-88UNEJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.222Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.267Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.301Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.330Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T10:36:26.470Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:18:13.350Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-37BJAX) @functional @c4-component'
+    after: '  @id(CTLG-PRDC-DTL-37BJAX) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.377Z'
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-34MZ43) @functional @c4-component @traces(CART-STT-389BX9) @traces(CART-STT-9SRGSD)'
+    after: '  @id(CTLG-PRDC-DTL-34MZ43) @functional @c4-component @traces(CART-STT-389BX9) @traces(CART-STT-9SRGSD) @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.404Z'
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-2ZGCPP) @functional @c4-component @traces(FVRT-STT-84FR7Y) @traces(FVRT-STT-6CYGXU)'
+    after: '  @id(CTLG-PRDC-DTL-2ZGCPP) @functional @c4-component @traces(FVRT-STT-84FR7Y) @traces(FVRT-STT-6CYGXU) @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.425Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CTLG-PRDC-DTL-9GYCWP) @functional @c4-component'
+    after: '  @id(CTLG-PRDC-DTL-9GYCWP) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
     author: Maria230703 <maria.morgese.03@gmail.com>

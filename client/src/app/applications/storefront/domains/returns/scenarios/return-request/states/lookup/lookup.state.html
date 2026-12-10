@@ -1,0 +1,48 @@
+<!-- ******************************************************
+ * Automatically produced by CA code generator            *
+ *                                                        *
+ * IMPORTANT NOTE:                                        *
+ *                                                        *
+ * Auto generated file. This file CAN be modified by you  *
+ * Only in the custom zone.                               *
+******************************************************* -->
+
+<!-- #begin-template web-applications/caep-v6/src/app/applications/domains/scenarios/states/state.component.html.ejs
+@c4-id: 445faae4-ad7e-a1e9-6a88-6ed4024f6dff (state)-->
+  <!--  <custom:ui>-->
+  <section class="return-page">
+    <button type="button" class="page-back" data-test="back" (click)="onBack()">← Torna al catalogo</button>
+    <h1 class="title" data-test="title">Richiedi un reso</h1>
+    <storefront-steps-tracker [steps]="steps" [current]="0" ariaLabel="Passi del reso" />
+
+    <form class="lookup-form" novalidate [attr.aria-busy]="busy()" (submit)="onSearch($event)">
+      <h2>Trova l'ordine</h2>
+      <div class="field">
+        <label class="field-label" for="return-order-number">Numero d'ordine</label>
+        <input id="return-order-number" name="orderNumber" type="text" autocomplete="off" data-test="order-number"
+          [attr.aria-invalid]="errors().orderNumber || pairInvalid() ? 'true' : null"
+          [attr.aria-describedby]="errors().orderNumber ? 'return-order-number-error' : pairInvalid() ? 'return-form-message' : null"
+          [value]="orderNumber()" (input)="onType('orderNumber', $any($event.target).value)" />
+        <p class="field-error" id="return-order-number-error" role="alert" data-test="error-order-number" [hidden]="!errors().orderNumber">{{ errors().orderNumber }}</p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="return-email">Email</label>
+        <input id="return-email" name="email" type="email" inputmode="email" autocomplete="email" data-test="email"
+          [attr.aria-invalid]="errors().email || pairInvalid() ? 'true' : null"
+          [attr.aria-describedby]="errors().email ? 'return-email-error' : pairInvalid() ? 'return-form-message' : null"
+          [value]="email()" (input)="onType('email', $any($event.target).value)" />
+        <p class="field-error" id="return-email-error" role="alert" data-test="error-email" [hidden]="!errors().email">{{ errors().email }}</p>
+      </div>
+      @if (formMessage()) {
+        <p class="field-error" id="return-form-message" role="alert" data-test="form-message">{{ formMessage() }}</p>
+      }
+      @if (statusLine()) {
+        <p class="status-line" role="status" data-test="status">{{ statusLine() }}</p>
+      }
+      <button type="submit" class="search-button" data-test="search" [disabled]="busy()">{{ label() }}</button>
+      @if (canContinue()) {
+        <button type="button" class="search-button" data-test="continue" (click)="onContinue()">Continua</button>
+      }
+    </form>
+  </section>
+  <!--  </custom:ui>-->

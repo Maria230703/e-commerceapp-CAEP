@@ -1,0 +1,300 @@
+version: 1
+document:
+  sourceFeature: returns-info.feature
+  generatedAt: '2026-12-10T17:07:44.919Z'
+  copilotSessionId: 25dba15d696524ecb6045fcbb0de76be
+feature:
+  id: 9a3f3d1c-492b-4327-b9be-c8e38b0d6dbd
+  createdAt: '2026-12-10T17:07:44.900Z'
+  updatedAt: '2026-12-10T17:07:44.901Z'
+  title: 'Resi e recesso: information page'
+  description:
+    - As a customer
+    - I want read how returns and withdrawal work and reach the return form
+    - So that I buy knowing the 14-day term, the free return and what cannot be returned
+  comments:
+    - The simulated returns rules page of the shop, with the way to the return form.
+    - La pagina con le regole dei resi (simulati) e il pulsante per richiedere il reso.
+  tags:
+    - c4-id:f26cdd57-7702-27f0-4bbe-84be19eb550b
+    - c4-related(9d3405d9-6091-b14e-dc36-d3c2f62c5199)
+    - c4-related(9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e)
+  scenarios:
+    - id: RTRN-INFO-4P66VA
+      title: The page has a panel, one back button, one title and five sections
+      comments:
+        - >-
+          The Resi e recesso page is a white rounded panel with the back button, the single title, the five rule
+          sections in order and the prototype notice last.
+        - 'Pannello bianco come le altre pagine: ritorno, titolo, le cinque sezioni e in fondo l''avviso del prototipo.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-6CV63V)
+        - traces(LYT-HDR-AND-LYT-9P8YU2)
+      metadata:
+        createdAt: '2026-12-10T17:07:44.900Z'
+        updatedAt: '2026-12-10T17:07:44.900Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:27.066Z'
+        aiEndedAt: '2026-12-10T17:17:39.064Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Verificato dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test
+          automatico lo cita: il progetto non ha un test di componente per le pagine di stato. Decidere se aggiungere un
+          banco di prova per i componenti di stato.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the page "Resi e recesso"
+        - keyword: When
+          text: I look at the page
+        - keyword: Then
+          text: I see a white rounded panel like the other pages of the site
+        - keyword: And
+          text: at the top of the panel I see one back button in secondary (outlined) style, "← Torna al catalogo"
+        - keyword: And
+          text: below it I see the single main title "Resi e recesso"
+        - keyword: And
+          text: >-
+            below it I see the sections, each with its own heading, in this order: "Termine per il reso", "Come
+            richiedere il reso", "Cornici personalizzate", "Spese di restituzione", "Rimborso"
+        - keyword: And
+          text: 'the notice "Prototipo di tirocinio: nessun reso reale" closes the panel in a beige box, marked as a note'
+    - id: RTRN-INFO-9Z5N9X
+      title: The back button returns to the catalogue
+      comments:
+        - '"← Torna al catalogo" on the returns page opens the catalogue.'
+        - Il pulsante di ritorno porta al catalogo.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-6CV63V)
+      metadata:
+        createdAt: '2026-12-10T17:07:44.900Z'
+        updatedAt: '2026-12-10T17:07:44.900Z'
+        aiGeneratedAt: '2026-12-10T17:17:38.585Z'
+        aiStartedAt: '2026-12-10T17:10:27.101Z'
+        aiEndedAt: '2026-12-10T17:17:38.585Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the page "Resi e recesso"
+        - keyword: When
+          text: I tap "← Torna al catalogo"
+        - keyword: Then
+          text: I am on the catalogue page ("Scopri")
+    - id: RTRN-INFO-8V5PAB
+      title: The Richiedi un reso button opens the return form
+      comments:
+        - The "Richiedi un reso" button under "Come richiedere il reso" opens the return form at its first step.
+        - Il pulsante sotto "Come richiedere il reso" apre il modulo, al primo passo.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-2EQ783)
+      metadata:
+        createdAt: '2026-12-10T17:07:44.900Z'
+        updatedAt: '2026-12-10T17:07:44.900Z'
+        aiGeneratedAt: '2026-12-10T17:16:38.789Z'
+        aiStartedAt: '2026-12-10T17:10:27.120Z'
+        aiEndedAt: '2026-12-10T17:16:38.789Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the page "Resi e recesso"
+        - keyword: When
+          text: I look at the section "Come richiedere il reso"
+        - keyword: Then
+          text: below its paragraph I see "Richiedi un reso" in secondary (outlined) style
+        - keyword: And
+          text: tapping it opens the page "Richiedi un reso" at the step "Trova l'ordine"
+    - id: RTRN-INFO-9E45R4
+      title: The footer of the page shows the Resi e recesso link
+      comments:
+        - >-
+          Under the panel the footer shows only "Resi e recesso": the request link is already in the page, and the
+          purpose sentence is not shown.
+        - 'In fondo solo il link "Resi e recesso": quello per richiedere il reso è già nella pagina.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-4N49KU)
+        - traces(LYT-HDR-AND-LYT-35G6TP)
+      metadata:
+        createdAt: '2026-12-10T17:07:44.900Z'
+        updatedAt: '2026-12-10T17:07:44.900Z'
+        aiGeneratedAt: '2026-12-10T17:16:38.948Z'
+        aiStartedAt: '2026-12-10T17:10:27.139Z'
+        aiEndedAt: '2026-12-10T17:16:38.948Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the page "Resi e recesso"
+        - keyword: When
+          text: I look under the panel
+        - keyword: Then
+          text: I see a thin line and below it the link "Resi e recesso"
+        - keyword: And
+          text: the link "Richiedi un reso" is not in the footer, because the page already has its button
+        - keyword: And
+          text: the purpose sentence of the home page is not shown
+    - id: RTRN-INFO-3XUEWW
+      title: The page is readable with a keyboard and a screen reader
+      comments:
+        - One h1, h2 sections in order, real buttons or links of at least 44 pixels, and the notice announced as a note.
+        - Un solo h1, sezioni con h2, pulsanti veri da 44 pixel, avviso come nota.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-7YBETJ)
+      metadata:
+        createdAt: '2026-12-10T17:07:44.900Z'
+        updatedAt: '2026-12-10T17:07:44.900Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:27.159Z'
+        aiEndedAt: '2026-12-10T17:17:39.091Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Verificato dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test
+          automatico lo cita: il progetto non ha un test di componente per le pagine di stato. Decidere se aggiungere un
+          banco di prova per i componenti di stato.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the page "Resi e recesso"
+        - keyword: When
+          text: I use a keyboard or a screen reader
+        - keyword: Then
+          text: the page has exactly one level 1 heading and each section has a level 2 heading
+        - keyword: And
+          text: '"← Torna al catalogo" and "Richiedi un reso" are real buttons or links with their text as name'
+        - keyword: And
+          text: each of them has a touch area of at least 44 pixels high and wide and a visible focus
+        - keyword: And
+          text: the prototype notice is exposed as a note
+    - id: RTRN-INFO-6535FB
+      title: Every text of the page is translated
+      comments:
+        - Headings, paragraphs, button and notice of the page follow the site language (Italian, English, Spanish).
+        - Tutti i testi della pagina seguono la lingua scelta.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(LNGG-STT-8DN3DY)
+      metadata:
+        createdAt: '2026-12-10T17:07:44.900Z'
+        updatedAt: '2026-12-10T17:07:44.919Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:27.180Z'
+        aiEndedAt: '2026-12-10T17:16:41.227Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Serve il selettore ITA/ENG/ESP e il dizionario di traduzione, non ancora costruiti: confermare se
+          farli ora.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in English or Spanish
+        - keyword: When
+          text: I open the page "Resi e recesso"
+        - keyword: Then
+          text: '"<italian>" reads "<english>" in English and "<spanish>" in Spanish'
+        - keyword: And
+          text: no fixed text of the page stays in Italian
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| italian | english | spanish |'
+        - keyword: __raw__
+          text: '| Resi e recesso | Returns and withdrawal | Devoluciones y desistimiento |'
+        - keyword: __raw__
+          text: '| Termine per il reso | Return period | Plazo de devolución |'
+        - keyword: __raw__
+          text: >-
+            | Puoi richiedere il reso entro 14 giorni dalla data dell'ordine confermato. | You can request a return
+            within 14 days of the confirmed order date. | Puedes solicitar la devolución en un plazo de 14 días desde la
+            fecha del pedido confirmado. |
+        - keyword: __raw__
+          text: >-
+            | Nel prototipo la consegna è simulata, mentre per legge il termine conta dalla consegna. | In this
+            prototype delivery is simulated, while by law the period runs from delivery. | En este prototipo la entrega
+            es simulada, mientras que por ley el plazo cuenta desde la entrega. |
+        - keyword: __raw__
+          text: '| Come richiedere il reso | How to request a return | Cómo solicitar la devolución |'
+        - keyword: __raw__
+          text: >-
+            | Compila il modulo con il numero d'ordine e l'email usata per l'acquisto, scegli gli articoli e il motivo,
+            poi conferma. | Fill in the form with your order number and the email used for the purchase, choose the
+            items and the reason, then confirm. | Rellena el formulario con el número de pedido y el correo electrónico
+            usado en la compra, elige los artículos y el motivo y confirma. |
+        - keyword: __raw__
+          text: '| Richiedi un reso | Request a return | Solicitar una devolución |'
+        - keyword: __raw__
+          text: '| Cornici personalizzate | Custom frames | Marcos personalizados |'
+        - keyword: __raw__
+          text: >-
+            | Le cornici personalizzate non possono essere rese perché realizzate su misura (art. 59 del Codice del
+            consumo). | Custom frames cannot be returned because they are made to measure (art. 59 of the Italian
+            Consumer Code). | Los marcos personalizados no se pueden devolver porque se fabrican a medida (art. 59 del
+            Código del Consumo italiano). |
+        - keyword: __raw__
+          text: '| Spese di restituzione | Return costs | Gastos de devolución |'
+        - keyword: __raw__
+          text: >-
+            | Le spese di restituzione sono a carico del negozio: riceverai un'etichetta di reso gratuita (simulata). |
+            Return costs are paid by the shop: you will get a free return label (simulated). | Los gastos de devolución
+            corren a cargo de la tienda: recibirás una etiqueta de devolución gratuita (simulada). |
+        - keyword: __raw__
+          text: '| Rimborso | Refund | Reembolso |'
+        - keyword: __raw__
+          text: >-
+            | Il rimborso avviene entro 14 giorni dalla comunicazione del reso (simulato). | The refund is made within
+            14 days of the return notice (simulated). | El reembolso se realiza en un plazo de 14 días desde la
+            comunicación de la devolución (simulado). |
+        - keyword: __raw__
+          text: >-
+            | Prototipo di tirocinio: nessun reso reale | Internship prototype: no real returns | Prototipo de
+            prácticas: ninguna devolución real |

@@ -19,8 +19,8 @@ annotations:
     value:
       x: 0
       'y': 0
-      width: 1605
-      height: 1205
+      width: 2014.75
+      height: 1462
 prefix: eshop
 author: CodeArchitects
 target: angular@21
@@ -66,4 +66,14 @@ children:
   - id: 17d5ff0e-0d76-63c8-7def-98b48df95bd4
     type: scenario
   - id: b3aacce7-2f5b-c49d-213c-ba1f9a77823f
+    type: scenario
+  - id: 4dc026ed-b582-bbd1-cfac-167b7b6b6c6b
+    type: scenario
+  - id: 75101dd6-c4d3-a753-ec5f-1ca3a2aa4626
+    type: scenario
+  - id: 9d3405d9-6091-b14e-dc36-d3c2f62c5199
+    type: domain
+  - id: f26cdd57-7702-27f0-4bbe-84be19eb550b
+    type: scenario
+  - id: 13cba259-fb5d-4e8c-472e-cbf3bc4936db
     type: scenario

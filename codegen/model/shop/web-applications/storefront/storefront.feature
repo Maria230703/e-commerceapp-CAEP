@@ -25,10 +25,11 @@ Feature: Storefront web application
     When I browse, fill the cart and pay
     Then I am never asked to log in
 
-  # All UI texts are in Italian and amounts are in euro; other languages arrive in a later phase.
-  # Per ora tutto in italiano ed euro.
+  # UI texts follow the chosen language (Italian by default) and amounts stay in euro, Italian format; the details are in the Language service requirements.
+  # Testi nella lingua scelta (italiano di default), importi sempre in euro.
   @id(STRF-38EZAM) @non-functional @c4-container @wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)
-  Scenario: Texts are in Italian for now
+  Scenario: Texts follow the chosen language and amounts are in euro
     Given I use the storefront
-    When I read any label, message or amount
-    Then it is in Italian and in euro
+    When I read any label, message or amount on a built page
+    Then it is in the language I chose among Italian, English and Spanish, Italian being the default
+    And amounts are always in euro in the Italian format, whatever the language

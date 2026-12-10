@@ -1,0 +1,30 @@
+type: operation
+name: findOrderForReturn
+method: http_post
+description: >-
+  Looks up an order for a return. A POST so that number and email travel in the
+  body, never in the URL; changes nothing.
+id: 247f0441-c7e2-44b8-34fd-ee4280ca85aa
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      fc0b5149-33e9-327d-bd03-2a411d121c99:
+        x: 0
+        'y': 0
+parameters:
+  - name: orderNumber
+    type: string
+    description: Order number typed by the customer
+    annotations: []
+    direction: in
+  - name: email
+    type: string
+    description: Email used for the purchase
+    annotations: []
+    direction: in
+  - name: order
+    type: ReturnLookup
+    description: The order found
+    annotations: []
+    direction: out

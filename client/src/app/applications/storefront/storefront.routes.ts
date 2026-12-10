@@ -55,6 +55,8 @@ export const STOREFRONT_ROUTES: Routes = [
     ],
     children: [
       // <custom:routes>
+      /** §REQ:LYT-HDR-AND-LYT-55U9UT The home page of the shop is the Scopri page, not the CAEP welcome landing. */
+      { path: '', pathMatch: 'full', redirectTo: 'catalog/browse-catalog/catalog' },
       // </custom:routes>
       { path: '', component: StorefrontLandingComponent },
       {
@@ -96,6 +98,14 @@ export const STOREFRONT_ROUTES: Routes = [
         loadChildren: () =>
           import('./domains/layout/layout.routes')
             .then(m => m.LAYOUT_ROUTES)
+      },
+      {
+        path: 'returns',
+        // <custom:ReturnsRouteMetadata>
+        // </custom:ReturnsRouteMetadata>
+        loadChildren: () =>
+          import('./domains/returns/returns.routes')
+            .then(m => m.RETURNS_ROUTES)
       },
     ],
     ...NavigationManagerService.instance.getRoutesByMeta({

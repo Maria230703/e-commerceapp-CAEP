@@ -10,8 +10,8 @@ annotations:
     name: position
     value:
       42843cd2-9eb4-4d4d-339f-d3c289831063:
-        x: 3695.5
-        'y': -952.2919717587652
+        x: 2909.9103575178588
+        'y': -1106.4979236494623
 fields:
   - name: number
     type: string

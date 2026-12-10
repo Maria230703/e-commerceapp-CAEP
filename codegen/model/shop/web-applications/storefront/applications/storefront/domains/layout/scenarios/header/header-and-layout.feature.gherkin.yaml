@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: header-and-layout.feature
-  generatedAt: '2026-12-09T18:33:58.863Z'
+  generatedAt: '2026-12-10T17:10:11.945Z'
   copilotSessionId: 53cc2de84f43d5ee40e6a8213539b2da
 feature:
   id: 7c801214-6d68-4bf9-9220-b912ac6667e0
@@ -23,12 +23,12 @@ feature:
     - c4-related(9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e)
   scenarios:
     - id: LYT-HDR-AND-LYT-5UXHU7
-      title: 'Top bar: message in the centre, language and theme on the right'
+      title: 'Top bar: message in the centre, language and theme buttons on the right'
       comments:
         - >-
-          The first row is the top bar with the coupon message centred and the language and day/night buttons on the
-          right.
-        - 'Prima riga: messaggio al centro, lingua e giorno/notte a destra.'
+          The first row is the top bar: coupon message centred, language and day/night buttons on the right, both
+          working, bar always cream.
+        - 'Prima riga: messaggio al centro, lingua e sole/luna a destra, ora funzionano; la barra resta panna.'
       type: scenario
       tags:
         - functional
@@ -36,15 +36,17 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-03T15:19:23.231Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        updatedAt: '2026-12-10T10:31:06.142Z'
+        aiGeneratedAt: '2026-12-10T09:44:05.989Z'
+        aiStartedAt: '2026-12-10T09:25:20.786Z'
+        aiEndedAt: '2026-12-10T09:44:05.989Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 3
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -52,9 +54,15 @@ feature:
         - keyword: When
           text: I look at the first row
         - keyword: Then
-          text: 'I see the top bar with the message "Primo acquisto: -10% con" and the code centred'
+          text: 'I see the top bar with the message "Primo acquisto: -10% con" and the code "FirstPurchase" centred'
         - keyword: And
-          text: on the right I see the language button and the day/night button
+          text: >-
+            on the right I see the language button ("ITA", "ENG" or "ESP") and, after it, the sun or moon button for day
+            and night
+        - keyword: And
+          text: both buttons work as the language switcher and theme toggle requirements describe
+        - keyword: And
+          text: the top bar is cream in day and in night mode
     - id: LYT-HDR-AND-LYT-6WEX7B
       title: The header stays on top and the top bar scrolls away
       comments:
@@ -89,10 +97,8 @@ feature:
     - id: LYT-HDR-AND-LYT-55U9UT
       title: The E Shop logo leads home
       comments:
-        - >-
-          On the left the logo "E" with "Shop" leads to the home page; logo, search, favourites and cart are laid out
-          the same on every page.
-        - Il logo a sinistra porta alla home, uguale in ogni pagina.
+        - On the left the "E" logo with the small "SHOP" text leads home; the header layout is the same on every page.
+        - Il logo E con SHOP piccolo a sinistra porta alla home, uguale ovunque.
       type: scenario
       tags:
         - functional
@@ -100,15 +106,17 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-03T15:19:23.231Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        updatedAt: '2026-12-10T09:23:39.366Z'
+        aiGeneratedAt: '2026-12-10T09:44:06.191Z'
+        aiStartedAt: '2026-12-10T09:25:20.796Z'
+        aiEndedAt: '2026-12-10T09:44:06.191Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 3
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -116,7 +124,7 @@ feature:
         - keyword: When
           text: I look at the header
         - keyword: Then
-          text: on the left I see the logo "E" with the text "Shop"
+          text: on the left I see the logo "E" in a rounded square with the small text "SHOP" beside it
         - keyword: And
           text: tapping it takes me to the home page
         - keyword: And
@@ -125,9 +133,9 @@ feature:
       title: Search sits in the centre of the header
       comments:
         - >-
-          The search field fills the free space between the logo and the right buttons; from inner pages Enter leads to
-          the catalogue with the results.
-        - La ricerca al centro; dalle pagine interne con Invio vado al catalogo.
+          The search field fills the space between logo and right buttons with the hint "Es. lampada, vaso..."; Enter on
+          inner pages leads to the catalogue.
+        - Ricerca al centro con il suggerimento "Es. lampada, vaso..."; dalle pagine interne con Invio vado al catalogo.
       type: scenario
       tags:
         - functional
@@ -135,15 +143,17 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-03T15:19:23.231Z'
+        updatedAt: '2026-12-10T09:23:39.460Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:25:20.804Z'
+        aiEndedAt: '2026-12-10T09:44:06.944Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -153,14 +163,16 @@ feature:
         - keyword: Then
           text: the search bar is in the centre and fills the space between the logo and the right buttons
         - keyword: And
+          text: while it is empty it shows the hint "Es. lampada, vaso..."
+        - keyword: And
           text: from inner pages typing a search and pressing Enter takes me to the catalogue with those results
         - keyword: And
           text: on the home page the results update while I type
     - id: LYT-HDR-AND-LYT-6H562R
       title: Favourites is a round heart button with a count dot
       comments:
-        - '"Preferiti" is a round button with a heart icon; the number dot shows only when there are favourites.'
-        - 'Preferiti: bottone tondo col cuore; il pallino compare solo se ce ne sono.'
+        - '"Preferiti" is a round heart button that opens the favourites page; its number dot shows only above 0.'
+        - 'Preferiti: tondo col cuore, apre la pagina dei preferiti; il pallino solo se ce n''è almeno uno.'
       type: scenario
       tags:
         - functional
@@ -168,15 +180,17 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-03T15:19:23.231Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        updatedAt: '2026-12-10T09:23:39.517Z'
+        aiGeneratedAt: '2026-12-10T09:44:06.392Z'
+        aiStartedAt: '2026-12-10T09:25:20.815Z'
+        aiEndedAt: '2026-12-10T09:44:06.392Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 3
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -184,14 +198,18 @@ feature:
         - keyword: When
           text: I look at the right edge of the header
         - keyword: Then
-          text: I see "Preferiti" as a round button with a heart icon
+          text: I see "Preferiti" as a round button with a heart icon, named "Preferiti" for screen readers
         - keyword: And
-          text: the number dot appears only when I have more than 0 favourites
+          text: the number dot appears only when I have more than 0 favourites, and no dot is shown with 0
+        - keyword: And
+          text: the number follows the favourites immediately
+        - keyword: And
+          text: tapping the button opens the Preferiti page
     - id: LYT-HDR-AND-LYT-6T94DY
       title: Cart is a pill button with icon, text and count
       comments:
-        - '"Carrello" is a pill button with an icon, the text and a dot with the number of articles.'
-        - 'Carrello: pulsante a pillola con icona, testo e numero.'
+        - '"Carrello" is a pill with cart icon, text and a dot with the article count; it opens the cart page.'
+        - 'Carrello: pillola con icona, testo e numero; apre la pagina del carrello.'
       type: scenario
       tags:
         - functional
@@ -199,15 +217,17 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-03T15:19:23.231Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        updatedAt: '2026-12-10T09:23:39.575Z'
+        aiGeneratedAt: '2026-12-10T09:44:06.508Z'
+        aiStartedAt: '2026-12-10T09:25:20.825Z'
+        aiEndedAt: '2026-12-10T09:44:06.508Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 3
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -215,7 +235,13 @@ feature:
         - keyword: When
           text: I look at the right edge of the header
         - keyword: Then
-          text: I see "Carrello" as a pill button with an icon, the text and a dot with the number of articles
+          text: >-
+            I see "Carrello" as a pill button with a cart icon, the text and a dark round dot with the number of
+            articles
+        - keyword: And
+          text: the number is the total quantity of articles in the cart and follows it immediately
+        - keyword: And
+          text: tapping the button opens the cart page
     - id: LYT-HDR-AND-LYT-7YBETJ
       title: Every header control is a real button or link of at least 44 pixels
       comments:
@@ -232,13 +258,18 @@ feature:
         createdAt: '2026-12-03T15:19:23.231Z'
         updatedAt: '2026-12-03T15:19:23.231Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:09:01.030Z'
+        aiEndedAt: '2026-12-10T09:09:01.030Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: >-
+          <blocked> Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del
+          piè di pagina sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con
+          i blocchi catalogo/lingua/coupon.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -323,9 +354,9 @@ feature:
       title: The purpose notice closes the home page
       comments:
         - >-
-          At the bottom of the home page the notice about the educational purpose of the site is shown; other pages show
-          only the link "Resi e recesso" in the footer.
-        - In fondo alla home l'avviso sullo scopo formativo del sito.
+          The home page ends with the footer links "Resi e recesso" and "Richiedi un reso" and the educational purpose
+          notice; other pages keep only "Resi e recesso".
+        - In fondo alla home i due link dei resi e l'avviso sullo scopo formativo.
       type: scenario
       tags:
         - functional
@@ -333,15 +364,17 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-03T15:19:23.231Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        updatedAt: '2026-12-10T17:10:11.952Z'
+        aiGeneratedAt: '2026-12-10T17:16:40.648Z'
+        aiStartedAt: '2026-12-10T17:10:27.501Z'
+        aiEndedAt: '2026-12-10T17:16:40.648Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 5
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -349,11 +382,15 @@ feature:
         - keyword: When
           text: I scroll to the bottom
         - keyword: Then
+          text: I see the footer with the links "Resi e recesso" and "Richiedi un reso"
+        - keyword: And
           text: >-
-            I read: "Il sito è stato realizzato a scopo formativo e di creazione di un portfolio personale. Ogni
-            articolo è stato creato tramite generazione di immagini con Gemini. Nessun acquisto reale può essere
+            below them I read: "Il sito è stato realizzato a scopo formativo e di creazione di un portfolio personale.
+            Ogni articolo è stato creato tramite generazione di immagini con Gemini. Nessun acquisto reale può essere
             effettuato."
         - keyword: And
           text: the text uses the same font as the rest of the site
         - keyword: And
-          text: the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso"
+          text: >-
+            the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except
+            the Preferiti page and the "Richiedi un reso" page, which also show "Richiedi un reso"

@@ -79,53 +79,6 @@ Feature: Shipping data and payment choice
     Then I see the message "Scegli un metodo di pagamento"
     And the order is not confirmed
 
-  # The summary shows each line, shipping and total from the server quote.
-  # Il riepilogo: righe, spedizione e totale.
-  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
-  Scenario: Order summary
-    Given the cart holds 1 "Vaso Duna"
-    When I am on the payment page
-    Then I see the summary with "Vaso Duna" at 34,00 euro, shipping 4,90 euro and total 38,90 euro
-
-  # Entering "FirstPurchase" in "Inserisci qui il tuo codice sconto" and applying it shows a discount of 10 percent of the subtotal and the new total.
-  # Applico FirstPurchase: sconto del 10% e nuovo totale.
-  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
-  Scenario: Apply the coupon
-    Given I am on the payment page and the cart holds "Lampada Lume"
-    When I enter "FirstPurchase" in "Inserisci qui il tuo codice sconto"
-    And I apply the coupon
-    Then I see a discount equal to 10 percent of the subtotal
-    And the new total is shown in the order summary
-
-  # With a subtotal not above 50,00 euro the coupon is not applied and the total is unchanged; Lampada Lume and Specchio Orbita qualify.
-  # Con meno di 50,00 il coupon non si applica.
-  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
-  Scenario Outline: The coupon is available only above 50,00 euro
-    Given the cart holds "<product>"
-    When I open the payment page and apply "FirstPurchase"
-    Then the coupon <availability> be applied
-    Examples:
-    | product | availability |
-    | Lampada Lume | can |
-    | Specchio Orbita | can |
-    | Portavaso Trama | cannot |
-    | Vaso Duna | cannot |
-    | Candela Vaniglia | cannot |
-    | Cornice Atelier | cannot |
-
-  # An unknown or blank code shows the message from the server and leaves the total unchanged.
-  # Codice sbagliato: messaggio e totale invariato.
-  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
-  Scenario Outline: Refused coupon codes show the server message
-    Given I am on the payment page and the cart holds "Lampada Lume"
-    When I apply the code "<code>"
-    Then I see "<message>"
-    And the total is unchanged
-    Examples:
-    | code | message |
-    | SCONTO20 | Codice coupon non valido |
-    | none | Inserisci un coupon |
-
   # Choosing "PayPal" and confirming opens a simulated PayPal approval screen.
   # PayPal: schermata finta di approvazione.
   @id(CHCK-PYMN-DTLS-54ZA23) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
@@ -153,3 +106,71 @@ Feature: Shipping data and payment choice
     Then the step "Carrello" is a link to the cart
     And as soon as I enter data or choose a method "Carrello" stops being a link
     And after the order is confirmed no step is a link
+
+  # The page sits in the white rounded panel of cart and favourites: back button, title, steps, then the summary, discount code, shipping and payment method cards, "Resi e recesso" and the full-width "Conferma ordine".
+  # Il pagamento come nel prototipo: pannello bianco, passi, quattro riquadri, link resi e pulsante largo.
+  @id(CHCK-PYMN-DTLS-8U9XCM) @functional @c4-component @traces(CHCK-PYMN-DTLS-3FJT4M) @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @traces(CHCK-PYMN-DTLS-9JRMPB) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  Scenario: The payment page layout follows the prototype
+    Given I am on the payment page with 1 "Portavaso Trama" in the cart
+    When I look at the panel from top to bottom
+    Then I see "← Torna al carrello", the title "Pagamento" and the steps "Carrello → Dati e pagamento → Conferma"
+    And I see the cards "Riepilogo dell'ordine", "Codice sconto" and "Dati di spedizione", then the group "Metodo di pagamento" titled by its legend
+    And "Dati di spedizione" has the labelled fields "Nome", "Cognome", "Indirizzo", "Città", "CAP", "Numero di telefono" and "Email"
+    And "Numero di telefono" has a prefix list showing "Italia (+39)" and a number field side by side
+    And I see the link "Resi e recesso" and below it the full-width button "Conferma ordine"
+    And no field is filled in, except the prefix, and no method is selected
+
+  # On the payment page the only footer content is the link "Resi e recesso", inside the panel just above "Conferma ordine", with no purpose notice.
+  # Nel pagamento il piede è solo il link Resi e recesso, dentro il pannello sopra il pulsante.
+  @id(CHCK-PYMN-DTLS-3V9PV7) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  Scenario: The returns link sits above the confirmation button
+    Given I am on the payment page
+    When I look at the bottom of the panel
+    Then I see the link "Resi e recesso" just above the button "Conferma ordine"
+    And the page has no other footer link and no purpose notice
+    And tapping the link opens the page "Resi e recesso"
+
+  # A phone number that is not 6 to 15 digits shows its message as I type.
+  # Telefono sbagliato: messaggio mentre scrivo.
+  @id(CHCK-PYMN-DTLS-2HCARD) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  Scenario Outline: Malformed phone number
+    Given I am on the payment page
+    When I enter the phone number "<number>"
+    Then I see the message "<message>"
+    And no message is shown for "3331234567"
+    Examples:
+    | number | message |
+    | 12ab | Inserisci un numero di telefono valido |
+    | 12345 | Inserisci un numero di telefono valido |
+
+  # Every field has a visible label, the prefix list and the methods have accessible names, and every control is at least 44 pixels.
+  # Campi con etichetta, nomi per gli screen reader e bersagli da almeno 44 pixel.
+  @id(CHCK-PYMN-DTLS-8H4UFW) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  Scenario: Fields and methods are labelled and easy to touch
+    Given I am on the payment page
+    When I use the page with a keyboard and a screen reader
+    Then every field has its visible label linked to it, and the prefix list is named "Prefisso internazionale"
+    And the methods are a group named "Metodo di pagamento" of radio buttons I can reach with the arrow keys
+    And every button, link, field, list and radio button is at least 44 pixels high and wide to touch
+    And the order of the focus follows the order of the page
+
+  # In English or Spanish all fixed texts of the payment page, including placeholders, labels, screen reader names and messages from Orders, are translated; names, codes and amounts are not.
+  # Pagamento tradotto in inglese e spagnolo, anche i messaggi del server.
+  @id(CHCK-PYMN-DTLS-6Q7RFD) @non-functional @c4-component @traces(LNGG-STT-8DN3DY) @traces(LNGG-STT-9JBSY7) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  Scenario Outline: Every text of the payment page is translated
+    Given the site is in English or Spanish
+    When I open the payment page and trigger its messages
+    Then no fixed text, placeholder, label, aria-label or message stays in Italian
+    And the messages sent by Orders in Italian are translated by the client dictionary keyed by the Italian text
+    And the code "FirstPurchase", product names and amounts such as "49,90 €" stay unchanged
+    And "<italian>" reads "<english>" in English and "<spanish>" in Spanish
+    Examples:
+    | italian | english | spanish |
+    | Pagamento | Payment | Pago |
+    | Torna al carrello | Back to cart | Volver al carrito |
+    | Riepilogo dell'ordine | Order summary | Resumen del pedido |
+    | Applica coupon | Apply coupon | Aplicar cupón |
+    | Dati di spedizione | Shipping details | Datos de envío |
+    | Conferma ordine | Confirm order | Confirmar pedido |
+    | Inserisci il nome | Enter your first name | Introduce el nombre |
+    | Codice coupon non valido | Invalid coupon code | Código de cupón no válido |

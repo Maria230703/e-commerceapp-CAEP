@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-overview.feature
-  updatedAt: '2026-12-09T20:33:09.949Z'
+  updatedAt: '2026-12-10T09:08:55.981Z'
 changes:
   - changedAt: '2026-12-03T15:18:13.481Z'
     ref: CART-OVRV-4KMT42
@@ -225,3 +225,110 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
       ended without an outcome
+  - changedAt: '2026-12-10T09:08:47.953Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-4MHMRA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:48.185Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-5KRDPK
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:48.295Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-9VN4JS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:48.410Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-2XKDDH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:48.541Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:48.656Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:48.765Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:55.799Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-7VMC2M
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Il backend
+      non è raggiungibile (gateway 10000 rifiuta le connessioni): prezzo e nome vengono dal Catalog (migrazione Initial
+      non applicata): la riga mostra 0,00 € invece di 102,00 €.
+  - changedAt: '2026-12-10T09:08:55.846Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-4KMT42
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Il backend
+      non è raggiungibile (gateway 10000 rifiuta le connessioni): spedizione e totale vengono dal preventivo di Orders,
+      non verificabili dal vivo.
+  - changedAt: '2026-12-10T09:08:55.891Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-77VZC9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Il backend
+      non è raggiungibile (gateway 10000 rifiuta le connessioni): il messaggio di spedizione gratuita dipende dal
+      preventivo di Orders.
+  - changedAt: '2026-12-10T09:08:55.921Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-65FQ5E
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> La pagina si
+      apre dal bottone Carrello, ma riepilogo e totale dipendono dal preventivo (backend giù) e il ritorno al catalogo
+      porta a una pagina Catalogo ancora segnaposto.
+  - changedAt: '2026-12-10T09:08:55.949Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-7AJTE5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede la
+      pagina Scopri/catalogo, che è ancora un segnaposto (blocco successivo).
+  - changedAt: '2026-12-10T09:08:55.981Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-6H2TA2
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede la
+      pagina Dati e pagamento, non ancora implementata (blocco successivo) e il totale dal preventivo.

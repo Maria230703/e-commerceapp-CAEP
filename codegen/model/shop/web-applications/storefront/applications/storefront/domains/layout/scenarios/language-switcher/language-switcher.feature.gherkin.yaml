@@ -1,0 +1,331 @@
+version: 1
+document:
+  sourceFeature: language-switcher.feature
+  generatedAt: '2026-12-10T10:30:11.443Z'
+  copilotSessionId: 2fef291f8d6543bdd393c71e30c878e4
+feature:
+  id: a019c988-de9b-4d35-adbb-76f53cb22864
+  createdAt: '2026-12-10T10:30:11.407Z'
+  updatedAt: '2026-12-10T10:30:11.409Z'
+  title: Language button and menu in the top bar
+  description:
+    - As a customer
+    - I want choose the site language from a button in the top bar
+    - So that I read the shop in the language I understand best
+  comments:
+    - >-
+      The ITA/ENG/ESP button of the top bar and its menu of the other two languages; what a language does to the site is
+      in the Language service requirements.
+    - Il pulsante ITA/ENG/ESP in alto e il suo menu con le altre due lingue.
+  tags:
+    - c4-id:4dc026ed-b582-bbd1-cfac-167b7b6b6c6b
+    - c4-related(67c9b951-d9c6-5f33-8af0-7a2ebcad70ad)
+    - c4-related(17d5ff0e-0d76-63c8-7def-98b48df95bd4)
+    - c4-related(9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e)
+  scenarios:
+    - id: LYT-LNGG-SWTC-9PJUER
+      title: The button shows the code of the current language
+      comments:
+        - >-
+          The language button shows ITA, ENG or ESP for the current language, to the right of the top bar next to the
+          theme button.
+        - 'Il pulsante dice la lingua di adesso: ITA, ENG o ESP.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-10T10:30:11.443Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.780Z'
+        aiEndedAt: '2026-12-10T10:36:25.648Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in <language>
+        - keyword: When
+          text: I look at the top bar
+        - keyword: Then
+          text: on the right, before the day and night button, I see the button "<code>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| language | code |'
+        - keyword: __raw__
+          text: '| Italian | ITA |'
+        - keyword: __raw__
+          text: '| English | ENG |'
+        - keyword: __raw__
+          text: '| Spanish | ESP |'
+    - id: LYT-LNGG-SWTC-2Y7N9Z
+      title: The menu offers the other two languages, named in the current language
+      comments:
+        - Tapping the button opens a menu with the two other languages, named in the language the site is in now.
+        - Il menu mostra le altre due lingue, col nome nella lingua attuale.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-10T10:30:11.443Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.799Z'
+        aiEndedAt: '2026-12-10T10:36:25.757Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in <language>
+        - keyword: When
+          text: I tap the language button
+        - keyword: Then
+          text: a menu opens right below the button, with the same look as the "Ordina per" menu
+        - keyword: And
+          text: 'it lists exactly two options, in this order: "<first>" and "<second>"'
+        - keyword: And
+          text: the current language is not listed
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| language | first | second |'
+        - keyword: __raw__
+          text: '| Italian | Inglese | Spagnolo |'
+        - keyword: __raw__
+          text: '| English | Italian | Spanish |'
+        - keyword: __raw__
+          text: '| Spanish | Italiano | Inglés |'
+    - id: LYT-LNGG-SWTC-7E2GJ5
+      title: Choosing a language switches the site
+      comments:
+        - >-
+          Choosing an option switches the site language, updates the button code, closes the menu and returns focus to
+          the button.
+        - 'Scelgo Inglese: il sito passa in inglese, il pulsante dice ENG, il menu si chiude.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-10T10:30:11.407Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.809Z'
+        aiEndedAt: '2026-12-10T10:36:25.823Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in Italian and the language menu is open
+        - keyword: When
+          text: I choose "Inglese"
+        - keyword: Then
+          text: the button shows "ENG" and the menu closes
+        - keyword: And
+          text: every visible text of the built pages is in English, as the Language service requirements say
+        - keyword: And
+          text: focus goes back to the language button
+    - id: LYT-LNGG-SWTC-6RVSAB
+      title: The menu closes without changing anything
+      comments:
+        - Esc, a tap outside or a second tap on the button closes the menu and leaves the language as it was.
+        - 'Esc, tocco fuori o secondo tocco sul pulsante: il menu si chiude e la lingua resta.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-10T10:30:11.443Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.820Z'
+        aiEndedAt: '2026-12-10T10:36:25.890Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in Italian and the language menu is open
+        - keyword: When
+          text: I <action>
+        - keyword: Then
+          text: the menu closes
+        - keyword: And
+          text: the site stays in Italian and the button still shows "ITA"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| action |'
+        - keyword: __raw__
+          text: '| press Esc |'
+        - keyword: __raw__
+          text: '| tap anywhere outside the button and the menu |'
+        - keyword: __raw__
+          text: '| tap the language button again |'
+    - id: LYT-LNGG-SWTC-3YU7UY
+      title: The button and the menu work with the keyboard and screen readers
+      comments:
+        - >-
+          The language control is fully keyboard operable and announced: named button with open state, named menu, Esc
+          to close.
+        - 'Tutto con la tastiera: Tab, Invio, Spazio, Esc; nomi e stato letti dallo screen reader.'
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-10T10:30:11.407Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.831Z'
+        aiEndedAt: '2026-12-10T10:36:25.981Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I use only the keyboard
+        - keyword: When
+          text: I reach the language button with Tab and press Enter or Space
+        - keyword: Then
+          text: the menu opens and its options are reachable with Tab
+        - keyword: And
+          text: pressing Enter or Space on an option chooses it, and Esc closes the menu returning focus to the button
+        - keyword: And
+          text: >-
+            the button is named "Lingua del sito" (in the current language), tells whether the menu is open, and the
+            menu is named "Scegli la lingua" (in the current language)
+        - keyword: And
+          text: the focus outline is the dark 2-pixel one used everywhere
+    - id: LYT-LNGG-SWTC-5XEZFV
+      title: The menu options are at least 44 pixels
+      comments:
+        - >-
+          Each menu option is a real button of at least 44 pixels high (the button itself is covered by the header
+          controls requirement).
+        - Ogni voce del menu è un pulsante da almeno 44 pixel.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-10T10:30:11.407Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.842Z'
+        aiEndedAt: '2026-12-10T10:36:26.047Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the language menu is open
+        - keyword: When
+          text: I look at its options
+        - keyword: Then
+          text: each option is a button with a touch area of at least 44 pixels high and as wide as the menu
+    - id: LYT-LNGG-SWTC-4DHX94
+      title: The button and the menu use the cream palette in both modes
+      comments:
+        - The button stays on the cream top bar in both modes; the menu card follows the day or night panel colours.
+        - Il pulsante resta panna anche di notte; il menu prende i colori del giorno o della notte.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-10T10:30:11.407Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.851Z'
+        aiEndedAt: '2026-12-10T10:36:26.109Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on any page, in day or in night mode
+        - keyword: When
+          text: I look at the language button and its menu
+        - keyword: Then
+          text: >-
+            the button has a transparent background with border and text in the dark ink of the cream top bar, as in the
+            prototype
+        - keyword: And
+          text: >-
+            the menu is a rounded card with a thin border, light text on the panel colour of the current mode (dark
+            panel in night mode)
+        - keyword: And
+          text: there is no green anywhere
+    - id: LYT-LNGG-SWTC-5QJX7X
+      title: The language button is on every page
+      comments:
+        - The button is in the same place on every built page and always shows the chosen language.
+        - Il pulsante c'è su ogni pagina, sempre nello stesso posto.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-10T10:30:11.407Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.864Z'
+        aiEndedAt: '2026-12-10T10:36:26.183Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page, the cart or a product page
+        - keyword: When
+          text: I look at the top bar
+        - keyword: Then
+          text: the language button is in the same place, right of the top bar, beside the day and night button
+        - keyword: And
+          text: it shows the code of the language chosen, whichever page I came from

@@ -1,0 +1,45 @@
+type: dto
+name: ReturnLookup
+dtoType: entity
+noInheritance: true
+description: >-
+  What the return form needs about an order found by number and email: its
+  number and status, and whether a return can be requested. No address, phone,
+  name or email.
+id: 8e15d651-fa94-b03e-34b4-27ff0e081fa5
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      42843cd2-9eb4-4d4d-339f-d3c289831063:
+        x: 4107.861559431966
+        'y': -833.0733791747305
+fields:
+  - name: number
+    type: string
+    description: Order number
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: status
+    type: OrderStatus
+    description: Current order status
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: eligible
+    type: boolean
+    description: True when a return can be requested now
+    isPublic: true
+    enumerable: true
+    annotations: []
+  - name: ineligibleReason
+    type: string
+    description: >-
+      expired (more than 14 days after the order date) or unpaid (awaiting
+      payment); empty when eligible
+    isPublic: true
+    enumerable: true
+    annotations: []
+    isOptional: true
+enableSchemaGeneration: true

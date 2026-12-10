@@ -11,6 +11,7 @@
 import { FavouritesDelegatesService } from '../../../services/favourites.delegates';
 // <custom:imports>
 import { Injectable, inject } from '@angular/core';
+import { ProductDelegates } from 'src/app/applications/storefront/services/catalog/product.delegates';
 // </custom:imports>
 /**
  * Base Delegates service for the FavouritesOverview scenario
@@ -18,6 +19,8 @@ import { Injectable, inject } from '@angular/core';
 @Injectable()
 export class FavouritesOverviewDelegatesService extends FavouritesDelegatesService {
   // <custom:properties>
+  /** Catalog service client: the products behind the favourites. */
+  public product = inject(ProductDelegates);
   // </custom:properties>
   constructor() {
     super();

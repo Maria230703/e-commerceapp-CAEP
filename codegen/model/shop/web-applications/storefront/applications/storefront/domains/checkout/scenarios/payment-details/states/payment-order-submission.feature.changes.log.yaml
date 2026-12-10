@@ -1,0 +1,76 @@
+version: 1
+document:
+  sourceFeature: payment-order-submission.feature
+  updatedAt: '2026-12-10T17:03:19.113Z'
+changes:
+  - changedAt: '2026-12-10T16:17:47.343Z'
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-3YU6FH
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:49:26.657Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YG77J
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.790Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YPH36
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.844Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.918Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-3YU6FH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T17:03:18.705Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YG77J
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:18.830Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YPH36
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:18.982Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:19.113Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-3YU6FH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2

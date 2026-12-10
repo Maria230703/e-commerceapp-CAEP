@@ -1,0 +1,402 @@
+version: 1
+document:
+  sourceFeature: payment-order-summary.feature
+  generatedAt: '2026-12-10T16:18:12.749Z'
+  copilotSessionId: 6d9b71489ad4386038ce9b20708848c1
+feature:
+  id: eaeef3ee-e147-4a44-95b9-ca68a30db4a3
+  createdAt: '2026-12-10T16:17:47.170Z'
+  updatedAt: '2026-12-10T16:17:47.171Z'
+  title: Order summary and discount code on the payment page
+  description:
+    - As a customer
+    - I want see what I will pay and apply my discount code on the payment page
+    - So that I know the exact total before I confirm
+  comments:
+    - The summary card, its quote states and the discount code card of the payment page.
+    - Il riepilogo, i suoi stati di caricamento ed errore e il codice sconto.
+  tags:
+    - c4-id:9145cfb6-b851-7c1a-28ec-da3e0ebec510
+    - c4-related(cef0354c-df22-1d73-525c-997ad43614df)
+    - c4-related(5244153f-7d4f-60ed-81d7-a8302aba2c3e)
+  scenarios:
+    - id: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-6D9TQ9
+      title: The summary waits for the quote
+      comments:
+        - While the Orders quote loads the summary says so and the order cannot be confirmed yet.
+        - Finché il totale non arriva lo dico e non si può confermare.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-3QTPN4)
+      metadata:
+        createdAt: '2026-12-10T16:17:47.170Z'
+        updatedAt: '2026-12-10T16:17:47.170Z'
+        aiGeneratedAt: '2026-12-10T17:03:17.793Z'
+        aiStartedAt: '2026-12-10T17:03:17.793Z'
+        aiEndedAt: '2026-12-10T17:03:17.793Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Portavaso Trama" and the Orders quote has not answered yet
+        - keyword: When
+          text: I open the payment page
+        - keyword: Then
+          text: '"Riepilogo dell''ordine" shows the message "Calcolo del totale…" announced to screen readers'
+        - keyword: And
+          text: the button "Conferma ordine" is disabled
+        - keyword: And
+          text: when the quote arrives I see "Totale" 49,90 euro and the button is enabled
+    - id: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-4XAT2D
+      title: The quote cannot be loaded
+      comments:
+        - >-
+          If Orders does not answer the summary says the total cannot be calculated, offers "Riprova" and blocks the
+          confirmation.
+        - Se il server non risponde lo dico, c'è Riprova e non si conferma.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-3QTPN4)
+      metadata:
+        createdAt: '2026-12-10T16:17:47.170Z'
+        updatedAt: '2026-12-10T16:17:47.170Z'
+        aiGeneratedAt: '2026-12-10T17:03:18.000Z'
+        aiStartedAt: '2026-12-10T17:03:18.000Z'
+        aiEndedAt: '2026-12-10T17:03:18.000Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Portavaso Trama" and the Orders service does not answer
+        - keyword: When
+          text: I open the payment page
+        - keyword: Then
+          text: >-
+            "Riepilogo dell'ordine" shows the message "Non è stato possibile calcolare il totale" announced to screen
+            readers
+        - keyword: And
+          text: I see the button "Riprova"
+        - keyword: And
+          text: the button "Conferma ordine" is disabled
+    - id: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7YH9SE
+      title: Retrying the quote
+      comments:
+        - >-
+          "Riprova" asks Orders for the quote again and, when it answers, shows the summary and enables the
+          confirmation.
+        - Riprova ricarica il totale e riabilita la conferma.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-3QTPN4)
+      metadata:
+        createdAt: '2026-12-10T16:17:47.170Z'
+        updatedAt: '2026-12-10T16:17:47.170Z'
+        aiGeneratedAt: '2026-12-10T17:03:18.129Z'
+        aiStartedAt: '2026-12-10T17:03:18.129Z'
+        aiEndedAt: '2026-12-10T17:03:18.129Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the quote could not be loaded and I see "Riprova"
+        - keyword: And
+          text: the Orders service answers again
+        - keyword: When
+          text: I tap "Riprova"
+        - keyword: Then
+          text: I see the summary with "Totale" 49,90 euro
+        - keyword: And
+          text: the message and the button "Riprova" are gone
+        - keyword: And
+          text: the button "Conferma ordine" is enabled
+    - id: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7JW5NV
+      title: An applied coupon shows its discount row
+      comments:
+        - After a valid coupon the summary has a "Sconto coupon" row and the card says the coupon is applied.
+        - 'Coupon applicato: riga sconto e messaggio.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-8MEHPS)
+      metadata:
+        createdAt: '2026-12-10T16:17:47.170Z'
+        updatedAt: '2026-12-10T16:17:47.170Z'
+        aiGeneratedAt: '2026-12-10T17:03:18.257Z'
+        aiStartedAt: '2026-12-10T17:03:18.257Z'
+        aiEndedAt: '2026-12-10T17:03:18.257Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the payment page and the cart holds "Lampada Lume" at 89,00 euro
+        - keyword: When
+          text: I apply "FirstPurchase"
+        - keyword: Then
+          text: '"Riepilogo dell''ordine" has the row "Sconto coupon" of −8,90 euro'
+        - keyword: And
+          text: I see the message "Coupon FirstPurchase applicato" announced to screen readers
+        - keyword: And
+          text: the button reads "Aggiorna coupon" instead of "Applica coupon"
+        - keyword: And
+          text: I see the button "Rimuovi coupon"
+    - id: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-2PZNKD
+      title: Removing the coupon restores the total
+      comments:
+        - '"Rimuovi coupon" drops the discount row, empties the field and brings back the total without discount.'
+        - 'Rimuovi coupon: via lo sconto, torna il totale di prima.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-8MEHPS)
+      metadata:
+        createdAt: '2026-12-10T16:17:47.170Z'
+        updatedAt: '2026-12-10T16:17:47.170Z'
+        aiGeneratedAt: '2026-12-10T17:03:18.424Z'
+        aiStartedAt: '2026-12-10T17:03:18.424Z'
+        aiEndedAt: '2026-12-10T17:03:18.424Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I applied "FirstPurchase" on the payment page with "Lampada Lume" in the cart
+        - keyword: When
+          text: I tap "Rimuovi coupon"
+        - keyword: Then
+          text: the row "Sconto coupon" disappears
+        - keyword: And
+          text: the total is the one without discount
+        - keyword: And
+          text: the field "Inserisci qui il tuo codice sconto" is empty
+        - keyword: And
+          text: the button reads "Applica coupon"
+    - id: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-99XYA7
+      title: The coupon cannot be checked
+      comments:
+        - If Orders does not answer when applying a coupon the card says so and the total stays as it was.
+        - Se il server non risponde sul coupon lo dico e il totale non cambia.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-9RV2CS)
+      metadata:
+        createdAt: '2026-12-10T16:17:47.170Z'
+        updatedAt: '2026-12-10T16:17:47.170Z'
+        aiGeneratedAt: '2026-12-10T17:03:18.561Z'
+        aiStartedAt: '2026-12-10T17:03:18.561Z'
+        aiEndedAt: '2026-12-10T17:03:18.561Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the payment page, the cart holds "Lampada Lume" and the Orders service does not answer
+        - keyword: When
+          text: I apply "FirstPurchase"
+        - keyword: Then
+          text: I see "Non è stato possibile verificare il coupon. Riprova." announced to screen readers
+        - keyword: And
+          text: the total is unchanged
+    - id: CHCK-PYMN-DTLS-3QTPN4
+      title: Order summary
+      comments:
+        - The summary shows each line, shipping and total from the server quote.
+        - 'Il riepilogo: righe, spedizione e totale.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:49.762Z'
+        updatedAt: '2026-12-10T16:18:05.727Z'
+        aiGeneratedAt: '2026-12-10T17:03:17.279Z'
+        aiStartedAt: '2026-12-10T17:03:17.279Z'
+        aiEndedAt: '2026-12-10T17:03:17.279Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I am on the payment page
+        - keyword: Then
+          text: '"Riepilogo dell''ordine" shows the line "Vaso Duna × 1" at 34,00 euro'
+        - keyword: And
+          text: it shows "Subtotale" 34,00 euro, "Spedizione" 4,90 euro and "Totale" 38,90 euro, as the Orders quote says
+        - keyword: And
+          text: amounts are written like "34,00 €" and a thin line separates "Totale" from the rows above
+    - id: CHCK-PYMN-DTLS-8MEHPS
+      title: Apply the coupon
+      comments:
+        - >-
+          Entering "FirstPurchase" in "Inserisci qui il tuo codice sconto" and applying it shows a discount of 10
+          percent of the subtotal and the new total.
+        - 'Applico FirstPurchase: sconto del 10% e nuovo totale.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:49.762Z'
+        updatedAt: '2026-12-03T15:18:49.762Z'
+        aiGeneratedAt: '2026-12-10T17:03:17.425Z'
+        aiStartedAt: '2026-12-10T17:03:17.425Z'
+        aiEndedAt: '2026-12-10T17:03:17.425Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the payment page and the cart holds "Lampada Lume"
+        - keyword: When
+          text: I enter "FirstPurchase" in "Inserisci qui il tuo codice sconto"
+        - keyword: And
+          text: I apply the coupon
+        - keyword: Then
+          text: I see a discount equal to 10 percent of the subtotal
+        - keyword: And
+          text: the new total is shown in the order summary
+    - id: CHCK-PYMN-DTLS-5F39H4
+      title: The coupon is available only above 50,00 euro
+      comments:
+        - >-
+          With a subtotal not above 50,00 euro the coupon is not applied and the total is unchanged; Lampada Lume and
+          Specchio Orbita qualify.
+        - Con meno di 50,00 il coupon non si applica.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:49.762Z'
+        updatedAt: '2026-12-10T16:18:05.758Z'
+        aiGeneratedAt: '2026-12-10T17:03:17.548Z'
+        aiStartedAt: '2026-12-10T17:03:17.548Z'
+        aiEndedAt: '2026-12-10T17:03:17.548Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the cart holds "<product>"
+        - keyword: When
+          text: I open the payment page and apply "FirstPurchase"
+        - keyword: Then
+          text: the coupon <availability> be applied
+        - keyword: And
+          text: when it cannot, I see "Il coupon è disponibile per acquisti superiori a 50,00 €" and the total is unchanged
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| product | availability |'
+        - keyword: __raw__
+          text: '| Lampada Lume | can |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | can |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | cannot |'
+        - keyword: __raw__
+          text: '| Vaso Duna | cannot |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | cannot |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | cannot |'
+    - id: CHCK-PYMN-DTLS-9RV2CS
+      title: Refused coupon codes show the server message
+      comments:
+        - An unknown or blank code shows the message from the server and leaves the total unchanged.
+        - 'Codice sbagliato: messaggio e totale invariato.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:18:49.762Z'
+        updatedAt: '2026-12-03T15:18:49.926Z'
+        aiGeneratedAt: '2026-12-10T17:03:17.673Z'
+        aiStartedAt: '2026-12-10T17:03:17.673Z'
+        aiEndedAt: '2026-12-10T17:03:17.673Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 2
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the payment page and the cart holds "Lampada Lume"
+        - keyword: When
+          text: I apply the code "<code>"
+        - keyword: Then
+          text: I see "<message>"
+        - keyword: And
+          text: the total is unchanged
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| code | message |'
+        - keyword: __raw__
+          text: '| SCONTO20 | Codice coupon non valido |'
+        - keyword: __raw__
+          text: '| none | Inserisci un coupon |'

@@ -1,0 +1,15 @@
+type: state
+name: start
+start: true
+description: The entry of ReturnsInfo.
+id: 4084abda-4e75-a3d6-876f-4a4fee0b97e3
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      f26cdd57-7702-27f0-4bbe-84be19eb550b:
+        x: 90.5
+        'y': 20
+transitions:
+  - target: 4f53fc70-f9b0-df46-dc81-7a2c676079e2
+    name: info

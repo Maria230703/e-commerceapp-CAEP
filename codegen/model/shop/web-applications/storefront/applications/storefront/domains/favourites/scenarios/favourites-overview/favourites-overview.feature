@@ -90,3 +90,53 @@ Feature: Preferiti page
     Given I am on the Preferiti page with "Vaso Duna" among the favourites
     When a screen reader reads the add button
     Then its label is "Aggiungi Vaso Duna al carrello"
+
+  # The page is a white rounded panel with shadow holding, top to bottom: the back button, the title "Preferiti", "Aggiungi tutti al carrello" and one card per favourite.
+  # Pannello bianco: indietro, titolo, Aggiungi tutti, poi una riga per preferito.
+  @id(FVRT-OVRV-3VVU3B) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+  Scenario: Page structure of the Preferiti page
+    Given I have "Vaso Duna" among my favourites
+    When I open the Preferiti page
+    Then I see a white rounded panel with a soft shadow below the header
+    And inside it, from the top: the outlined button "← Torna al catalogo", the single title "Preferiti" and the outlined button "Aggiungi tutti al carrello"
+    And below them one row card per favourite with its rounded image, its name in bold and its price, the black heart and the "Aggiungi" or "✓ Aggiunto" button on the right
+    And tapping "← Torna al catalogo" opens the catalogue with the chosen filter still selected
+
+  # A saved favourite whose product is no longer in the catalogue is not shown, not counted in the list and not added to the cart.
+  # Un preferito che non esiste più nel catalogo viene saltato.
+  @id(FVRT-OVRV-2XP7YN) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+  Scenario: Favourites no longer in the catalogue are skipped
+    Given my favourites hold "Vaso Duna" and a product that is no longer in the catalogue
+    When I open the Preferiti page
+    Then I see only "Vaso Duna"
+    And "Aggiungi tutti al carrello" considers only "Vaso Duna"
+    And if no favourite is left in the catalogue I see the "No favourites" message
+
+  # While the products load a loading message is shown; if loading fails an error message with the "Riprova" button appears, as in the catalogue, and Riprova loads them again.
+  # Caricamento ed errore come nel catalogo, con Riprova.
+  @id(FVRT-OVRV-5XWQYM) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+  Scenario: Loading and error of the products on the Preferiti page
+    Given I have favourites and the products are still loading
+    When I open the Preferiti page
+    Then I see the loading message instead of the list
+    And when loading fails I see the same error message and the "Riprova" button as in the catalogue, and neither the empty message nor "Aggiungi tutti al carrello"
+    And tapping "Riprova" loads the products again and shows the list when it succeeds
+
+  # The heart on each row is a button named "Rimuovi <name> dai preferiti" with aria-pressed true; with the add button, the back button and "Aggiungi tutti" it has a touch area of at least 44 by 44 pixels.
+  # Cuore con nome completo, aria-pressed e area da 44 pixel.
+  @id(FVRT-OVRV-977XFQ) @non-functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+  Scenario: The heart on the list is accessible
+    Given I am on the Preferiti page with "Vaso Duna" among the favourites
+    When a screen reader reads the heart of "Vaso Duna"
+    Then its label is "Rimuovi Vaso Duna dai preferiti" and it is announced as pressed
+    And the heart, the add button, the back button and "Aggiungi tutti al carrello" are real buttons of at least 44 pixels in height and width
+    And every text of the page, including the labels, is translated with the site language
+
+  # Under the panel, after a thin line, the footer of the Preferiti page shows the links "Resi e recesso" and "Richiedi un reso", without the purpose sentence.
+  # Sotto il pannello i due link dei resi, senza l'avviso sullo scopo.
+  @id(FVRT-OVRV-2TC9QW) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
+  Scenario: The Preferiti page footer shows both return links
+    Given I am on the Preferiti page
+    When I look under the panel
+    Then I see a thin line and below it the links "Resi e recesso" and "Richiedi un reso" centred
+    And the purpose sentence of the home page is not shown

@@ -11,7 +11,7 @@
 @c4-id: d4bcb709-c01c-8e5a-c618-d0532753b702 (state)-->
   <!--  <custom:ui>-->
   <section class="cart-page">
-    <caep-button class="back" data-test="back" text="← Torna al catalogo" fillMode="outlined" (clicked)="onBackToCatalog()" />
+    <button type="button" class="page-back" data-test="back" (click)="onBackToCatalog()">← Torna al catalogo</button>
     <h1 class="title">Il tuo carrello</h1>
     <storefront-cart-summary
       [lines]="lineViews()"
@@ -24,7 +24,7 @@
     @if (cart.moveNotice(); as notice) {
       <div class="move-notice" role="status" data-test="move-notice">
         <span>{{ notice.message }}</span>
-        <caep-button data-test="undo" [text]="notice.undoLabel" mode="secondary" (clicked)="onUndo()" />
+        <button type="button" class="undo-button" data-test="undo" (click)="onUndo()">{{ notice.undoLabel }}</button>
       </div>
     }
   </section>

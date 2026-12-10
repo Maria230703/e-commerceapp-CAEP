@@ -1,0 +1,620 @@
+version: 1
+document:
+  sourceFeature: payment-order-summary.feature
+  updatedAt: '2026-12-10T17:03:18.561Z'
+changes:
+  - changedAt: '2026-12-03T15:18:50.083Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-03T15:18:50.083Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.793Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.816Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.840Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.861Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component'
+    after: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.580Z'
+    author: external
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 0
+    before: document 'payment-details'
+    after: moved from 'payment-details' to 'payment-order-summary'
+  - changedAt: '2026-12-10T16:18:05.580Z'
+    author: external
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 0
+    before: document 'payment-details'
+    after: moved from 'payment-details' to 'payment-order-summary'
+  - changedAt: '2026-12-10T16:18:05.580Z'
+    author: external
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 0
+    before: document 'payment-details'
+    after: moved from 'payment-details' to 'payment-order-summary'
+  - changedAt: '2026-12-10T16:18:05.580Z'
+    author: external
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 0
+    before: document 'payment-details'
+    after: moved from 'payment-details' to 'payment-order-summary'
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-99XYA7
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # The summary shows each line, shipping and total from the server quote.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-99XYA7
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Il riepilogo: righe, spedizione e totale.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Order summary'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the cart holds 1 "Vaso Duna"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I am on the payment page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see the summary with "Vaso Duna" at 34,00 euro, shipping 4,90 euro and total 38,90 euro'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '  # Entering "FirstPurchase" in "Inserisci qui il tuo codice sconto" and applying it shows a discount of 10 percent of the subtotal and the new total.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # Applico FirstPurchase: sconto del 10% e nuovo totale.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Apply the coupon'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the payment page and the cart holds "Lampada Lume"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I enter "FirstPurchase" in "Inserisci qui il tuo codice sconto"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    And I apply the coupon'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    Then I see a discount equal to 10 percent of the subtotal'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the new total is shown in the order summary'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # With a subtotal not above 50,00 euro the coupon is not applied and the total is unchanged; Lampada Lume and Specchio Orbita qualify.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # Con meno di 50,00 il coupon non si applica.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: The coupon is available only above 50,00 euro'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the cart holds "<product>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I open the payment page and apply "FirstPurchase"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the coupon <availability> be applied'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    | product | availability |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    | Lampada Lume | can |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | Specchio Orbita | can |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | Portavaso Trama | cannot |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '    | Vaso Duna | cannot |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '    | Candela Vaniglia | cannot |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '    | Cornice Atelier | cannot |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: '  # An unknown or blank code shows the message from the server and leaves the total unchanged.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 15
+    before: null
+    after: '  # Codice sbagliato: messaggio e totale invariato.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario Outline: Refused coupon codes show the server message'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the payment page and the cart holds "Lampada Lume"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I apply the code "<code>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see "<message>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the total is unchanged'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    | code | message |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    | SCONTO20 | Codice coupon non valido |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '    | none | Inserisci un coupon |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.664Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.736Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see the summary with "Vaso Duna" at 34,00 euro, shipping 4,90 euro and total 38,90 euro'
+    after: '    Then "Riepilogo dell''ordine" shows the line "Vaso Duna × 1" at 34,00 euro'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.736Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And it shows "Subtotale" 34,00 euro, "Spedizione" 4,90 euro and "Totale" 38,90 euro, as the Orders quote says'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.736Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And amounts are written like "34,00 €" and a thin line separates "Totale" from the rows above'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:05.766Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And when it cannot, I see "Il coupon è disponibile per acquisti superiori a 50,00 €" and the total is unchanged'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:12.649Z'
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    after: '  @id(CHCK-PYMN-DTLS-3QTPN4) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:12.692Z'
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    after: '  @id(CHCK-PYMN-DTLS-8MEHPS) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:12.734Z'
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    after: '  @id(CHCK-PYMN-DTLS-5F39H4) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:12.761Z'
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    after: '  @id(CHCK-PYMN-DTLS-9RV2CS) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:49:26.656Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.791Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.843Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:26.917Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.022Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-6D9TQ9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.070Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-4XAT2D
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.130Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7YH9SE
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.386Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7JW5NV
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.576Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-2PZNKD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T16:49:27.624Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-99XYA7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T17:03:17.279Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-3QTPN4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:17.425Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-8MEHPS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:17.548Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-5F39H4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:17.673Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-9RV2CS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:17.793Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-6D9TQ9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:18.000Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-4XAT2D
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:18.129Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7YH9SE
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:18.257Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7JW5NV
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:18.424Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-2PZNKD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T17:03:18.561Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-99XYA7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2

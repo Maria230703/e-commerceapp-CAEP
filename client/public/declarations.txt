@@ -90341,6 +90341,26 @@ static precisionScale(maxPrecision:number,maxScale:number,ignoreTrailingZeros?:b
 static predicate(predicate:(value:unknown) =>boolean):ValidatorFn
 }
 {}
+/**
+* Top bar of every page: the first-purchase coupon message in the centre, language and day/night
+* buttons on the right. It scrolls away with the page.
+* §REQ:LYT-HDR-AND-LYT-5UXHU7 §REQ:LYT-CPN-BNNR-768NH5 §REQ:LYT-CPN-BNNR-9AQAGJ §REQ:LYT-CPN-BNNR-8B2X28
+* §REQ:LYT-CPN-BNNR-8AFABW §REQ:LYT-CPN-BNNR-4BJ9PS §REQ:LYT-CPN-BNNR-59CTKZ
+*/
+declare class AnnouncementBarComponent {
+/** The only coupon the site knows. Temporary constant until the coupon requirements read it from the Orders service. */
+protected readonly code="FirstPurchase"
+/** idle:"Copia codice",copied:"Copiato",failed:"Copia non riuscita". */
+protected readonly feedback:import("@angular/core").WritableSignal<"idle"|"copied"|"failed">
+protected readonly live:import("@angular/core").WritableSignal<string>
+/** Text of the tip below the code. */
+protected tipText():string
+/** §REQ:LYT-CPN-BNNR-8AFABW §REQ:LYT-CPN-BNNR-4BJ9PS Copies the code,with a hidden-textarea fallback when the clipboard refuses. */
+protected copy():Promise<void>
+/** Back to "Copia codice" when the pointer or the focus leaves the code. */
+protected reset():void
+private legacyCopy
+}
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -90481,6 +90501,36 @@ private restoreSlimModeFromStorage
 protected get chevronIcon():string
 }
 /**
+* Footer of every page: the returns links, and on the home page the purpose notice.
+* §REQ:LYT-HDR-AND-LYT-35G6TP §REQ:FVRT-OVRV-2TC9QW
+*/
+declare class SiteFooterComponent {
+/** True on the home page,where the purpose notice closes the page. */
+readonly landing:import("@angular/core").InputSignal<boolean>
+/** §REQ:FVRT-OVRV-2TC9QW True on the Preferiti page,which shows "Richiedi un reso" without the purpose notice. */
+readonly returnLink:import("@angular/core").InputSignal<boolean>
+}
+/**
+* Second-row header, sticky on top of every page: logo, search, favourites heart and cart pill.
+* §REQ:LYT-HDR-AND-LYT-55U9UT §REQ:LYT-HDR-AND-LYT-6H562R §REQ:LYT-HDR-AND-LYT-6T94DY §REQ:LYT-HDR-AND-LYT-7YBETJ
+* §REQ:CART-OVRV-65FQ5E §REQ:CART-STT-389BX9 §REQ:LYT-HDR-AND-LYT-5WYKV4
+*/
+declare class SiteHeaderComponent {
+/** Cart held in the browser:count badge and add confirmation. */
+protected readonly cart:CartService
+/** Favourites held in the browser:count dot. */
+protected readonly favourites:FavouritesService
+private readonly navigation
+/** Search text shared with the Scopri page. */
+protected readonly search:CatalogSearchService
+/** §REQ:LYT-HDR-AND-LYT-5WYKV4 Stores the typed text,so the catalogue updates while the customer types. */
+protected onSearch(value:string):void
+/** §REQ:LYT-HDR-AND-LYT-5WYKV4 Enter takes the customer to the catalogue with the results of the search. */
+protected onSearchEnter():void
+/** Follows a header link through the CAEP navigation instead of a full page load. */
+protected go(event:Event,target:'catalog'|'cart'|'favourites'):void
+}
+/**
 * Component responsible for allowing the user to select the theme of the application.
 * The selected theme is saved in the local storage and applied on application load.
 */
@@ -90508,6 +90558,14 @@ protected selectedTheme:any
 * @param theme The selected theme object.
 */
 protected onThemeChange(theme:any):void
+}
+/**
+* Day/night button of the top bar: a sun in day mode, a crescent moon in night mode.
+* §REQ:LYT-THM-TGGL-6FA3ZW §REQ:LYT-THM-TGGL-82GVHT §REQ:LYT-THM-TGGL-9NK3ZT §REQ:LYT-THM-TGGL-4B22BM §REQ:LYT-THM-TGGL-8WQKUQ
+*/
+declare class ThemeToggleComponent {
+/** Day/night mode of the site. */
+protected readonly theme:ThemeService
 }
 /**********************************************************\
 * Automatically produced by CA code generator            *
@@ -90576,6 +90634,45 @@ declare class CartOverviewLandingComponent extends BaseLandingComponent {
 protected onInit():Promise<void>
 }
 declare const CART_OVERVIEW_ROUTES:Routes
+/** A cart line as the page shows it:the stored slug and quantity joined with the catalogue data. */
+interface ICartLineView {
+slug:string
+name:string
+imageUrl:string
+/** Unit price in euro cents,from the Catalog. */
+unitCents:number
+quantity:number
+/** Whether the product is already among the favourites. */
+isFavourite:boolean
+}
+/**
+* Cart page body: lines with quantity buttons, free-shipping message, server quote and payment button.
+* Plain buttons on purpose: the page must match mockup/yourkart.png pixel for pixel (borders, radii, cream palette).
+* §REQ:CART-OVRV-4MHMRA §REQ:CART-OVRV-7VMC2M §REQ:CART-OVRV-9VN4JS §REQ:CART-OVRV-5KRDPK
+* §REQ:CART-OVRV-4KMT42 §REQ:CART-OVRV-77VZC9 §REQ:CART-OVRV-6H2TA2 §REQ:CART-OVRV-2XKDDH
+* §REQ:CART-OVRV-5FS6DD §REQ:CART-OVRV-8EA7NN
+*/
+declare class CartSummaryComponent {
+/** Lines to show an empty list shows the empty-cart message. */
+readonly lines:import("@angular/core").InputSignal<ICartLineView[]>
+/** Amounts computed by the Orders service null while it has not answered. */
+readonly quote:import("@angular/core").InputSignal<Quote>
+/** True when the Orders service did not answer. */
+readonly quoteError:import("@angular/core").InputSignal<boolean>
+/** Emits the wished quantity of a line (0 removes it). */
+readonly quantityChange:import("@angular/core").OutputEmitterRef<{
+slug:string
+quantity:number
+}>
+/** Emits the slug of the line to take out of the cart. */
+readonly remove:import("@angular/core").OutputEmitterRef<string>
+/** Emits the slug of the line to move to the favourites. */
+readonly saveToFavourites:import("@angular/core").OutputEmitterRef<string>
+/** Emits when the customer taps "Vai al pagamento". */
+readonly checkout:import("@angular/core").OutputEmitterRef<void>
+/** Total pieces,for hosts that need it. */
+readonly pieces:import("@angular/core").Signal<number>
+}
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -90607,6 +90704,10 @@ interface ICartOverviewPayload extends IPayload {
 * Base Delegates service for the CartOverview scenario
 */
 declare class CartOverviewDelegatesService extends CartDelegatesService {
+/** Catalog microservice client:names,prices and images of the cart lines. */
+product:ProductDelegates
+/** Orders microservice client:the server quote of the cart. */
+order:OrderDelegates
 constructor()
 }
 /**
@@ -90643,7 +90744,37 @@ interface ICartRouteParams {
 interface ICartQueryParams {
 }
 declare class CartComponent extends StateComponent<ICartOverviewPayload,ICartRouteParams,ICartQueryParams,CartOverviewDelegatesService,CartActivity>{
+/** Cart held in the browser. */
+protected readonly cart:CartService
+/** Favourites held in the browser. */
+protected readonly favourites:FavouritesService
+private readonly storeNavigation
+private readonly products
+private quoteRequest
+/** Amounts from the Orders service,null until it answered or while the cart is empty. */
+protected readonly quote:import("@angular/core").WritableSignal<Quote>
+/** True when the Orders service did not answer. */
+protected readonly quoteError:import("@angular/core").WritableSignal<boolean>
+/** §REQ:CART-OVRV-7VMC2M Cart lines joined with the catalogue data. */
+protected readonly lineViews:import("@angular/core").Signal<ICartLineView[]>
+/** §REQ:CART-OVRV-4KMT42 Prices the cart again whenever its lines change. */
+private readonly quoteSync
 protected onInit(routeParams?:ICartRouteParams,queryParams?:ICartQueryParams):Promise<void>
+/** §REQ:CART-OVRV-4KMT42 §REQ:CART-OVRV-2XKDDH Asks the Orders service for shipping and total shows an error when it does not answer. */
+private refreshQuote
+/** §REQ:CART-OVRV-7VMC2M §REQ:CART-OVRV-9VN4JS Applies the wished quantity of a line. */
+protected onQuantityChange(change:{
+slug:string
+quantity:number
+}):void
+/** §REQ:CART-OVRV-5FS6DD Moves a line to the favourites. */
+protected onSaveToFavourites(slug:string):void
+/** §REQ:CART-OVRV-63W3MV Undoes the last move to the favourites. */
+protected onUndo():void
+/** §REQ:CART-OVRV-6H2TA2 Goes to shipping data and payment. */
+protected onCheckout():void
+/** §REQ:CART-OVRV-65FQ5E Goes back to the catalogue. */
+protected onBackToCatalog():void
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<ICartRouteParams,ICartQueryParams>):Promise<void>
 }
@@ -90733,6 +90864,73 @@ declare class BrowseCatalogLandingComponent extends BaseLandingComponent {
 protected onInit():Promise<void>
 }
 declare const BROWSE_CATALOG_ROUTES:Routes
+/** A point of the scene:the product it shows and where it sits on the photo. */
+interface ILookSpot {
+slug:string
+name:string
+position:'frame'|'vase'|'lamp'|'plant'
+}
+/**
+* "Compra il look": the room photo "Angolo soggiorno" with clickable points. A tap on a point shows the name of the
+* product, a tap on the name opens the product page.
+* §REQ:CTLG-BRWS-CTLG-LOOK-SCN-245W3Z §REQ:CTLG-BRWS-CTLG-LOOK-SCN-8KTQT8 §REQ:CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB
+* §REQ:CTLG-BRWS-CTLG-LOOK-SCN-7GCNM7 §REQ:CTLG-BRWS-CTLG-LOOK-SCN-5KQ3FG §REQ:CTLG-BRWS-CTLG-LOOK-SCN-377B7K
+* §REQ:CTLG-BRWS-CTLG-LOOK-SCN-5JB8M5 §REQ:CTLG-BRWS-CTLG-LOOK-SCN-87NSG4 §REQ:CTLG-BRWS-CTLG-LOOK-SCN-5ZQZ7D
+*/
+declare class LookSceneComponent implements AfterViewChecked {
+/** Points of the scene,with the names read from the product data. */
+readonly spots:import("@angular/core").InputSignal<ILookSpot[]>
+/** Emits the slug of the product whose name was tapped,to open its page. */
+readonly openProduct:import("@angular/core").OutputEmitterRef<string>
+protected readonly state:import("@angular/core").WritableSignal<import("../../services/look-scene-logic").ISceneState>
+private readonly room
+private readonly host
+private placedFor
+/** Applies a scene action after Esc the focus goes back to the point that was open. */
+protected dispatch(action:SceneAction):void
+/** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB The name was tapped:close it and open the product page. */
+protected onPill(slug:string):void
+/** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-377B7K A tap anywhere but on a point or a name closes the open name. */
+protected onDocumentClick(event:Event):void
+/** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-5JB8M5 Esc closes the open name. */
+protected onKeydown(event:KeyboardEvent):void
+/** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-87NSG4 The name follows the room when the window is resized. */
+protected onResize():void
+/** Places the name once it is in the page,because its width is only known then. */
+ngAfterViewChecked():void
+private dotOf
+private place
+}
+/** What a Scopri card shows of a product. */
+interface IProductCardItem {
+slug:string
+name:string
+badge?:string
+description:string
+priceCents:number
+/** First photo of the product. */
+imageUrl:string
+category:ProductCategory
+}
+/**
+* Product card of the Scopri page: image, badge, name, description, price, "Aggiungi"/"Aggiunto" and the favourites heart.
+* Plain elements on purpose: the page must match mockup/landingpage2.png (borders, radii, cream palette).
+* §REQ:CTLG-BRWS-CTLG-7QYPVD §REQ:CTLG-BRWS-CTLG-3FB7KA §REQ:CTLG-BRWS-CTLG-5EWA87 §REQ:CTLG-BRWS-CTLG-7TQ9AK
+*/
+declare class ProductCardComponent {
+/** Product to show. */
+readonly product:import("@angular/core").InputSignal<IProductCardItem>
+/** True when the product is in the cart:the button reads "Aggiunto". */
+readonly isAdded:import("@angular/core").InputSignal<boolean>
+/** True when the product is among the favourites:the heart is active. */
+readonly isFavourite:import("@angular/core").InputSignal<boolean>
+/** Emits the slug when the add button is tapped the host adds the product or,when already in the cart,removes it. */
+readonly addToggle:import("@angular/core").OutputEmitterRef<string>
+/** Emits the slug when the heart is tapped. */
+readonly favouriteToggle:import("@angular/core").OutputEmitterRef<string>
+/** The lamp,mirror and vase photos are tall objects that the prototype shows whole instead of cropped. */
+protected fitsInside():boolean
+}
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -90764,7 +90962,102 @@ interface IBrowseCatalogPayload extends IPayload {
 * Base Delegates service for the BrowseCatalog scenario
 */
 declare class BrowseCatalogDelegatesService extends CatalogDelegatesService {
+/** Catalog microservice client:the products of the Scopri page. */
+product:ProductDelegates
 constructor()
+}
+/** The fields of a product the Scopri page needs to filter,search and sort. */
+interface ICatalogItem {
+slug:string
+name:string
+description:string
+category:ProductCategory
+priceCents:number
+sortOrder:number
+}
+/** Category filter chosen on the Scopri page. */
+type CategoryFilter='all'|'arredo'|'oggettistica'|'cornici'
+/** Sort chosen with "Ordina per". */
+type SortKey='featured'|'price-asc'|'price-desc'|'name'
+/** §REQ:CTLG-BRWS-CTLG-46UA9Y The four filter chips,in the order of the prototype. */
+declare const CATEGORY_FILTERS:{
+value:CategoryFilter
+label:string
+}[]
+/** §REQ:CTLG-BRWS-CTLG-956ETM The options of "Ordina per","In evidenza" first. */
+declare const SORT_OPTIONS:{
+value:SortKey
+label:string
+}[]
+/**
+* §REQ:CTLG-BRWS-CTLG-9X3JGH Reads the products; when the Catalog service does not answer it reports the failure
+* instead of throwing, so the page shows an error message and the retry button.
+*/
+declare function loadCatalog<T>(read:() =>Promise<T[]>):Promise<{
+items:T[]
+failed:boolean
+}>
+/**
+* §REQ:CTLG-BRWS-CTLG-8EWAEE §REQ:CTLG-BRWS-CTLG-46UA9Y §REQ:CTLG-BRWS-CTLG-956ETM §REQ:CTLG-BRWS-CTLG-8NZVCV
+* Products as the Scopri page shows them: searched by name or description, limited to the chosen category, then sorted.
+*/
+declare function viewProducts<T extends ICatalogItem>(items:readonly T[],options:{
+category:CategoryFilter
+sort:SortKey
+search:string
+}):T[]
+/** A rectangle in pixels,all measured in the same coordinate system. */
+interface IRect {
+left:number
+top:number
+width:number
+height:number
+}
+/** Which name is open on the scene `focusSlug` is the point that gets the focus back after Esc. */
+interface ISceneState {
+openSlug:string|null
+focusSlug:string|null
+}
+/** What can happen on the scene. */
+type SceneAction={
+type:'toggle'
+slug:string
+}|{
+type:'outside'
+}|{
+type:'escape'
+}|{
+type:'open-product'
+}
+/** Side of the point where the name appears. */
+type PillSide='right'|'left'|'below'|'above'
+/** No name open. */
+declare function createSceneState():ISceneState
+/**
+* §REQ:CTLG-BRWS-CTLG-LOOK-SCN-8KTQT8 §REQ:CTLG-BRWS-CTLG-LOOK-SCN-7GCNM7 §REQ:CTLG-BRWS-CTLG-LOOK-SCN-5KQ3FG
+* §REQ:CTLG-BRWS-CTLG-LOOK-SCN-377B7K §REQ:CTLG-BRWS-CTLG-LOOK-SCN-5JB8M5
+* One name open at a time: a tap on a point opens its name and closes the other, a second tap closes it, a tap outside
+* or the product page closes it, Esc closes it and hands the focus back to the point that was open.
+*/
+declare function sceneReducer(state:ISceneState,action:SceneAction):ISceneState
+/**
+* §REQ:CTLG-BRWS-CTLG-LOOK-SCN-87NSG4
+* Where the name goes: on the side of the point with more room; when it would leave the image or cover another point,
+* on the other side, then below, then above. When nothing fits, as close as possible while staying inside the image.
+*/
+declare function choosePillPlacement(input:{
+dot:IRect
+pill:{
+width:number
+height:number
+}
+bounds:IRect
+others?:IRect[]
+gap?:number
+}):{
+side:PillSide
+left:number
+top:number
 }
 /**
 * Activity directive for the BrowseCatalog Catalog state.
@@ -90800,7 +91093,53 @@ interface ICatalogRouteParams {
 interface ICatalogQueryParams {
 }
 declare class CatalogComponent extends StateComponent<IBrowseCatalogPayload,ICatalogRouteParams,ICatalogQueryParams,BrowseCatalogDelegatesService,CatalogActivity>{
+/** Cart held in the browser:"Aggiungi" and "Aggiunto". */
+protected readonly cart:CartService
+/** Favourites held in the browser:the hearts. */
+protected readonly favourites:FavouritesService
+/** Text typed in the header search. */
+private readonly search
+/** Filter chips shown above the products. */
+protected readonly categoryFilters:{
+value:CategoryFilter
+label:string
+}[]
+/** Options of "Ordina per". */
+protected readonly sortOptions:{
+value:SortKey
+label:string
+}[]
+/** Chosen filter,"Tutti" at first. */
+private readonly filterState
+protected readonly category:import("@angular/core").Signal<CategoryFilter>
+/** Chosen sort,"In evidenza" at first. */
+protected readonly sort:import("@angular/core").Signal<SortKey>
+/** Products read from the Catalog service. */
+protected readonly products:import("@angular/core").WritableSignal<Product[]>
+/** True while the products are being read. */
+protected readonly loading:import("@angular/core").WritableSignal<boolean>
+/** True when the Catalog service did not answer. */
+protected readonly loadError:import("@angular/core").WritableSignal<boolean>
+/** §REQ:CTLG-BRWS-CTLG-8EWAEE §REQ:CTLG-BRWS-CTLG-46UA9Y §REQ:CTLG-BRWS-CTLG-956ETM §REQ:CTLG-BRWS-CTLG-8NZVCV Cards shown,searched,filtered and sorted. */
+protected readonly cards:import("@angular/core").Signal<IProductCardItem[]>
+private readonly storeNavigation
+/** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-245W3Z The four points of the scene "Angolo soggiorno" and their position on the photo. */
+private static readonly sceneSpots
+/** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-5ZQZ7D Points of the scene,named after the product data. */
+protected readonly lookSpots:import("@angular/core").Signal<ILookSpot[]>
+/** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB Opens the product page of the tapped name. */
+protected onOpenProduct(slug:string):void
 protected onInit(routeParams?:ICatalogRouteParams,queryParams?:ICatalogQueryParams):Promise<void>
+/** §REQ:CTLG-BRWS-CTLG-9X3JGH Reads the products on failure shows the error with a retry. */
+protected loadProducts():Promise<void>
+/** §REQ:CTLG-BRWS-CTLG-3FB7KA §REQ:CTLG-BRWS-CTLG-5EWA87 First tap adds the product to the cart,a second tap removes it. */
+protected onAddToggle(slug:string):void
+/** §REQ:CTLG-BRWS-CTLG-7TQ9AK Adds or removes the product from the favourites. */
+protected onFavouriteToggle(slug:string):void
+/** §REQ:CTLG-BRWS-CTLG-46UA9Y Chooses a filter chip. */
+protected onCategory(value:CategoryFilter):void
+/** §REQ:CTLG-BRWS-CTLG-956ETM Chooses a sort. */
+protected onSort(value:string):void
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<ICatalogRouteParams,ICatalogQueryParams>):Promise<void>
 }
@@ -91141,6 +91480,21 @@ protected onInit(routeParams?:IStartRouteParams,queryParams?:IStartQueryParams):
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<IStartRouteParams,IStartQueryParams>):Promise<void>
 }
+/**
+* Purchase steps "Carrello → Dati e pagamento → Conferma": the current one is bold and marked for screen readers;
+* "Carrello" is a link only while going back loses nothing.
+* §REQ:CHCK-PYMN-DTLS-9JRMPB §REQ:CHCK-PYMN-DTLS-38MER9
+*/
+declare class CheckoutStepsComponent {
+/** Step the customer is on. */
+readonly current:import("@angular/core").InputSignal<"cart"|"payment"|"confirmation">
+/** True while going back to the cart loses nothing. */
+readonly canGoBack:import("@angular/core").InputSignal<boolean>
+/** Emits when the "Carrello" link is tapped. */
+readonly goToCart:import("@angular/core").OutputEmitterRef<void>
+/** Keeps the page:the host opens the cart through the navigation. */
+protected onCart(event:Event):void
+}
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -91188,8 +91542,71 @@ declare const PAYMENT_DETAILS_ROUTES:Routes
 * Base Delegates service for the PaymentDetails scenario
 */
 declare class PaymentDetailsDelegatesService extends CheckoutDelegatesService {
+/** Orders service client:quote with coupon and order placement. */
+order:OrderDelegates
+/** Catalog service client:product names of the summary. */
+product:ProductDelegates
 constructor()
 }
+/** Shipping data typed on the payment page. */
+interface IShippingForm {
+name:string
+surname:string
+address:string
+city:string
+postalCode:string
+phonePrefix:string
+phone:string
+email:string
+}
+/** A field of the page that can carry a message. */
+type PaymentField=keyof IShippingForm|'paymentMethod'
+/** Messages by field. */
+type PaymentErrors=Partial<Record<PaymentField,string>>
+/** Payment methods of the page. */
+type PaymentMethodKey='card'|'paypal'|'bank-transfer'
+/** One European phone prefix:the country and its international code. */
+interface IPhonePrefix {
+country:string
+value:string
+}
+/** §REQ:CHCK-PYMN-DTLS-3FJT4M The three methods,in the order of the prototype. */
+declare const PAYMENT_METHODS:{
+value:PaymentMethodKey
+label:string
+}[]
+/** §REQ:CHCK-PYMN-DTLS-5HEQMR The card fields (number,expiry,CVV) appear only for the card. */
+declare function needsCardFields(method:PaymentMethodKey|''):boolean
+/** §REQ:CHCK-PYMN-DTLS-8U9XCM Every field empty,the prefix on Italy. */
+declare const EMPTY_FORM:IShippingForm
+/** §REQ:CHCK-PYMN-DTLS-2UA7HJ European international prefixes the phone list offers. */
+declare const EUROPEAN_PHONE_PREFIXES:IPhonePrefix[]
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YG77J Order of the fields on the page:the focus goes to the first one with a message. */
+declare const FIELD_ORDER:PaymentField[]
+/**
+* §REQ:CHCK-PYMN-DTLS-7SGGEP §REQ:CHCK-PYMN-DTLS-8M7U95 §REQ:CHCK-PYMN-DTLS-6Q8USQ §REQ:CHCK-PYMN-DTLS-6Q7RFD §REQ:CHCK-PYMN-DTLS-6Y9Y5T
+* Every message of the page when the customer taps "Conferma ordine", in the order of the page.
+*/
+declare function validateSubmission(form:IShippingForm,method:PaymentMethodKey|''):PaymentErrors
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YG77J §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YPH36 First field that carries a message,in the order of the page. */
+declare function firstInvalidField(errors:PaymentErrors):PaymentField|undefined
+/** §REQ:CHCK-PYMN-DTLS-8M7U95 §REQ:CHCK-PYMN-DTLS-6Q8USQ §REQ:CHCK-PYMN-DTLS-6Q7RFD Message shown while typing:only for a value that is filled in and wrong. */
+declare function fieldMessage(field:keyof IShippingForm,form:IShippingForm):string|undefined
+/** §REQ:CHCK-PYMN-DTLS-38MER9 Entered data that would be lost going back to the cart:a written field,a typed coupon or a chosen method. */
+declare function hasEnteredData(form:IShippingForm,couponInput:string,method:PaymentMethodKey|''):boolean
+/** §REQ:CHCK-PYMN-DTLS-3QTPN4 Lines of the summary as "name × quantity" a product that is not in the catalogue is skipped. */
+declare function summaryLines(lines:readonly {
+slug:string
+quantity:number
+}[],products:readonly {
+slug:string
+name:string
+}[]):string[]
+/**
+* §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-3YU6FH Message for an order that could not be placed: the one Orders sent, or the
+* generic one when it refused without text, or "cannot contact the server" when it did not answer.
+*/
+declare function placeOrderErrorMessage(error:unknown):string
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -91239,7 +91656,86 @@ interface IDetailsRouteParams {
 interface IDetailsQueryParams {
 }
 declare class DetailsComponent extends StateComponent<IPaymentDetailsPayload,IDetailsRouteParams,IDetailsQueryParams,PaymentDetailsDelegatesService,DetailsActivity>{
+/** Cart held in the browser. */
+protected readonly cart:CartService
+private readonly storeNavigation
+private readonly outcome
+/** Text fields of "Dati di spedizione",in the order of the prototype ("Numero di telefono" follows the postal code). */
+protected readonly textFields:{
+field:'name'|'surname'|'address'|'city'|'postalCode'|'email'
+label:string
+type:string
+autocomplete:string
+inputmode:string|null
+maxlength:number|null
+}[]
+/** Phone prefixes of the list. */
+protected readonly prefixes:import("../../services/payment-logic").IPhonePrefix[]
+/** Payment methods. */
+protected readonly methods:{
+value:PaymentMethodKey
+label:string
+}[]
+/** Shipping data typed so far. */
+protected readonly form:import("@angular/core").WritableSignal<IShippingForm>
+/** Messages by field. */
+protected readonly errors:import("@angular/core").WritableSignal<Partial<Record<PaymentField,string>>>
+/** Chosen method,none at first. */
+protected readonly method:import("@angular/core").WritableSignal<""|PaymentMethodKey>
+/** Card data (simulation). */
+protected readonly cardNumber:import("@angular/core").WritableSignal<string>
+protected readonly cardExpiry:import("@angular/core").WritableSignal<string>
+protected readonly cardCode:import("@angular/core").WritableSignal<string>
+/** Text typed in the coupon field. */
+protected readonly couponInput:import("@angular/core").WritableSignal<string>
+/** Coupon the Orders service accepted,empty when none. */
+protected readonly couponCode:import("@angular/core").WritableSignal<string>
+/** Message under the coupon field. */
+protected readonly couponError:import("@angular/core").WritableSignal<string>
+/** True while a coupon is being checked. */
+protected readonly couponBusy:import("@angular/core").WritableSignal<boolean>
+/** Products read from the Catalog service:names of the summary. */
+private readonly products
+/** Amounts from the Orders service. */
+protected readonly quote:import("@angular/core").WritableSignal<Quote>
+/** loading until the quote arrives,error when Orders does not answer. */
+protected readonly quoteState:import("@angular/core").WritableSignal<"error"|"loading"|"ready">
+/** True while the order is being sent. */
+protected readonly submitting:import("@angular/core").WritableSignal<boolean>
+/** Message under "Conferma ordine" when the order could not be placed. */
+protected readonly requestError:import("@angular/core").WritableSignal<string>
+private quoteRequest
+/** §REQ:CHCK-PYMN-DTLS-5HEQMR True when the card fields are shown. */
+protected readonly showCardFields:import("@angular/core").Signal<boolean>
+/** §REQ:CHCK-PYMN-DTLS-38MER9 True when going back to the cart would lose entered data. */
+protected readonly entered:import("@angular/core").Signal<boolean>
+/** §REQ:CHCK-PYMN-DTLS-3QTPN4 Summary lines "name × quantity". */
+protected readonly lines:import("@angular/core").Signal<string[]>
+/** Amount of each summary line,as the catalogue prices it. */
+protected readonly lineAmounts:import("@angular/core").Signal<number[]>
+/** §REQ:CHCK-PYMN-DTLS-3QTPN4 Prices the cart again when its lines change. */
+private readonly quoteSync
 protected onInit(routeParams?:IDetailsRouteParams,queryParams?:IDetailsQueryParams):Promise<void>
+private orderLines
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-6D9TQ9 §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-4XAT2D §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7YH9SE Asks Orders for the amounts,with the applied coupon. */
+protected loadQuote():Promise<void>
+/** §REQ:CHCK-PYMN-DTLS-38MER9 Back to the cart. */
+protected onBackToCart():void
+/** §REQ:CHCK-PYMN-DTLS-8MEHPS §REQ:CHCK-PYMN-DTLS-5F39H4 §REQ:CHCK-PYMN-DTLS-9RV2CS §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7JW5NV §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-99XYA7 Applies the typed coupon. */
+protected onApplyCoupon(event:Event):Promise<void>
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-2PZNKD Removes the coupon:the discount row goes,the field is emptied. */
+protected onRemoveCoupon():Promise<void>
+/** §REQ:CHCK-PYMN-DTLS-8M7U95 §REQ:CHCK-PYMN-DTLS-6Q8USQ §REQ:CHCK-PYMN-DTLS-6Q7RFD §REQ:CHCK-PYMN-DTLS-2UA7HJ Stores a field and shows its message while typing. */
+protected onField(field:keyof IShippingForm,value:string):void
+/** §REQ:CHCK-PYMN-DTLS-5HEQMR Chooses a method the card fields appear for the card. */
+protected onMethod(value:PaymentMethodKey):void
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YG77J §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YPH36 Puts the focus on the first field with a message. */
+private focusField
+/**
+* §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-7YG77J §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-3YU6FH §REQ:CHCK-PYMN-DTLS-54ZA23
+* Confirms the order: shows every message, or sends the order once, empties the cart and opens the outcome page.
+*/
+protected onConfirm(event:Event):Promise<void>
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<IDetailsRouteParams,IDetailsQueryParams>):Promise<void>
 }
@@ -91344,6 +91840,22 @@ protected onParamsChange(change:IParamsChange<IStartRouteParams,IStartQueryParam
 declare class CheckoutDelegatesService extends StorefrontDelegatesService {
 constructor()
 }
+/** Result of a placed order:number,status,method,amount,bank-transfer instructions. No card or personal data. */
+interface IOrderOutcome {
+number:string
+status:'Confirmed'|'AwaitingPayment'
+method:'card'|'paypal'|'bank-transfer'
+totalCents:number
+iban?:string
+reference?:string
+}
+declare class OrderOutcomeService {
+private readonly outcomeSignal
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH Last placed order,null before any held in memory only. */
+readonly outcome:import("@angular/core").Signal<IOrderOutcome>
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH Keeps the result for the order outcome page. */
+set(outcome:IOrderOutcome):void
+}
 declare class FavouritesIndexComponent extends BaseIndexComponent {
 protected onInit():Promise<void>
 }
@@ -91360,6 +91872,25 @@ declare const FAVOURITES_ROUTES:Routes
 * Only in the custom zone.                               *
 \**********************************************************/
 declare const favouritesGuard:CanMatchFn
+/** What a row of the Preferiti page shows of a product. */
+type IFavouriteRow=IFavouriteRowData
+/**
+* Row card of the Preferiti page: image, name, price, black heart and "Aggiungi"/"Aggiunto".
+* Plain elements on purpose: the page must match mockup/Favouritesoverview.png.
+* §REQ:FVRT-OVRV-3F4AEB §REQ:FVRT-OVRV-2D6AW4 §REQ:FVRT-OVRV-37KPMZ §REQ:FVRT-OVRV-8HFCGK §REQ:FVRT-OVRV-73GJ8E §REQ:FVRT-OVRV-977XFQ
+*/
+declare class FavouriteRowComponent {
+/** Favourite to show. */
+readonly row:import("@angular/core").InputSignal<IFavouriteRowData>
+/** True when the product is in the cart:the button reads "Aggiunto". */
+readonly isAdded:import("@angular/core").InputSignal<boolean>
+/** Emits the slug when the add button is tapped the host adds the product or,when already in the cart,removes it. */
+readonly addToggle:import("@angular/core").OutputEmitterRef<string>
+/** Emits the slug when the heart is tapped:the product leaves the favourites. */
+readonly remove:import("@angular/core").OutputEmitterRef<string>
+/** Emits the slug when the image or name is tapped:the product page opens. */
+readonly open:import("@angular/core").OutputEmitterRef<string>
+}
 declare class FavouritesOverviewIndexComponent extends BaseIndexComponent {
 protected onInit():Promise<void>
 }
@@ -91398,8 +91929,43 @@ interface IFavouritesOverviewPayload extends IPayload {
 * Base Delegates service for the FavouritesOverview scenario
 */
 declare class FavouritesOverviewDelegatesService extends FavouritesDelegatesService {
+/** Catalog service client:the products behind the favourites. */
+product:ProductDelegates
 constructor()
 }
+/** The fields of a catalogue product the Preferiti page needs. */
+interface IFavouriteSource {
+slug:string
+name:string
+priceCents:number
+imageUrls?:string[]
+}
+/** One row of the Preferiti page. */
+interface IFavouriteRowData {
+slug:string
+name:string
+priceCents:number
+/** First photo of the product,empty when it has none. */
+imageUrl:string
+}
+/**
+* §REQ:FVRT-OVRV-3F4AEB §REQ:FVRT-OVRV-2XP7YN Rows of the page: the favourites in the order they were added, joined with
+* the catalogue; a favourite whose product is no longer in the catalogue is skipped.
+*/
+declare function favouriteRows(slugs:readonly string[],products:readonly IFavouriteSource[]):IFavouriteRowData[]
+/** §REQ:FVRT-OVRV-7WXJ7G Invitation shown when there are no favourites. */
+declare const EMPTY_MESSAGE="Tocca il cuore sugli oggetti che ti piacciono:li ritrovi tutti qui."
+/**
+* §REQ:FVRT-OVRV-7WXJ7G §REQ:FVRT-OVRV-5XWQYM What the page body shows: the loading message while the products load,
+* the error with "Riprova" when loading failed, the invitation when there is nothing to list, the list otherwise.
+*/
+declare function pageView(state:{
+loading:boolean
+failed:boolean
+rowCount:number
+}):'loading'|'error'|'empty'|'list'
+/** §REQ:FVRT-OVRV-27WDEA §REQ:FVRT-OVRV-2KD263 Slugs of the listed favourites that are not in the cart yet. */
+declare function missingFromCart(rows:readonly IFavouriteRowData[],inCart:(slug:string) =>boolean):string[]
 /**
 * Activity directive for the FavouritesOverview Favourites state.
 * Provides composition-based navigation helpers (no inheritance from the state component).
@@ -91434,7 +92000,38 @@ interface IFavouritesRouteParams {
 interface IFavouritesQueryParams {
 }
 declare class FavouritesComponent extends StateComponent<IFavouritesOverviewPayload,IFavouritesRouteParams,IFavouritesQueryParams,FavouritesOverviewDelegatesService,FavouritesActivity>{
+/** Cart held in the browser:"Aggiungi" and "Aggiunto". */
+protected readonly cart:CartService
+/** Favourites held in the browser. */
+protected readonly favourites:FavouritesService
+private readonly storeNavigation
+/** Products read from the Catalog service. */
+private readonly products
+/** True while the products are being read. */
+protected readonly loading:import("@angular/core").WritableSignal<boolean>
+/** True when the Catalog service did not answer. */
+protected readonly loadError:import("@angular/core").WritableSignal<boolean>
+/** §REQ:FVRT-OVRV-3F4AEB §REQ:FVRT-OVRV-2XP7YN Rows shown:the favourites that still exist in the catalogue. */
+protected readonly rows:import("@angular/core").Signal<import("../../services/favourites-view").IFavouriteRowData[]>
+/** §REQ:FVRT-OVRV-7WXJ7G §REQ:FVRT-OVRV-5XWQYM What the page body shows. */
+protected readonly view:import("@angular/core").Signal<"empty"|"error"|"loading"|"list">
+/** §REQ:FVRT-OVRV-7WXJ7G Invitation shown when there are no favourites. */
+protected readonly emptyMessage="Tocca il cuore sugli oggetti che ti piacciono:li ritrovi tutti qui."
+/** §REQ:FVRT-OVRV-27WDEA §REQ:FVRT-OVRV-2KD263 Listed favourites not in the cart yet. */
+protected readonly missing:import("@angular/core").Signal<string[]>
 protected onInit(routeParams?:IFavouritesRouteParams,queryParams?:IFavouritesQueryParams):Promise<void>
+/** §REQ:FVRT-OVRV-5XWQYM Reads the products on failure shows the error with a retry. */
+protected loadProducts():Promise<void>
+/** §REQ:FVRT-OVRV-3VVU3B Back to the catalogue,which keeps the chosen filter. */
+protected onBackToCatalog():void
+/** §REQ:FVRT-OVRV-2D6AW4 First tap adds the product to the cart,a second tap removes it the favourite stays. */
+protected onAddToggle(slug:string):void
+/** §REQ:FVRT-OVRV-27WDEA Adds every listed favourite that is not in the cart. */
+protected onAddAll():void
+/** §REQ:FVRT-OVRV-37KPMZ Removes the product from the favourites at once,without confirmation. */
+protected onRemove(slug:string):void
+/** §REQ:FVRT-OVRV-8HFCGK Opens the product page. */
+protected onOpen(slug:string):void
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<IFavouritesRouteParams,IFavouritesQueryParams>):Promise<void>
 }
@@ -91605,10 +92202,427 @@ constructor()
 * Auto generated file. This file CAN be modified by you  *
 * Only in the custom zone.                               *
 \**********************************************************/
+declare const languageSwitcherGuard:CanMatchFn
+declare class LanguageSwitcherIndexComponent extends BaseIndexComponent {
+protected onInit():Promise<void>
+}
+declare class LanguageSwitcherLandingComponent extends BaseLandingComponent {
+protected onInit():Promise<void>
+}
+declare const LANGUAGE_SWITCHER_ROUTES:Routes
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+interface ILanguageSwitcherPayload extends IPayload {
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Base Delegates service for the LanguageSwitcher scenario
+*/
+declare class LanguageSwitcherDelegatesService extends LayoutDelegatesService {
+constructor()
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+declare const themeToggleGuard:CanMatchFn
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+interface IThemeTogglePayload extends IPayload {
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Base Delegates service for the ThemeToggle scenario
+*/
+declare class ThemeToggleDelegatesService extends LayoutDelegatesService {
+constructor()
+}
+declare class ThemeToggleIndexComponent extends BaseIndexComponent {
+protected onInit():Promise<void>
+}
+declare class ThemeToggleLandingComponent extends BaseLandingComponent {
+protected onInit():Promise<void>
+}
+declare const THEME_TOGGLE_ROUTES:Routes
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
 /**
 * Base Delegates service for the Layout domain
 */
 declare class LayoutDelegatesService extends StorefrontDelegatesService {
+constructor()
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+declare const returnsGuard:CanMatchFn
+declare class ReturnsIndexComponent extends BaseIndexComponent {
+protected onInit():Promise<void>
+}
+declare class ReturnsLandingComponent extends BaseLandingComponent {
+protected onInit():Promise<void>
+}
+declare const RETURNS_ROUTES:Routes
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+declare const returnRequestGuard:CanMatchFn
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+interface IReturnRequestPayload extends IPayload {
+}
+declare class ReturnRequestIndexComponent extends BaseIndexComponent {
+protected onInit():Promise<void>
+}
+declare class ReturnRequestLandingComponent extends BaseLandingComponent {
+protected onInit():Promise<void>
+}
+declare const RETURN_REQUEST_ROUTES:Routes
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Base Delegates service for the ReturnRequest scenario
+*/
+declare class ReturnRequestDelegatesService extends ReturnsDelegatesService {
+constructor()
+}
+/**
+* Activity directive for the ReturnRequest Items state.
+* Provides composition-based navigation helpers (no inheritance from the state component).
+* Attach via `hostDirectives` in the state component metadata.
+*/
+declare class ItemsActivity extends ActivityDirective {
+/**
+* Command manager (auto used for @Command registration on subclasses)
+*/
+private readonly _commandManager
+/**
+* Navigate back to the previous state
+*/
+back():void
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you. *
+* Do not change injection points please.                 *
+\**********************************************************/
+/**
+* State route params interface
+*/
+interface IItemsRouteParams {
+}
+/**
+* State query params interface
+*/
+interface IItemsQueryParams {
+}
+declare class ItemsComponent extends StateComponent<IReturnRequestPayload,IItemsRouteParams,IItemsQueryParams,ReturnRequestDelegatesService,ItemsActivity>{
+protected onInit(routeParams?:IItemsRouteParams,queryParams?:IItemsQueryParams):Promise<void>
+protected onDestroy():Promise<void>
+protected onParamsChange(change:IParamsChange<IItemsRouteParams,IItemsQueryParams>):Promise<void>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Activity directive for the ReturnRequest Lookup state.
+* Provides composition-based navigation helpers (no inheritance from the state component).
+* Attach via `hostDirectives` in the state component metadata.
+*/
+declare class LookupActivity extends ActivityDirective {
+/**
+* Command manager (auto used for @Command registration on subclasses)
+*/
+private readonly _commandManager
+/**
+* Navigate to items state
+*/
+items(params?:{
+queryParams?:IItemsQueryParams
+routeParams?:any[]
+}):Promise<boolean>
+/**
+* Navigate back to the previous state
+*/
+back():void
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you. *
+* Do not change injection points please.                 *
+\**********************************************************/
+/**
+* State route params interface
+*/
+interface ILookupRouteParams {
+}
+/**
+* State query params interface
+*/
+interface ILookupQueryParams {
+}
+declare class LookupComponent extends StateComponent<IReturnRequestPayload,ILookupRouteParams,ILookupQueryParams,ReturnRequestDelegatesService,LookupActivity>{
+protected onInit(routeParams?:ILookupRouteParams,queryParams?:ILookupQueryParams):Promise<void>
+protected onDestroy():Promise<void>
+protected onParamsChange(change:IParamsChange<ILookupRouteParams,ILookupQueryParams>):Promise<void>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Activity directive for the ReturnRequest Start state.
+* Provides composition-based navigation helpers (no inheritance from the state component).
+* Attach via `hostDirectives` in the state component metadata.
+*/
+declare class StartActivity extends ActivityDirective {
+/**
+* Command manager (auto used for @Command registration on subclasses)
+*/
+private readonly _commandManager
+/**
+* Navigate to lookup state
+*/
+lookup(params?:{
+queryParams?:ILookupQueryParams
+routeParams?:any[]
+}):Promise<boolean>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you. *
+* Do not change injection points please.                 *
+\**********************************************************/
+/**
+* State route params interface
+*/
+interface IStartRouteParams {
+}
+/**
+* State query params interface
+*/
+interface IStartQueryParams {
+}
+declare class StartComponent extends StartStateComponent<IReturnRequestPayload,IStartRouteParams,IStartQueryParams,ReturnRequestDelegatesService,StartActivity>{
+protected onInit(routeParams?:IStartRouteParams,queryParams?:IStartQueryParams):Promise<void>
+protected onDestroy():Promise<void>
+protected onParamsChange(change:IParamsChange<IStartRouteParams,IStartQueryParams>):Promise<void>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+declare const returnsInfoGuard:CanMatchFn
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+interface IReturnsInfoPayload extends IPayload {
+}
+declare class ReturnsInfoIndexComponent extends BaseIndexComponent {
+protected onInit():Promise<void>
+}
+declare class ReturnsInfoLandingComponent extends BaseLandingComponent {
+protected onInit():Promise<void>
+}
+declare const RETURNS_INFO_ROUTES:Routes
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Base Delegates service for the ReturnsInfo scenario
+*/
+declare class ReturnsInfoDelegatesService extends ReturnsDelegatesService {
+constructor()
+}
+/**
+* Activity directive for the ReturnsInfo Info state.
+* Provides composition-based navigation helpers (no inheritance from the state component).
+* Attach via `hostDirectives` in the state component metadata.
+*/
+declare class InfoActivity extends ActivityDirective {
+/**
+* Command manager (auto used for @Command registration on subclasses)
+*/
+private readonly _commandManager
+/**
+* Navigate back to the previous state
+*/
+back():void
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you. *
+* Do not change injection points please.                 *
+\**********************************************************/
+/**
+* State route params interface
+*/
+interface IInfoRouteParams {
+}
+/**
+* State query params interface
+*/
+interface IInfoQueryParams {
+}
+declare class InfoComponent extends StateComponent<IReturnsInfoPayload,IInfoRouteParams,IInfoQueryParams,ReturnsInfoDelegatesService,InfoActivity>{
+protected onInit(routeParams?:IInfoRouteParams,queryParams?:IInfoQueryParams):Promise<void>
+protected onDestroy():Promise<void>
+protected onParamsChange(change:IParamsChange<IInfoRouteParams,IInfoQueryParams>):Promise<void>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Activity directive for the ReturnsInfo Start state.
+* Provides composition-based navigation helpers (no inheritance from the state component).
+* Attach via `hostDirectives` in the state component metadata.
+*/
+declare class StartActivity extends ActivityDirective {
+/**
+* Command manager (auto used for @Command registration on subclasses)
+*/
+private readonly _commandManager
+/**
+* Navigate to info state
+*/
+info(params?:{
+queryParams?:IInfoQueryParams
+routeParams?:any[]
+}):Promise<boolean>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you. *
+* Do not change injection points please.                 *
+\**********************************************************/
+/**
+* State route params interface
+*/
+interface IStartRouteParams {
+}
+/**
+* State query params interface
+*/
+interface IStartQueryParams {
+}
+declare class StartComponent extends StartStateComponent<IReturnsInfoPayload,IStartRouteParams,IStartQueryParams,ReturnsInfoDelegatesService,StartActivity>{
+protected onInit(routeParams?:IStartRouteParams,queryParams?:IStartQueryParams):Promise<void>
+protected onDestroy():Promise<void>
+protected onParamsChange(change:IParamsChange<IStartRouteParams,IStartQueryParams>):Promise<void>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Base Delegates service for the Returns domain
+*/
+declare class ReturnsDelegatesService extends StorefrontDelegatesService {
 constructor()
 }
 /**********************************************************\
@@ -91971,6 +92985,30 @@ field:string
 * Italian message
 */
 message:string
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+interface IFindOrderForReturnRequest {
+/**
+* Order number typed by the customer
+*/
+orderNumber:string
+/**
+* Email used for the purchase
+*/
+email:string
+}
+interface IFindOrderForReturnResponse {
+/**
+* The order found
+*/
+order:ReturnLookup
 }
 /**********************************************************\
 * Automatically produced by CA code generator            *
@@ -92584,6 +93622,49 @@ couponApplied:boolean
 couponMessage?:string
 }
 /**
+* What the return form needs about an order found by number and email: its number and status, and whether a return can be requested. No address, phone, name or email.
+*/
+declare class ReturnLookup extends BaseEntity<undefined>{
+/**
+* Order number
+*/
+private _number?
+/**
+* Current order status
+*/
+private _status?
+/**
+* True when a return can be requested now
+*/
+private _eligible?
+/**
+* expired (more than 14 days after the order date) or unpaid (awaiting payment); empty when eligible
+*/
+private _ineligibleReason?
+/**
+* Order number
+*/
+get number():string
+set number(value:string)
+/**
+* Current order status
+*/
+get status():OrderStatus
+set status(value:OrderStatus)
+/**
+* True when a return can be requested now
+*/
+get eligible():boolean
+set eligible(value:boolean)
+/**
+* expired (more than 14 days after the order date) or unpaid (awaiting payment); empty when eligible
+*/
+get ineligibleReason():string
+set ineligibleReason(value:string)
+constructor(initializer?:Partial<ReturnLookup>)
+static getSchema():any
+}
+/**
 * Shipping and contact data entered at checkout.
 */
 declare class ShippingAddress extends BaseEntity<undefined>{
@@ -92707,9 +93788,74 @@ email:string
 * Only in the custom zone.                               *
 \**********************************************************/
 declare class MoneyDisplayPipe implements PipeTransform {
+private static readonly format
+/** §REQ:MNY-DSPL-2YYSSE Euro cents to Italian currency,e.g. 3400 gives "34,00 €". */
 transform(value:any,...args:any[]):any
 }
+/** One cart line:the product slug and the pieces prices always come from the server. */
+interface ICartLine {
+slug:string
+quantity:number
+}
+/** Confirmation shown near the cart after an add. */
+interface ICartNotice {
+message:string
+linkLabel:string
+}
+/** Confirmation shown after a line moved to the favourites. */
+interface IMoveNotice {
+message:string
+undoLabel:string
+}
 declare class CartService {
+/** Local storage key holding the cart lines. */
+private static readonly storageKey
+/** §REQ:CART-STT-389BX9 The "Aggiunto al carrello" confirmation stays 3 seconds. */
+private static readonly noticeMs
+/** §REQ:CART-OVRV-5FS6DD The "Spostato nei preferiti" confirmation stays 5 seconds. */
+private static readonly moveNoticeMs
+private readonly favourites
+private readonly linesSignal
+private readonly noticeSignal
+private readonly moveNoticeSignal
+private noticeTimer
+private moveTimer
+private lastMove
+/** §REQ:CART-STT-29SES6 Cart lines,restored from local storage after a reload. */
+readonly lines:import("@angular/core").Signal<ICartLine[]>
+/** §REQ:CART-STT-3M5BW4 Total pieces,shown by the cart button badge. */
+readonly count:import("@angular/core").Signal<number>
+/** §REQ:CART-STT-389BX9 Add confirmation,or null when none is showing. */
+readonly notice:import("@angular/core").Signal<ICartNotice>
+/** §REQ:CART-OVRV-5FS6DD Move-to-favourites confirmation with undo,or null. */
+readonly moveNotice:import("@angular/core").Signal<IMoveNotice>
+/** Whether the product is in the cart. */
+has(slug:string):boolean
+/** Pieces of the product in the cart,0 when absent. */
+quantityOf(slug:string):number
+/** §REQ:CART-STT-3M5BW4 §REQ:CART-STT-9WNYMW Adds one piece the same product keeps a single line. */
+add(slug:string):void
+/** §REQ:CART-STT-389BX9 §REQ:CART-STT-9SRGSD Adds the product with a confirmation,or removes it when it is already in the cart. */
+toggle(slug:string):void
+/** §REQ:CART-OVRV-7VMC2M Sets the pieces of a line zero or less removes it. */
+setQuantity(slug:string,quantity:number):void
+/** §REQ:CART-OVRV-9VN4JS Takes one piece away the last piece removes the line. */
+decrease(slug:string):void
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH Empties the cart after a placed order. */
+clear():void
+/** §REQ:CART-STT-7QPBXM Removes the line. */
+remove(slug:string):void
+/** §REQ:CART-OVRV-5FS6DD Moves the whole line to the favourites and offers an undo for 5 seconds. */
+moveToFavourites(slug:string):void
+/** §REQ:CART-OVRV-63W3MV Puts the moved line back with its quantity,and drops the favourite only if the move added it. */
+undoMove():void
+/** §REQ:FVRT-OVRV-27WDEA §REQ:FVRT-OVRV-2KD263 Adds one piece of each product not in the cart yet and confirms how many,or says nothing when none was missing. */
+addMissing(slugs:readonly string[]):void
+/** §REQ:CART-STT-389BX9 Shows the add confirmation for 3 seconds. */
+showNotice(message?:string):void
+private clearMove
+private write
+private static read
 }
 declare class CatalogDelegates extends BaseProxyDelegates {
 /**
@@ -92745,7 +93891,54 @@ getProducts(category?:ProductCategory,search?:string):import("rxjs").Observable<
 */
 getProductsAsync(category?:ProductCategory,search?:string):Promise<IGetProductsResponse>
 }
+/**
+* Category and sort chosen on the Scopri page, kept while the customer visits another page,
+* so that "← Torna al catalogo" finds the same filter selected.
+* §REQ:FVRT-OVRV-3VVU3B §REQ:CTLG-BRWS-CTLG-46UA9Y §REQ:CTLG-BRWS-CTLG-956ETM
+*/
+declare class CatalogFilterService {
+private readonly categorySignal
+private readonly sortSignal
+/** Chosen category,"Tutti" at first. */
+readonly category:import("@angular/core").Signal<CategoryFilter>
+/** Chosen sort,"In evidenza" at first. */
+readonly sort:import("@angular/core").Signal<SortKey>
+/** Stores the chosen category. */
+setCategory(value:CategoryFilter):void
+/** Stores the chosen sort. */
+setSort(value:SortKey):void
+}
+/**
+* Text typed in the header search, shared with the Scopri page: the header writes it, the catalogue filters by it.
+* §REQ:LYT-HDR-AND-LYT-5WYKV4 §REQ:CTLG-BRWS-CTLG-8NZVCV
+*/
+declare class CatalogSearchService {
+private readonly querySignal
+/** Current search text,empty when nothing was typed. */
+readonly query:import("@angular/core").Signal<string>
+/** Stores the text typed in the header search. */
+set(value:string):void
+}
 declare class FavouritesService {
+/** Local storage key holding the favourite product slugs. */
+private static readonly storageKey
+private readonly slugsSignal
+/** Slugs of the favourite products,in the order they were added. */
+readonly slugs:import("@angular/core").Signal<string[]>
+/** Number of favourites,shown by the header badge. */
+readonly count:import("@angular/core").Signal<number>
+/** Whether the product is a favourite. */
+has(slug:string):boolean
+/** Adds the product to the favourites nothing happens when it is already there. */
+add(slug:string):void
+/** Removes the product from the favourites. */
+remove(slug:string):void
+/** Adds the product when missing,removes it otherwise. */
+toggle(slug:string):void
+private write
+private static read
+}
+declare class LanguageService {
 }
 declare class OrderDelegates extends BaseProxyDelegates {
 constructor()
@@ -92779,7 +93972,22 @@ declare class OrdersDelegates extends BaseProxyDelegates {
 * The HTTP API that writes Order.
 */
 order:OrderDelegates
+/**
+* The HTTP API of the returns: order lookup by number and email, sent in a POST body, never in the URL.
+*/
+return:ReturnDelegates
 constructor()
+}
+declare class ReturnDelegates extends BaseProxyDelegates {
+constructor()
+/**
+* Looks up an order for a return. A POST so that number and email travel in the body, never in the URL; changes nothing.
+*/
+findOrderForReturn(orderNumber:string,email:string):import("rxjs").Observable<IFindOrderForReturnResponse>
+/**
+* Looks up an order for a return. A POST so that number and email travel in the body, never in the URL; changes nothing. async
+*/
+findOrderForReturnAsync(orderNumber:string,email:string):Promise<IFindOrderForReturnResponse>
 }
 /**
 * Interface for page header configuration
@@ -93001,6 +94209,25 @@ reset():void
 */
 clear():void
 }
+/**
+* Cross-scenario links of the storefront. The C4 model cannot hold a transition between states of
+* different scenarios, so these go through the CAEP NavigationService with explicit segments.
+*/
+declare class StoreNavigationService {
+private readonly navigation
+/** §REQ:CART-OVRV-65FQ5E Opens the cart page. */
+toCart():Promise<boolean>
+/** §REQ:CART-OVRV-65FQ5E Opens the catalogue (the "Scopri" page). */
+toCatalog():Promise<boolean>
+/** §REQ:LYT-HDR-AND-LYT-6H562R Opens the favourites page. */
+toFavourites():Promise<boolean>
+/** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB Opens the product page of a product,identified by its slug. */
+toProduct(slug:string):Promise<boolean>
+/** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH Opens the order outcome page. */
+toOrderConfirmation():Promise<boolean>
+/** §REQ:CART-OVRV-6H2TA2 Opens the shipping data and payment page. */
+toPayment():Promise<boolean>
+}
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -93023,22 +94250,30 @@ catalog:CatalogDelegates
 orders:OrdersDelegates
 constructor()
 }
-declare class StorefrontIndexComponent extends BaseIndexComponent {
-protected title:string
-protected version:string
-protected readonly menuService:CaepSideMenuService
-protected readonly router:Router
-protected lightDarkService:LightDarkService
-private readonly localeService
-protected readonly languages:string[]
-protected readonly selectedLanguage:import("@angular/core").WritableSignal<string>
-protected readonly isLandingPage:import("@angular/core").Signal<boolean>
-protected logoPath:string
+declare class ThemeService {
+/** §REQ:THM-STT-56VW2P Local storage key holding the chosen mode:"light" or "dark". */
+private static readonly storageKey
+private readonly themeSignal
+/** §REQ:THM-STT-9UGP28 Current mode,day ("light") unless the customer chose night. */
+readonly theme:import("@angular/core").Signal<"light"|"dark">
 constructor()
+/** §REQ:LYT-THM-TGGL-82GVHT Switches from day to night and back,remembers it and applies it to the page. */
+toggle():void
+/** §REQ:LYT-THM-TGGL-9NK3ZT Name of the button:it says where the tap leads. */
+toggleLabel():string
+private apply
+/** §REQ:THM-STT-5FB49E An unreadable or unknown stored value,or blocked storage,means day mode. */
+private static read
+}
+declare class StorefrontIndexComponent extends BaseIndexComponent {
+protected readonly router:Router
+/** True on the home page (catalogue),where the footer carries the purpose notice. */
+protected readonly isLandingPage:import("@angular/core").Signal<boolean>
+/** §REQ:FVRT-OVRV-2TC9QW True on the Preferiti page,whose footer also shows "Richiedi un reso". */
+protected readonly isFavouritesPage:import("@angular/core").Signal<boolean>
 protected onInit():Promise<void>
-exit():void
-home():void
-protected onLanguageChange(lang:string):void
+private isFavourites
+private isHome
 }
 /**********************************************************\
 * Automatically produced by CA code generator            *

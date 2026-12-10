@@ -1,0 +1,21 @@
+type: domain
+name: Returns
+title: Returns and withdrawal
+description: Return and withdrawal rules page and the simulated return request form.
+id: 9d3405d9-6091-b14e-dc36-d3c2f62c5199
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 1723.75
+        'y': 859.5
+interactions:
+  - targetId: f26cdd57-7702-27f0-4bbe-84be19eb550b
+    type: scenario
+    level: component
+    description: offers the ReturnsInfo journey
+  - targetId: 13cba259-fb5d-4e8c-472e-cbf3bc4936db
+    type: scenario
+    level: component
+    description: offers the ReturnRequest journey

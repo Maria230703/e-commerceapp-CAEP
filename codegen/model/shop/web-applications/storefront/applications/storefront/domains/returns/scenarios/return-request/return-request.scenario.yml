@@ -1,0 +1,21 @@
+type: scenario
+name: ReturnRequest
+title: Request a return
+description: >-
+  Stepped return form: find the order by number and email, then items, summary
+  and confirmation.
+id: 13cba259-fb5d-4e8c-472e-cbf3bc4936db
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 1553.25
+        'y': 1116.5
+children:
+  - id: 9c6c569a-4fe3-09aa-fc16-d6320f3ac450
+    type: state
+  - id: 445faae4-ad7e-a1e9-6a88-6ed4024f6dff
+    type: state
+  - id: 73548d12-849e-6300-aabb-fc1ba6a7d57d
+    type: state

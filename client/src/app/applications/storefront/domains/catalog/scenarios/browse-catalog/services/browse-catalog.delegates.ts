@@ -11,6 +11,7 @@
 import { CatalogDelegatesService } from '../../../services/catalog.delegates';
 // <custom:imports>
 import { Injectable, inject } from '@angular/core';
+import { ProductDelegates } from 'src/app/applications/storefront/services/catalog/product.delegates';
 // </custom:imports>
 /**
  * Base Delegates service for the BrowseCatalog scenario
@@ -18,6 +19,8 @@ import { Injectable, inject } from '@angular/core';
 @Injectable()
 export class BrowseCatalogDelegatesService extends CatalogDelegatesService {
   // <custom:properties>
+  /** Catalog microservice client: the products of the Scopri page. */
+  public product = inject(ProductDelegates);
   // </custom:properties>
   constructor() {
     super();

@@ -17,6 +17,9 @@ using CodeArchitects.Platform.Data.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 // --inject:USING--
 using System;
+using System.Threading;
+using System.Threading.Tasks;
+using System.Linq;
 
 // --inject:CLASS_DEFINITION_1--
 namespace EShop.Store.Orders.Infrastructure.Repositories
@@ -26,6 +29,10 @@ namespace EShop.Store.Orders.Infrastructure.Repositories
     // --inject:CLASS_DEFINITION_1--
     public OrderRepository(IDataContext context) : base(context)
     { }
+
+    /// <inheritdoc />
+    public async Task<Order?> FindByNumberAsync(string number, CancellationToken cancellationToken = default)
+      => await Entities.AsNoTracking().FirstOrDefaultAsync(o => o.Number == number, cancellationToken);
 
     // --inject:CLASS_DEFINITION_2--
   }

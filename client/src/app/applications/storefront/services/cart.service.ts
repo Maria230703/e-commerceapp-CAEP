@@ -108,6 +108,11 @@ export class CartService {
     this.setQuantity(slug, this.quantityOf(slug) - 1);
   }
 
+  /** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH Empties the cart after a placed order. */
+  public clear(): void {
+    this.write([]);
+  }
+
   /** §REQ:CART-STT-7QPBXM Removes the line. */
   public remove(slug: string): void {
     this.write(this.linesSignal().filter((l) => l.slug !== slug));
@@ -140,9 +145,21 @@ export class CartService {
     this.clearMove();
   }
 
+  /** §REQ:FVRT-OVRV-27WDEA §REQ:FVRT-OVRV-2KD263 Adds one piece of each product not in the cart yet and confirms how many, or says nothing when none was missing. */
+  public addMissing(slugs: readonly string[]): void {
+    const missing = slugs.filter((slug, i) => !this.has(slug) && slugs.indexOf(slug) === i);
+    if (missing.length === 0) {
+      return;
+    }
+    for (const slug of missing) {
+      this.add(slug);
+    }
+    this.showNotice(missing.length === 1 ? '1 articolo aggiunto al carrello' : `${missing.length} articoli aggiunti al carrello`);
+  }
+
   /** §REQ:CART-STT-389BX9 Shows the add confirmation for 3 seconds. */
-  public showNotice(): void {
-    this.noticeSignal.set({ message: 'Aggiunto al carrello', linkLabel: 'Vedi carrello' });
+  public showNotice(message = 'Aggiunto al carrello'): void {
+    this.noticeSignal.set({ message, linkLabel: 'Vedi carrello' });
     clearTimeout(this.noticeTimer);
     this.noticeTimer = setTimeout(() => this.noticeSignal.set(null), CartService.noticeMs);
   }

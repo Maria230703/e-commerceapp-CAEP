@@ -69,6 +69,46 @@ describe('CartService', () => {
     expect(cart.has(LUME)).toBeFalse();
   });
 
+  // §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH
+  it('empties the cart after a placed order, and stays empty after a reload', () => {
+    cart.add(DUNA);
+    cart.add(LUME);
+
+    cart.clear();
+
+    expect(cart.lines()).toEqual([]);
+    expect(cart.count()).toBe(0);
+    expect(reload().lines()).toEqual([]);
+  });
+
+  // §REQ:FVRT-OVRV-27WDEA
+  it('adds only the missing products and confirms how many for 3 seconds', fakeAsync(() => {
+    cart.add(DUNA);
+    cart.addMissing([DUNA, LUME, 'cornice-atelier']);
+
+    expect(cart.lines()).toEqual([{ slug: DUNA, quantity: 1 }, { slug: LUME, quantity: 1 }, { slug: 'cornice-atelier', quantity: 1 }]);
+    expect(cart.notice()).toEqual({ message: '2 articoli aggiunti al carrello', linkLabel: 'Vedi carrello' });
+    tick(3000);
+    expect(cart.notice()).toBeNull();
+  }));
+
+  // §REQ:FVRT-OVRV-27WDEA
+  it('confirms a single added product in the singular', fakeAsync(() => {
+    cart.addMissing([LUME]);
+
+    expect(cart.notice()?.message).toBe('1 articolo aggiunto al carrello');
+    tick(3000);
+  }));
+
+  // §REQ:FVRT-OVRV-2KD263
+  it('shows no confirmation when nothing is missing', () => {
+    cart.add(DUNA);
+    cart.addMissing([DUNA]);
+
+    expect(cart.notice()).toBeNull();
+    expect(cart.quantityOf(DUNA)).toBe(1);
+  });
+
   // §REQ:CART-OVRV-7VMC2M
   it('sets the quantity of a line', () => {
     cart.add(DUNA);

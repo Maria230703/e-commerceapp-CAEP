@@ -10,23 +10,45 @@
 // @c4-id: d4bcb709-c01c-8e5a-c618-d0532753b702 (state)
 
 .cart-page {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding: 2rem;
-  background: #fff;
-  border-radius: 1.75rem;
-  color: #1f1b16;
+  display: block;
+  color: var(--text);
 }
 
 .title {
-  margin: 0;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 2rem;
+  margin: 0 0 14px;
+  font-size: 1.5rem;
 }
 
-.back {
-  align-self: flex-start;
+.page-back {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  min-height: 44px;
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--button-border);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--button-text);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color .15s ease, transform .15s ease;
+
+  &:hover {
+    background: var(--cream-hover);
+    color: var(--ink);
+    transform: translateY(-1px);
+  }
+}
+
+.undo-button {
+  border: 1.5px solid #fff;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font-weight: 700;
+  padding: 6px 12px;
+  cursor: pointer;
 }
 
 .move-notice {

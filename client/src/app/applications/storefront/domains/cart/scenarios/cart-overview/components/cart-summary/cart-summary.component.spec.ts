@@ -135,7 +135,7 @@ describe('CartSummaryComponent', () => {
   // §REQ:CART-OVRV-8EA7NN
   it('a product already among the favourites: disabled "Già nei preferiti", "Rimuovi" unchanged', () => {
     render([{ ...DUNA, isFavourite: true }], quote(3400));
-    const button = el('save-favourite')!.querySelector('button')!;
+    const button = el('save-favourite') as HTMLButtonElement;
     expect(el('save-favourite')?.textContent).toContain('Già nei preferiti');
     expect(button.disabled).toBeTrue();
     expect(el('remove')?.textContent).toContain('Rimuovi');

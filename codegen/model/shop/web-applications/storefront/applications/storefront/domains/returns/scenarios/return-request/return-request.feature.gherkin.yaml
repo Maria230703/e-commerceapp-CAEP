@@ -1,0 +1,605 @@
+version: 1
+document:
+  sourceFeature: return-request.feature
+  generatedAt: '2026-12-10T17:08:56.614Z'
+  copilotSessionId: 0b813e61b768922ced17603e31e1cbef
+feature:
+  id: 7395e659-ccec-4547-a934-de212928605c
+  createdAt: '2026-12-10T17:08:17.273Z'
+  updatedAt: '2026-12-10T17:08:17.274Z'
+  title: 'Richiedi un reso: step 1, find the order'
+  description:
+    - As a customer
+    - I want find my order with its number and the email used for the purchase
+    - So that I start a return on the right order, or I learn at once why it cannot be returned
+  comments:
+    - >-
+      Stepped simulated return form; this feature covers the first step, "Trova l'ordine", and the hand-off to the
+      second. Items, summary and confirmation are still in the older document resi-e-recesso.
+    - 'Il modulo di reso a passi: qui solo il primo passo, trovare l''ordine, e il passaggio al secondo.'
+  tags:
+    - c4-id:13cba259-fb5d-4e8c-472e-cbf3bc4936db
+    - c4-related(9d3405d9-6091-b14e-dc36-d3c2f62c5199)
+    - c4-related(9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e)
+    - c4-related(fc0b5149-33e9-327d-bd03-2a411d121c99)
+  scenarios:
+    - id: RTRN-RTRN-RQST-5TZWAX
+      title: Step 1 shows the title, the steps, the two fields and the search button
+      comments:
+        - >-
+          The form opens at "Trova l'ordine": back button, one title, steps, the two labelled fields in a narrower
+          column and the full-width "Cerca ordine" button.
+        - >-
+          Si apre su "Trova l'ordine": ritorno, titolo, passi, due campi con etichetta e "Cerca ordine" a tutta
+          larghezza.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-8M69QQ)
+        - traces(LYT-HDR-AND-LYT-6CV63V)
+        - traces(LYT-HDR-AND-LYT-9P8YU2)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:27.198Z'
+        aiEndedAt: '2026-12-10T17:17:39.122Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Verificato dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test
+          automatico lo cita: il progetto non ha un test di componente per le pagine di stato. Decidere se aggiungere un
+          banco di prova per i componenti di stato.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I open the page "Richiedi un reso"
+        - keyword: When
+          text: I look at the page
+        - keyword: Then
+          text: I see a white rounded panel with the secondary (outlined) button "← Torna al catalogo" at the top
+        - keyword: And
+          text: below it the single main title "Richiedi un reso"
+        - keyword: And
+          text: below it the steps "Trova l'ordine → Scegli gli articoli → Riepilogo → Conferma"
+        - keyword: And
+          text: >-
+            below them the heading "Trova l'ordine" and the fields "Numero d'ordine" and "Email", each with its label
+            above it, both empty
+        - keyword: And
+          text: >-
+            the fields and the button "Cerca ordine" share one column, narrower than the panel, with the button as wide
+            as the fields in secondary (outlined) style
+    - id: RTRN-RTRN-RQST-97GJWS
+      title: The steps show the current step in bold and the others muted
+      comments:
+        - >-
+          At step 1 only "Trova l'ordine" is bold and marked as the current step; the other three are muted and are not
+          links.
+        - Al passo 1 solo "Trova l'ordine" è in grassetto e segnato come corrente; gli altri sono spenti e senza link.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-4JZN3W)
+        - traces(PSS-ACQS-985JD4)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: '2026-12-10T17:16:39.319Z'
+        aiStartedAt: '2026-12-10T17:10:27.221Z'
+        aiEndedAt: '2026-12-10T17:16:39.319Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am at the step "Trova l'ordine"
+        - keyword: When
+          text: I look at the steps
+        - keyword: Then
+          text: >-
+            they are a list named "Passi del reso" for screen readers, with the four steps in order and an arrow between
+            them
+        - keyword: And
+          text: '"Trova l''ordine" is bold and marked as the current step, not only by colour'
+        - keyword: And
+          text: '"Scegli gli articoli", "Riepilogo" and "Conferma" are muted and are not links'
+    - id: RTRN-RTRN-RQST-7FR54D
+      title: The footer of the request page shows both return links
+      comments:
+        - >-
+          Under the panel, after a thin line, the footer shows "Resi e recesso" and "Richiedi un reso", without the
+          purpose sentence.
+        - Sotto il pannello i due link dei resi, senza l'avviso sullo scopo.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-35G6TP)
+        - traces(FVRT-OVRV-2TC9QW)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: '2026-12-10T17:16:39.488Z'
+        aiStartedAt: '2026-12-10T17:10:27.243Z'
+        aiEndedAt: '2026-12-10T17:16:39.488Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the page "Richiedi un reso"
+        - keyword: When
+          text: I look under the panel
+        - keyword: Then
+          text: I see a thin line and below it the links "Resi e recesso" and "Richiedi un reso" centred
+        - keyword: And
+          text: the purpose sentence of the home page is not shown
+        - keyword: And
+          text: '"Resi e recesso" opens the information page, and "Richiedi un reso" keeps me on step 1'
+    - id: RTRN-RTRN-RQST-7PV4Z4
+      title: The back button returns to the catalogue
+      comments:
+        - '"← Torna al catalogo" on step 1 opens the catalogue and nothing typed is kept.'
+        - Il ritorno porta al catalogo.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-6CV63V)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: '2026-12-10T17:17:38.863Z'
+        aiStartedAt: '2026-12-10T17:10:27.267Z'
+        aiEndedAt: '2026-12-10T17:17:38.863Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am at the step "Trova l'ordine"
+        - keyword: When
+          text: I tap "← Torna al catalogo"
+        - keyword: Then
+          text: I am on the catalogue page ("Scopri")
+    - id: RTRN-RTRN-RQST-5RU7EQ
+      title: Empty fields are refused before any search
+      comments:
+        - >-
+          Searching with an empty field shows a message under that field, sends nothing and moves the focus to the first
+          wrong field.
+        - 'Cerco con un campo vuoto: messaggio sotto il campo, niente richiesta, focus sul primo errore.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-9V365F)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.295Z'
+        aiGeneratedAt: '2026-12-10T17:16:39.716Z'
+        aiStartedAt: '2026-12-10T17:10:27.292Z'
+        aiEndedAt: '2026-12-10T17:16:39.716Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am at the step "Trova l'ordine" and the field <field> is empty or only spaces
+        - keyword: When
+          text: I tap "Cerca ordine"
+        - keyword: Then
+          text: I read "<message>" under that field
+        - keyword: And
+          text: no search is sent to the server
+        - keyword: And
+          text: the field is marked invalid and linked to its message, which is announced to screen readers as an alert
+        - keyword: And
+          text: the focus goes to the first field with an error
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| field | message |'
+        - keyword: __raw__
+          text: '| Numero d''ordine | Inserisci il numero d''ordine. |'
+        - keyword: __raw__
+          text: '| Email | Inserisci l''email. |'
+    - id: RTRN-RTRN-RQST-7TRPUE
+      title: A malformed email is refused before any search
+      comments:
+        - An email without a valid shape shows "Inserisci un'email valida." and sends nothing.
+        - 'Email scritta male: messaggio e niente ricerca.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-9V365F)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: '2026-12-10T17:16:39.911Z'
+        aiStartedAt: '2026-12-10T17:10:27.314Z'
+        aiEndedAt: '2026-12-10T17:16:39.911Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am at the step "Trova l'ordine" and I typed "mario.rossi" in "Email"
+        - keyword: When
+          text: I tap "Cerca ordine"
+        - keyword: Then
+          text: I read "Inserisci un'email valida." under the field "Email"
+        - keyword: And
+          text: no search is sent to the server
+        - keyword: And
+          text: the focus goes to the field "Email"
+    - id: RTRN-RTRN-RQST-6GUDEJ
+      title: The search goes out once and the button shows it is working
+      comments:
+        - >-
+          A valid search sends number and email, trimmed, in a POST body; while it runs the button is disabled and reads
+          "Ricerca in corso…".
+        - 'Ricerca valida: dati ripuliti nel corpo di una POST; intanto il pulsante è spento e dice "Ricerca in corso…".'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-8M69QQ)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: '2026-12-10T17:17:39.028Z'
+        aiStartedAt: '2026-12-10T17:10:27.354Z'
+        aiEndedAt: '2026-12-10T17:17:39.028Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I typed an order number and an email, with spaces around them
+        - keyword: When
+          text: I tap "Cerca ordine"
+        - keyword: Then
+          text: >-
+            the number and the email, without the surrounding spaces, are sent to the server in a POST request body,
+            never in the address
+        - keyword: And
+          text: until the server answers the button reads "Ricerca in corso…", is disabled and the form is marked as busy
+        - keyword: And
+          text: tapping the button again meanwhile sends nothing more
+    - id: RTRN-RTRN-RQST-6UYDME
+      title: An order found for a return shows its status and lets me continue
+      comments:
+        - >-
+          When the order is found and can be returned I read its number and status and a "Continua" button takes me to
+          "Scegli gli articoli".
+        - 'Ordine trovato e rendibile: vedo numero e stato e "Continua" porta al passo 2.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-8M69QQ)
+        - traces(RESI-E-RCSS-72DMB3)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:27.376Z'
+        aiEndedAt: '2026-12-10T17:17:51.613Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the server found my order and a return can be requested
+        - keyword: When
+          text: the answer arrives
+        - keyword: Then
+          text: >-
+            I read "Ordine N° <number> · Stato: <status>" with the current status, announced to screen readers as a
+            status
+        - keyword: And
+          text: I see the button "Continua" and no error
+        - keyword: And
+          text: >-
+            tapping "Continua" opens the step "Scegli gli articoli", where "Scegli gli articoli" becomes the current
+            step
+        - keyword: And
+          text: the found order is kept for the next steps
+    - id: RTRN-RTRN-RQST-4BW6SC
+      title: A wrong number or email gives one generic message
+      comments:
+        - >-
+          If no order matches I read "Non troviamo un ordine con questi dati." without learning which of the two is
+          wrong; the fields keep what I typed.
+        - 'Nessuna corrispondenza: messaggio generico, non si capisce quale dato è sbagliato; i campi restano compilati.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(RESI-E-RCSS-8M69QQ)
+        - traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: '2026-12-10T17:16:40.135Z'
+        aiStartedAt: '2026-12-10T17:10:27.396Z'
+        aiEndedAt: '2026-12-10T17:16:40.135Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I typed an order number and an email that do not belong to the same order
+        - keyword: When
+          text: I tap "Cerca ordine"
+        - keyword: Then
+          text: I read "Non troviamo un ordine con questi dati." once, under the two fields
+        - keyword: And
+          text: both fields are marked invalid and linked to that message, announced as an alert
+        - keyword: And
+          text: the focus goes to the field "Numero d'ordine" and both fields keep what I typed
+        - keyword: And
+          text: I see no status line and no "Continua" button
+    - id: RTRN-RTRN-RQST-42NKA3
+      title: An order that cannot be returned says why and stops here
+      comments:
+        - 'Found but expired or awaiting payment: I read the status line and the reason, and there is no "Continua".'
+        - 'Trovato ma scaduto o non pagato: vedo lo stato e il motivo, niente "Continua".'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(SRVR-NGZ-ORDN-E-RESI-6QV4E2)
+        - traces(SRVR-NGZ-ORDN-E-RESI-599GUW)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:56.638Z'
+        aiGeneratedAt: '2026-12-10T17:16:40.307Z'
+        aiStartedAt: '2026-12-10T17:10:27.415Z'
+        aiEndedAt: '2026-12-10T17:16:40.307Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: >-
+            the server found my order <number> with status <status> and answered that a return cannot be requested
+            because <reason>
+        - keyword: When
+          text: the answer arrives
+        - keyword: Then
+          text: 'I read "Ordine N° <number> · Stato: <status>"'
+        - keyword: And
+          text: I read "<message>" under the fields, announced to screen readers as an alert
+        - keyword: And
+          text: I do not see the button "Continua"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| number | status | reason | message |'
+        - keyword: __raw__
+          text: >-
+            | ORD-20261101-AB12CD34 | Confermato | the 14 days from the order date have passed | Il termine di 14 giorni
+            per il reso è scaduto. |
+        - keyword: __raw__
+          text: >-
+            | ORD-20261208-EF56GH78 | In attesa di pagamento | the order is awaiting payment | Questo ordine non risulta
+            ancora pagato: non è possibile richiedere un reso. |
+    - id: RTRN-RTRN-RQST-7NJWSG
+      title: A server error can be retried
+      comments:
+        - >-
+          If the server cannot be reached or fails, I read "Non è stato possibile contattare il server. Riprova.", keep
+          what I typed and can search again.
+        - 'Server non raggiungibile o in errore: messaggio, dati intatti, posso riprovare.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: '2026-12-10T17:16:40.431Z'
+        aiStartedAt: '2026-12-10T17:10:27.437Z'
+        aiEndedAt: '2026-12-10T17:16:40.431Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I typed a valid order number and email
+        - keyword: When
+          text: the server cannot be reached or answers with a server error
+        - keyword: Then
+          text: I read "Non è stato possibile contattare il server. Riprova." under the fields, announced as an alert
+        - keyword: And
+          text: both fields keep what I typed and the button "Cerca ordine" is enabled again
+        - keyword: And
+          text: tapping "Cerca ordine" again sends the search again
+    - id: RTRN-RTRN-RQST-5W3PGH
+      title: The form works with a keyboard and a screen reader
+      comments:
+        - >-
+          Labels tied to the fields, Enter submits, every control at least 44 pixels with a visible focus, the right
+          input types.
+        - Etichette legate ai campi, Invio invia, controlli da 44 pixel con focus visibile.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-7YBETJ)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.273Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:27.460Z'
+        aiEndedAt: '2026-12-10T17:17:39.157Z'
+        aiEnabled: true
+        errorMessage: >-
+          <blocked> Verificato dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test
+          automatico lo cita: il progetto non ha un test di componente per le pagine di stato. Decidere se aggiungere un
+          banco di prova per i componenti di stato.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am at the step "Trova l'ordine"
+        - keyword: When
+          text: I use a keyboard or a screen reader
+        - keyword: Then
+          text: >-
+            "Numero d'ordine" and "Email" are labelled by their visible label, and the email field asks for an email
+            keyboard and offers autocomplete
+        - keyword: And
+          text: pressing Enter in either field does the same as tapping "Cerca ordine"
+        - keyword: And
+          text: >-
+            the fields, "Cerca ordine", "← Torna al catalogo" and the footer links have a touch area of at least 44
+            pixels high and wide and a visible focus
+        - keyword: And
+          text: the focus order follows the visual order and an error message is never shown only in red
+    - id: RTRN-RTRN-RQST-6UE26V
+      title: Every text of step 1 is translated
+      comments:
+        - >-
+          Title, steps, labels, buttons and every message of step 1 follow the site language, also when the language
+          changes with a message on screen.
+        - Tutti i testi del passo 1 seguono la lingua, anche con un messaggio già visibile.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(LNGG-STT-8DN3DY)
+      metadata:
+        createdAt: '2026-12-10T17:08:17.273Z'
+        updatedAt: '2026-12-10T17:08:17.295Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:27.480Z'
+        aiEndedAt: '2026-12-10T17:16:41.257Z'
+        aiEnabled: true
+        errorMessage: <blocked> Dipende dal selettore di lingua non ancora costruito.
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in English or Spanish
+        - keyword: When
+          text: I open step 1 or change the language while a message is shown
+        - keyword: Then
+          text: '"<italian>" reads "<english>" in English and "<spanish>" in Spanish'
+        - keyword: And
+          text: what I typed in the fields is kept
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| italian | english | spanish |'
+        - keyword: __raw__
+          text: '| Richiedi un reso | Request a return | Solicitar una devolución |'
+        - keyword: __raw__
+          text: '| Passi del reso | Return steps | Pasos de la devolución |'
+        - keyword: __raw__
+          text: '| Trova l''ordine | Find your order | Encuentra el pedido |'
+        - keyword: __raw__
+          text: '| Scegli gli articoli | Choose the items | Elige los artículos |'
+        - keyword: __raw__
+          text: '| Riepilogo | Summary | Resumen |'
+        - keyword: __raw__
+          text: '| Numero d''ordine | Order number | Número de pedido |'
+        - keyword: __raw__
+          text: '| Email | Email | Correo electrónico |'
+        - keyword: __raw__
+          text: '| Cerca ordine | Find order | Buscar pedido |'
+        - keyword: __raw__
+          text: '| Ricerca in corso… | Searching… | Buscando… |'
+        - keyword: __raw__
+          text: '| Continua | Continue | Continuar |'
+        - keyword: __raw__
+          text: '| Inserisci il numero d''ordine. | Enter the order number. | Introduce el número de pedido. |'
+        - keyword: __raw__
+          text: '| Inserisci l''email. | Enter the email. | Introduce el correo electrónico. |'
+        - keyword: __raw__
+          text: '| Inserisci un''email valida. | Enter a valid email. | Introduce un correo electrónico válido. |'
+        - keyword: __raw__
+          text: >-
+            | Non troviamo un ordine con questi dati. | We can't find an order with these details. | No encontramos un
+            pedido con estos datos. |
+        - keyword: __raw__
+          text: >-
+            | Il termine di 14 giorni per il reso è scaduto. | The 14-day return period has expired. | El plazo de 14
+            días para la devolución ha vencido. |
+        - keyword: __raw__
+          text: >-
+            | Questo ordine non risulta ancora pagato: non è possibile richiedere un reso. | This order is not yet paid:
+            a return cannot be requested. | Este pedido aún no figura como pagado: no se puede solicitar una devolución.
+            |
+        - keyword: __raw__
+          text: >-
+            | Non è stato possibile contattare il server. Riprova. | The server could not be reached. Try again. | No se
+            ha podido contactar con el servidor. Inténtalo de nuevo. |

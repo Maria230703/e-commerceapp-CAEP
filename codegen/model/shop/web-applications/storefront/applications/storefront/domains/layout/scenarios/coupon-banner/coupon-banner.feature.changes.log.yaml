@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: coupon-banner.feature
-  updatedAt: '2026-12-09T18:33:59.023Z'
+  updatedAt: '2026-12-10T09:44:06.817Z'
 changes:
   - changedAt: '2026-12-09T18:33:58.894Z'
     ref: LYT-CPN-BNNR-768NH5
@@ -52,3 +52,151 @@ changes:
     before: '  @id(LYT-CPN-BNNR-59CTKZ) @functional @c4-component'
     after: '  @id(LYT-CPN-BNNR-59CTKZ) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T08:51:00.865Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-768NH5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.011Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-9AQAGJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.037Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-8B2X28
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.062Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-8AFABW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.085Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-4BJ9PS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T08:51:01.112Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-59CTKZ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T09:09:01.083Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-768NH5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:01.139Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-9AQAGJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:01.168Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-8B2X28
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:01.200Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-8AFABW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:01.226Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-4BJ9PS
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:09:01.260Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-59CTKZ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked>
+      Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del piè di pagina
+      sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con i blocchi
+      catalogo/lingua/coupon.
+  - changedAt: '2026-12-10T09:23:39.721Z'
+    ref: LYT-CPN-BNNR-768NH5
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code'
+    after: '    Then I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code "FirstPurchase"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.749Z'
+    ref: feature:coupon-message-in-the-top-bar
+    constructType: Feature
+    offset: 10
+    before: '  # The message "Primo acquisto: -10% con" followed by the code is in the centre of the top bar whatever the cart subtotal.'
+    after: '  # The top bar shows "Primo acquisto: -10% con" followed by the code "FirstPurchase", whatever the cart.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:23:39.749Z'
+    ref: feature:coupon-message-in-the-top-bar
+    constructType: Feature
+    offset: 11
+    before: '  # Il messaggio sta al centro, con qualunque carrello.'
+    after: '  # Il messaggio con FirstPurchase sta al centro, con qualunque carrello.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T09:44:06.817Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-CPN-BNNR-768NH5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 3

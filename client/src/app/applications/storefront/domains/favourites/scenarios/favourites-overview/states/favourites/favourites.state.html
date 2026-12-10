@@ -10,5 +10,28 @@
 <!-- #begin-template web-applications/caep-v6/src/app/applications/domains/scenarios/states/state.component.html.ejs
 @c4-id: 61f982d3-fe6b-169e-a29e-11deb55bdf0e (state)-->
   <!--  <custom:ui>-->
-  <h1>favourites</h1>
+  <section class="favourites-page">
+    <button type="button" class="page-back" data-test="back" (click)="onBackToCatalog()">← Torna al catalogo</button>
+    <h1 class="title" data-test="title">Preferiti</h1>
+    @if (view() === 'loading') {
+      <p class="message" role="status" data-test="loading">Caricamento dei prodotti…</p>
+    } @else if (view() === 'error') {
+      <div class="load-error" role="alert" data-test="load-error">
+        <p>Impossibile caricare i prodotti.</p>
+        <button type="button" class="retry-button" data-test="retry" (click)="loadProducts()">Riprova</button>
+      </div>
+    } @else if (view() === 'empty') {
+      <p class="message" data-test="empty">{{ emptyMessage }}</p>
+    } @else {
+      @if (missing().length > 0) {
+        <button type="button" class="add-all" data-test="add-all" (click)="onAddAll()">Aggiungi tutti al carrello</button>
+      }
+      <div class="rows" data-test="rows">
+        @for (row of rows(); track row.slug) {
+          <storefront-favourite-row [row]="row" [isAdded]="cart.has(row.slug)"
+            (addToggle)="onAddToggle($event)" (remove)="onRemove($event)" (open)="onOpen($event)" />
+        }
+      </div>
+    }
+  </section>
   <!--  </custom:ui>-->

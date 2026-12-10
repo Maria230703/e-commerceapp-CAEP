@@ -9,7 +9,7 @@ annotations:
     name: position
     value:
       08187148-a2fc-d37f-f2ea-005c29b1865d:
-        x: 802.5
+        x: 1007.375
         'y': 88.5
 interactions:
   - targetId: 831f7d5d-9f04-c42e-5f0a-237621ae3741
@@ -42,6 +42,10 @@ interactions:
     type: service
     level: component
     description: calls Orders for CartOverview, PaymentDetails, CouponBanner
+  - targetId: 9d3405d9-6091-b14e-dc36-d3c2f62c5199
+    type: domain
+    level: component
+    description: holds the Returns area
 children:
   - id: d1ecc68f-016b-f280-4246-4793de1c614a
     type: application-service
@@ -49,3 +53,7 @@ children:
     type: application-service
   - id: cef0354c-df22-1d73-525c-997ad43614df
     type: view-transformer
+  - id: 67c9b951-d9c6-5f33-8af0-7a2ebcad70ad
+    type: application-service
+  - id: dae8c412-d165-ac89-b962-8223d4468a96
+    type: application-service

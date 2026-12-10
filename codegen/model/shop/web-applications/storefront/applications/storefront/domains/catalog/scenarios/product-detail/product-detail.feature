@@ -8,13 +8,13 @@ Feature: Product page with image gallery
   I want read a product's details and look at its photos
   So that I can decide whether to buy it
 
-  # The page shows the product name, price and description from the Catalog.
-  # Apro un articolo e vedo nome, prezzo e descrizione.
+  # The page shows the product name, price and description read from the Catalog by slug; the price is in the Italian euro format.
+  # Apro un articolo e vedo nome, prezzo (22,00 €) e descrizione, presi dal catalogo.
   @id(CTLG-PRDC-DTL-9S33AH) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario Outline: Open a product page
     Given I am on the Scopri page
     When I tap the product "<name>"
-    Then I see the page with name "<name>", price <price> euro and description "<description>"
+    Then the page is read from the Catalog by the product slug and I see the name "<name>", the price <price> euro in the Italian format (for example 22,00 €) and the description "<description>"
     And the name appears once, as the only title, at the top of the right column
     Examples:
     | name | price | description |
@@ -25,20 +25,22 @@ Feature: Product page with image gallery
     | Candela Vaniglia | 22 | Cera vegetale in vasetto di vetro riutilizzabile. |
     | Cornice Atelier | 29 | Profilo in plastica con vetro antiriflesso. |
 
-  # The information block lists Dimensioni, Materiali, Provenienza and, where it exists, Colore.
-  # Le informazioni: Dimensioni, Materiali, Provenienza e a volte Colore.
+  # The information rows are Descrizione, Materiali, Dimensioni and Provenienza: bold label, muted value, values from the Catalog.
+  # Le informazioni: etichetta in grassetto e valore in grigio, nell'ordine del prototipo.
   @id(CTLG-PRDC-DTL-69R8ZY) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario Outline: Read the product information
     Given I am on the page of "<name>"
     When I read the product information
-    Then I see "Dimensioni": "<dimensions>"
-    And I see "Materiali": "<materials>"
-    And I see "Provenienza": "Made in Italy"
+    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:"
+    And each row is its label in bold followed by its value in muted text
+    And Descrizione is "<description>", Materiali "<materials>", Dimensioni "<dimensions>" and Provenienza "Made in Italy"
+    And the rows are at the bottom of the right column, below "Aggiungi" and the heart
     Examples:
-    | name | dimensions | materials |
-    | Lampada Lume | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | lino, metallo, porta lampadina in acciaio inox |
-    | Vaso Duna | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | ceramica smaltata |
-    | Cornice Atelier | 40 x 60 cm | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio |
+    | name | description | materials | dimensions |
+    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |
+    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |
+    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |
+    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |
 
   # "← Torna al catalogo" returns to the Scopri page.
   # Torno al catalogo.
@@ -67,14 +69,15 @@ Feature: Product page with image gallery
     And the details are on the right
     And a narrower window shows one column with large image and thumbnails centred
 
-  # Below the title come the price, then "Aggiungi" (or "Aggiunto") with the heart, and the information last.
-  # Titolo, prezzo, Aggiungi col cuore, e poi le informazioni.
+  # Below the title come the price, the free-returns link, then "Aggiungi" (or "Aggiunto") with the heart, and the information last.
+  # Titolo, prezzo, link del reso, Aggiungi col cuore, e poi le informazioni.
   @id(CTLG-PRDC-DTL-3FFCKK) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Order of the details
     Given I am on the page of "Vaso Duna"
     When I look at the page
     Then the price is prominent right below the title
-    And right below the price are "Aggiungi" and the heart
+    And right below the price is the link "Reso gratuito entro 14 giorni"
+    And right below the link are "Aggiungi" and the heart
     And the product information comes after them at the bottom of the right column
 
   # At 1440 by 900 pixels title, price and "Aggiungi" fit on screen.
@@ -85,90 +88,53 @@ Feature: Product page with image gallery
     When I open a product page
     Then I see the title, the price and "Aggiungi" without scrolling
 
-  # A page for a slug the Catalog does not know shows a not-found message with a way back to the catalogue.
-  # Un articolo che non esiste: messaggio e link al catalogo.
+  # A slug the Catalog does not know shows "Articolo non trovato" and the back button, nothing else of the product.
+  # Articolo che non esiste: messaggio "Articolo non trovato" e il pulsante per tornare al catalogo.
   @id(CTLG-PRDC-DTL-4GKM3W) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
   Scenario: Unknown product
     Given the Catalog does not know the product "divano-che-non-esiste"
-    When I open its page
-    Then I see a message that the product was not found
-    And I can go back to the catalogue
+    When I open the address of its page
+    Then the page shows the message "Articolo non trovato" in place of the product, without gallery, price, "Aggiungi", heart or information rows
+    And the button "← Torna al catalogo" is still there and takes me to the Scopri page
+    And the header, top bar and footer are shown as on every page
 
-  # The first photo is shown with arrows and one thumbnail per photo: 4 for Lampada Lume, 2 for Specchio Orbita and Cornice Atelier, 3 for the others.
-  # Si apre sulla foto 1, con frecce e le miniature di tutte le foto.
-  @id(CTLG-PRDC-DTL-4ABQNA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
-  Scenario Outline: The gallery opens on the first photo
-    Given I am on the page of "<name>"
-    When I look at the gallery
-    Then I see photo 1
-    And I see the navigation arrows and <photos> thumbnails
-    Examples:
-    | name | photos |
-    | Lampada Lume | 4 |
-    | Specchio Orbita | 2 |
-    | Portavaso Trama | 3 |
-    | Vaso Duna | 3 |
-    | Candela Vaniglia | 3 |
-    | Cornice Atelier | 2 |
+  # The "Reso gratuito entro 14 giorni" link is shown on every product page but does nothing yet; later it opens "Resi e recesso".
+  # Il link del reso gratuito c'è ma per ora non porta da nessuna parte; poi aprirà Resi e recesso.
+  @id(CTLG-PRDC-DTL-37BJAX) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
+  Scenario: The free-returns link under the price is inert for now
+    Given I am on the page of "Candela Vaniglia"
+    When I look right below the price
+    Then I read "Reso gratuito entro 14 giorni" as an underlined link in the text colour
+    And in this release tapping it changes nothing and I stay on the product page, because the returns pages are a later block
+    And when those pages exist the link will open the page "Resi e recesso"
 
-  # The right arrow moves forward one photo.
-  # Freccia a destra: foto successiva.
-  @id(CTLG-PRDC-DTL-6ARR7K) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
-  Scenario Outline: Next photo
-    Given I am looking at photo <from> of "<name>"
-    When I tap the right arrow
-    Then the carousel slides forward
-    And photo <to> is shown
-    Examples:
-    | name | from | to |
-    | Lampada Lume | 1 | 2 |
-    | Lampada Lume | 2 | 3 |
-    | Vaso Duna | 2 | 3 |
-    | Cornice Atelier | 1 | 2 |
+  # The product page button adds to and removes from the cart and always shows the cart's state; the cart rules are in the cart state requirements.
+  # Aggiungi/Aggiunto sulla scheda segue il carrello, come altrove.
+  @id(CTLG-PRDC-DTL-34MZ43) @functional @c4-component @traces(CART-STT-389BX9) @traces(CART-STT-9SRGSD) @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
+  Scenario: Aggiungi and Aggiunto follow the cart
+    Given I am on the page of "Candela Vaniglia" and it is not in the cart
+    When I tap "Aggiungi"
+    Then the product is added to the cart and the button shows a tick and "Aggiunto"
+    And the cart count in the header grows by 1
+    And when I tap "Aggiunto" the product leaves the cart and the button reads "Aggiungi" again
+    And opening the page of a product that is already in the cart shows "Aggiunto"
 
-  # From the last photo the right arrow returns to photo 1 and keeps the order.
-  # Dopo l'ultima si riparte dalla prima.
-  @id(CTLG-PRDC-DTL-7Q8ZWM) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
-  Scenario Outline: Wrap to the first photo after the last
-    Given I am looking at photo <last> of <last> of "<name>"
-    When I tap the right arrow
-    Then I see photo 1 of <last>
-    Examples:
-    | name | last |
-    | Lampada Lume | 4 |
-    | Specchio Orbita | 2 |
-    | Portavaso Trama | 3 |
-    | Cornice Atelier | 2 |
+  # The heart on the product page saves and removes the product from the favourites and reflects their state; the rules are in the favourites state requirements.
+  # Il cuore della scheda salva e toglie dai preferiti, come altrove.
+  @id(CTLG-PRDC-DTL-2ZGCPP) @functional @c4-component @traces(FVRT-STT-84FR7Y) @traces(FVRT-STT-6CYGXU) @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
+  Scenario: The heart follows the favourites
+    Given I am on the page of "Candela Vaniglia" and it is not a favourite
+    When I tap the heart next to "Aggiungi"
+    Then the product is a favourite and the heart is active
+    And the favourites count in the header changes immediately
+    And when I tap the heart again the product is no longer a favourite
+    And opening the page of a favourite product shows the active heart
 
-  # The left arrow moves back one photo.
-  # Freccia a sinistra: foto precedente.
-  @id(CTLG-PRDC-DTL-9RHQCA) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
-  Scenario Outline: Previous photo
-    Given I am looking at photo 2 of "<name>"
-    When I tap the left arrow
-    Then the carousel slides backwards
-    And photo 1 is shown
-    Examples:
-    | name |
-    | Lampada Lume |
-    | Specchio Orbita |
-    | Cornice Atelier |
-
-  # Tapping a thumbnail shows that photo in the main frame; the selected thumbnail is at 50 percent transparency.
-  # Tocco una miniatura e la foto va nel riquadro grande.
-  @id(CTLG-PRDC-DTL-48FXTE) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
-  Scenario: Pick a photo from the thumbnails
-    Given I am looking at photo 2 of "Lampada Lume"
-    When I tap the thumbnail of photo 1
-    Then photo 1 appears in the main frame replacing photo 2
-    And the thumbnail of photo 1 is selected with 50 percent transparency
-
-  # Arrows are black, each inside a cream circle at 50 percent transparency, and are real buttons with an accessible name.
-  # Frecce nere in cerchi panna al 50%, con un nome per chi non vede.
-  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
-  Scenario: Arrows are black in cream circles
-    Given I am looking at a photo of any product
-    When I look at the navigation arrows
-    Then the arrows are black
-    And each arrow is inside a cream circle with 50 percent transparency
-    And each arrow is a button with an accessible name
+  # "Colore:" is shown only when the Catalog gives the product a colour (only Vaso Duna).
+  # Il Colore compare solo se l'articolo ce l'ha: per ora solo il Vaso Duna.
+  @id(CTLG-PRDC-DTL-9GYCWP) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
+  Scenario: The colour row appears only for products that have a colour
+    Given I am on the page of "Vaso Duna"
+    When I read the product information
+    Then I see the row "Colore:" with "bianco latte e arancione", between "Dimensioni:" and "Provenienza:"
+    And on the page of "Candela Vaniglia", which has no colour, there is no "Colore:" row

@@ -34,13 +34,13 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.378Z'
-        aiEndedAt: '2026-12-09T20:33:09.256Z'
+        aiStartedAt: '2026-12-10T09:08:56.017Z'
+        aiEndedAt: '2026-12-10T09:08:56.017Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: <blocked> Richiede la scheda prodotto e il Catalog (blocco successivo).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -66,13 +66,13 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.393Z'
-        aiEndedAt: '2026-12-09T20:33:09.376Z'
+        aiStartedAt: '2026-12-10T09:08:56.056Z'
+        aiEndedAt: '2026-12-10T09:08:56.056Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: <blocked> Richiede la scheda prodotto (blocco successivo).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -98,13 +98,15 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.402Z'
-        aiEndedAt: '2026-12-09T20:33:09.599Z'
+        aiStartedAt: '2026-12-10T09:08:56.083Z'
+        aiEndedAt: '2026-12-10T09:08:56.083Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Richiede di aggiungere dalla scheda prodotto (blocco successivo); la persistenza in localStorage è
+          coperta solo da unit test.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -130,13 +132,13 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.411Z'
-        aiEndedAt: '2026-12-09T20:33:09.652Z'
+        aiStartedAt: '2026-12-10T09:08:56.108Z'
+        aiEndedAt: '2026-12-10T09:08:56.108Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: <blocked> Richiede la pagina Scopri e i bottoni Aggiungi (blocco successivo).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -170,13 +172,13 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.424Z'
-        aiEndedAt: '2026-12-09T20:33:09.702Z'
+        aiStartedAt: '2026-12-10T09:08:56.132Z'
+        aiEndedAt: '2026-12-10T09:08:56.132Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: <blocked> Richiede la pagina Scopri (blocco successivo).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -202,13 +204,13 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-09T20:29:21.435Z'
-        aiEndedAt: '2026-12-09T20:33:09.749Z'
+        aiStartedAt: '2026-12-10T09:08:56.156Z'
+        aiEndedAt: '2026-12-10T09:08:56.156Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: <blocked> Richiede la pagina Scopri (blocco successivo).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5

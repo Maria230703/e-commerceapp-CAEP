@@ -1,0 +1,14 @@
+type: scenario
+name: LanguageSwitcher
+title: Language button and menu in the top bar
+description: >-
+  ITA/ENG/ESP button that opens a menu with the other two languages and switches
+  the site language.
+id: 4dc026ed-b582-bbd1-cfac-167b7b6b6c6b
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 871.25
+        'y': 1373.5

@@ -10,7 +10,7 @@ annotations:
     name: position
     value:
       08187148-a2fc-d37f-f2ea-005c29b1865d:
-        x: 1314
+        x: 1444.5
         'y': 345.5
 interactions:
   - targetId: 0dc967e9-93e4-1643-8b96-8675b53fdd55
@@ -21,3 +21,6 @@ interactions:
     type: scenario
     level: component
     description: offers the OrderConfirmation journey
+children:
+  - id: 56ffd8d1-a4f5-abf2-ab1e-df544aa1d0d2
+    type: application-service

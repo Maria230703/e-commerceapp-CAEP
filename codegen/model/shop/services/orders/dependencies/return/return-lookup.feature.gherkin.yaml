@@ -1,0 +1,185 @@
+version: 1
+document:
+  sourceFeature: return-lookup.feature
+  generatedAt: '2026-12-10T17:08:45.746Z'
+  copilotSessionId: cf1cf37e692f5eb2e0cd5b0ce624a80e
+feature:
+  id: accaeb8c-38d3-4169-bfc0-8c6f75ccebf6
+  createdAt: '2026-12-10T17:08:45.730Z'
+  updatedAt: '2026-12-10T17:08:45.730Z'
+  title: Order lookup for a return
+  description:
+    - As a storefront
+    - I want find an order by number and email and learn whether a return can be requested
+    - So that the return form shows only what it needs, and nobody can probe orders or read personal data
+  comments:
+    - >-
+      The Orders lookup behind step 1 of the return form: POST in, a small ReturnLookup out. Creating the return itself
+      is not covered here.
+    - 'La ricerca dell''ordine dietro il passo 1: solo la verifica, il reso vero e proprio non è qui.'
+  tags:
+    - c4-id:a3a32dfe-1b53-befe-bebe-e309a58adc07
+    - c4-related(fc0b5149-33e9-327d-bd03-2a411d121c99)
+    - c4-related(42843cd2-9eb4-4d4d-339f-d3c289831063)
+  scenarios:
+    - id: ORDR-RTRN-LKP-33MYFQ
+      title: The answer holds only what the form needs
+      comments:
+        - >-
+          A found order answers with its number, status, whether a return can be requested and, if not, the reason;
+          never address, name, phone or email.
+        - 'Risposta minima: numero, stato, rendibile sì/no e motivo; nessun dato personale.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
+      metadata:
+        createdAt: '2026-12-10T17:08:45.730Z'
+        updatedAt: '2026-12-10T17:08:45.730Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:26.951Z'
+        aiEndedAt: '2026-12-10T17:16:40.823Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: an order that matches the number and the email
+        - keyword: When
+          text: the lookup answers
+        - keyword: Then
+          text: >-
+            the answer holds the order number, its status, whether a return can be requested and, when not, the reason
+            "expired" or "unpaid"
+        - keyword: And
+          text: it holds no shipping address, name, phone number or email
+    - id: ORDR-RTRN-LKP-33GRBG
+      title: An order awaiting payment cannot be returned, even beyond the term
+      comments:
+        - >-
+          A bank-transfer order still awaiting payment is not eligible with the reason "unpaid", which wins over
+          "expired".
+        - 'Ordine in attesa di pagamento: non rendibile, motivo "unpaid", anche se è scaduto.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(SRVR-NGZ-ORDN-E-RESI-599GUW)
+        - traces(SRVR-NGZ-ORDN-E-RESI-6QV4E2)
+      metadata:
+        createdAt: '2026-12-10T17:08:45.730Z'
+        updatedAt: '2026-12-10T17:08:45.746Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:26.972Z'
+        aiEndedAt: '2026-12-10T17:16:40.959Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: an order with status awaiting payment, placed <age> days ago
+        - keyword: When
+          text: the lookup answers
+        - keyword: Then
+          text: a return cannot be requested and the reason is "unpaid"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| age |'
+        - keyword: __raw__
+          text: '| 3 |'
+        - keyword: __raw__
+          text: '| 30 |'
+    - id: ORDR-RTRN-LKP-4K6BBP
+      title: Number and email are read only from the POST body
+      comments:
+        - >-
+          The lookup accepts POST only, never the address; a missing or non-text field gets the same generic error as a
+          wrong pair; oversized or malformed bodies are rejected.
+        - 'Solo POST col corpo; campo mancante o non testo: stesso errore generico; corpo enorme o rotto: rifiutato.'
+      type: scenarioOutline
+      tags:
+        - non-functional
+        - c4-component
+        - traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
+        - traces(ORDR-ORDR-API-8HXSKC)
+      metadata:
+        createdAt: '2026-12-10T17:08:45.730Z'
+        updatedAt: '2026-12-10T17:08:45.746Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:26.989Z'
+        aiEndedAt: '2026-12-10T17:16:41.086Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the lookup operation of the Orders service
+        - keyword: When
+          text: a request arrives with <input>
+        - keyword: Then
+          text: the answer is <answer>
+        - keyword: And
+          text: the number and the email never appear in an address, a log line or an error message
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| input | answer |'
+        - keyword: __raw__
+          text: '| a GET carrying the number and the email in the address | a method-not-allowed refusal and no lookup |'
+        - keyword: __raw__
+          text: >-
+            | a POST body without the email, or with a number that is not text | the same generic "not found" client
+            error as a wrong pair |
+        - keyword: __raw__
+          text: '| an oversized or malformed body | a client error refusing the body and no lookup |'
+    - id: ORDR-RTRN-LKP-2CAK6W
+      title: An unexpected failure answers without internal details
+      comments:
+        - >-
+          If the lookup fails for an internal reason the client gets a generic server error, with no stack, file or
+          order data, so it can show "Riprova".
+        - 'Errore interno: risposta generica, nessun dettaglio tecnico né dati dell''ordine.'
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T17:08:45.730Z'
+        updatedAt: '2026-12-10T17:08:45.730Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T17:10:27.024Z'
+        aiEndedAt: '2026-12-10T17:16:41.199Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the orders store cannot be read
+        - keyword: When
+          text: a lookup arrives
+        - keyword: Then
+          text: the answer is a server error with a short generic message
+        - keyword: And
+          text: it holds no stack trace, file path or order data

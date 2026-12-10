@@ -8,8 +8,8 @@ annotations:
     name: position
     value:
       42843cd2-9eb4-4d4d-339f-d3c289831063:
-        x: 2279.5000000000005
-        'y': 1500.2919717587652
+        x: 2909.9103575178588
+        'y': 1654.4979236494623
 fields:
   - name: valid
     type: boolean

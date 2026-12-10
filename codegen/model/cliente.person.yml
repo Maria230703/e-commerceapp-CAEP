@@ -15,7 +15,7 @@ annotations:
         'y': 470.5
       08187148-a2fc-d37f-f2ea-005c29b1865d:
         x: 0
-        'y': -813
+        'y': -941.5
 interactions:
   - targetId: 842e08f2-f819-e693-bd6c-4aef9687ef2e
     type: software-system

@@ -1,0 +1,64 @@
+version: 1
+document:
+  sourceFeature: returns-info.feature
+  updatedAt: '2026-12-10T17:17:39.091Z'
+changes:
+  - changedAt: '2026-12-10T17:07:44.955Z'
+    ref: RTRN-INFO-6535FB
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T17:16:38.789Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-INFO-8V5PAB
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:38.948Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-INFO-9E45R4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:16:41.227Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-INFO-6535FB
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Serve il
+      selettore ITA/ENG/ESP e il dizionario di traduzione, non ancora costruiti: confermare se farli ora.
+  - changedAt: '2026-12-10T17:17:38.585Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-INFO-9Z5N9X
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T17:17:39.064Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-INFO-4P66VA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Verificato
+      dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test automatico lo cita: il progetto
+      non ha un test di componente per le pagine di stato. Decidere se aggiungere un banco di prova per i componenti di
+      stato.
+  - changedAt: '2026-12-10T17:17:39.091Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: RTRN-INFO-3XUEWW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Verificato
+      dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test automatico lo cita: il progetto
+      non ha un test di componente per le pagine di stato. Decidere se aggiungere un banco di prova per i componenti di
+      stato.

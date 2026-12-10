@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: storefront.feature
-  generatedAt: '2026-12-09T18:33:58.027Z'
+  generatedAt: '2026-12-10T10:31:06.253Z'
   copilotSessionId: 642d1f5359c3fd0482037eac4fdf060c
 feature:
   id: 179023b6-389c-44ed-a9fa-b94031829850
@@ -84,10 +84,12 @@ feature:
         - keyword: Then
           text: I am never asked to log in
     - id: STRF-38EZAM
-      title: Texts are in Italian for now
+      title: Texts follow the chosen language and amounts are in euro
       comments:
-        - All UI texts are in Italian and amounts are in euro; other languages arrive in a later phase.
-        - Per ora tutto in italiano ed euro.
+        - >-
+          UI texts follow the chosen language (Italian by default) and amounts stay in euro, Italian format; the details
+          are in the Language service requirements.
+        - Testi nella lingua scelta (italiano di default), importi sempre in euro.
       type: scenario
       tags:
         - non-functional
@@ -95,7 +97,7 @@ feature:
         - wiki(entity-08187148-a2fc-d37f-f2ea-005c29b1865d)
       metadata:
         createdAt: '2026-12-03T15:19:23.397Z'
-        updatedAt: '2026-12-03T15:19:23.397Z'
+        updatedAt: '2026-12-10T10:31:06.258Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -109,6 +111,8 @@ feature:
         - keyword: Given
           text: I use the storefront
         - keyword: When
-          text: I read any label, message or amount
+          text: I read any label, message or amount on a built page
         - keyword: Then
-          text: it is in Italian and in euro
+          text: it is in the language I chose among Italian, English and Spanish, Italian being the default
+        - keyword: And
+          text: amounts are always in euro in the Italian format, whatever the language

@@ -1,0 +1,14 @@
+type: application-service
+name: Theme
+description: >-
+  Day/night theme held in browser local storage (key e-commerce-theme), applied
+  to the html element before first paint.
+scope: root
+id: dae8c412-d165-ac89-b962-8223d4468a96
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      5b4fd28e-bd71-0b5a-c16e-81b3eca978ee:
+        x: 170.5
+        'y': 140

@@ -1,0 +1,11 @@
+type: state
+name: info
+description: The info step of ReturnsInfo.
+id: 4f53fc70-f9b0-df46-dc81-7a2c676079e2
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      f26cdd57-7702-27f0-4bbe-84be19eb550b:
+        x: 90.5
+        'y': 285

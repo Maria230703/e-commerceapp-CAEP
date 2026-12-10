@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: coupon-banner.feature
-  generatedAt: '2026-12-09T18:33:59.018Z'
+  generatedAt: '2026-12-10T09:23:39.704Z'
   copilotSessionId: e05f499221934e892cf8d39838172e59
 feature:
   id: c9c45850-9c38-4d0a-9dbc-22218f520a8e
@@ -25,10 +25,8 @@ feature:
     - id: LYT-CPN-BNNR-768NH5
       title: Show the coupon message in the top bar
       comments:
-        - >-
-          The message "Primo acquisto: -10% con" followed by the code is in the centre of the top bar whatever the cart
-          subtotal.
-        - Il messaggio sta al centro, con qualunque carrello.
+        - 'The top bar shows "Primo acquisto: -10% con" followed by the code "FirstPurchase", whatever the cart.'
+        - Il messaggio con FirstPurchase sta al centro, con qualunque carrello.
       type: scenario
       tags:
         - functional
@@ -36,15 +34,17 @@ feature:
         - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
-        updatedAt: '2026-12-03T15:19:23.327Z'
-        aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        updatedAt: '2026-12-10T09:23:39.709Z'
+        aiGeneratedAt: '2026-12-10T09:44:06.817Z'
+        aiStartedAt: '2026-12-10T09:25:20.843Z'
+        aiEndedAt: '2026-12-10T09:44:06.817Z'
         aiEnabled: true
         errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 3
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -52,7 +52,7 @@ feature:
         - keyword: When
           text: I look at the top bar
         - keyword: Then
-          text: 'I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code'
+          text: 'I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code "FirstPurchase"'
         - keyword: And
           text: the message is there whatever the cart subtotal
     - id: LYT-CPN-BNNR-6P3GWZ
@@ -98,13 +98,18 @@ feature:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:09:01.139Z'
+        aiEndedAt: '2026-12-10T09:09:01.139Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: >-
+          <blocked> Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del
+          piè di pagina sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con
+          i blocchi catalogo/lingua/coupon.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -131,13 +136,18 @@ feature:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:09:01.168Z'
+        aiEndedAt: '2026-12-10T09:09:01.168Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: >-
+          <blocked> Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del
+          piè di pagina sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con
+          i blocchi catalogo/lingua/coupon.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -164,13 +174,18 @@ feature:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:09:01.200Z'
+        aiEndedAt: '2026-12-10T09:09:01.200Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: >-
+          <blocked> Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del
+          piè di pagina sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con
+          i blocchi catalogo/lingua/coupon.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -199,13 +214,18 @@ feature:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:09:01.226Z'
+        aiEndedAt: '2026-12-10T09:09:01.226Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: >-
+          <blocked> Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del
+          piè di pagina sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con
+          i blocchi catalogo/lingua/coupon.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
@@ -230,13 +250,18 @@ feature:
         createdAt: '2026-12-03T15:19:23.327Z'
         updatedAt: '2026-12-03T15:19:23.327Z'
         aiGeneratedAt: null
-        aiStartedAt: null
-        aiEndedAt: null
+        aiStartedAt: '2026-12-10T09:09:01.260Z'
+        aiEndedAt: '2026-12-10T09:09:01.260Z'
         aiEnabled: true
-        errorMessage: null
+        errorMessage: >-
+          <blocked> Intestazione/banner implementati solo in parte: ricerca, selettore lingua, modalità notte e link del
+          piè di pagina sono inerti e il codice sconto è una costante; fuori dal perimetro del Blocco 1, da chiudere con
+          i blocchi catalogo/lingua/coupon.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 0
+        aiRevisionCount: 2
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: favourites-overview.feature
-  updatedAt: '2026-12-09T18:33:58.389Z'
+  updatedAt: '2026-12-10T16:18:13.159Z'
 changes:
   - changedAt: '2026-12-09T18:33:58.211Z'
     ref: FVRT-OVRV-3F4AEB
@@ -65,4 +65,145 @@ changes:
     offset: 0
     before: '  @id(FVRT-OVRV-73GJ8E) @non-functional @c4-component'
     after: '  @id(FVRT-OVRV-73GJ8E) @non-functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T15:33:38.690Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-3F4AEB
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:38.930Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-2D6AW4
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:39.053Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-27WDEA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:39.186Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-2KD263
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:39.324Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-37KPMZ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:39.610Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-73GJ8E
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:39.736Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-3VVU3B
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:39.879Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-2XP7YN
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration closed without success · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:40.140Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-2TC9QW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:33:40.321Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-977XFQ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Etichetta,
+      aria-pressed e aree da 44 px verificati (test e dal vivo); la frase «ogni testo è tradotto con la lingua del sito»
+      dipende dal cambio lingua, non ancora implementato.
+  - changedAt: '2026-12-10T15:33:40.354Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-8HFCGK
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Il tocco sul
+      nome apre /catalog/product-detail/product/<slug>, ma la scheda prodotto non è ancora costruita (scaffold): non si
+      può vedere «la pagina del prodotto».
+  - changedAt: '2026-12-10T15:33:40.392Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-2GBJR9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Richiede la
+      scheda prodotto con «← Torna ai preferiti», non ancora costruita.
+  - changedAt: '2026-12-10T15:34:10.973Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-7WXJ7G
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T15:34:11.163Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-5XWQYM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-10T16:18:13.053Z'
+    ref: FVRT-OVRV-3VVU3B
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-3VVU3B) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-3VVU3B) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.075Z'
+    ref: FVRT-OVRV-2XP7YN
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-2XP7YN) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-2XP7YN) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.095Z'
+    ref: FVRT-OVRV-5XWQYM
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-5XWQYM) @functional @c4-component'
+    after: '  @id(FVRT-OVRV-5XWQYM) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.119Z'
+    ref: FVRT-OVRV-977XFQ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-977XFQ) @non-functional @c4-component'
+    after: '  @id(FVRT-OVRV-977XFQ) @non-functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-10T16:18:13.159Z'
+    ref: FVRT-OVRV-2TC9QW
+    constructType: Scenario
+    offset: 0
+    before: '  @id(FVRT-OVRV-2TC9QW) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP)'
+    after: '  @id(FVRT-OVRV-2TC9QW) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
     author: Maria230703 <maria.morgese.03@gmail.com>

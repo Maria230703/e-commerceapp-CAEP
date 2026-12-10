@@ -1,0 +1,215 @@
+version: 1
+document:
+  sourceFeature: theme-toggle.feature
+  generatedAt: '2026-12-10T10:30:55.980Z'
+  copilotSessionId: cc85ef8552406e696fc4a30061270493
+feature:
+  id: c07ad2e3-ea91-479a-9d31-17a0be3d61b4
+  createdAt: '2026-12-10T10:30:55.959Z'
+  updatedAt: '2026-12-10T10:30:55.959Z'
+  title: Day and night button in the top bar
+  description:
+    - As a customer
+    - I want switch between day and night mode with a button in the top bar
+    - So that I read the shop with the colours that tire my eyes less
+  comments:
+    - >-
+      The sun/moon button of the top bar: icon, accessible name and toggle; the palette and its persistence are in the
+      Theme service requirements.
+    - 'Il pulsante sole/luna in alto: icona, nome per lo screen reader e cambio di modalità.'
+  tags:
+    - c4-id:75101dd6-c4d3-a753-ec5f-1ca3a2aa4626
+    - c4-related(dae8c412-d165-ac89-b962-8223d4468a96)
+    - c4-related(17d5ff0e-0d76-63c8-7def-98b48df95bd4)
+    - c4-related(9cbb6e9f-309b-cdc3-20b7-ebbcba81d58e)
+  scenarios:
+    - id: LYT-THM-TGGL-6FA3ZW
+      title: The icon is a sun in day mode and a moon in night mode
+      comments:
+        - Sun in day mode, crescent moon in night mode, drawn in dark ink on the cream bar as in the prototype.
+        - Sole di giorno, luna di notte, scuri sulla barra panna.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:55.959Z'
+        updatedAt: '2026-12-10T10:30:55.980Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.731Z'
+        aiEndedAt: '2026-12-10T10:36:25.655Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in <mode> mode
+        - keyword: When
+          text: I look at the top bar
+        - keyword: Then
+          text: to the right of the language button I see <icon> in the dark ink colour, clearly visible on the cream bar
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| mode | icon |'
+        - keyword: __raw__
+          text: '| day | a stylised sun, a circle with eight rays |'
+        - keyword: __raw__
+          text: '| night | a stylised crescent moon |'
+    - id: LYT-THM-TGGL-82GVHT
+      title: Tapping the button switches mode
+      comments:
+        - One tap goes from day to night and back; the icon and all colours change immediately.
+        - Un tocco e passo da giorno a notte e viceversa, subito.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:55.959Z'
+        updatedAt: '2026-12-10T10:30:55.980Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.741Z'
+        aiEndedAt: '2026-12-10T10:36:25.768Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in <from> mode
+        - keyword: When
+          text: I tap the day and night button
+        - keyword: Then
+          text: the site switches to <to> mode and the icon changes to <icon>
+        - keyword: And
+          text: the palette of every page changes at once, without reloading
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| from | to | icon |'
+        - keyword: __raw__
+          text: '| day | night | the moon |'
+        - keyword: __raw__
+          text: '| night | day | the sun |'
+    - id: LYT-THM-TGGL-9NK3ZT
+      title: The button name states the action, in the current language
+      comments:
+        - The accessible name says what a tap will do and is translated with the site language.
+        - Il nome dice cosa succede al tocco e segue la lingua.
+      type: scenarioOutline
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:55.959Z'
+        updatedAt: '2026-12-10T10:30:55.980Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.751Z'
+        aiEndedAt: '2026-12-10T10:36:25.827Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the site is in <mode> mode and in <language>
+        - keyword: When
+          text: a screen reader reads the day and night button
+        - keyword: Then
+          text: its name is "<name>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| mode | language | name |'
+        - keyword: __raw__
+          text: '| day | Italian | Passa alla modalità notte |'
+        - keyword: __raw__
+          text: '| night | Italian | Passa alla modalità giorno |'
+        - keyword: __raw__
+          text: '| day | English | Switch to night mode |'
+        - keyword: __raw__
+          text: '| night | English | Switch to day mode |'
+        - keyword: __raw__
+          text: '| day | Spanish | Cambiar al modo noche |'
+        - keyword: __raw__
+          text: '| night | Spanish | Cambiar al modo día |'
+    - id: LYT-THM-TGGL-4B22BM
+      title: The button works with the keyboard
+      comments:
+        - Tab, Enter and Space operate the button and focus stays on it.
+        - Si usa anche da tastiera, col focus che resta lì.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:55.959Z'
+        updatedAt: '2026-12-10T10:30:55.959Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.761Z'
+        aiEndedAt: '2026-12-10T10:36:25.889Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I use only the keyboard
+        - keyword: When
+          text: I reach the day and night button with Tab and press Enter or Space
+        - keyword: Then
+          text: the mode switches and focus stays on the button
+        - keyword: And
+          text: the focus outline is the dark 2-pixel one used everywhere
+    - id: LYT-THM-TGGL-8WQKUQ
+      title: The button uses the cream palette and is on every page
+      comments:
+        - 'Same look and place on every page: transparent, cream palette, to the right of the language button.'
+        - Sempre uguale e nello stesso posto, a destra del pulsante lingua.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:30:55.959Z'
+        updatedAt: '2026-12-10T10:30:55.959Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.769Z'
+        aiEndedAt: '2026-12-10T10:36:25.971Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: I am on the Scopri page, the cart or a product page, in day or night mode
+        - keyword: When
+          text: I look at the day and night button
+        - keyword: Then
+          text: it has a transparent background with border and icon in the colours of the cream top bar, with no green
+        - keyword: And
+          text: >-
+            it is in the same place on every page, to the right of the language button, with a touch area of at least 44
+            by 44 pixels

@@ -8,13 +8,13 @@ Feature: Coupon message in the top bar
   I want see and copy the first-purchase coupon code
   So that I can paste it at payment and save 10 percent
 
-  # The message "Primo acquisto: -10% con" followed by the code is in the centre of the top bar whatever the cart subtotal.
-  # Il messaggio sta al centro, con qualunque carrello.
+  # The top bar shows "Primo acquisto: -10% con" followed by the code "FirstPurchase", whatever the cart.
+  # Il messaggio con FirstPurchase sta al centro, con qualunque carrello.
   @id(LYT-CPN-BNNR-768NH5) @functional @c4-component @wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
   Scenario: Show the coupon message in the top bar
     Given I am on the home page
     When I look at the top bar
-    Then I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code
+    Then I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code "FirstPurchase"
     And the message is there whatever the cart subtotal
 
   # The code is read from the Orders coupon info, so it is the same one the payment field accepts.

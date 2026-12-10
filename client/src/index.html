@@ -10,14 +10,27 @@
 @c4-id: 08187148-a2fc-d37f-f2ea-005c29b1865d (web-application) -->
 
 <!doctype html>
-<html lang="en">
+<html lang="it">
 
 <head>
   <meta charset="utf-8">
-  <title>Storefront</title>
+  <title>E Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&display=swap" rel="stylesheet">
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <script>
+    /* First paint in the chosen mode, before Angular starts (§REQ:THM-STT-56VW2P). */
+    (function () {
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('e-commerce-theme') === 'dark' ? 'dark' : 'light';
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    })();
+  </script>
 </head>
 
 <body>

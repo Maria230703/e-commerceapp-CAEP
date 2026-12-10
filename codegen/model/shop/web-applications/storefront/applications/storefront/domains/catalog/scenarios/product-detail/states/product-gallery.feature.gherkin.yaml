@@ -1,0 +1,313 @@
+version: 1
+document:
+  sourceFeature: product-gallery.feature
+  generatedAt: '2026-12-10T16:18:13.316Z'
+  copilotSessionId: fc35cfb971f0455b78d33ea5686a0080
+feature:
+  id: 6f5173d1-6329-4e76-a2a0-4bd9582ebc09
+  createdAt: '2026-12-10T10:29:32.787Z'
+  updatedAt: '2026-12-10T10:29:32.788Z'
+  title: Product page gallery
+  description:
+    - As a customer
+    - I want look at a product's photos with arrows and thumbnails
+    - So that I can judge the product before deciding to buy it
+  comments:
+    - 'The photo gallery of the product page: main photo, round arrows and thumbnails, photos read from the Catalog.'
+    - 'La galleria della scheda: foto grande, frecce tonde e miniature.'
+  tags:
+    - c4-id:6a7e2a8e-1588-056c-8ca7-4a2943913f8c
+    - c4-related(7fc46fb7-9952-0257-efac-d28eb6ee69c4)
+  scenarios:
+    - id: CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU
+      title: Previous from the first photo wraps to the last
+      comments:
+        - From photo 1 the left arrow goes to the last photo, mirroring the right arrow's wrap.
+        - 'Dalla prima foto, freccia a sinistra: si va all''ultima.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-10T10:29:32.787Z'
+        updatedAt: '2026-12-10T10:29:32.806Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.439Z'
+        aiEndedAt: '2026-12-10T10:36:25.649Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo 1 of "<name>"
+        - keyword: When
+          text: I tap the left arrow
+        - keyword: Then
+          text: I see photo <last> of <last>
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | last |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 4 |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | 2 |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | 3 |'
+    - id: CTLG-PRDC-DTL-4ABQNA
+      title: The gallery opens on the first photo
+      comments:
+        - >-
+          The first photo is shown with arrows and one thumbnail per photo: 4 for Lampada Lume, 2 for Specchio Orbita
+          and Cornice Atelier, 3 for the others.
+        - Si apre sulla foto 1, con frecce e le miniature di tutte le foto.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.456Z'
+        aiEndedAt: '2026-12-10T10:36:25.751Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the page of "<name>"
+        - keyword: When
+          text: I look at the gallery
+        - keyword: Then
+          text: I see photo 1
+        - keyword: And
+          text: I see the navigation arrows and <photos> thumbnails
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | photos |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 4 |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | 2 |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 3 |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 3 |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | 3 |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 2 |'
+    - id: CTLG-PRDC-DTL-6ARR7K
+      title: Next photo
+      comments:
+        - The right arrow moves forward one photo.
+        - 'Freccia a destra: foto successiva.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.464Z'
+        aiEndedAt: '2026-12-10T10:36:25.821Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo <from> of "<name>"
+        - keyword: When
+          text: I tap the right arrow
+        - keyword: Then
+          text: the carousel slides forward
+        - keyword: And
+          text: photo <to> is shown
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | from | to |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 1 | 2 |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 2 | 3 |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 2 | 3 |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 1 | 2 |'
+    - id: CTLG-PRDC-DTL-7Q8ZWM
+      title: Wrap to the first photo after the last
+      comments:
+        - From the last photo the right arrow returns to photo 1 and keeps the order.
+        - Dopo l'ultima si riparte dalla prima.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.475Z'
+        aiEndedAt: '2026-12-10T10:36:25.882Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo <last> of <last> of "<name>"
+        - keyword: When
+          text: I tap the right arrow
+        - keyword: Then
+          text: I see photo 1 of <last>
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name | last |'
+        - keyword: __raw__
+          text: '| Lampada Lume | 4 |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | 2 |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 3 |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 2 |'
+    - id: CTLG-PRDC-DTL-9RHQCA
+      title: Previous photo
+      comments:
+        - The left arrow moves back one photo.
+        - 'Freccia a sinistra: foto precedente.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:32.094Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.485Z'
+        aiEndedAt: '2026-12-10T10:36:25.952Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo 2 of "<name>"
+        - keyword: When
+          text: I tap the left arrow
+        - keyword: Then
+          text: the carousel slides backwards
+        - keyword: And
+          text: photo 1 is shown
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| name |'
+        - keyword: __raw__
+          text: '| Lampada Lume |'
+        - keyword: __raw__
+          text: '| Specchio Orbita |'
+        - keyword: __raw__
+          text: '| Cornice Atelier |'
+    - id: CTLG-PRDC-DTL-48FXTE
+      title: Pick a photo from the thumbnails
+      comments:
+        - >-
+          Tapping a thumbnail shows that photo in the main frame; the selected thumbnail is framed by a light border, as
+          in the prototype.
+        - Tocco una miniatura e la foto va nel riquadro grande; quella scelta ha la cornice chiara.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-10T10:29:33.143Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.496Z'
+        aiEndedAt: '2026-12-10T10:36:26.030Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at photo 2 of "Lampada Lume"
+        - keyword: When
+          text: I tap the thumbnail of photo 1
+        - keyword: Then
+          text: photo 1 appears in the main frame replacing photo 2
+        - keyword: And
+          text: >-
+            the thumbnail of photo 1 is the selected one, framed by a visible light border, and the other thumbnails
+            have no frame
+        - keyword: And
+          text: the selected thumbnail also shows through aria-pressed that it is selected
+    - id: CTLG-PRDC-DTL-8DNBUA
+      title: Arrows are black in cream circles
+      comments:
+        - >-
+          Arrows are black, each inside a cream circle at 50 percent transparency, and are real buttons with an
+          accessible name.
+        - Frecce nere in cerchi panna al 50%, con un nome per chi non vede.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-03T15:17:31.998Z'
+        updatedAt: '2026-12-03T15:17:31.998Z'
+        aiGeneratedAt: null
+        aiStartedAt: '2026-12-10T10:33:44.507Z'
+        aiEndedAt: '2026-12-10T10:36:26.116Z'
+        aiEnabled: true
+        errorMessage: <unfinished> the turn ended without an outcome
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am looking at a photo of any product
+        - keyword: When
+          text: I look at the navigation arrows
+        - keyword: Then
+          text: the arrows are black
+        - keyword: And
+          text: each arrow is inside a cream circle with 50 percent transparency
+        - keyword: And
+          text: each arrow is a button with an accessible name
