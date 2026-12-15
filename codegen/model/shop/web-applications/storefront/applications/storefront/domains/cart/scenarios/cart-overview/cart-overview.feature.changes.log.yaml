@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-overview.feature
-  updatedAt: '2026-12-10T09:08:55.981Z'
+  updatedAt: '2026-12-15T14:38:00.008Z'
 changes:
   - changedAt: '2026-12-03T15:18:13.481Z'
     ref: CART-OVRV-4KMT42
@@ -332,3 +332,13 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Richiede la
       pagina Dati e pagamento, non ancora implementata (blocco successivo) e il totale dal preventivo.
+  - changedAt: '2026-12-15T14:38:00.008Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-7AJTE5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 3 · error: <blocked> Visto dal
+      vivo (sulla pagina Scopri nessun riepilogo del carrello, il pulsante Carrello resta nell'intestazione), ma nessun
+      test lo cita: serve un test di componente per le pagine di stato.

@@ -33,14 +33,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:08:56.017Z'
-        aiEndedAt: '2026-12-10T09:08:56.017Z'
+        aiGeneratedAt: '2026-12-15T14:37:56.070Z'
+        aiStartedAt: '2026-12-15T14:37:56.070Z'
+        aiEndedAt: '2026-12-15T14:37:56.070Z'
         aiEnabled: true
-        errorMessage: <blocked> Richiede la scheda prodotto e il Catalog (blocco successivo).
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 2
+        aiRevisionCount: 3
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -66,13 +66,16 @@ feature:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:08:56.056Z'
-        aiEndedAt: '2026-12-10T09:08:56.056Z'
+        aiStartedAt: '2026-12-15T14:37:57.741Z'
+        aiEndedAt: '2026-12-15T14:37:57.741Z'
         aiEnabled: true
-        errorMessage: <blocked> Richiede la scheda prodotto (blocco successivo).
+        errorMessage: >-
+          <blocked> Il requisito vuole che un secondo «Aggiungi» dalla scheda porti la quantità a 2, ma i requisiti
+          CART-STT-9SRGSD e CTLG-PRDC-DTL-34MZ43 dicono che il secondo tocco toglie il prodotto. Contraddizione:
+          decidere quale vale (la quantità si può già portare a 2 dal carrello).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 2
+        aiRevisionCount: 3
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -97,16 +100,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:08:56.083Z'
-        aiEndedAt: '2026-12-10T09:08:56.083Z'
+        aiGeneratedAt: '2026-12-15T14:37:56.466Z'
+        aiStartedAt: '2026-12-15T14:37:56.466Z'
+        aiEndedAt: '2026-12-15T14:37:56.466Z'
         aiEnabled: true
-        errorMessage: >-
-          <blocked> Richiede di aggiungere dalla scheda prodotto (blocco successivo); la persistenza in localStorage è
-          coperta solo da unit test.
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 2
+        aiRevisionCount: 3
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -131,14 +132,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:08:56.108Z'
-        aiEndedAt: '2026-12-10T09:08:56.108Z'
+        aiGeneratedAt: '2026-12-15T14:37:56.709Z'
+        aiStartedAt: '2026-12-15T14:37:56.709Z'
+        aiEndedAt: '2026-12-15T14:37:56.709Z'
         aiEnabled: true
-        errorMessage: <blocked> Richiede la pagina Scopri e i bottoni Aggiungi (blocco successivo).
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 2
+        aiRevisionCount: 3
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -171,14 +172,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:08:56.132Z'
-        aiEndedAt: '2026-12-10T09:08:56.132Z'
+        aiGeneratedAt: '2026-12-15T14:37:56.878Z'
+        aiStartedAt: '2026-12-15T14:37:56.878Z'
+        aiEndedAt: '2026-12-15T14:37:56.878Z'
         aiEnabled: true
-        errorMessage: <blocked> Richiede la pagina Scopri (blocco successivo).
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 2
+        aiRevisionCount: 3
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -203,14 +204,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:13.105Z'
         updatedAt: '2026-12-03T15:18:13.105Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:08:56.156Z'
-        aiEndedAt: '2026-12-10T09:08:56.156Z'
+        aiGeneratedAt: '2026-12-15T14:37:57.007Z'
+        aiStartedAt: '2026-12-15T14:37:57.007Z'
+        aiEndedAt: '2026-12-15T14:37:57.007Z'
         aiEnabled: true
-        errorMessage: <blocked> Richiede la pagina Scopri (blocco successivo).
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 2
+        aiRevisionCount: 3
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5

@@ -15,7 +15,7 @@ describe('CatalogFilterService', () => {
     expect(filter.sort()).toBe('featured');
   });
 
-  // §REQ:FVRT-OVRV-3VVU3B
+  // §REQ:FVRT-OVRV-3VVU3B §REQ:CTLG-PRDC-DTL-6MNHRZ
   it('keeps the chosen category and sort while the customer visits another page', () => {
     filter.setCategory('cornici');
     filter.setSort('price-desc');

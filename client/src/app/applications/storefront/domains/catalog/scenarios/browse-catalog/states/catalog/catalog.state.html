@@ -42,7 +42,7 @@
       <div class="product-list" aria-live="polite" data-test="product-list">
         @for (card of cards(); track card.slug) {
           <storefront-product-card [product]="card" [isAdded]="cart.has(card.slug)" [isFavourite]="favourites.has(card.slug)"
-            (addToggle)="onAddToggle($event)" (favouriteToggle)="onFavouriteToggle($event)" />
+            (addToggle)="onAddToggle($event)" (openProduct)="onOpenProduct($event)" (favouriteToggle)="onFavouriteToggle($event)" />
         }
       </div>
     }

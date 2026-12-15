@@ -149,16 +149,14 @@ feature:
       metadata:
         createdAt: '2026-12-10T09:57:23.801Z'
         updatedAt: '2026-12-10T09:57:23.822Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:57:47.805Z'
-        aiEndedAt: '2026-12-10T10:00:45.016Z'
+        aiGeneratedAt: '2026-12-15T14:37:57.493Z'
+        aiStartedAt: '2026-12-15T14:37:57.493Z'
+        aiEndedAt: '2026-12-15T14:37:57.493Z'
         aiEnabled: true
-        errorMessage: >-
-          <blocked> Il tocco sul nome porta alla route della scheda (/storefront/catalog/product-detail/product/<slug>),
-          ma la scheda prodotto è ancora un segnaposto (blocco successivo): nome e prezzo non si possono verificare.
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
@@ -193,14 +191,14 @@ feature:
       metadata:
         createdAt: '2026-12-10T09:57:23.801Z'
         updatedAt: '2026-12-10T09:57:23.801Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:57:47.825Z'
-        aiEndedAt: '2026-12-10T10:00:45.032Z'
+        aiGeneratedAt: '2026-12-15T14:37:57.691Z'
+        aiStartedAt: '2026-12-15T14:37:57.691Z'
+        aiEndedAt: '2026-12-15T14:37:57.691Z'
         aiEnabled: true
-        errorMessage: <blocked> Richiede la scheda prodotto, non ancora implementata (blocco successivo).
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5

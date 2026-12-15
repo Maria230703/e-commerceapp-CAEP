@@ -20,6 +20,7 @@ import { FavouritesService } from 'src/app/applications/storefront/services/favo
 import { CatalogSearchService } from 'src/app/applications/storefront/services/catalog-search.service';
 import { CatalogFilterService } from 'src/app/applications/storefront/services/catalog-filter.service';
 import { Product } from 'src/app/applications/storefront/models/catalog/product.dto';
+import { temporaryOrCatalogProducts } from 'src/app/applications/storefront/services/catalog/temporary-catalog';
 import { StoreNavigationService } from 'src/app/applications/storefront/services/store-navigation.service';
 import { ILookSpot, LookSceneComponent } from '../../components/look-scene/look-scene.component';
 import { IProductCardItem, ProductCardComponent } from '../../components/product-card/product-card.component';
@@ -130,7 +131,8 @@ export class CatalogComponent extends StateComponent<IBrowseCatalogPayload, ICat
   protected async loadProducts(): Promise<void> {
     this.loading.set(true);
     this.loadError.set(false);
-    const result = await loadCatalog(async () => (await this.delegates.product.getProductsAsync()).products);
+    // TEMPORARY-CATALOG: products from a local file until the Catalog backend is usable (see temporary-catalog.ts).
+    const result = await loadCatalog(() => temporaryOrCatalogProducts(async () => (await this.delegates.product.getProductsAsync()).products));
     this.products.set(result.items);
     this.loadError.set(result.failed);
     this.loading.set(false);

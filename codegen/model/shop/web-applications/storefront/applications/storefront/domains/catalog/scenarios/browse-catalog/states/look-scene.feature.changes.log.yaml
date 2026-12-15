@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: look-scene.feature
-  updatedAt: '2026-12-10T10:00:50.423Z'
+  updatedAt: '2026-12-15T14:37:57.691Z'
 changes:
   - changedAt: '2026-12-10T09:57:23.912Z'
     ref: CTLG-BRWS-CTLG-LOOK-SCN-8KTQT8
@@ -112,3 +112,17 @@ changes:
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <blocked> Requisito di
       pagina senza test unitario: si chiude osservandolo dal vivo con i prodotti veri del Catalog (visto solo con
       risposta simulata nel browser). Serve la migrazione del Catalog.
+  - changedAt: '2026-12-15T14:37:57.493Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T14:37:57.691Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-3HV2PN
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2

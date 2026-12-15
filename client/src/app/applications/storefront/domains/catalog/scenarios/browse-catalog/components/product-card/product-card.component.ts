@@ -27,13 +27,13 @@ export interface IProductCardItem {
   template: `
     <article class="product-card" [attr.data-category]="product().category">
       <div class="product-image" [class.contain]="fitsInside()">
-        <img data-test="image" [src]="product().imageUrl" [alt]="product().name" loading="lazy" />
+        <img data-test="image" [src]="product().imageUrl" [alt]="product().name" loading="lazy" (click)="openProduct.emit(product().slug)" />
       </div>
       <div class="product-body">
         @if (product().badge) {
           <div class="product-top"><span class="badge" data-test="badge">{{ product().badge }}</span></div>
         }
-        <h3 data-test="name">{{ product().name }}</h3>
+        <h3 data-test="name"><button type="button" class="name-link" data-test="open" (click)="openProduct.emit(product().slug)">{{ product().name }}</button></h3>
         <p data-test="description">{{ product().description }}</p>
       </div>
       <div class="product-footer">
@@ -66,6 +66,9 @@ export interface IProductCardItem {
     .product-top { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 10px; }
     .badge { background: var(--panel-alt); color: var(--text); border-radius: 999px; padding: 4px 8px; font-size: .72rem; font-weight: 700; }
     h3 { margin: 0 0 8px; font-size: 1.1rem; }
+    .name-link { display: inline; min-height: 24px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+    .name-link:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+    .product-image img { cursor: pointer; }
     p { margin: 0 0 16px; color: var(--muted); line-height: 1.5; min-height: 72px; }
     .product-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 0 12px 18px; margin-top: auto; }
     .price { flex: 1 0 max-content; min-width: 0; margin: 0 auto 0 0; min-height: 0; color: var(--text); font-weight: 700; font-size: 1.15rem; white-space: nowrap; }
@@ -91,6 +94,8 @@ export class ProductCardComponent {
 
   /** Emits the slug when the add button is tapped; the host adds the product or, when already in the cart, removes it. */
   public readonly addToggle = output<string>();
+  /** §REQ:CTLG-PRDC-DTL-9S33AH Emits the slug when the name or the image is tapped; the host opens the product page. */
+  public readonly openProduct = output<string>();
   /** Emits the slug when the heart is tapped. */
   public readonly favouriteToggle = output<string>();
 

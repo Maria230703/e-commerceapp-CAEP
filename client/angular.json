@@ -96,6 +96,13 @@
                 "output": "./assets/ng-form-designer-elements/"
               }
               //  <custom:assets>
+              ,
+              {
+                // TEMPORARY-CATALOG: product photos served at /assets/products/ (see temporary-catalog.ts)
+                "glob": "**/*",
+                "input": "src/assets/products",
+                "output": "/assets/products/"
+              }
               //  </custom:assets>
             ],
             "styles": [
@@ -214,5 +221,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }

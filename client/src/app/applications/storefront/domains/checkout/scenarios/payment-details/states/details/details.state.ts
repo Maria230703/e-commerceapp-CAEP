@@ -26,6 +26,7 @@ import { CardDetails } from 'src/app/applications/storefront/models/orders/card-
 import { PaymentMethod } from 'src/app/applications/storefront/models/orders/payment-method.enum';
 import { OrderStatus } from 'src/app/applications/storefront/models/orders/order-status.enum';
 import { OrderOutcomeService } from '../../../../services/order-outcome.service';
+import { temporaryOrCatalogProducts } from 'src/app/applications/storefront/services/catalog/temporary-catalog';
 import { CheckoutStepsComponent } from '../../components/checkout-steps/checkout-steps.component';
 import {
   EMPTY_FORM, EUROPEAN_PHONE_PREFIXES, PAYMENT_METHODS, IShippingForm, PaymentErrors, PaymentField, PaymentMethodKey,
@@ -142,7 +143,8 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
     super.onInit(routeParams, queryParams);
     // --inject:onInit--
     try {
-      this.products.set((await this.delegates.product.getProductsAsync()).products);
+      // TEMPORARY-CATALOG: products from a local file until the Catalog backend is usable (see temporary-catalog.ts).
+      this.products.set(await temporaryOrCatalogProducts(async () => (await this.delegates.product.getProductsAsync()).products));
     } catch {
       this.products.set([]);
     }

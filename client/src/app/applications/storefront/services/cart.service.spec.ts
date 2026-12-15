@@ -54,7 +54,7 @@ describe('CartService', () => {
     expect(cart.notice()).toBeNull();
   }));
 
-  // §REQ:CART-STT-9SRGSD
+  // §REQ:CART-STT-9SRGSD §REQ:CTLG-PRDC-DTL-34MZ43
   it('a second toggle removes the product', () => {
     cart.toggle(LUME);
     cart.toggle(LUME);

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-detail.feature
-  updatedAt: '2026-12-10T16:18:13.425Z'
+  updatedAt: '2026-12-15T13:56:13.603Z'
 changes:
   - changedAt: '2026-12-03T15:17:32.191Z'
     ref: CTLG-PRDC-DTL-9S33AH
@@ -699,3 +699,99 @@ changes:
     before: '  @id(CTLG-PRDC-DTL-9GYCWP) @functional @c4-component'
     after: '  @id(CTLG-PRDC-DTL-9GYCWP) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T13:55:38.950Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-9S33AH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:39.283Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:39.446Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-5NH7E7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:39.678Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-6MNHRZ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:40.313Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:40.652Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-34MZ43
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:40.979Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:56:13.205Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-2ZGCPP
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:56:13.410Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-38EEGF
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Due colonne
+      da 900 px e colonna unica sotto: visto dal vivo (1440 px e 700 px), ma nessun test lo cita: non esiste un banco di
+      prova per le pagine di stato.
+  - changedAt: '2026-12-15T13:56:13.472Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-3FFCKK
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Ordine
+      prezzo, link, Aggiungi e cuore, righe: visto dal vivo, ma nessun test lo cita (stessa mancanza del banco di prova
+      per le pagine di stato).
+  - changedAt: '2026-12-15T13:56:13.538Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-88UNEJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Titolo,
+      prezzo e Aggiungi sopra il bordo a 900 px: misurato dal vivo (Aggiungi finisce a 397 px), ma nessun test lo cita;
+      serve un test di layout nel browser.
+  - changedAt: '2026-12-15T13:56:13.603Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Link inerte
+      sotto il prezzo: visto dal vivo (l'indirizzo non cambia), ma nessun test lo cita; manca il banco di prova per le
+      pagine di stato.

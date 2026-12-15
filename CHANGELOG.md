@@ -3,6 +3,10 @@
 ## [Unreleased]
 
 ### Added
+- Foto vere dei sei prodotti nel catalogo, nella scheda e nei preferiti, caricate da `client/src/assets/products/`. §REQ:CTLG-BRWS-CTLG-7QYPVD §REQ:CTLG-PRDC-DTL-4ABQNA
+- Soluzione temporanea (da rimuovere): i prodotti vengono letti da un file locale del client (`temporary-catalog.ts`, segnato `TEMPORARY-CATALOG`) finché il Catalog non è utilizzabile. §REQ:CTLG-BRWS-CTLG-8EWAEE §REQ:CTLG-PRDC-DTL-9S33AH
+- Scheda prodotto: nome, prezzo, link «Reso gratuito entro 14 giorni» (per ora inattivo), «Aggiungi»/«Aggiunto», cuore dei preferiti, righe Descrizione, Materiali, Dimensioni, Colore (solo se presente) e Provenienza, due colonne da 900 px, messaggio «Articolo non trovato» e «← Torna al catalogo» che mantiene il filtro. §REQ:CTLG-PRDC-DTL-9S33AH §REQ:CTLG-PRDC-DTL-69R8ZY §REQ:CTLG-PRDC-DTL-5NH7E7 §REQ:CTLG-PRDC-DTL-6MNHRZ §REQ:CTLG-PRDC-DTL-38EEGF §REQ:CTLG-PRDC-DTL-3FFCKK §REQ:CTLG-PRDC-DTL-88UNEJ §REQ:CTLG-PRDC-DTL-4GKM3W §REQ:CTLG-PRDC-DTL-37BJAX §REQ:CTLG-PRDC-DTL-34MZ43 §REQ:CTLG-PRDC-DTL-2ZGCPP §REQ:CTLG-PRDC-DTL-9GYCWP
+- Galleria immagini della scheda: foto grande a scorrimento, frecce nere in cerchi crema (con ritorno circolare), miniature con la selezionata incorniciata. §REQ:CTLG-PRDC-DTL-4ABQNA §REQ:CTLG-PRDC-DTL-6ARR7K §REQ:CTLG-PRDC-DTL-7Q8ZWM §REQ:CTLG-PRDC-DTL-9RHQCA §REQ:CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU §REQ:CTLG-PRDC-DTL-48FXTE §REQ:CTLG-PRDC-DTL-8DNBUA
 - Pagina Scopri come home del negozio: titolo, «Ordina per» (In evidenza, Prezzo: basso - alto, Prezzo: alto - basso, Nome), filtri Tutti/Arredo/Oggettistica/Cornici, sei card prodotto con immagine, badge, descrizione e prezzo. §REQ:CTLG-BRWS-CTLG-8EWAEE §REQ:CTLG-BRWS-CTLG-46UA9Y §REQ:CTLG-BRWS-CTLG-956ETM §REQ:CTLG-BRWS-CTLG-7QYPVD
 - «Aggiungi» sulle card mette il prodotto nel carrello e diventa «Aggiunto»; un secondo tocco lo toglie. §REQ:CTLG-BRWS-CTLG-3FB7KA §REQ:CTLG-BRWS-CTLG-5EWA87
 - Cuore dei preferiti su ogni card, con il pallino del numero nella testata. §REQ:CTLG-BRWS-CTLG-7TQ9AK

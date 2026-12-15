@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: favourites-overview.feature
-  updatedAt: '2026-12-10T16:18:13.159Z'
+  updatedAt: '2026-12-15T14:37:57.806Z'
 changes:
   - changedAt: '2026-12-09T18:33:58.211Z'
     ref: FVRT-OVRV-3F4AEB
@@ -207,3 +207,21 @@ changes:
     before: '  @id(FVRT-OVRV-2TC9QW) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP)'
     after: '  @id(FVRT-OVRV-2TC9QW) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T14:37:57.280Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-8HFCGK
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T14:37:57.806Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: FVRT-OVRV-2GBJR9
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> La scheda
+      prodotto ha solo «← Torna al catalogo»: aperta dai preferiti non mostra «← Torna ai preferiti». Serve un 'torna
+      indietro' che conosca la pagina di provenienza; non l'ho fatto perché fuori dal perimetro (scheda/galleria già
+      chiuse).

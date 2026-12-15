@@ -18,7 +18,7 @@ describe('StoreNavigationService', () => {
     expect(navigate).toHaveBeenCalledWith({ application: 'storefront', domain: 'cart', scenario: 'cart-overview', state: 'cart' });
   });
 
-  // §REQ:CART-OVRV-65FQ5E §REQ:RTRN-INFO-9Z5N9X §REQ:RTRN-RTRN-RQST-7PV4Z4
+  // §REQ:CART-OVRV-65FQ5E §REQ:RTRN-INFO-9Z5N9X §REQ:RTRN-RTRN-RQST-7PV4Z4 §REQ:CTLG-PRDC-DTL-5NH7E7 §REQ:CTLG-BRWS-CTLG-LOOK-SCN-3HV2PN
   it('goes back to the catalogue', async () => {
     await service.toCatalog();
     expect(navigate).toHaveBeenCalledWith({ application: 'storefront', domain: 'catalog', scenario: 'browse-catalog', state: 'catalog' });

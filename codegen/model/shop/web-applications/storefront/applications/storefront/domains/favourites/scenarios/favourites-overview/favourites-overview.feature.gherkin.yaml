@@ -178,16 +178,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T15:28:12.881Z'
-        aiEndedAt: '2026-12-10T15:33:40.354Z'
+        aiGeneratedAt: '2026-12-15T14:37:57.280Z'
+        aiStartedAt: '2026-12-15T14:37:57.280Z'
+        aiEndedAt: '2026-12-15T14:37:57.280Z'
         aiEnabled: true
-        errorMessage: >-
-          <blocked> Il tocco sul nome apre /catalog/product-detail/product/<slug>, ma la scheda prodotto non è ancora
-          costruita (scaffold): non si può vedere «la pagina del prodotto».
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -212,13 +210,16 @@ feature:
         createdAt: '2026-12-03T15:18:12.869Z'
         updatedAt: '2026-12-03T15:18:12.869Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T15:28:12.976Z'
-        aiEndedAt: '2026-12-10T15:33:40.392Z'
+        aiStartedAt: '2026-12-15T14:37:57.806Z'
+        aiEndedAt: '2026-12-15T14:37:57.806Z'
         aiEnabled: true
-        errorMessage: <blocked> Richiede la scheda prodotto con «← Torna ai preferiti», non ancora costruita.
+        errorMessage: >-
+          <blocked> La scheda prodotto ha solo «← Torna al catalogo»: aperta dai preferiti non mostra «← Torna ai
+          preferiti». Serve un 'torna indietro' che conosca la pagina di provenienza; non l'ho fatto perché fuori dal
+          perimetro (scheda/galleria già chiuse).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>

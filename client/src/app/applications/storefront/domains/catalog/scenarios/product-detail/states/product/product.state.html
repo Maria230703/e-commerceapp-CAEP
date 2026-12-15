@@ -10,5 +10,44 @@
 <!-- #begin-template web-applications/caep-v6/src/app/applications/domains/scenarios/states/state.component.html.ejs
 @c4-id: 6a7e2a8e-1588-056c-8ca7-4a2943913f8c (state)-->
   <!--  <custom:ui>-->
-  <h1>product</h1>
+  <section class="product-page">
+    <button type="button" class="page-back" data-test="back" (click)="onBack()">← Torna al catalogo</button>
+    @if (product(); as p) {
+      <div class="product-layout">
+        <storefront-product-gallery class="product-gallery" [name]="p.name" [images]="p.imageUrls" />
+        <div class="product-details">
+          <h1 class="product-name" data-test="name">{{ p.name }}</h1>
+          <p class="product-price" data-test="price">{{ p.priceCents | moneyDisplay }}</p>
+          <a class="free-returns" href="#" data-test="free-returns" (click)="onFreeReturns($event)">Reso gratuito entro 14 giorni</a>
+          <div class="product-actions">
+            <button type="button" class="add-button" [class.is-added]="cart.has(p.slug)" data-test="add"
+              [attr.aria-label]="(cart.has(p.slug) ? 'Aggiunto: ' : 'Aggiungi: ') + p.name" (click)="onAddToggle()">
+              @if (cart.has(p.slug)) {
+                <svg class="add-button-check" aria-hidden="true" viewBox="0 0 16 16" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg>
+                <span>Aggiunto</span>
+              } @else {
+                <span>Aggiungi</span>
+              }
+            </button>
+            <button type="button" class="favourite-button" [class.is-favourite]="favourites.has(p.slug)" data-test="favourite"
+              [attr.aria-pressed]="favourites.has(p.slug)" [attr.aria-label]="'Preferiti: ' + p.name" (click)="onFavouriteToggle()">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" /></svg>
+            </button>
+          </div>
+          <div class="product-info" data-test="info">
+            @for (row of infoRows(); track row.label) {
+              <p class="info-row" data-test="info-row"><strong>{{ row.label }}</strong> <span>{{ row.value }}</span></p>
+            }
+          </div>
+        </div>
+      </div>
+    } @else if (failure() === 'not-found') {
+      <p class="product-message" role="status" data-test="not-found">Articolo non trovato</p>
+    } @else if (failure() === 'error') {
+      <div class="product-message" role="alert" data-test="load-error">
+        <p>Impossibile caricare l'articolo.</p>
+        <button type="button" class="page-back" data-test="retry" (click)="loadProduct()">Riprova</button>
+      </div>
+    }
+  </section>
   <!--  </custom:ui>-->

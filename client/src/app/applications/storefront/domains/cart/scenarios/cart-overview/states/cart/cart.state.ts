@@ -20,6 +20,7 @@ import { StoreNavigationService } from 'src/app/applications/storefront/services
 import { Product } from 'src/app/applications/storefront/models/catalog/product.dto';
 import { Quote } from 'src/app/applications/storefront/models/orders/quote.interface';
 import { OrderLineInput } from 'src/app/applications/storefront/models/orders/order-line-input.dto';
+import { temporaryOrCatalogProducts } from 'src/app/applications/storefront/services/catalog/temporary-catalog';
 import { CartSummaryComponent, ICartLineView } from '../../components/cart-summary/cart-summary.component';
 import { STATE_ACTIVITY, StateComponent, IParamsChange } from '@caep/ng-core';
 /**
@@ -96,7 +97,8 @@ export class CartComponent extends StateComponent<ICartOverviewPayload, ICartRou
     super.onInit(routeParams, queryParams);
     // --inject:onInit--
     try {
-      this.products.set((await this.delegates.product.getProductsAsync()).products);
+      // TEMPORARY-CATALOG: products from a local file until the Catalog backend is usable (see temporary-catalog.ts).
+      this.products.set(await temporaryOrCatalogProducts(async () => (await this.delegates.product.getProductsAsync()).products));
     } catch {
       this.products.set([]);
     }

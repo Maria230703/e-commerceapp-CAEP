@@ -102,6 +102,20 @@ describe('ProductCardComponent', () => {
     expect(el('favourite')!.getAttribute('aria-pressed')).toBe('false');
   });
 
+  // §REQ:CTLG-PRDC-DTL-9S33AH
+  it('emits the slug when the name or the image is tapped, so the host opens the product page', () => {
+    render();
+    const emitted: string[] = [];
+    fixture.componentInstance.openProduct.subscribe((slug) => emitted.push(slug));
+
+    el('open')!.click();
+    el('image')!.click();
+
+    expect(el('open')!.tagName).toBe('BUTTON');
+    expect(el('name')!.textContent!.trim()).toBe('Lampada Lume');
+    expect(emitted).toEqual(['lampada-lume', 'lampada-lume']);
+  });
+
   // §REQ:CTLG-BRWS-CTLG-7TQ9AK
   it('emits the slug when the heart is tapped', () => {
     render();

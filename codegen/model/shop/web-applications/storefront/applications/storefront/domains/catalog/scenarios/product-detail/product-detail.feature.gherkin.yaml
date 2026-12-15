@@ -38,14 +38,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
         updatedAt: '2026-12-10T10:29:54.835Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.518Z'
-        aiEndedAt: '2026-12-10T10:36:25.651Z'
+        aiGeneratedAt: '2026-12-15T13:55:38.950Z'
+        aiStartedAt: '2026-12-15T13:50:08.492Z'
+        aiEndedAt: '2026-12-15T13:55:38.950Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -91,14 +91,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
         updatedAt: '2026-12-10T10:29:54.915Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.535Z'
-        aiEndedAt: '2026-12-10T10:36:25.763Z'
+        aiGeneratedAt: '2026-12-15T13:55:39.283Z'
+        aiStartedAt: '2026-12-15T13:50:08.657Z'
+        aiEndedAt: '2026-12-15T13:55:39.283Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -150,14 +150,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
         updatedAt: '2026-12-03T15:17:31.998Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.549Z'
-        aiEndedAt: '2026-12-10T10:36:25.834Z'
+        aiGeneratedAt: '2026-12-15T13:55:39.446Z'
+        aiStartedAt: '2026-12-15T13:50:08.684Z'
+        aiEndedAt: '2026-12-15T13:55:39.446Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -181,14 +181,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
         updatedAt: '2026-12-03T15:17:31.998Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.623Z'
-        aiEndedAt: '2026-12-10T10:36:25.895Z'
+        aiGeneratedAt: '2026-12-15T13:55:39.678Z'
+        aiStartedAt: '2026-12-15T13:50:08.708Z'
+        aiEndedAt: '2026-12-15T13:55:39.678Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -217,13 +217,15 @@ feature:
         createdAt: '2026-12-03T15:17:31.998Z'
         updatedAt: '2026-12-03T15:17:31.998Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.635Z'
-        aiEndedAt: '2026-12-10T10:36:26.000Z'
+        aiStartedAt: '2026-12-15T13:50:08.732Z'
+        aiEndedAt: '2026-12-15T13:56:13.410Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Due colonne da 900 px e colonna unica sotto: visto dal vivo (1440 px e 700 px), ma nessun test lo
+          cita: non esiste un banco di prova per le pagine di stato.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -254,13 +256,15 @@ feature:
         createdAt: '2026-12-03T15:17:31.998Z'
         updatedAt: '2026-12-10T10:29:55.014Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.647Z'
-        aiEndedAt: '2026-12-10T10:36:26.063Z'
+        aiStartedAt: '2026-12-15T13:50:08.761Z'
+        aiEndedAt: '2026-12-15T13:56:13.472Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Ordine prezzo, link, Aggiungi e cuore, righe: visto dal vivo, ma nessun test lo cita (stessa
+          mancanza del banco di prova per le pagine di stato).
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -291,13 +295,15 @@ feature:
         createdAt: '2026-12-03T15:17:31.998Z'
         updatedAt: '2026-12-03T15:17:31.998Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.658Z'
-        aiEndedAt: '2026-12-10T10:36:26.163Z'
+        aiStartedAt: '2026-12-15T13:50:08.787Z'
+        aiEndedAt: '2026-12-15T13:56:13.538Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Titolo, prezzo e Aggiungi sopra il bordo a 900 px: misurato dal vivo (Aggiungi finisce a 397 px), ma
+          nessun test lo cita; serve un test di layout nel browser.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -323,14 +329,14 @@ feature:
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
         updatedAt: '2026-12-10T10:29:55.083Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.669Z'
-        aiEndedAt: '2026-12-10T10:36:26.222Z'
+        aiGeneratedAt: '2026-12-15T13:55:40.313Z'
+        aiStartedAt: '2026-12-15T13:50:08.808Z'
+        aiEndedAt: '2026-12-15T13:55:40.313Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -363,13 +369,15 @@ feature:
         createdAt: '2026-12-10T10:29:55.134Z'
         updatedAt: '2026-12-10T10:29:55.134Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.682Z'
-        aiEndedAt: '2026-12-10T10:36:26.267Z'
+        aiStartedAt: '2026-12-15T13:50:08.870Z'
+        aiEndedAt: '2026-12-15T13:56:13.603Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: >-
+          <blocked> Link inerte sotto il prezzo: visto dal vivo (l'indirizzo non cambia), ma nessun test lo cita; manca
+          il banco di prova per le pagine di stato.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -403,14 +411,14 @@ feature:
       metadata:
         createdAt: '2026-12-10T10:29:55.134Z'
         updatedAt: '2026-12-10T10:29:55.134Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.693Z'
-        aiEndedAt: '2026-12-10T10:36:26.301Z'
+        aiGeneratedAt: '2026-12-15T13:55:40.652Z'
+        aiStartedAt: '2026-12-15T13:50:08.894Z'
+        aiEndedAt: '2026-12-15T13:55:40.652Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -444,14 +452,14 @@ feature:
       metadata:
         createdAt: '2026-12-10T10:29:55.134Z'
         updatedAt: '2026-12-10T10:29:55.134Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.704Z'
-        aiEndedAt: '2026-12-10T10:36:26.330Z'
+        aiGeneratedAt: '2026-12-15T13:56:13.205Z'
+        aiStartedAt: '2026-12-15T13:50:08.919Z'
+        aiEndedAt: '2026-12-15T13:56:13.205Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>
@@ -481,14 +489,14 @@ feature:
       metadata:
         createdAt: '2026-12-10T10:29:55.134Z'
         updatedAt: '2026-12-10T10:29:55.134Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T10:33:44.715Z'
-        aiEndedAt: '2026-12-10T10:36:26.470Z'
+        aiGeneratedAt: '2026-12-15T13:55:40.979Z'
+        aiStartedAt: '2026-12-15T13:50:08.940Z'
+        aiEndedAt: '2026-12-15T13:55:40.979Z'
         aiEnabled: true
-        errorMessage: <unfinished> the turn ended without an outcome
+        errorMessage: null
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 1
+        aiRevisionCount: 2
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
         author: Maria230703 <maria.morgese.03@gmail.com>

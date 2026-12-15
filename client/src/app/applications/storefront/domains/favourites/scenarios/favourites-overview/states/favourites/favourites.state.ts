@@ -19,6 +19,7 @@ import { CartService } from 'src/app/applications/storefront/services/cart.servi
 import { FavouritesService } from 'src/app/applications/storefront/services/favourites.service';
 import { StoreNavigationService } from 'src/app/applications/storefront/services/store-navigation.service';
 import { Product } from 'src/app/applications/storefront/models/catalog/product.dto';
+import { temporaryOrCatalogProducts } from 'src/app/applications/storefront/services/catalog/temporary-catalog';
 import { loadCatalog } from 'src/app/applications/storefront/domains/catalog/scenarios/browse-catalog/services/catalog-view';
 import { FavouriteRowComponent } from '../../components/favourite-row/favourite-row.component';
 import { EMPTY_MESSAGE, favouriteRows, missingFromCart, pageView } from '../../services/favourites-view';
@@ -91,7 +92,8 @@ export class FavouritesComponent extends StateComponent<IFavouritesOverviewPaylo
   protected async loadProducts(): Promise<void> {
     this.loading.set(true);
     this.loadError.set(false);
-    const result = await loadCatalog(async () => (await this.delegates.product.getProductsAsync()).products);
+    // TEMPORARY-CATALOG: products from a local file until the Catalog backend is usable (see temporary-catalog.ts).
+    const result = await loadCatalog(() => temporaryOrCatalogProducts(async () => (await this.delegates.product.getProductsAsync()).products));
     this.products.set(result.items);
     this.loadError.set(result.failed);
     this.loading.set(false);

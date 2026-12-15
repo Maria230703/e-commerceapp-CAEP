@@ -72,13 +72,15 @@ feature:
         createdAt: '2026-12-03T15:18:13.336Z'
         updatedAt: '2026-12-03T15:18:13.336Z'
         aiGeneratedAt: null
-        aiStartedAt: '2026-12-10T09:08:55.949Z'
-        aiEndedAt: '2026-12-10T09:08:55.949Z'
+        aiStartedAt: '2026-12-15T14:38:00.008Z'
+        aiEndedAt: '2026-12-15T14:38:00.008Z'
         aiEnabled: true
-        errorMessage: <blocked> Richiede la pagina Scopri/catalogo, che è ancora un segnaposto (blocco successivo).
+        errorMessage: >-
+          <blocked> Visto dal vivo (sulla pagina Scopri nessun riepilogo del carrello, il pulsante Carrello resta
+          nell'intestazione), ma nessun test lo cita: serve un test di componente per le pagine di stato.
         aiErrorCount: 0
         aiErrorTotal: 0
-        aiRevisionCount: 2
+        aiRevisionCount: 3
         author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5

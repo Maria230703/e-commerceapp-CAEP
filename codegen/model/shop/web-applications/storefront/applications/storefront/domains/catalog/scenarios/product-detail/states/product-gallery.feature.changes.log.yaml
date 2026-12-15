@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-gallery.feature
-  updatedAt: '2026-12-10T16:18:13.322Z'
+  updatedAt: '2026-12-15T13:55:42.226Z'
 changes:
   - changedAt: '2026-12-10T10:29:32.970Z'
     ref: CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU
@@ -808,3 +808,52 @@ changes:
     before: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)'
     after: '  @id(CTLG-PRDC-DTL-8DNBUA) @non-functional @c4-component'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T13:55:41.199Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:41.392Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:41.533Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:41.691Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:41.859Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:42.062Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-48FXTE
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T13:55:42.226Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CTLG-PRDC-DTL-8DNBUA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
