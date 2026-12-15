@@ -27,6 +27,7 @@ import { PaymentMethod } from 'src/app/applications/storefront/models/orders/pay
 import { OrderStatus } from 'src/app/applications/storefront/models/orders/order-status.enum';
 import { OrderOutcomeService } from '../../../../services/order-outcome.service';
 import { temporaryOrCatalogProducts } from 'src/app/applications/storefront/services/catalog/temporary-catalog';
+import { temporaryOrServicePlaceOrder, temporaryOrServiceQuote } from 'src/app/applications/storefront/services/orders/temporary-orders';
 import { CheckoutStepsComponent } from '../../components/checkout-steps/checkout-steps.component';
 import {
   EMPTY_FORM, EUROPEAN_PHONE_PREFIXES, PAYMENT_METHODS, IShippingForm, PaymentErrors, PaymentField, PaymentMethodKey,
@@ -162,7 +163,10 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
     }
     this.quoteState.set('loading');
     try {
-      const response = await this.delegates.order.quoteOrderAsync(this.orderLines(), this.couponCode() || undefined);
+      const lines = this.orderLines();
+      const coupon = this.couponCode() || undefined;
+      // TEMPORARY-ORDERS: quote simulated in the browser until the Orders service answers (see temporary-orders.ts).
+      const response = await temporaryOrServiceQuote(lines, coupon, () => this.delegates.order.quoteOrderAsync(lines, coupon));
       if (request === this.quoteRequest) {
         this.quote.set(response.quote);
         this.quoteState.set('ready');
@@ -190,7 +194,9 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
     }
     this.couponBusy.set(true);
     try {
-      const response = await this.delegates.order.quoteOrderAsync(this.orderLines(), code);
+      const couponLines = this.orderLines();
+      // TEMPORARY-ORDERS: quote simulated in the browser until the Orders service answers (see temporary-orders.ts).
+      const response = await temporaryOrServiceQuote(couponLines, code, () => this.delegates.order.quoteOrderAsync(couponLines, code));
       if (response.quote.couponApplied) {
         this.couponCode.set(code);
         this.quote.set(response.quote);
@@ -271,8 +277,12 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
     const card = method === 'card' ? new CardDetails({ number: this.cardNumber(), expiry: this.cardExpiry(), code: this.cardCode() }) : undefined;
     this.submitting.set(true);
     try {
-      const response = await this.delegates.order.placeOrderAsync(
-        this.orderLines(), address, method === 'card' ? PaymentMethod.Card : PaymentMethod.BankTransfer, this.couponCode() || undefined, card);
+      const placeLines = this.orderLines();
+      const placeMethod = method === 'card' ? PaymentMethod.Card : PaymentMethod.BankTransfer;
+      const placeCoupon = this.couponCode() || undefined;
+      // TEMPORARY-ORDERS: order "placed" in the browser until the Orders service answers (see temporary-orders.ts).
+      const response = await temporaryOrServicePlaceOrder(placeLines, address, placeMethod, placeCoupon, card,
+        () => this.delegates.order.placeOrderAsync(placeLines, address, placeMethod, placeCoupon, card));
       const c = response.confirmation;
       this.outcome.set({
         number: c.number,

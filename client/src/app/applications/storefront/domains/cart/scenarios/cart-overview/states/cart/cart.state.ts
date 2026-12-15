@@ -21,6 +21,7 @@ import { Product } from 'src/app/applications/storefront/models/catalog/product.
 import { Quote } from 'src/app/applications/storefront/models/orders/quote.interface';
 import { OrderLineInput } from 'src/app/applications/storefront/models/orders/order-line-input.dto';
 import { temporaryOrCatalogProducts } from 'src/app/applications/storefront/services/catalog/temporary-catalog';
+import { temporaryOrServiceQuote } from 'src/app/applications/storefront/services/orders/temporary-orders';
 import { CartSummaryComponent, ICartLineView } from '../../components/cart-summary/cart-summary.component';
 import { STATE_ACTIVITY, StateComponent, IParamsChange } from '@caep/ng-core';
 /**
@@ -113,7 +114,9 @@ export class CartComponent extends StateComponent<ICartOverviewPayload, ICartRou
       return;
     }
     try {
-      const response = await this.delegates.order.quoteOrderAsync(lines.map((l) => new OrderLineInput({ productSlug: l.slug, quantity: l.quantity })));
+      const inputs = lines.map((l) => new OrderLineInput({ productSlug: l.slug, quantity: l.quantity }));
+      // TEMPORARY-ORDERS: quote simulated in the browser until the Orders service answers (see temporary-orders.ts).
+      const response = await temporaryOrServiceQuote(inputs, undefined, () => this.delegates.order.quoteOrderAsync(inputs));
       if (request === this.quoteRequest) {
         this.quote.set(response.quote);
         this.quoteError.set(false);

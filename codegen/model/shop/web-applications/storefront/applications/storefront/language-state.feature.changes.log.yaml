@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-state.feature
-  updatedAt: '2026-12-10T10:36:26.233Z'
+  updatedAt: '2026-12-15T18:25:37.145Z'
 changes:
   - changedAt: '2026-12-10T10:30:29.830Z'
     ref: LNGG-STT-9W3XHW
@@ -105,3 +105,70 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
       ended without an outcome
+  - changedAt: '2026-12-15T18:25:36.181Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-2S5G8U
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:36.343Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-7KKDCJ
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:36.503Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-597NRA
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:36.618Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-9W3XHW
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:36.764Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-8DN3DY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:36.878Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-4GTG63
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:36.982Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-3QZFSC
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:37.125Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-84QFZY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:37.145Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Il requisito
+      dice che favoriti, pagamento, esito ordine e resi possono restare in italiano; su tua richiesta ("l'intero sito")
+      li ho tradotti comunque. Serve una tua decisione: aggiornare il requisito o lasciare le pagine in italiano. Nessun
+      test lo cita.

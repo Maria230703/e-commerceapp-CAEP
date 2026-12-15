@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { LanguageSwitcherComponent } from '../language-switcher/language-switcher.component';
 import { ThemeToggleComponent } from '../theme-toggle/theme-toggle.component';
 
 /**
@@ -10,7 +11,7 @@ import { ThemeToggleComponent } from '../theme-toggle/theme-toggle.component';
 @Component({
   selector: 'storefront-announcement-bar',
   standalone: true,
-  imports: [ThemeToggleComponent],
+  imports: [LanguageSwitcherComponent, ThemeToggleComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="bar">
@@ -30,7 +31,7 @@ import { ThemeToggleComponent } from '../theme-toggle/theme-toggle.component';
           </span>
         </p>
         <div class="actions">
-          <button class="control" type="button" aria-label="Lingua del sito" data-test="language">ITA</button>
+          <storefront-language-switcher />
           <storefront-theme-toggle />
         </div>
       </div>

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-switcher.feature
-  updatedAt: '2026-12-10T10:36:26.183Z'
+  updatedAt: '2026-12-15T18:25:36.077Z'
 changes:
   - changedAt: '2026-12-10T10:30:11.501Z'
     ref: LYT-LNGG-SWTC-9PJUER
@@ -96,3 +96,59 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
       ended without an outcome
+  - changedAt: '2026-12-15T18:25:35.105Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-LNGG-SWTC-9PJUER
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:35.240Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-LNGG-SWTC-2Y7N9Z
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:35.446Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:35.562Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-LNGG-SWTC-6RVSAB
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:35.699Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-LNGG-SWTC-3YU7UY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:35.809Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-LNGG-SWTC-5XEZFV
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:35.933Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-LNGG-SWTC-4DHX94
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T18:25:36.077Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: LYT-LNGG-SWTC-5QJX7X
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2

@@ -68,4 +68,13 @@ describe('AnnouncementBarComponent', () => {
     expect(el('tip')?.textContent).toContain('Copia non riuscita');
     expect(el('code')?.textContent?.trim()).toBe('FirstPurchase');
   });
+
+  // §REQ:LYT-LNGG-SWTC-5QJX7X
+  it('puts the language button on the right of the top bar, before the day and night button', () => {
+    const actions = host.querySelector('.actions')!;
+
+    const children = Array.from(actions.children).map((c) => c.tagName.toLowerCase());
+
+    expect(children).toEqual(['storefront-language-switcher', 'storefront-theme-toggle']);
+  });
 });
