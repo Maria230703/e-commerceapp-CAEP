@@ -90361,6 +90361,26 @@ protected copy():Promise<void>
 protected reset():void
 private legacyCopy
 }
+/**
+* Language button of the top bar: it shows the code of the current language and opens a small menu with the two others.
+* §REQ:LYT-LNGG-SWTC-9PJUER §REQ:LYT-LNGG-SWTC-2Y7N9Z §REQ:LYT-LNGG-SWTC-7E2GJ5 §REQ:LYT-LNGG-SWTC-6RVSAB
+* §REQ:LYT-LNGG-SWTC-3YU7UY §REQ:LYT-LNGG-SWTC-5XEZFV §REQ:LYT-LNGG-SWTC-4DHX94
+*/
+declare class LanguageSwitcherComponent {
+protected readonly language:LanguageService
+protected readonly open:import("@angular/core").WritableSignal<boolean>
+private readonly trigger
+private readonly host
+/** The two other languages,in the order of the requirement. */
+protected options():Language[]
+/** A language named in the current one. */
+protected name(option:Language):string
+protected toggle():void
+protected choose(option:Language):void
+protected close(returnFocus:boolean):void
+/** §REQ:LYT-LNGG-SWTC-6RVSAB A tap outside closes the menu without changing anything. */
+protected onDocumentClick(event:Event):void
+}
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -90505,9 +90525,14 @@ protected get chevronIcon():string
 * §REQ:LYT-HDR-AND-LYT-35G6TP §REQ:FVRT-OVRV-2TC9QW
 */
 declare class SiteFooterComponent {
+private readonly navigation
+/** §REQ:RTRN-INFO-9E45R4 Opens the information page "Resi e recesso". */
+protected onInfo(event:Event):void
+/** §REQ:RTRN-RTRN-RQST-7FR54D Opens step 1 of the return request. */
+protected onRequest(event:Event):void
 /** True on the home page,where the purpose notice closes the page. */
 readonly landing:import("@angular/core").InputSignal<boolean>
-/** §REQ:FVRT-OVRV-2TC9QW True on the Preferiti page,which shows "Richiedi un reso" without the purpose notice. */
+/** §REQ:FVRT-OVRV-2TC9QW §REQ:RTRN-RTRN-RQST-7FR54D True on the Preferiti and request pages,which show "Richiedi un reso" without the purpose notice. */
 readonly returnLink:import("@angular/core").InputSignal<boolean>
 }
 /**
@@ -90529,6 +90554,19 @@ protected onSearch(value:string):void
 protected onSearchEnter():void
 /** Follows a header link through the CAEP navigation instead of a full page load. */
 protected go(event:Event,target:'catalog'|'cart'|'favourites'):void
+}
+/**
+* Steps of a flow written as "A → B → C": the current one is bold and marked for screen readers, the others are muted
+* text, never links.
+* §REQ:RTRN-RTRN-RQST-97GJWS
+*/
+declare class StepsTrackerComponent {
+/** Names of the steps,in order. */
+readonly steps:import("@angular/core").InputSignal<string[]>
+/** Index of the current step. */
+readonly current:import("@angular/core").InputSignal<number>
+/** Name of the list for screen readers. */
+readonly ariaLabel:import("@angular/core").InputSignal<string>
 }
 /**
 * Component responsible for allowing the user to select the theme of the application.
@@ -90926,6 +90964,8 @@ readonly isAdded:import("@angular/core").InputSignal<boolean>
 readonly isFavourite:import("@angular/core").InputSignal<boolean>
 /** Emits the slug when the add button is tapped the host adds the product or,when already in the cart,removes it. */
 readonly addToggle:import("@angular/core").OutputEmitterRef<string>
+/** §REQ:CTLG-PRDC-DTL-9S33AH Emits the slug when the name or the image is tapped the host opens the product page. */
+readonly openProduct:import("@angular/core").OutputEmitterRef<string>
 /** Emits the slug when the heart is tapped. */
 readonly favouriteToggle:import("@angular/core").OutputEmitterRef<string>
 /** The lamp,mirror and vase photos are tall objects that the prototype shows whole instead of cropped. */
@@ -91192,6 +91232,153 @@ protected onInit(routeParams?:IStartRouteParams,queryParams?:IStartQueryParams):
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<IStartRouteParams,IStartQueryParams>):Promise<void>
 }
+declare class FrameConfiguratorIndexComponent extends BaseIndexComponent {
+protected onInit():Promise<void>
+}
+declare class FrameConfiguratorLandingComponent extends BaseLandingComponent {
+protected onInit():Promise<void>
+}
+declare const FRAME_CONFIGURATOR_ROUTES:Routes
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+declare const frameConfiguratorGuard:CanMatchFn
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+interface IFrameConfiguratorPayload extends IPayload {
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Base Delegates service for the FrameConfigurator scenario
+*/
+declare class FrameConfiguratorDelegatesService extends CatalogDelegatesService {
+constructor()
+}
+/**
+* Activity directive for the FrameConfigurator Configurator state.
+* Provides composition-based navigation helpers (no inheritance from the state component).
+* Attach via `hostDirectives` in the state component metadata.
+*/
+declare class ConfiguratorActivity extends ActivityDirective {
+/**
+* Command manager (auto used for @Command registration on subclasses)
+*/
+private readonly _commandManager
+/**
+* Navigate back to the previous state
+*/
+back():void
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you. *
+* Do not change injection points please.                 *
+\**********************************************************/
+/**
+* State route params interface
+*/
+interface IConfiguratorRouteParams {
+}
+/**
+* State query params interface
+*/
+interface IConfiguratorQueryParams {
+}
+declare class ConfiguratorComponent extends StateComponent<IFrameConfiguratorPayload,IConfiguratorRouteParams,IConfiguratorQueryParams,FrameConfiguratorDelegatesService,ConfiguratorActivity>{
+protected onInit(routeParams?:IConfiguratorRouteParams,queryParams?:IConfiguratorQueryParams):Promise<void>
+protected onDestroy():Promise<void>
+protected onParamsChange(change:IParamsChange<IConfiguratorRouteParams,IConfiguratorQueryParams>):Promise<void>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you  *
+* Only in the custom zone.                               *
+\**********************************************************/
+/**
+* Activity directive for the FrameConfigurator Start state.
+* Provides composition-based navigation helpers (no inheritance from the state component).
+* Attach via `hostDirectives` in the state component metadata.
+*/
+declare class StartActivity extends ActivityDirective {
+/**
+* Command manager (auto used for @Command registration on subclasses)
+*/
+private readonly _commandManager
+/**
+* Navigate to configurator state
+*/
+configurator(params?:{
+queryParams?:IConfiguratorQueryParams
+routeParams?:any[]
+}):Promise<boolean>
+}
+/**********************************************************\
+* Automatically produced by CA code generator            *
+*                                                        *
+* IMPORTANT NOTE:                                        *
+*                                                        *
+* Auto generated file. This file CAN be modified by you. *
+* Do not change injection points please.                 *
+\**********************************************************/
+/**
+* State route params interface
+*/
+interface IStartRouteParams {
+}
+/**
+* State query params interface
+*/
+interface IStartQueryParams {
+}
+declare class StartComponent extends StartStateComponent<IFrameConfiguratorPayload,IStartRouteParams,IStartQueryParams,FrameConfiguratorDelegatesService,StartActivity>{
+protected onInit(routeParams?:IStartRouteParams,queryParams?:IStartQueryParams):Promise<void>
+protected onDestroy():Promise<void>
+protected onParamsChange(change:IParamsChange<IStartRouteParams,IStartQueryParams>):Promise<void>
+}
+/**
+* Photo gallery of the product page: a large image in a sliding carousel, two arrows and a row of thumbnails.
+* Plain elements on purpose: the page must match mockup/productoverview.png (cream circles, framed thumbnail).
+* §REQ:CTLG-PRDC-DTL-4ABQNA §REQ:CTLG-PRDC-DTL-6ARR7K §REQ:CTLG-PRDC-DTL-7Q8ZWM §REQ:CTLG-PRDC-DTL-9RHQCA
+* §REQ:CTLG-PRDC-DTL-3TS3YU §REQ:CTLG-PRDC-DTL-48FXTE §REQ:CTLG-PRDC-DTL-8DNBUA
+*/
+declare class ProductGalleryComponent {
+/** Name of the product,used to describe each photo. */
+readonly name:import("@angular/core").InputSignal<string>
+/** Photo addresses,the first one is shown at first. */
+readonly images:import("@angular/core").InputSignal<string[]>
+/** Position of the photo in the main frame. */
+protected readonly index:import("@angular/core").WritableSignal<number>
+private readonly count
+constructor()
+/** §REQ:CTLG-PRDC-DTL-6ARR7K §REQ:CTLG-PRDC-DTL-7Q8ZWM §REQ:CTLG-PRDC-DTL-9RHQCA §REQ:CTLG-PRDC-DTL-3TS3YU Arrow tap. */
+protected step(direction:1|-1):void
+/** §REQ:CTLG-PRDC-DTL-48FXTE Thumbnail tap. */
+protected select(position:number):void
+}
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -91218,6 +91405,34 @@ declare class ProductDetailLandingComponent extends BaseLandingComponent {
 protected onInit():Promise<void>
 }
 declare const PRODUCT_DETAIL_ROUTES:Routes
+/** One row of the product information:its label in bold and its value in muted text. */
+interface IInfoRow {
+label:string
+value:string
+}
+/** What the information rows need of a product. */
+interface IProductInfoSource {
+description:string
+materials:string
+dimensions:string
+color?:string|null
+origin:string
+}
+/**
+* §REQ:CTLG-PRDC-DTL-69R8ZY §REQ:CTLG-PRDC-DTL-9GYCWP The rows Descrizione, Materiali, Dimensioni, Colore (only when the
+* product has a colour) and Provenienza, in this order.
+*/
+declare function productInfoRows(product:IProductInfoSource):IInfoRow[]
+/**
+* §REQ:CTLG-PRDC-DTL-3TS3YU §REQ:CTLG-PRDC-DTL-6ARR7K §REQ:CTLG-PRDC-DTL-7Q8ZWM §REQ:CTLG-PRDC-DTL-9RHQCA
+* Index of the photo after an arrow: forward or backward, wrapping at both ends.
+*/
+declare function galleryStep(index:number,count:number,direction:1|-1):number
+/**
+* §REQ:CTLG-PRDC-DTL-4GKM3W A client error from the Catalog means the product does not exist; anything else
+* (no answer, server error) is a failure to load.
+*/
+declare function productLoadFailure(error:unknown):'not-found'|'error'
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -91230,6 +91445,8 @@ declare const PRODUCT_DETAIL_ROUTES:Routes
 * Base Delegates service for the ProductDetail scenario
 */
 declare class ProductDetailDelegatesService extends CatalogDelegatesService {
+/** Catalog microservice client:the product of the page,read by its slug. */
+product:ProductDelegates
 constructor()
 }
 /**
@@ -91270,6 +91487,30 @@ slug:string
 interface IProductQueryParams {
 }
 declare class ProductComponent extends StateComponent<IProductDetailPayload,IProductRouteParams,IProductQueryParams,ProductDetailDelegatesService,ProductActivity>{
+/** Cart held in the browser:"Aggiungi" and "Aggiunto". */
+protected readonly cart:CartService
+/** Favourites held in the browser:the heart. */
+protected readonly favourites:FavouritesService
+private readonly storeNavigation
+/** Product read from the Catalog by its slug. */
+protected readonly product:import("@angular/core").WritableSignal<Product>
+/** True while the product is being read. */
+protected readonly loading:import("@angular/core").WritableSignal<boolean>
+/** What went wrong,when the product could not be shown. */
+protected readonly failure:import("@angular/core").WritableSignal<"error"|"not-found">
+private slug
+/** §REQ:CTLG-PRDC-DTL-69R8ZY §REQ:CTLG-PRDC-DTL-9GYCWP Rows of the product information. */
+protected readonly infoRows:import("@angular/core").Signal<import("../../services/product-detail-logic").IInfoRow[]>
+/** §REQ:CTLG-PRDC-DTL-5NH7E7 §REQ:CTLG-PRDC-DTL-6MNHRZ §REQ:CTLG-PRDC-DTL-4GKM3W Back to Scopri its filter is kept by the filter service. */
+protected onBack():void
+/** §REQ:CTLG-PRDC-DTL-34MZ43 First tap adds the product to the cart,a second tap removes it. */
+protected onAddToggle():void
+/** §REQ:CTLG-PRDC-DTL-2ZGCPP Adds or removes the product from the favourites. */
+protected onFavouriteToggle():void
+/** §REQ:CTLG-PRDC-DTL-37BJAX The link under the price does nothing in this release. */
+protected onFreeReturns(event:Event):void
+/** §REQ:CTLG-PRDC-DTL-9S33AH §REQ:CTLG-PRDC-DTL-4GKM3W Reads the product by its slug. */
+protected loadProduct():Promise<void>
 protected onInit(routeParams?:IProductRouteParams,queryParams?:IProductQueryParams):Promise<void>
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<IProductRouteParams,IProductQueryParams>):Promise<void>
@@ -92330,6 +92571,47 @@ declare class ReturnRequestLandingComponent extends BaseLandingComponent {
 protected onInit():Promise<void>
 }
 declare const RETURN_REQUEST_ROUTES:Routes
+/** §REQ:RTRN-RTRN-RQST-97GJWS The four steps of a return,in order. */
+declare const RETURN_STEPS:string[]
+/** Fields of step 1. */
+type LookupField='orderNumber'|'email'
+/** Messages by field. */
+type LookupErrors=Partial<Record<LookupField,string>>
+/** What the Orders service answers to a lookup. */
+interface ILookupAnswer {
+number:string
+status:string|number
+eligible:boolean
+ineligibleReason?:string|null
+}
+/** §REQ:RTRN-RTRN-RQST-6GUDEJ What goes in the POST body:the two values without the surrounding spaces. */
+declare function lookupRequest(orderNumber:string,email:string):{
+orderNumber:string
+email:string
+}
+/** §REQ:RTRN-RTRN-RQST-6GUDEJ Text of the search button:it says the search is going while the server has not answered. */
+declare function searchLabel(busy:boolean):string
+/** §REQ:RTRN-RTRN-RQST-5RU7EQ §REQ:RTRN-RTRN-RQST-7TRPUE Messages shown before any search:empty fields and a malformed email. */
+declare function validateLookup(orderNumber:string,email:string):LookupErrors
+/** §REQ:RTRN-RTRN-RQST-6UYDME Status of the order in Italian the service sends the enum name or its number. */
+declare function statusLabel(status:string|number):string
+/**
+* §REQ:RTRN-RTRN-RQST-6UYDME §REQ:RTRN-RTRN-RQST-42NKA3 What the page shows for a found order: the status line, whether
+* "Continua" is offered and, when a return cannot be requested, why.
+*/
+declare function outcomeOf(answer:ILookupAnswer):{
+line:string
+canContinue:boolean
+message:string
+}
+/**
+* §REQ:RTRN-RTRN-RQST-4BW6SC §REQ:RTRN-RTRN-RQST-7NJWSG A wrong pair (a client error) gives one generic message; a server
+* error or no answer says the server cannot be reached.
+*/
+declare function lookupErrorMessage(error:unknown):{
+kind:'not-found'|'server'
+message:string
+}
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -92342,6 +92624,8 @@ declare const RETURN_REQUEST_ROUTES:Routes
 * Base Delegates service for the ReturnRequest scenario
 */
 declare class ReturnRequestDelegatesService extends ReturnsDelegatesService {
+/** Orders service client:the order lookup of a return. */
+returns:ReturnDelegates
 constructor()
 }
 /**
@@ -92431,6 +92715,39 @@ interface ILookupRouteParams {
 interface ILookupQueryParams {
 }
 declare class LookupComponent extends StateComponent<IReturnRequestPayload,ILookupRouteParams,ILookupQueryParams,ReturnRequestDelegatesService,LookupActivity>{
+private readonly storeNavigation
+/** §REQ:RTRN-RTRN-RQST-97GJWS Names of the four steps. */
+protected readonly steps:string[]
+/** Order number typed by the customer. */
+protected readonly orderNumber:import("@angular/core").WritableSignal<string>
+/** Email typed by the customer. */
+protected readonly email:import("@angular/core").WritableSignal<string>
+/** Messages by field. */
+protected readonly errors:import("@angular/core").WritableSignal<Partial<Record<LookupField,string>>>
+/** Message shown under the two fields for a wrong pair,an order that cannot be returned or a server error. */
+protected readonly formMessage:import("@angular/core").WritableSignal<string>
+/** True when the message belongs to both fields (wrong pair). */
+protected readonly pairInvalid:import("@angular/core").WritableSignal<boolean>
+/** True while the search is going. */
+protected readonly busy:import("@angular/core").WritableSignal<boolean>
+/** §REQ:RTRN-RTRN-RQST-6GUDEJ Text of the search button. */
+protected readonly label:import("@angular/core").Signal<string>
+/** Status line of the found order. */
+protected readonly statusLine:import("@angular/core").WritableSignal<string>
+/** True when a return can be requested for the found order. */
+protected readonly canContinue:import("@angular/core").WritableSignal<boolean>
+/** §REQ:RTRN-RTRN-RQST-7PV4Z4 Back to the catalogue. */
+protected onBack():void
+/** §REQ:RTRN-RTRN-RQST-5RU7EQ Stores what is typed and drops the result of an earlier search. */
+protected onType(field:LookupField,value:string):void
+private focusField
+/**
+* §REQ:RTRN-RTRN-RQST-5RU7EQ §REQ:RTRN-RTRN-RQST-7TRPUE §REQ:RTRN-RTRN-RQST-6GUDEJ §REQ:RTRN-RTRN-RQST-6UYDME §REQ:RTRN-RTRN-RQST-4BW6SC
+* §REQ:RTRN-RTRN-RQST-42NKA3 §REQ:RTRN-RTRN-RQST-7NJWSG Searches the order once, with the trimmed values in the POST body.
+*/
+protected onSearch(event:Event):Promise<void>
+/** §REQ:RTRN-RTRN-RQST-6UYDME Goes on to "Scegli gli articoli". */
+protected onContinue():Promise<void>
 protected onInit(routeParams?:ILookupRouteParams,queryParams?:ILookupQueryParams):Promise<void>
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<ILookupRouteParams,ILookupQueryParams>):Promise<void>
@@ -92558,6 +92875,11 @@ interface IInfoRouteParams {
 interface IInfoQueryParams {
 }
 declare class InfoComponent extends StateComponent<IReturnsInfoPayload,IInfoRouteParams,IInfoQueryParams,ReturnsInfoDelegatesService,InfoActivity>{
+private readonly storeNavigation
+/** §REQ:RTRN-INFO-9Z5N9X Back to the catalogue. */
+protected onBack():void
+/** §REQ:RTRN-INFO-8V5PAB Opens step 1 of the return request. */
+protected onRequestReturn():void
 protected onInit(routeParams?:IInfoRouteParams,queryParams?:IInfoQueryParams):Promise<void>
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<IInfoRouteParams,IInfoQueryParams>):Promise<void>
@@ -93891,6 +94213,16 @@ getProducts(category?:ProductCategory,search?:string):import("rxjs").Observable<
 */
 getProductsAsync(category?:ProductCategory,search?:string):Promise<IGetProductsResponse>
 }
+/** True while the products are read from this file instead of the Catalog service. Set to false to use the service. */
+declare const TEMPORARY_CATALOG_ENABLED=true
+/** The six products,as supplied. Category of every product but the frame:"da confermare". */
+declare const TEMPORARY_PRODUCTS:readonly Product[]
+/** A product by its slug an unknown slug fails with a 404,like the Catalog does. */
+declare function temporaryProductBySlug(slug:string):Product
+/** Products from the local file when the temporary catalog is on,otherwise from the given Catalog call. */
+declare function temporaryOrCatalogProducts(fromCatalog:() =>Promise<Product[]>):Promise<Product[]>
+/** One product from the local file when the temporary catalog is on,otherwise from the given Catalog call. */
+declare function temporaryOrCatalogProduct(slug:string,fromCatalog:() =>Promise<Product>):Promise<Product>
 /**
 * Category and sort chosen on the Scopri page, kept while the customer visits another page,
 * so that "← Torna al catalogo" finds the same filter selected.
@@ -93938,7 +94270,58 @@ toggle(slug:string):void
 private write
 private static read
 }
+/**
+* §REQ:LNGG-STT-8DN3DY Translates every text of the page, and its placeholder, aria-label, alt and title, with the dictionary.
+* §REQ:LNGG-STT-84QFZY It follows what the page adds or rewrites afterwards; the original (Italian) text of each node is kept,
+* so going back to Italian restores it, and what it writes itself is recognised and not translated again (no loop).
+*/
+declare class DomTranslator {
+private readonly root
+private language
+private observer?
+private readonly texts
+private readonly attributes
+constructor(root:Node)
+start(language:Language):void
+stop():void
+setLanguage(language:Language):void
+private onMutations
+private processTree
+private processText
+private processAttribute
+}
+type Pair=readonly [eng:string,esp:string]
+declare const TEXTS:Record<string,Pair>
+/** Texts that carry a name,an amount or a number:{0},{1}are kept as they are. */
+declare const PATTERNS:{
+ita:RegExp
+eng:string
+esp:string
+}[]
+declare const COUNTRIES:Record<string,Pair>
+type Language='ita'|'eng'|'esp'
+declare const isLanguage:(value:unknown) =>value is Language
+declare const LANGUAGE_CODES:Record<Language,string>
+declare const LANGUAGE_NAMES:Record<Language,Record<Language,string>>
+declare const LANGUAGE_MENU:Record<Language,Language[]>
+/**
+* §REQ:LNGG-STT-8DN3DY Translates a text of the site; the spaces around it are kept (§REQ:LNGG-STT-84QFZY).
+* §REQ:LNGG-STT-3QZFSC A text the dictionary does not know, a name, a code, a number or an amount is returned as received.
+*/
+declare function translate(text:string,language:Language):string
 declare class LanguageService {
+readonly language:import("@angular/core").WritableSignal<Language>
+readonly code:import("@angular/core").Signal<string>
+private readonly translator
+private readonly title
+constructor()
+/** §REQ:LYT-LNGG-SWTC-7E2GJ5 Changes the language of the whole site at once and remembers it. */
+choose(language:Language):void
+/** §REQ:LNGG-STT-8DN3DY Translates a text that is not in a template. */
+t(text:string):string
+private apply
+private read
+private store
 }
 declare class OrderDelegates extends BaseProxyDelegates {
 constructor()
@@ -93989,6 +94372,16 @@ findOrderForReturn(orderNumber:string,email:string):import("rxjs").Observable<IF
 */
 findOrderForReturnAsync(orderNumber:string,email:string):Promise<IFindOrderForReturnResponse>
 }
+/** True while quotes and orders are simulated in the browser instead of asking the Orders service. */
+declare const TEMPORARY_ORDERS_ENABLED=true
+/** Prices a cart:subtotal,shipping,coupon discount and total,in euro cents. */
+declare function temporaryQuoteOrder(lines:OrderLineInput[],couponCode?:string):IQuoteOrderResponse
+/** "Places" an order:validates like the service,authorises the simulated card and returns the confirmation. Stores nothing. */
+declare function temporaryPlaceOrder(lines:OrderLineInput[],_address:ShippingAddress,paymentMethod:PaymentMethod,couponCode?:string,card?:CardDetails):IPlaceOrderResponse
+/** The quote from the local rules when the temporary orders are on,otherwise from the given Orders call. */
+declare function temporaryOrServiceQuote(lines:OrderLineInput[],couponCode:string|undefined,fromService:() =>Promise<IQuoteOrderResponse>):Promise<IQuoteOrderResponse>
+/** The confirmation from the local rules when the temporary orders are on,otherwise from the given Orders call. */
+declare function temporaryOrServicePlaceOrder(lines:OrderLineInput[],address:ShippingAddress,paymentMethod:PaymentMethod,couponCode:string|undefined,card:CardDetails|undefined,fromService:() =>Promise<IPlaceOrderResponse>):Promise<IPlaceOrderResponse>
 /**
 * Interface for page header configuration
 */
@@ -94223,6 +94616,10 @@ toCatalog():Promise<boolean>
 toFavourites():Promise<boolean>
 /** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB Opens the product page of a product,identified by its slug. */
 toProduct(slug:string):Promise<boolean>
+/** §REQ:RTRN-INFO-8V5PAB §REQ:RTRN-RTRN-RQST-7FR54D Opens the information page "Resi e recesso". */
+toReturnsInfo():Promise<boolean>
+/** §REQ:RTRN-INFO-8V5PAB §REQ:RTRN-RTRN-RQST-7FR54D Opens step 1 of the return request,"Trova l'ordine". */
+toReturnRequest():Promise<boolean>
 /** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH Opens the order outcome page. */
 toOrderConfirmation():Promise<boolean>
 /** §REQ:CART-OVRV-6H2TA2 Opens the shipping data and payment page. */

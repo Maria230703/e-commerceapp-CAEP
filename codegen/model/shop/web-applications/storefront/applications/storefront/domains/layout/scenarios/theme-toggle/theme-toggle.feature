@@ -9,7 +9,7 @@ Feature: Day and night button in the top bar
 
   # Sun in day mode, crescent moon in night mode, drawn in dark ink on the cream bar as in the prototype.
   # Sole di giorno, luna di notte, scuri sulla barra panna.
-  @id(LYT-THM-TGGL-6FA3ZW) @functional @c4-component
+  @id(LYT-THM-TGGL-6FA3ZW) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
   Scenario Outline: The icon is a sun in day mode and a moon in night mode
     Given the site is in <mode> mode
     When I look at the top bar
@@ -21,7 +21,7 @@ Feature: Day and night button in the top bar
 
   # One tap goes from day to night and back; the icon and all colours change immediately.
   # Un tocco e passo da giorno a notte e viceversa, subito.
-  @id(LYT-THM-TGGL-82GVHT) @functional @c4-component
+  @id(LYT-THM-TGGL-82GVHT) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
   Scenario Outline: Tapping the button switches mode
     Given the site is in <from> mode
     When I tap the day and night button
@@ -34,7 +34,7 @@ Feature: Day and night button in the top bar
 
   # The accessible name says what a tap will do and is translated with the site language.
   # Il nome dice cosa succede al tocco e segue la lingua.
-  @id(LYT-THM-TGGL-9NK3ZT) @non-functional @c4-component
+  @id(LYT-THM-TGGL-9NK3ZT) @non-functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
   Scenario Outline: The button name states the action, in the current language
     Given the site is in <mode> mode and in <language>
     When a screen reader reads the day and night button
@@ -50,7 +50,7 @@ Feature: Day and night button in the top bar
 
   # Tab, Enter and Space operate the button and focus stays on it.
   # Si usa anche da tastiera, col focus che resta lì.
-  @id(LYT-THM-TGGL-4B22BM) @non-functional @c4-component
+  @id(LYT-THM-TGGL-4B22BM) @non-functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
   Scenario: The button works with the keyboard
     Given I use only the keyboard
     When I reach the day and night button with Tab and press Enter or Space
@@ -59,7 +59,7 @@ Feature: Day and night button in the top bar
 
   # Same look and place on every page: transparent, cream palette, to the right of the language button.
   # Sempre uguale e nello stesso posto, a destra del pulsante lingua.
-  @id(LYT-THM-TGGL-8WQKUQ) @functional @c4-component
+  @id(LYT-THM-TGGL-8WQKUQ) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
   Scenario: The button uses the cream palette and is on every page
     Given I am on the Scopri page, the cart or a product page, in day or night mode
     When I look at the day and night button

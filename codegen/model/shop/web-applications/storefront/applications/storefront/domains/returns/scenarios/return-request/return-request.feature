@@ -9,7 +9,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # The form opens at "Trova l'ordine": back button, one title, steps, the two labelled fields in a narrower column and the full-width "Cerca ordine" button.
   # Si apre su "Trova l'ordine": ritorno, titolo, passi, due campi con etichetta e "Cerca ordine" a tutta larghezza.
-  @id(RTRN-RTRN-RQST-5TZWAX) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2)
+  @id(RTRN-RTRN-RQST-5TZWAX) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: Step 1 shows the title, the steps, the two fields and the search button
     Given I open the page "Richiedi un reso"
     When I look at the page
@@ -21,7 +21,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # At step 1 only "Trova l'ordine" is bold and marked as the current step; the other three are muted and are not links.
   # Al passo 1 solo "Trova l'ordine" è in grassetto e segnato come corrente; gli altri sono spenti e senza link.
-  @id(RTRN-RTRN-RQST-97GJWS) @functional @c4-component @traces(RESI-E-RCSS-4JZN3W) @traces(PSS-ACQS-985JD4)
+  @id(RTRN-RTRN-RQST-97GJWS) @functional @c4-component @traces(RESI-E-RCSS-4JZN3W) @traces(PSS-ACQS-985JD4) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: The steps show the current step in bold and the others muted
     Given I am at the step "Trova l'ordine"
     When I look at the steps
@@ -31,7 +31,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # Under the panel, after a thin line, the footer shows "Resi e recesso" and "Richiedi un reso", without the purpose sentence.
   # Sotto il pannello i due link dei resi, senza l'avviso sullo scopo.
-  @id(RTRN-RTRN-RQST-7FR54D) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP) @traces(FVRT-OVRV-2TC9QW)
+  @id(RTRN-RTRN-RQST-7FR54D) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP) @traces(FVRT-OVRV-2TC9QW) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: The footer of the request page shows both return links
     Given I am on the page "Richiedi un reso"
     When I look under the panel
@@ -41,7 +41,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # "← Torna al catalogo" on step 1 opens the catalogue and nothing typed is kept.
   # Il ritorno porta al catalogo.
-  @id(RTRN-RTRN-RQST-7PV4Z4) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V)
+  @id(RTRN-RTRN-RQST-7PV4Z4) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: The back button returns to the catalogue
     Given I am at the step "Trova l'ordine"
     When I tap "← Torna al catalogo"
@@ -49,7 +49,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # Searching with an empty field shows a message under that field, sends nothing and moves the focus to the first wrong field.
   # Cerco con un campo vuoto: messaggio sotto il campo, niente richiesta, focus sul primo errore.
-  @id(RTRN-RTRN-RQST-5RU7EQ) @functional @c4-component @traces(RESI-E-RCSS-9V365F)
+  @id(RTRN-RTRN-RQST-5RU7EQ) @functional @c4-component @traces(RESI-E-RCSS-9V365F) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario Outline: Empty fields are refused before any search
     Given I am at the step "Trova l'ordine" and the field <field> is empty or only spaces
     When I tap "Cerca ordine"
@@ -64,7 +64,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # An email without a valid shape shows "Inserisci un'email valida." and sends nothing.
   # Email scritta male: messaggio e niente ricerca.
-  @id(RTRN-RTRN-RQST-7TRPUE) @functional @c4-component @traces(RESI-E-RCSS-9V365F)
+  @id(RTRN-RTRN-RQST-7TRPUE) @functional @c4-component @traces(RESI-E-RCSS-9V365F) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: A malformed email is refused before any search
     Given I am at the step "Trova l'ordine" and I typed "mario.rossi" in "Email"
     When I tap "Cerca ordine"
@@ -74,7 +74,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # A valid search sends number and email, trimmed, in a POST body; while it runs the button is disabled and reads "Ricerca in corso…".
   # Ricerca valida: dati ripuliti nel corpo di una POST; intanto il pulsante è spento e dice "Ricerca in corso…".
-  @id(RTRN-RTRN-RQST-6GUDEJ) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ)
+  @id(RTRN-RTRN-RQST-6GUDEJ) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: The search goes out once and the button shows it is working
     Given I typed an order number and an email, with spaces around them
     When I tap "Cerca ordine"
@@ -84,7 +84,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # When the order is found and can be returned I read its number and status and a "Continua" button takes me to "Scegli gli articoli".
   # Ordine trovato e rendibile: vedo numero e stato e "Continua" porta al passo 2.
-  @id(RTRN-RTRN-RQST-6UYDME) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(RESI-E-RCSS-72DMB3)
+  @id(RTRN-RTRN-RQST-6UYDME) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(RESI-E-RCSS-72DMB3) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: An order found for a return shows its status and lets me continue
     Given the server found my order and a return can be requested
     When the answer arrives
@@ -95,7 +95,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # If no order matches I read "Non troviamo un ordine con questi dati." without learning which of the two is wrong; the fields keep what I typed.
   # Nessuna corrispondenza: messaggio generico, non si capisce quale dato è sbagliato; i campi restano compilati.
-  @id(RTRN-RTRN-RQST-4BW6SC) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
+  @id(RTRN-RTRN-RQST-4BW6SC) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: A wrong number or email gives one generic message
     Given I typed an order number and an email that do not belong to the same order
     When I tap "Cerca ordine"
@@ -106,7 +106,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # Found but expired or awaiting payment: I read the status line and the reason, and there is no "Continua".
   # Trovato ma scaduto o non pagato: vedo lo stato e il motivo, niente "Continua".
-  @id(RTRN-RTRN-RQST-42NKA3) @functional @c4-component @traces(SRVR-NGZ-ORDN-E-RESI-6QV4E2) @traces(SRVR-NGZ-ORDN-E-RESI-599GUW)
+  @id(RTRN-RTRN-RQST-42NKA3) @functional @c4-component @traces(SRVR-NGZ-ORDN-E-RESI-6QV4E2) @traces(SRVR-NGZ-ORDN-E-RESI-599GUW) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario Outline: An order that cannot be returned says why and stops here
     Given the server found my order <number> with status <status> and answered that a return cannot be requested because <reason>
     When the answer arrives
@@ -120,7 +120,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # If the server cannot be reached or fails, I read "Non è stato possibile contattare il server. Riprova.", keep what I typed and can search again.
   # Server non raggiungibile o in errore: messaggio, dati intatti, posso riprovare.
-  @id(RTRN-RTRN-RQST-7NJWSG) @functional @c4-component
+  @id(RTRN-RTRN-RQST-7NJWSG) @functional @c4-component @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: A server error can be retried
     Given I typed a valid order number and email
     When the server cannot be reached or answers with a server error
@@ -130,7 +130,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # Labels tied to the fields, Enter submits, every control at least 44 pixels with a visible focus, the right input types.
   # Etichette legate ai campi, Invio invia, controlli da 44 pixel con focus visibile.
-  @id(RTRN-RTRN-RQST-5W3PGH) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ)
+  @id(RTRN-RTRN-RQST-5W3PGH) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario: The form works with a keyboard and a screen reader
     Given I am at the step "Trova l'ordine"
     When I use a keyboard or a screen reader
@@ -141,7 +141,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # Title, steps, labels, buttons and every message of step 1 follow the site language, also when the language changes with a message on screen.
   # Tutti i testi del passo 1 seguono la lingua, anche con un messaggio già visibile.
-  @id(RTRN-RTRN-RQST-6UE26V) @functional @c4-component @traces(LNGG-STT-8DN3DY)
+  @id(RTRN-RTRN-RQST-6UE26V) @functional @c4-component @traces(LNGG-STT-8DN3DY) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
   Scenario Outline: Every text of step 1 is translated
     Given the site is in English or Spanish
     When I open step 1 or change the language while a message is shown

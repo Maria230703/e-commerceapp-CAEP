@@ -1,0 +1,51 @@
+:host { display: block; }
+
+.configurator { color: var(--text); }
+
+.configurator-title { margin: 0 0 18px; font-size: 1.9rem; line-height: 1.2; }
+
+.configurator-layout { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: start; }
+@media (min-width: 900px) { .configurator-layout { grid-template-columns: 1fr 1fr; gap: 56px; } }
+
+.preview-column { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+
+// The preview is a size container: the frame and the mat are drawn in cqw, so they follow its width.
+.preview { position: relative; width: min(100%, 400px); container-type: inline-size; box-shadow: 0 10px 22px rgba(0, 0, 0, .18); }
+.frame-clip { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
+.art { position: absolute; border-style: solid; border-image-repeat: stretch; }
+.interior { position: absolute; z-index: 1; overflow: hidden; }
+.mat-clip { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #E4D6B8; color: #1F1E1B; }
+
+.preview-note { margin: 0; color: var(--muted); font-size: .85rem; }
+.summary { margin: 0; font-size: 1.05rem; overflow-wrap: anywhere; }
+.photo-error { margin: 0; color: #B3261E; font-weight: 700; }
+.file-input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+
+.action {
+  min-height: 44px; padding: 10px 26px; border: 1.5px solid var(--button-border); border-radius: 16px;
+  background: transparent; color: var(--button-text); font: inherit; font-weight: 700; cursor: pointer;
+  transition: background-color .15s ease;
+}
+.action:hover:not(:disabled) { background: var(--cream-hover); }
+.action:disabled { cursor: not-allowed; }
+
+.options-column { display: flex; flex-direction: column; gap: 12px; }
+.group-title { margin: 6px 0 0; font-size: 1.1rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 14px; }
+.chip {
+  min-height: 44px; padding: 10px 22px; border: 1.5px solid var(--cream-border, #D8CBAE); border-radius: 12px;
+  background: var(--panel, #fff); color: var(--text); font: inherit; cursor: pointer;
+}
+.chip:hover { background: var(--cream-hover); }
+.chip.is-selected { border: 2.5px solid var(--ink, #2A2620); background: var(--cream, #EFE6D2); color: var(--ink, #2A2620); font-weight: 700; padding: 8.5px 20.5px; }
+.price-box {
+  display: flex; align-items: center; justify-content: space-between; margin: 10px 0 0; padding: 18px 24px;
+  border: 1.5px solid var(--cream-border, #D8CBAE); border-radius: 12px; background: var(--panel, #fff); font-size: 1.25rem;
+}
+.price-box strong { font-size: 1.3rem; }
+
+// §REQ:CRRL-7NPEW3 The whole label stays readable inside the button, also when it is longer ("Aggiunto al carrello").
+.action { white-space: normal; text-align: center; }
+.action.is-added { background: var(--cream, #EFE6D2); color: var(--ink, #2A2620); }

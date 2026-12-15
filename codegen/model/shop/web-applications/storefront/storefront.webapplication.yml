@@ -20,7 +20,7 @@ annotations:
       x: 0
       'y': 0
       width: 2014.75
-      height: 1462
+      height: 1719
 prefix: eshop
 author: CodeArchitects
 target: angular@21
@@ -76,4 +76,6 @@ children:
   - id: f26cdd57-7702-27f0-4bbe-84be19eb550b
     type: scenario
   - id: 13cba259-fb5d-4e8c-472e-cbf3bc4936db
+    type: scenario
+  - id: a840c168-1a05-4dea-ab14-a2197ee5202f
     type: scenario

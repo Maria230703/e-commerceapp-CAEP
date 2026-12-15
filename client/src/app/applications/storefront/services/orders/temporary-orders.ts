@@ -37,22 +37,26 @@ function refused(message: string): { status: number; error: { message: string } 
   return { status: 400, error: { message } };
 }
 
-function subtotalOf(lines: OrderLineInput[]): number {
-  if (!lines || lines.length === 0) {
+/**
+ * Subtotal of the catalogue lines plus the custom frames (customCents, priced by the configurator: the Orders contract has no
+ * custom line yet, so the real service would ignore them).
+ */
+function subtotalOf(lines: OrderLineInput[], customCents: number): number {
+  if ((!lines || lines.length === 0) && customCents <= 0) {
     throw refused('Il carrello è vuoto');
   }
-  return lines.reduce((sum, line) => {
+  return (lines ?? []).reduce((sum, line) => {
     const product = TEMPORARY_PRODUCTS.find((p) => p.slug === line.productSlug);
     if (!product || !Number.isInteger(line.quantity) || line.quantity < 1 || line.quantity > 100) {
       throw refused('Articolo non valido');
     }
     return sum + product.priceCents * line.quantity;
-  }, 0);
+  }, customCents);
 }
 
 /** Prices a cart: subtotal, shipping, coupon discount and total, in euro cents. */
-export function temporaryQuoteOrder(lines: OrderLineInput[], couponCode?: string): IQuoteOrderResponse {
-  const subtotalCents = subtotalOf(lines);
+export function temporaryQuoteOrder(lines: OrderLineInput[], couponCode?: string, customCents = 0): IQuoteOrderResponse {
+  const subtotalCents = subtotalOf(lines, customCents);
   const shippingCents = subtotalCents >= FREE_SHIPPING_FROM_CENTS ? 0 : SHIPPING_CENTS;
   const code = (couponCode ?? '').trim();
   let discountCents = 0;
@@ -95,8 +99,9 @@ export function temporaryPlaceOrder(
   paymentMethod: PaymentMethod,
   couponCode?: string,
   card?: CardDetails,
+  customCents = 0,
 ): IPlaceOrderResponse {
-  const quote = temporaryQuoteOrder(lines, couponCode).quote;
+  const quote = temporaryQuoteOrder(lines, couponCode, customCents).quote;
   if ((couponCode ?? '').trim() && !quote.couponApplied) {
     throw refused(quote.couponMessage ?? 'Codice coupon non valido');
   }
@@ -122,8 +127,9 @@ export async function temporaryOrServiceQuote(
   lines: OrderLineInput[],
   couponCode: string | undefined,
   fromService: () => Promise<IQuoteOrderResponse>,
+  customCents = 0,
 ): Promise<IQuoteOrderResponse> {
-  return TEMPORARY_ORDERS_ENABLED ? temporaryQuoteOrder(lines, couponCode) : fromService();
+  return TEMPORARY_ORDERS_ENABLED ? temporaryQuoteOrder(lines, couponCode, customCents) : fromService();
 }
 
 /** The confirmation from the local rules when the temporary orders are on, otherwise from the given Orders call. */
@@ -134,6 +140,7 @@ export async function temporaryOrServicePlaceOrder(
   couponCode: string | undefined,
   card: CardDetails | undefined,
   fromService: () => Promise<IPlaceOrderResponse>,
+  customCents = 0,
 ): Promise<IPlaceOrderResponse> {
-  return TEMPORARY_ORDERS_ENABLED ? temporaryPlaceOrder(lines, address, paymentMethod, couponCode, card) : fromService();
+  return TEMPORARY_ORDERS_ENABLED ? temporaryPlaceOrder(lines, address, paymentMethod, couponCode, card, customCents) : fromService();
 }

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-switcher.feature
-  generatedAt: '2026-12-10T10:30:11.443Z'
+  generatedAt: '2026-12-15T18:51:02.926Z'
   copilotSessionId: 2fef291f8d6543bdd393c71e30c878e4
 feature:
   id: a019c988-de9b-4d35-adbb-76f53cb22864
@@ -34,6 +34,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
         updatedAt: '2026-12-10T10:30:11.443Z'
@@ -45,9 +46,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the site is in <language>
@@ -74,6 +75,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
         updatedAt: '2026-12-10T10:30:11.443Z'
@@ -85,9 +87,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the site is in <language>
@@ -120,6 +122,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
         updatedAt: '2026-12-10T10:30:11.407Z'
@@ -131,9 +134,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the site is in Italian and the language menu is open
@@ -154,6 +157,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
         updatedAt: '2026-12-10T10:30:11.443Z'
@@ -165,9 +169,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the site is in Italian and the language menu is open
@@ -198,6 +202,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
         updatedAt: '2026-12-10T10:30:11.407Z'
@@ -209,9 +214,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I use only the keyboard
@@ -238,6 +243,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
         updatedAt: '2026-12-10T10:30:11.407Z'
@@ -249,9 +255,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the language menu is open
@@ -268,6 +274,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
         updatedAt: '2026-12-10T10:30:11.407Z'
@@ -279,9 +286,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on any page, in day or in night mode
@@ -306,6 +313,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
         updatedAt: '2026-12-10T10:30:11.407Z'
@@ -317,9 +325,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the Scopri page, the cart or a product page

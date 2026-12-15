@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-lookup.feature
-  generatedAt: '2026-12-10T17:08:45.746Z'
+  generatedAt: '2026-12-15T18:51:02.247Z'
   copilotSessionId: cf1cf37e692f5eb2e0cd5b0ce624a80e
 feature:
   id: accaeb8c-38d3-4169-bfc0-8c6f75ccebf6
@@ -34,6 +34,7 @@ feature:
         - functional
         - c4-component
         - traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
+        - wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
       metadata:
         createdAt: '2026-12-10T17:08:45.730Z'
         updatedAt: '2026-12-10T17:08:45.730Z'
@@ -45,9 +46,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: an order that matches the number and the email
@@ -72,6 +73,7 @@ feature:
         - c4-component
         - traces(SRVR-NGZ-ORDN-E-RESI-599GUW)
         - traces(SRVR-NGZ-ORDN-E-RESI-6QV4E2)
+        - wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
       metadata:
         createdAt: '2026-12-10T17:08:45.730Z'
         updatedAt: '2026-12-10T17:08:45.746Z'
@@ -83,9 +85,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: an order with status awaiting payment, placed <age> days ago
@@ -114,6 +116,7 @@ feature:
         - c4-component
         - traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
         - traces(ORDR-ORDR-API-8HXSKC)
+        - wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
       metadata:
         createdAt: '2026-12-10T17:08:45.730Z'
         updatedAt: '2026-12-10T17:08:45.746Z'
@@ -125,9 +128,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the lookup operation of the Orders service
@@ -160,6 +163,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
       metadata:
         createdAt: '2026-12-10T17:08:45.730Z'
         updatedAt: '2026-12-10T17:08:45.730Z'
@@ -171,9 +175,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the orders store cannot be read

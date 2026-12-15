@@ -13,10 +13,24 @@ import { Injectable, computed, inject, signal } from '@angular/core';
 import { FavouritesService } from './favourites.service';
 // </custom:imports>
 // <custom:models>
-/** One cart line: the product slug and the pieces; prices always come from the server. */
+/** §REQ:CRRL-CRNC-PRSN-BCS-010 A custom frame in the cart: its choices, the photo and the unit price the configurator showed. */
+export interface ICartFrame {
+  size: string;
+  profile: string;
+  mat: string;
+  /** §REQ:CRRL-CRNC-PRSN-BCS-020 Name of the photo to print, when one was uploaded. */
+  photoName?: string;
+  /** Small copy of the photo (data URL) to show on the line; the original file is not kept. */
+  photoDataUrl?: string;
+  /** Unit price in euro cents. */
+  unitCents: number;
+}
+
+/** One cart line: the product slug and the pieces; prices always come from the server. A custom frame carries its own choices and price. */
 export interface ICartLine {
   slug: string;
   quantity: number;
+  frame?: ICartFrame;
 }
 
 /** Confirmation shown near the cart after an add. */
@@ -100,7 +114,23 @@ export class CartService {
       return;
     }
     const existing = this.linesSignal().some((l) => l.slug === slug);
-    this.write(existing ? this.linesSignal().map((l) => (l.slug === slug ? { slug, quantity: q } : l)) : [...rest, { slug, quantity: q }]);
+    this.write(existing ? this.linesSignal().map((l) => (l.slug === slug ? { ...l, quantity: q } : l)) : [...rest, { slug, quantity: q }]);
+  }
+
+  /**
+   * §REQ:CRRL-CRNC-PRSN-BCS-010 §REQ:CRRL-CRNC-PRSN-BCS-030 Adds a custom frame: frames with other choices or another photo are
+   * separate lines, the same frame adds a piece. Confirms the add (§REQ:CRRL-7NPEW3). Returns the slug of the line.
+   */
+  public addFrame(frame: ICartFrame): string {
+    const slug = `frame:${frame.size}:${frame.profile}:${frame.mat}:${frame.photoName ?? ''}`;
+    const existing = this.linesSignal().find((l) => l.slug === slug);
+    if (existing) {
+      this.setQuantity(slug, existing.quantity + 1);
+    } else {
+      this.write([...this.linesSignal(), { slug, quantity: 1, frame }]);
+    }
+    this.showNotice();
+    return slug;
   }
 
   /** §REQ:CART-OVRV-9VN4JS Takes one piece away; the last piece removes the line. */
@@ -121,7 +151,8 @@ export class CartService {
   /** §REQ:CART-OVRV-5FS6DD Moves the whole line to the favourites and offers an undo for 5 seconds. */
   public moveToFavourites(slug: string): void {
     const quantity = this.quantityOf(slug);
-    if (quantity === 0) {
+    // §REQ:PRFR-E-CRRL-4JQ6CN A custom frame cannot be saved among the favourites.
+    if (quantity === 0 || this.linesSignal().find((l) => l.slug === slug)?.frame) {
       return;
     }
     this.lastMove = { line: { slug, quantity }, wasFavourite: this.favourites.has(slug) };
@@ -183,7 +214,8 @@ export class CartService {
     try {
       const raw = JSON.parse(localStorage.getItem(CartService.storageKey) ?? '[]');
       return Array.isArray(raw)
-        ? raw.filter((l): l is ICartLine => typeof l?.slug === 'string' && Number.isInteger(l?.quantity) && l.quantity > 0)
+        ? raw.filter((l): l is ICartLine => typeof l?.slug === 'string' && Number.isInteger(l?.quantity) && l.quantity > 0
+          && (l.frame === undefined || (typeof l.frame?.unitCents === 'number' && typeof l.frame?.size === 'string')))
         : [];
     } catch {
       return [];

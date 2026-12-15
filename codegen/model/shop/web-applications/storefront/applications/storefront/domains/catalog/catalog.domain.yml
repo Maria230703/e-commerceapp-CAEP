@@ -19,3 +19,7 @@ interactions:
     type: scenario
     level: component
     description: offers the ProductDetail journey
+  - targetId: a840c168-1a05-4dea-ab14-a2197ee5202f
+    type: scenario
+    level: component
+    description: offers the FrameConfigurator journey

@@ -31,6 +31,11 @@ export class StoreNavigationService {
     });
   }
 
+  /** §REQ:PRSN-CRNC-TMM-010 Opens the page "Crea la tua cornice". */
+  public toFrameConfigurator(): Promise<boolean> {
+    return this.navigation.navigate({ application: 'storefront', domain: 'catalog', scenario: 'frame-configurator', state: 'configurator' });
+  }
+
   /** §REQ:RTRN-INFO-8V5PAB §REQ:RTRN-RTRN-RQST-7FR54D Opens the information page "Resi e recesso". */
   public toReturnsInfo(): Promise<boolean> {
     return this.navigation.navigate({ application: 'storefront', domain: 'returns', scenario: 'returns-info', state: 'info' });

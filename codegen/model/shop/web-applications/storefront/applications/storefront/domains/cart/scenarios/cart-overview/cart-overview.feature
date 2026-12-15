@@ -132,3 +132,41 @@ Feature: Cart page
     When I look at its line
     Then the button reads "Già nei preferiti" and is disabled
     And "Rimuovi" stays as it is
+
+  # Each catalogue product line shows the first photo of the product as a 72x72 px rounded thumbnail left of the name, with the product name as alt text.
+  # Ogni riga con un prodotto del catalogo ha la sua foto principale piccola, a sinistra del nome.
+  @id(CART-OVRV-5GDXUH) @functional @c4-component
+  Scenario: Product line shows the main photo of the product
+    Given the cart holds 1 "Vaso Duna"
+    When I open the cart
+    Then the line "Vaso Duna" shows the first photo of the product, left of the name
+    And the photo is a square of 72 by 72 px with rounded corners of 8 px and the image covers it without distortion
+    And the alternative text of the photo is "Vaso Duna", so the name is announced once in the line
+
+  # A "Cornice su misura" line shows the small copy of the uploaded photo, or a neutral cream square with no text and an empty alt when none was uploaded.
+  # La cornice su misura mostra la foto caricata; senza foto, un quadrato color panna neutro.
+  @id(CART-OVRV-6R5RKH) @functional @c4-component
+  Scenario: Custom frame line shows the customer's photo
+    Given the cart holds a "Cornice su misura" line
+    When I open the cart
+    Then the line shows the small copy of the photo I uploaded, left of the name
+    But when no photo was uploaded the line shows a neutral cream square with no text
+    And that square is decorative, with an empty alternative text
+
+  # If a line's picture is missing or fails to load, the line shows the same neutral cream square and stays fully usable.
+  # Se la foto manca o non si carica: quadrato panna e la riga funziona come sempre.
+  @id(CART-OVRV-5WGTZG) @non-functional @c4-component
+  Scenario: A missing or broken picture falls back to a neutral square
+    Given the cart holds a line whose picture is missing or fails to load
+    When I open the cart
+    Then the line shows a neutral cream square with no text in place of the picture
+    And I can still change the quantity, save it to the favourites and remove the line
+
+  # Below 600 px the picture stays beside the name and the line buttons stay inside the card.
+  # Sotto i 600px la foto resta accanto al nome e i pulsanti non escono dalla scheda.
+  @id(CART-OVRV-4MC5XY) @non-functional @c4-component
+  Scenario: On narrow screens the picture stays beside the name
+    Given the cart holds 1 "Vaso Duna" and the screen is narrower than 600 px
+    When I open the cart
+    Then the photo stays beside the name of the line
+    And no button of the line is pushed outside the card

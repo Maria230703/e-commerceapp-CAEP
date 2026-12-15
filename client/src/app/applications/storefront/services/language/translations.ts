@@ -95,6 +95,29 @@ export const TEXTS: Record<string, Pair> = {
     'altura aprox. 9-11 cm, diámetro aprox. 8-9 cm, cera aprox. 250-300 g',
   ],
   'bianco latte e arancione': ['milk white and orange', 'blanco leche y naranja'],
+  // Frame configurator
+  'Crea la tua cornice': ['Create your frame', 'Crea tu marco'],
+  'Misura (cm)': ['Size (cm)', 'Medida (cm)'],
+  'Profilo': ['Profile', 'Perfil'],
+  'Passe-partout': ['Mat', 'Paspartú'],
+  'Prezzo': ['Price', 'Precio'],
+  'Classico': ['Classic', 'Clásico'],
+  'Contemporaneo': ['Contemporary', 'Contemporáneo'],
+  'Nessuno': ['None', 'Ninguno'],
+  'Bianco': ['White', 'Blanco'],
+  'Verde smeraldo': ['Emerald green', 'Verde esmeralda'],
+  'Rosso carminio': ['Carmine red', 'Rojo carmín'],
+  'La tua foto': ['Your photo', 'Tu foto'],
+  'Carica la tua foto': ['Upload your photo', 'Sube tu foto'],
+  'Rimuovi foto': ['Remove photo', 'Quitar foto'],
+  'Aggiungi al carrello': ['Add to cart', 'Añadir al carrito'],
+  'Cornice su misura': ['Custom frame', 'Marco a medida'],
+  'Anteprima illustrativa: colori e materiali reali possono variare.': ['Illustrative preview: actual colours and materials may vary.', 'Vista previa ilustrativa: los colores y materiales reales pueden variar.'],
+  'Stampa su carta fotografica inclusa nel prezzo': ['Printing on photographic paper included in the price', 'Impresión en papel fotográfico incluida en el precio'],
+  'Stampa foto su carta fotografica: omaggio': ['Photo printing on photographic paper: free', 'Impresión de la foto en papel fotográfico: gratis'],
+  'Tipo di stampa: Carta fotografica': ['Print type: Photographic paper', 'Tipo de impresión: Papel fotográfico'],
+  "Formato non supportato. Carica un'immagine JPG, PNG o WebP.": ['Unsupported format. Upload a JPG, PNG or WebP image.', 'Formato no admitido. Sube una imagen JPG, PNG o WebP.'],
+  'La foto supera i 10 MB. Scegline una più leggera.': ['The photo is over 10 MB. Choose a lighter one.', 'La foto supera los 10 MB. Elige una más ligera.'],
   // Cart
   'Il tuo carrello': ['Your cart', 'Tu carrito'],
   'Salva nei preferiti': ['Save to favourites', 'Guardar en favoritos'],
@@ -219,6 +242,19 @@ export const PATTERNS: { ita: RegExp; eng: string; esp: string }[] = [
   { ita: /^Qtà: (\d+)$/, eng: 'Qty: {0}', esp: 'Cant.: {0}' },
   { ita: /^Ordine N° (.+) · Stato: (.+)$/, eng: 'Order No. {0} · Status: {1}', esp: 'Pedido n.º {0} · Estado: {1}' },
 ];
+
+// Summary of the frame configurator: "13x18 cm, Contemporaneo, passe-partout Bianco" / "…, senza passe-partout".
+const FRAME_PROFILE_NAMES: Record<string, Pair> = { Classico: ['Classic', 'Clásico'], Contemporaneo: ['Contemporary', 'Contemporáneo'] };
+const FRAME_MAT_NAMES: Record<string, Pair> = {
+  Bianco: ['White', 'Blanco'], 'Verde smeraldo': ['Emerald green', 'Verde esmeralda'], 'Rosso carminio': ['Carmine red', 'Rojo carmín'],
+};
+for (const [profile, [profileEng, profileEsp]] of Object.entries(FRAME_PROFILE_NAMES)) {
+  PATTERNS.push({ ita: new RegExp(`^(\\d+x\\d+) cm, ${profile}, senza passe-partout$`), eng: `{0} cm, ${profileEng}, no mat`, esp: `{0} cm, ${profileEsp}, sin paspartú` });
+  for (const [mat, [matEng, matEsp]] of Object.entries(FRAME_MAT_NAMES)) {
+    PATTERNS.push({ ita: new RegExp(`^(\\d+x\\d+) cm, ${profile}, passe-partout ${mat}$`), eng: `{0} cm, ${profileEng}, ${matEng.toLowerCase()} mat`, esp: `{0} cm, ${profileEsp}, paspartú ${matEsp.toLowerCase()}` });
+  }
+}
+PATTERNS.push({ ita: /^Foto: (.+)$/, eng: 'Photo: {0}', esp: 'Foto: {0}' });
 
 export const COUNTRIES: Record<string, Pair> = {
   Albania: ['Albania', 'Albania'], Andorra: ['Andorra', 'Andorra'], Armenia: ['Armenia', 'Armenia'], Austria: ['Austria', 'Austria'],

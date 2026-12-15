@@ -1,0 +1,19 @@
+type: scenario
+name: FrameConfigurator
+title: 'Crea la tua cornice: custom frame configurator'
+description: >-
+  Custom frame page: size, profile and mat choices, live price, photo upload and
+  preview.
+id: a840c168-1a05-4dea-ab14-a2197ee5202f
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      08187148-a2fc-d37f-f2ea-005c29b1865d:
+        x: 526.75
+        'y': 602.5
+children:
+  - id: 94e7856b-2956-fc0f-11cb-1ab473d13f54
+    type: state
+  - id: 869e658e-7414-041e-26df-67616d557dec
+    type: state

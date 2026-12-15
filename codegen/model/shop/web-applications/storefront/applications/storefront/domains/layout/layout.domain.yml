@@ -9,7 +9,7 @@ annotations:
     value:
       08187148-a2fc-d37f-f2ea-005c29b1865d:
         x: 976.5
-        'y': 859.5
+        'y': 1116.5
 interactions:
   - targetId: 17d5ff0e-0d76-63c8-7def-98b48df95bd4
     type: scenario

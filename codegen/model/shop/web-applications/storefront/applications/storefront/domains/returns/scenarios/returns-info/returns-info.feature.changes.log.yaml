@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: returns-info.feature
-  updatedAt: '2026-12-10T17:17:39.091Z'
+  updatedAt: '2026-12-15T18:51:02.664Z'
 changes:
   - changedAt: '2026-12-10T17:07:44.955Z'
     ref: RTRN-INFO-6535FB
@@ -62,3 +62,45 @@ changes:
       dal vivo nel browser (struttura, titoli, ruoli, focus, tastiera), ma nessun test automatico lo cita: il progetto
       non ha un test di componente per le pagine di stato. Decidere se aggiungere un banco di prova per i componenti di
       stato.
+  - changedAt: '2026-12-15T18:51:02.572Z'
+    ref: RTRN-INFO-4P66VA
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-INFO-4P66VA) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2)'
+    after: '  @id(RTRN-INFO-4P66VA) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.590Z'
+    ref: RTRN-INFO-9Z5N9X
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-INFO-9Z5N9X) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V)'
+    after: '  @id(RTRN-INFO-9Z5N9X) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.611Z'
+    ref: RTRN-INFO-8V5PAB
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-INFO-8V5PAB) @functional @c4-component @traces(RESI-E-RCSS-2EQ783)'
+    after: '  @id(RTRN-INFO-8V5PAB) @functional @c4-component @traces(RESI-E-RCSS-2EQ783) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.629Z'
+    ref: RTRN-INFO-9E45R4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-INFO-9E45R4) @functional @c4-component @traces(RESI-E-RCSS-4N49KU) @traces(LYT-HDR-AND-LYT-35G6TP)'
+    after: '  @id(RTRN-INFO-9E45R4) @functional @c4-component @traces(RESI-E-RCSS-4N49KU) @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.647Z'
+    ref: RTRN-INFO-3XUEWW
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-INFO-3XUEWW) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ)'
+    after: '  @id(RTRN-INFO-3XUEWW) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.664Z'
+    ref: RTRN-INFO-6535FB
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-INFO-6535FB) @functional @c4-component @traces(LNGG-STT-8DN3DY)'
+    after: '  @id(RTRN-INFO-6535FB) @functional @c4-component @traces(LNGG-STT-8DN3DY) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

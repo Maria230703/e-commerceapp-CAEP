@@ -32,6 +32,8 @@
             [attr.aria-pressed]="filter.value === category()" (click)="onCategory(filter.value)">{{ filter.label }}</button>
         }
       </div>
+      <!-- §REQ:PRSN-CRNC-TMM-020 One link to the frame configurator, under "Scopri", beside the "Cornici" category. -->
+      <button type="button" class="frame-link" data-test="frame-link" (click)="onCreateFrame()">Crea la tua cornice</button>
     </div>
     @if (loadError()) {
       <div class="load-error" role="alert" data-test="load-error">

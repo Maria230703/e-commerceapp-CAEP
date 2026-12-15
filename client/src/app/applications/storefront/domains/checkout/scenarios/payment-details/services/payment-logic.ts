@@ -120,8 +120,12 @@ export function hasEnteredData(form: IShippingForm, couponInput: string, method:
 }
 
 /** §REQ:CHCK-PYMN-DTLS-3QTPN4 Lines of the summary as "name × quantity"; a product that is not in the catalogue is skipped. */
-export function summaryLines(lines: readonly { slug: string; quantity: number }[], products: readonly { slug: string; name: string }[]): string[] {
+export function summaryLines(lines: readonly { slug: string; quantity: number; frame?: unknown }[], products: readonly { slug: string; name: string }[]): string[] {
   return lines.flatMap((line) => {
+    // §REQ:CRRL-CRNC-PRSN-BCS-010 A custom frame is listed as "Cornice su misura × quantity".
+    if (line.frame) {
+      return [`Cornice su misura × ${line.quantity}`];
+    }
     const product = products.find((p) => p.slug === line.slug);
     return product ? [`${product.name} × ${line.quantity}`] : [];
   });

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, output, signal } from '@angular/core';
 import { MoneyDisplayPipe } from 'src/app/applications/storefront/pipes/money-display.pipe';
 import { Quote } from 'src/app/applications/storefront/models/orders/quote.interface';
 
@@ -12,6 +12,10 @@ export interface ICartLineView {
   quantity: number;
   /** Whether the product is already among the favourites. */
   isFavourite: boolean;
+  /** §REQ:CRRL-CRNC-PRSN-BCS-010 True for a custom frame: it has no "Salva nei preferiti" (§REQ:PRFR-E-CRRL-4JQ6CN). */
+  isCustom?: boolean;
+  /** Extra lines under the name: the choices of a custom frame and its print. */
+  details?: string[];
 }
 
 /**
@@ -33,8 +37,17 @@ export interface ICartLineView {
       <div class="cart-items">
         @for (line of lines(); track line.slug) {
           <article class="cart-item" data-test="line">
+            <!-- §REQ:CART-OVRV-5GDXUH §REQ:CART-OVRV-6R5RKH §REQ:CART-OVRV-5WGTZG Main picture of the article, or a neutral cream square. -->
+            @if (line.imageUrl && !broken().has(line.slug)) {
+              <img class="cart-item-thumb" data-test="thumb" [src]="line.imageUrl" [alt]="line.name" (error)="markBroken(line.slug)" />
+            } @else {
+              <span class="cart-item-thumb is-empty" data-test="thumb" aria-hidden="true"></span>
+            }
             <div class="cart-item-name">
               <strong>{{ line.name }}</strong>
+              @for (detail of line.details ?? []; track $index) {
+                <span data-test="line-detail">{{ detail }}</span>
+              }
               <span>Qtà: {{ line.quantity }}</span>
             </div>
             <div class="cart-item-price">
@@ -43,8 +56,10 @@ export interface ICartLineView {
                 (click)="quantityChange.emit({ slug: line.slug, quantity: line.quantity + 1 })">+</button>
               <button type="button" class="cart-quantity-button" data-test="qty-down" aria-label="Diminuisci la quantità"
                 (click)="quantityChange.emit({ slug: line.slug, quantity: line.quantity - 1 })">-</button>
-              <button type="button" class="cart-save-button" data-test="save-favourite" [disabled]="line.isFavourite"
-                (click)="saveToFavourites.emit(line.slug)">{{ line.isFavourite ? 'Già nei preferiti' : 'Salva nei preferiti' }}</button>
+              @if (!line.isCustom) {
+                <button type="button" class="cart-save-button" data-test="save-favourite" [disabled]="line.isFavourite"
+                  (click)="saveToFavourites.emit(line.slug)">{{ line.isFavourite ? 'Già nei preferiti' : 'Salva nei preferiti' }}</button>
+              }
               <button type="button" class="cart-remove-button" data-test="remove" (click)="remove.emit(line.slug)">Rimuovi</button>
             </div>
           </article>
@@ -74,8 +89,10 @@ export interface ICartLineView {
     :host { display: block; }
     .empty-cart { margin: 0; color: var(--muted); border: 1px dashed var(--border); border-radius: 12px; padding: 14px; text-align: center; }
     .cart-items { display: flex; flex-direction: column; gap: 12px; min-height: 120px; }
-    .cart-item { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 12px 10px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); }
-    .cart-item-name { display: flex; flex-direction: column; gap: 6px; }
+    .cart-item { display: grid; grid-template-columns: 72px minmax(0, 1fr) auto; gap: 10px; padding: 12px 10px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); }
+    .cart-item-thumb { display: block; width: 72px; height: 72px; border-radius: 8px; object-fit: cover; }
+    .cart-item-thumb.is-empty { background: var(--cream, #EFE6D2); }
+    .cart-item-name { min-width: 0; overflow-wrap: anywhere; display: flex; flex-direction: column; gap: 6px; }
     .cart-item-name strong { font-size: .96rem; }
     .cart-item-name span { color: var(--muted); font-size: .8rem; }
     .cart-item-price { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 6px; }
@@ -83,6 +100,12 @@ export interface ICartLineView {
     .cart-save-button:hover:not(:disabled) { background: var(--cream-hover); color: var(--ink); }
     .cart-save-button:disabled { border-style: dashed; color: var(--muted); cursor: default; }
     .cart-remove-button { min-width: 44px; min-height: 44px; padding: 4px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel-alt); color: var(--text); cursor: pointer; }
+    // §REQ:CART-OVRV-4MC5XY On a narrow screen the picture stays beside the name; the buttons wrap under it inside the card.
+    @media (max-width: 600px) {
+      .cart-item { grid-template-columns: 56px minmax(0, 1fr); }
+      .cart-item-thumb { width: 56px; height: 56px; }
+      .cart-item-price { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; justify-content: flex-end; align-items: center; }
+    }
     .quote-error { margin: 20px 0 0; padding: 14px; border-radius: 12px; background: #f6e9e4; font-weight: 700; }
     .totals { margin-top: 20px; border-top: 1px solid var(--border); padding-top: 14px; }
     .free-shipping-bar { margin: 0 0 8px; font-size: .9rem; color: var(--free-shipping, #6b5b4b); }
@@ -109,6 +132,14 @@ export class CartSummaryComponent {
   public readonly saveToFavourites = output<string>();
   /** Emits when the customer taps "Vai al pagamento". */
   public readonly checkout = output<void>();
+
+  /** §REQ:CART-OVRV-5WGTZG Slugs of the lines whose picture failed to load: they show the neutral square. */
+  protected readonly broken = signal<ReadonlySet<string>>(new Set());
+
+  /** §REQ:CART-OVRV-5WGTZG Remembers a picture that did not load. */
+  protected markBroken(slug: string): void {
+    this.broken.update((set) => new Set(set).add(slug));
+  }
 
   /** Total pieces, for hosts that need it. */
   public readonly pieces = computed(() => this.lines().reduce((sum, l) => sum + l.quantity, 0));

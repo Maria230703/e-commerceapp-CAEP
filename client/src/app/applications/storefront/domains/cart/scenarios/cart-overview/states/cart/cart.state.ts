@@ -14,12 +14,13 @@ import { CartOverviewDelegatesService } from '../../services/cart-overview.deleg
 import { CartActivity } from './cart.activity';
 // --inject:imports--
 import { Component, signal, inject, computed, effect, untracked } from '@angular/core';
-import { CartService } from 'src/app/applications/storefront/services/cart.service';
+import { CartService, ICartLine } from 'src/app/applications/storefront/services/cart.service';
+import { catalogueOrderLines, customFramesCents } from 'src/app/applications/storefront/services/orders/cart-order-lines';
+import { frameLineView } from '../../services/cart-frame-view';
 import { FavouritesService } from 'src/app/applications/storefront/services/favourites.service';
 import { StoreNavigationService } from 'src/app/applications/storefront/services/store-navigation.service';
 import { Product } from 'src/app/applications/storefront/models/catalog/product.dto';
 import { Quote } from 'src/app/applications/storefront/models/orders/quote.interface';
-import { OrderLineInput } from 'src/app/applications/storefront/models/orders/order-line-input.dto';
 import { temporaryOrCatalogProducts } from 'src/app/applications/storefront/services/catalog/temporary-catalog';
 import { temporaryOrServiceQuote } from 'src/app/applications/storefront/services/orders/temporary-orders';
 import { CartSummaryComponent, ICartLineView } from '../../components/cart-summary/cart-summary.component';
@@ -77,6 +78,10 @@ export class CartComponent extends StateComponent<ICartOverviewPayload, ICartRou
   /** §REQ:CART-OVRV-7VMC2M Cart lines joined with the catalogue data. */
   protected readonly lineViews = computed<ICartLineView[]>(() =>
     this.cart.lines().map((line) => {
+      // §REQ:CRRL-CRNC-PRSN-BCS-010 A custom frame line carries its own name, choices and price.
+      if (line.frame) {
+        return frameLineView(line);
+      }
       const product = this.products().find((p) => p.slug === line.slug);
       return {
         slug: line.slug,
@@ -106,7 +111,7 @@ export class CartComponent extends StateComponent<ICartOverviewPayload, ICartRou
   }
 
   /** §REQ:CART-OVRV-4KMT42 §REQ:CART-OVRV-2XKDDH Asks the Orders service for shipping and total; shows an error when it does not answer. */
-  private async refreshQuote(lines: { slug: string; quantity: number }[]): Promise<void> {
+  private async refreshQuote(lines: readonly ICartLine[]): Promise<void> {
     const request = ++this.quoteRequest;
     if (lines.length === 0) {
       this.quote.set(null);
@@ -114,9 +119,9 @@ export class CartComponent extends StateComponent<ICartOverviewPayload, ICartRou
       return;
     }
     try {
-      const inputs = lines.map((l) => new OrderLineInput({ productSlug: l.slug, quantity: l.quantity }));
+      const inputs = catalogueOrderLines(lines);
       // TEMPORARY-ORDERS: quote simulated in the browser until the Orders service answers (see temporary-orders.ts).
-      const response = await temporaryOrServiceQuote(inputs, undefined, () => this.delegates.order.quoteOrderAsync(inputs));
+      const response = await temporaryOrServiceQuote(inputs, undefined, () => this.delegates.order.quoteOrderAsync(inputs), customFramesCents(lines));
       if (request === this.quoteRequest) {
         this.quote.set(response.quote);
         this.quoteError.set(false);

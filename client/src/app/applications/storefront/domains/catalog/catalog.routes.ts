@@ -66,6 +66,14 @@ export const CATALOG_ROUTES: Routes = [
             .then(m => m.BROWSE_CATALOG_ROUTES)
       },
       {
+        path: 'frame-configurator',
+        // <custom:FrameConfiguratorRouteMetadata>
+        // </custom:FrameConfiguratorRouteMetadata>
+        loadChildren: () =>
+          import('./scenarios/frame-configurator/frame-configurator.routes')
+            .then(m => m.FRAME_CONFIGURATOR_ROUTES)
+      },
+      {
         path: 'product-detail',
         // <custom:ProductDetailRouteMetadata>
         // </custom:ProductDetailRouteMetadata>

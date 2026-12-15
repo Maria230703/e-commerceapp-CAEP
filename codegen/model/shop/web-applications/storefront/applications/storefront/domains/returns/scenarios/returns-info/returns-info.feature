@@ -9,7 +9,7 @@ Feature: Resi e recesso: information page
 
   # The Resi e recesso page is a white rounded panel with the back button, the single title, the five rule sections in order and the prototype notice last.
   # Pannello bianco come le altre pagine: ritorno, titolo, le cinque sezioni e in fondo l'avviso del prototipo.
-  @id(RTRN-INFO-4P66VA) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2)
+  @id(RTRN-INFO-4P66VA) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
   Scenario: The page has a panel, one back button, one title and five sections
     Given I am on the page "Resi e recesso"
     When I look at the page
@@ -21,7 +21,7 @@ Feature: Resi e recesso: information page
 
   # "← Torna al catalogo" on the returns page opens the catalogue.
   # Il pulsante di ritorno porta al catalogo.
-  @id(RTRN-INFO-9Z5N9X) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V)
+  @id(RTRN-INFO-9Z5N9X) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
   Scenario: The back button returns to the catalogue
     Given I am on the page "Resi e recesso"
     When I tap "← Torna al catalogo"
@@ -29,7 +29,7 @@ Feature: Resi e recesso: information page
 
   # The "Richiedi un reso" button under "Come richiedere il reso" opens the return form at its first step.
   # Il pulsante sotto "Come richiedere il reso" apre il modulo, al primo passo.
-  @id(RTRN-INFO-8V5PAB) @functional @c4-component @traces(RESI-E-RCSS-2EQ783)
+  @id(RTRN-INFO-8V5PAB) @functional @c4-component @traces(RESI-E-RCSS-2EQ783) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
   Scenario: The Richiedi un reso button opens the return form
     Given I am on the page "Resi e recesso"
     When I look at the section "Come richiedere il reso"
@@ -38,7 +38,7 @@ Feature: Resi e recesso: information page
 
   # Under the panel the footer shows only "Resi e recesso": the request link is already in the page, and the purpose sentence is not shown.
   # In fondo solo il link "Resi e recesso": quello per richiedere il reso è già nella pagina.
-  @id(RTRN-INFO-9E45R4) @functional @c4-component @traces(RESI-E-RCSS-4N49KU) @traces(LYT-HDR-AND-LYT-35G6TP)
+  @id(RTRN-INFO-9E45R4) @functional @c4-component @traces(RESI-E-RCSS-4N49KU) @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
   Scenario: The footer of the page shows the Resi e recesso link
     Given I am on the page "Resi e recesso"
     When I look under the panel
@@ -48,7 +48,7 @@ Feature: Resi e recesso: information page
 
   # One h1, h2 sections in order, real buttons or links of at least 44 pixels, and the notice announced as a note.
   # Un solo h1, sezioni con h2, pulsanti veri da 44 pixel, avviso come nota.
-  @id(RTRN-INFO-3XUEWW) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ)
+  @id(RTRN-INFO-3XUEWW) @non-functional @c4-component @traces(LYT-HDR-AND-LYT-7YBETJ) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
   Scenario: The page is readable with a keyboard and a screen reader
     Given I am on the page "Resi e recesso"
     When I use a keyboard or a screen reader
@@ -59,7 +59,7 @@ Feature: Resi e recesso: information page
 
   # Headings, paragraphs, button and notice of the page follow the site language (Italian, English, Spanish).
   # Tutti i testi della pagina seguono la lingua scelta.
-  @id(RTRN-INFO-6535FB) @functional @c4-component @traces(LNGG-STT-8DN3DY)
+  @id(RTRN-INFO-6535FB) @functional @c4-component @traces(LNGG-STT-8DN3DY) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
   Scenario Outline: Every text of the page is translated
     Given the site is in English or Spanish
     When I open the page "Resi e recesso"

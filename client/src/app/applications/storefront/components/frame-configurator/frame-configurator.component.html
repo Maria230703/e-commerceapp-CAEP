@@ -1,0 +1,64 @@
+<section class="configurator">
+  <h1 class="configurator-title">Crea la tua cornice</h1>
+  <div class="configurator-layout">
+    <div class="preview-column">
+      <div class="preview" data-test="preview" [attr.data-profile]="profile()" [attr.data-mat]="mat()" [style.aspect-ratio]="ratio()">
+        <div class="frame-clip">
+          <div class="art" [style]="frameStyle()" data-test="frame"></div>
+        </div>
+        <div class="interior" [style]="interiorStyle()">
+          @if (photoUrl(); as url) {
+            <img class="photo" data-test="photo" [src]="url" alt="La tua foto" />
+          } @else {
+            <div class="placeholder" data-test="placeholder">La tua foto</div>
+          }
+          @if (matStyle(); as style) {
+            <div class="mat-clip"><div class="art" [style]="style" data-test="mat-art"></div></div>
+          }
+        </div>
+      </div>
+      <p class="preview-note">Anteprima illustrativa: colori e materiali reali possono variare.</p>
+      <p class="summary" data-test="summary">{{ summary() }}</p>
+      @if (print().length) {
+        <p class="summary" data-test="print-line">{{ print()[0] }}</p>
+        <p class="summary" data-test="file-name">{{ print()[1] }}</p>
+        <p class="summary" data-test="print-type">{{ print()[2] }}</p>
+        <button type="button" class="action" data-test="remove" (click)="remove()">Rimuovi foto</button>
+      }
+      <input #file class="file-input" type="file" accept="image/jpeg,image/png,image/webp" data-test="file-input" (change)="onFile($event)" />
+      <button type="button" class="action" data-test="upload" (click)="file.click()">Carica la tua foto</button>
+      @if (photoError(); as error) {
+        <p class="photo-error" role="alert" data-test="photo-error">{{ error }}</p>
+      }
+      @if (!photoName()) {
+        <p class="summary" data-test="print-note">Stampa su carta fotografica inclusa nel prezzo</p>
+      }
+      <button type="button" class="action" [class.is-added]="added()" data-test="add-to-cart" (click)="addToCart()">{{ added() ? 'Aggiunto al carrello' : 'Aggiungi al carrello' }}</button>
+    </div>
+
+    <div class="options-column">
+      <h2 class="group-title" id="group-size">Misura (cm)</h2>
+      <div class="chips" role="group" aria-labelledby="group-size">
+        @for (value of sizes; track value) {
+          <button type="button" class="chip" data-test="size" [attr.data-value]="value" [class.is-selected]="size() === value"
+            [attr.aria-pressed]="size() === value" (click)="choose('size', value)">@if (size() === value) {<span aria-hidden="true">✓</span>}{{ value }}</button>
+        }
+      </div>
+      <h2 class="group-title" id="group-profile">Profilo</h2>
+      <div class="chips" role="group" aria-labelledby="group-profile">
+        @for (value of profiles; track value) {
+          <button type="button" class="chip" data-test="profile" [attr.data-value]="value" [class.is-selected]="profile() === value"
+            [attr.aria-pressed]="profile() === value" (click)="choose('profile', value)">@if (profile() === value) {<span aria-hidden="true">✓</span>}{{ value }}</button>
+        }
+      </div>
+      <h2 class="group-title" id="group-mat">Passe-partout</h2>
+      <div class="chips" role="group" aria-labelledby="group-mat">
+        @for (value of mats; track value) {
+          <button type="button" class="chip" data-test="mat" [attr.data-value]="value" [class.is-selected]="mat() === value"
+            [attr.aria-pressed]="mat() === value" (click)="choose('mat', value)">@if (mat() === value) {<span aria-hidden="true">✓</span>}{{ value }}</button>
+        }
+      </div>
+      <p class="price-box" data-test="price"><span>Prezzo</span><strong>{{ priceCents() | moneyDisplay }}</strong></p>
+    </div>
+  </div>
+</section>

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-overview.feature
-  generatedAt: '2026-12-09T18:33:57.594Z'
+  generatedAt: '2026-12-15T19:05:07.606Z'
   copilotSessionId: 76ba0d48752c04a5f31db547be85a4b1
 feature:
   id: 6b01e275-5e8c-4fec-b619-0011244f8776
@@ -46,9 +46,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I have added nothing
@@ -81,9 +81,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 3
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the Scopri page
@@ -116,9 +116,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the Scopri page
@@ -153,9 +153,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -184,9 +184,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -217,9 +217,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -250,9 +250,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart subtotal is <subtotal> euro
@@ -297,9 +297,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "<product>"
@@ -338,9 +338,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna" and the total is 38,90 euro
@@ -369,9 +369,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna" and the Orders service does not answer
@@ -404,9 +404,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds "Vaso Duna" twice and it is not a favourite
@@ -439,9 +439,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I just moved the line "Vaso Duna" with quantity 2 to the favourites
@@ -472,9 +472,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds "Vaso Duna" and it is already a favourite
@@ -484,3 +484,141 @@ feature:
           text: the button reads "Già nei preferiti" and is disabled
         - keyword: And
           text: '"Rimuovi" stays as it is'
+    - id: CART-OVRV-5GDXUH
+      title: Product line shows the main photo of the product
+      comments:
+        - >-
+          Each catalogue product line shows the first photo of the product as a 72x72 px rounded thumbnail left of the
+          name, with the product name as alt text.
+        - Ogni riga con un prodotto del catalogo ha la sua foto principale piccola, a sinistra del nome.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-15T19:05:07.573Z'
+        updatedAt: '2026-12-15T19:05:07.573Z'
+        aiGeneratedAt: '2026-12-15T19:06:34.977Z'
+        aiStartedAt: '2026-12-15T19:05:07.685Z'
+        aiEndedAt: '2026-12-15T19:06:34.977Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I open the cart
+        - keyword: Then
+          text: the line "Vaso Duna" shows the first photo of the product, left of the name
+        - keyword: And
+          text: the photo is a square of 72 by 72 px with rounded corners of 8 px and the image covers it without distortion
+        - keyword: And
+          text: the alternative text of the photo is "Vaso Duna", so the name is announced once in the line
+    - id: CART-OVRV-6R5RKH
+      title: Custom frame line shows the customer's photo
+      comments:
+        - >-
+          A "Cornice su misura" line shows the small copy of the uploaded photo, or a neutral cream square with no text
+          and an empty alt when none was uploaded.
+        - La cornice su misura mostra la foto caricata; senza foto, un quadrato color panna neutro.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-15T19:05:07.573Z'
+        updatedAt: '2026-12-15T19:05:07.573Z'
+        aiGeneratedAt: '2026-12-15T19:06:35.235Z'
+        aiStartedAt: '2026-12-15T19:05:25.045Z'
+        aiEndedAt: '2026-12-15T19:06:35.235Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the cart holds a "Cornice su misura" line
+        - keyword: When
+          text: I open the cart
+        - keyword: Then
+          text: the line shows the small copy of the photo I uploaded, left of the name
+        - keyword: But
+          text: when no photo was uploaded the line shows a neutral cream square with no text
+        - keyword: And
+          text: that square is decorative, with an empty alternative text
+    - id: CART-OVRV-5WGTZG
+      title: A missing or broken picture falls back to a neutral square
+      comments:
+        - >-
+          If a line's picture is missing or fails to load, the line shows the same neutral cream square and stays fully
+          usable.
+        - 'Se la foto manca o non si carica: quadrato panna e la riga funziona come sempre.'
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-15T19:05:07.573Z'
+        updatedAt: '2026-12-15T19:05:07.573Z'
+        aiGeneratedAt: '2026-12-15T19:06:35.356Z'
+        aiStartedAt: '2026-12-15T19:05:25.061Z'
+        aiEndedAt: '2026-12-15T19:06:35.356Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the cart holds a line whose picture is missing or fails to load
+        - keyword: When
+          text: I open the cart
+        - keyword: Then
+          text: the line shows a neutral cream square with no text in place of the picture
+        - keyword: And
+          text: I can still change the quantity, save it to the favourites and remove the line
+    - id: CART-OVRV-4MC5XY
+      title: On narrow screens the picture stays beside the name
+      comments:
+        - Below 600 px the picture stays beside the name and the line buttons stay inside the card.
+        - Sotto i 600px la foto resta accanto al nome e i pulsanti non escono dalla scheda.
+      type: scenario
+      tags:
+        - non-functional
+        - c4-component
+      metadata:
+        createdAt: '2026-12-15T19:05:07.573Z'
+        updatedAt: '2026-12-15T19:05:07.573Z'
+        aiGeneratedAt: '2026-12-15T19:06:35.546Z'
+        aiStartedAt: '2026-12-15T19:05:25.108Z'
+        aiEndedAt: '2026-12-15T19:06:35.546Z'
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 1
+        author: Maria230703 <maria.morgese.03@gmail.com>
+        aiProvider: anthropic
+        aiModel: claude-sonnet-5-5
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna" and the screen is narrower than 600 px
+        - keyword: When
+          text: I open the cart
+        - keyword: Then
+          text: the photo stays beside the name of the line
+        - keyword: And
+          text: no button of the line is pushed outside the card

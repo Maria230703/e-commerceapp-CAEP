@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: theme-toggle.feature
-  updatedAt: '2026-12-10T10:36:25.971Z'
+  updatedAt: '2026-12-15T18:51:02.780Z'
 changes:
   - changedAt: '2026-12-10T10:30:56.080Z'
     ref: LYT-THM-TGGL-6FA3ZW
@@ -69,3 +69,38 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
       ended without an outcome
+  - changedAt: '2026-12-15T18:51:02.680Z'
+    ref: LYT-THM-TGGL-6FA3ZW
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-THM-TGGL-6FA3ZW) @functional @c4-component'
+    after: '  @id(LYT-THM-TGGL-6FA3ZW) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.727Z'
+    ref: LYT-THM-TGGL-82GVHT
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-THM-TGGL-82GVHT) @functional @c4-component'
+    after: '  @id(LYT-THM-TGGL-82GVHT) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.746Z'
+    ref: LYT-THM-TGGL-9NK3ZT
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-THM-TGGL-9NK3ZT) @non-functional @c4-component'
+    after: '  @id(LYT-THM-TGGL-9NK3ZT) @non-functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.764Z'
+    ref: LYT-THM-TGGL-4B22BM
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-THM-TGGL-4B22BM) @non-functional @c4-component'
+    after: '  @id(LYT-THM-TGGL-4B22BM) @non-functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-15T18:51:02.780Z'
+    ref: LYT-THM-TGGL-8WQKUQ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-THM-TGGL-8WQKUQ) @functional @c4-component'
+    after: '  @id(LYT-THM-TGGL-8WQKUQ) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

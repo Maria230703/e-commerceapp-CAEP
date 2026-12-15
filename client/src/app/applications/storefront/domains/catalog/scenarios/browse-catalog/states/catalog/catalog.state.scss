@@ -48,6 +48,23 @@ select {
   &.active { background: var(--cream); color: var(--ink); border-color: var(--cream-border); font-weight: 700; }
 }
 
+// §REQ:PRSN-CRNC-TMM-020 The text stays readable in day and night mode: the button uses the cream background with the dark ink.
+.frame-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1.5px solid var(--cream-border);
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color .15s ease;
+
+  &:hover { background: var(--cream-hover); }
+}
+
 .product-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; }
 
 .load-error {

@@ -11,7 +11,7 @@ annotations:
     value:
       08187148-a2fc-d37f-f2ea-005c29b1865d:
         x: 1553.25
-        'y': 1116.5
+        'y': 1373.5
 children:
   - id: 9c6c569a-4fe3-09aa-fc16-d6320f3ac450
     type: state

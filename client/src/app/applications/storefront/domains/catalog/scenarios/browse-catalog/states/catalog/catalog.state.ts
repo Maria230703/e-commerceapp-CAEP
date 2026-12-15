@@ -120,6 +120,11 @@ export class CatalogComponent extends StateComponent<IBrowseCatalogPayload, ICat
     void this.storeNavigation.toProduct(slug);
   }
 
+  /** §REQ:PRSN-CRNC-TMM-010 Opens the page "Crea la tua cornice". */
+  protected onCreateFrame(): void {
+    void this.storeNavigation.toFrameConfigurator();
+  }
+
   protected override async onInit(routeParams?: ICatalogRouteParams, queryParams?: ICatalogQueryParams) {
     // --inject:onInit--
     super.onInit(routeParams, queryParams);

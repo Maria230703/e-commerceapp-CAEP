@@ -16,6 +16,7 @@ import { DetailsActivity } from './details.activity';
 import { Component, signal, inject, computed, effect, untracked } from '@angular/core';
 import { STATE_ACTIVITY, StateComponent, IParamsChange } from '@caep/ng-core';
 import { CartService } from 'src/app/applications/storefront/services/cart.service';
+import { catalogueOrderLines, customFramesCents } from 'src/app/applications/storefront/services/orders/cart-order-lines';
 import { StoreNavigationService } from 'src/app/applications/storefront/services/store-navigation.service';
 import { MoneyDisplayPipe } from 'src/app/applications/storefront/pipes/money-display.pipe';
 import { Product } from 'src/app/applications/storefront/models/catalog/product.dto';
@@ -129,6 +130,9 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
   /** Amount of each summary line, as the catalogue prices it. */
   protected readonly lineAmounts = computed(() =>
     this.cart.lines().flatMap((l) => {
+      if (l.frame) {
+        return [l.frame.unitCents * l.quantity];
+      }
       const p = this.products().find((x) => x.slug === l.slug);
       return p ? [p.priceCents * l.quantity] : [];
     }));
@@ -152,7 +156,7 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
   }
 
   private orderLines(): OrderLineInput[] {
-    return this.cart.lines().map((l) => new OrderLineInput({ productSlug: l.slug, quantity: l.quantity }));
+    return catalogueOrderLines(this.cart.lines());
   }
 
   /** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-6D9TQ9 §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-4XAT2D §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7YH9SE Asks Orders for the amounts, with the applied coupon. */
@@ -166,7 +170,7 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
       const lines = this.orderLines();
       const coupon = this.couponCode() || undefined;
       // TEMPORARY-ORDERS: quote simulated in the browser until the Orders service answers (see temporary-orders.ts).
-      const response = await temporaryOrServiceQuote(lines, coupon, () => this.delegates.order.quoteOrderAsync(lines, coupon));
+      const response = await temporaryOrServiceQuote(lines, coupon, () => this.delegates.order.quoteOrderAsync(lines, coupon), customFramesCents(this.cart.lines()));
       if (request === this.quoteRequest) {
         this.quote.set(response.quote);
         this.quoteState.set('ready');
@@ -196,7 +200,7 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
     try {
       const couponLines = this.orderLines();
       // TEMPORARY-ORDERS: quote simulated in the browser until the Orders service answers (see temporary-orders.ts).
-      const response = await temporaryOrServiceQuote(couponLines, code, () => this.delegates.order.quoteOrderAsync(couponLines, code));
+      const response = await temporaryOrServiceQuote(couponLines, code, () => this.delegates.order.quoteOrderAsync(couponLines, code), customFramesCents(this.cart.lines()));
       if (response.quote.couponApplied) {
         this.couponCode.set(code);
         this.quote.set(response.quote);
@@ -282,7 +286,7 @@ export class DetailsComponent extends StateComponent<IPaymentDetailsPayload, IDe
       const placeCoupon = this.couponCode() || undefined;
       // TEMPORARY-ORDERS: order "placed" in the browser until the Orders service answers (see temporary-orders.ts).
       const response = await temporaryOrServicePlaceOrder(placeLines, address, placeMethod, placeCoupon, card,
-        () => this.delegates.order.placeOrderAsync(placeLines, address, placeMethod, placeCoupon, card));
+        () => this.delegates.order.placeOrderAsync(placeLines, address, placeMethod, placeCoupon, card), customFramesCents(this.cart.lines()));
       const c = response.confirmation;
       this.outcome.set({
         number: c.number,

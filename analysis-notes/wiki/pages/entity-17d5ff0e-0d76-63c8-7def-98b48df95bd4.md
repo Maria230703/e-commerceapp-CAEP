@@ -4,8 +4,8 @@ kind: entity
 title: Header
 summary: The C4 component Header.
 createdAt: '2026-12-09T18:33:57.113Z'
-updatedAt: '2026-12-10T16:18:12.485Z'
-revision: 3
+updatedAt: '2026-12-15T18:51:02.048Z'
+revision: 4
 sources: []
 requirements:
   - LYT-HDR-AND-LYT-35G6TP
@@ -25,7 +25,7 @@ citedBy: []
 Header is a C4 component of the model (c4 17d5ff0e-0d76-63c8-7def-98b48df95bd4 @c7e16d56d020).
 
 Requirements anchored to it:
-- (req LYT-HDR-AND-LYT-35G6TP @2026-12-10T15:27:43.334Z)
+- (req LYT-HDR-AND-LYT-35G6TP @2026-12-10T17:10:11.952Z)
 - (req LYT-HDR-AND-LYT-55U9UT @2026-12-10T09:23:39.366Z)
 - (req LYT-HDR-AND-LYT-5UXHU7 @2026-12-10T10:31:06.142Z)
 - (req LYT-HDR-AND-LYT-5WYKV4 @2026-12-10T09:23:39.460Z)

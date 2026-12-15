@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: returns-info.feature
-  generatedAt: '2026-12-10T17:07:44.919Z'
+  generatedAt: '2026-12-15T18:51:02.659Z'
   copilotSessionId: 25dba15d696524ecb6045fcbb0de76be
 feature:
   id: 9a3f3d1c-492b-4327-b9be-c8e38b0d6dbd
@@ -33,6 +33,7 @@ feature:
         - c4-component
         - traces(LYT-HDR-AND-LYT-6CV63V)
         - traces(LYT-HDR-AND-LYT-9P8YU2)
+        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
       metadata:
         createdAt: '2026-12-10T17:07:44.900Z'
         updatedAt: '2026-12-10T17:07:44.900Z'
@@ -47,9 +48,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the page "Resi e recesso"
@@ -77,6 +78,7 @@ feature:
         - functional
         - c4-component
         - traces(LYT-HDR-AND-LYT-6CV63V)
+        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
       metadata:
         createdAt: '2026-12-10T17:07:44.900Z'
         updatedAt: '2026-12-10T17:07:44.900Z'
@@ -88,9 +90,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the page "Resi e recesso"
@@ -108,6 +110,7 @@ feature:
         - functional
         - c4-component
         - traces(RESI-E-RCSS-2EQ783)
+        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
       metadata:
         createdAt: '2026-12-10T17:07:44.900Z'
         updatedAt: '2026-12-10T17:07:44.900Z'
@@ -119,9 +122,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the page "Resi e recesso"
@@ -144,6 +147,7 @@ feature:
         - c4-component
         - traces(RESI-E-RCSS-4N49KU)
         - traces(LYT-HDR-AND-LYT-35G6TP)
+        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
       metadata:
         createdAt: '2026-12-10T17:07:44.900Z'
         updatedAt: '2026-12-10T17:07:44.900Z'
@@ -155,9 +159,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the page "Resi e recesso"
@@ -179,6 +183,7 @@ feature:
         - non-functional
         - c4-component
         - traces(LYT-HDR-AND-LYT-7YBETJ)
+        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
       metadata:
         createdAt: '2026-12-10T17:07:44.900Z'
         updatedAt: '2026-12-10T17:07:44.900Z'
@@ -193,9 +198,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the page "Resi e recesso"
@@ -219,6 +224,7 @@ feature:
         - functional
         - c4-component
         - traces(LNGG-STT-8DN3DY)
+        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
       metadata:
         createdAt: '2026-12-10T17:07:44.900Z'
         updatedAt: '2026-12-10T17:07:44.919Z'
@@ -232,9 +238,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the site is in English or Spanish

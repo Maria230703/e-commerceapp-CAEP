@@ -1,0 +1,11 @@
+type: state
+name: configurator
+description: The configurator step of FrameConfigurator.
+id: 869e658e-7414-041e-26df-67616d557dec
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      a840c168-1a05-4dea-ab14-a2197ee5202f:
+        x: 90.5
+        'y': 285

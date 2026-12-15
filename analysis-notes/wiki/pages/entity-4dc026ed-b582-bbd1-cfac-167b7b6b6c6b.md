@@ -1,0 +1,47 @@
+---
+id: entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b
+kind: entity
+title: LanguageSwitcher
+summary: The C4 component LanguageSwitcher.
+createdAt: '2026-12-15T18:51:02.048Z'
+updatedAt: '2026-12-15T18:51:02.048Z'
+revision: 1
+sources: []
+requirements:
+  - LYT-LNGG-SWTC-2Y7N9Z
+  - LYT-LNGG-SWTC-3YU7UY
+  - LYT-LNGG-SWTC-4DHX94
+  - LYT-LNGG-SWTC-5QJX7X
+  - LYT-LNGG-SWTC-5XEZFV
+  - LYT-LNGG-SWTC-6RVSAB
+  - LYT-LNGG-SWTC-7E2GJ5
+  - LYT-LNGG-SWTC-9PJUER
+links: []
+citedBy: []
+---
+
+LanguageSwitcher is a C4 component of the model (c4 4dc026ed-b582-bbd1-cfac-167b7b6b6c6b @56102cd95540).
+
+Requirements anchored to it:
+- (req LYT-LNGG-SWTC-2Y7N9Z @2026-12-10T10:30:11.443Z)
+- (req LYT-LNGG-SWTC-3YU7UY @2026-12-10T10:30:11.407Z)
+- (req LYT-LNGG-SWTC-4DHX94 @2026-12-10T10:30:11.407Z)
+- (req LYT-LNGG-SWTC-5QJX7X @2026-12-10T10:30:11.407Z)
+- (req LYT-LNGG-SWTC-5XEZFV @2026-12-10T10:30:11.407Z)
+- (req LYT-LNGG-SWTC-6RVSAB @2026-12-10T10:30:11.443Z)
+- (req LYT-LNGG-SWTC-7E2GJ5 @2026-12-10T10:30:11.407Z)
+- (req LYT-LNGG-SWTC-9PJUER @2026-12-10T10:30:11.443Z)
+
+<!-- references:start -->
+## References
+
+**Requirements**
+- §REQ:LYT-LNGG-SWTC-2Y7N9Z
+- §REQ:LYT-LNGG-SWTC-3YU7UY
+- §REQ:LYT-LNGG-SWTC-4DHX94
+- §REQ:LYT-LNGG-SWTC-5QJX7X
+- §REQ:LYT-LNGG-SWTC-5XEZFV
+- §REQ:LYT-LNGG-SWTC-6RVSAB
+- §REQ:LYT-LNGG-SWTC-7E2GJ5
+- §REQ:LYT-LNGG-SWTC-9PJUER
+<!-- references:end -->

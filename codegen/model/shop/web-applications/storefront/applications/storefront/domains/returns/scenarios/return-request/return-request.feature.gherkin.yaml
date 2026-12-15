@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-request.feature
-  generatedAt: '2026-12-10T17:08:56.614Z'
+  generatedAt: '2026-12-15T18:51:02.548Z'
   copilotSessionId: 0b813e61b768922ced17603e31e1cbef
 feature:
   id: 7395e659-ccec-4547-a934-de212928605c
@@ -39,6 +39,7 @@ feature:
         - traces(RESI-E-RCSS-8M69QQ)
         - traces(LYT-HDR-AND-LYT-6CV63V)
         - traces(LYT-HDR-AND-LYT-9P8YU2)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -53,9 +54,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I open the page "Richiedi un reso"
@@ -88,6 +89,7 @@ feature:
         - c4-component
         - traces(RESI-E-RCSS-4JZN3W)
         - traces(PSS-ACQS-985JD4)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -99,9 +101,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am at the step "Trova l'ordine"
@@ -128,6 +130,7 @@ feature:
         - c4-component
         - traces(LYT-HDR-AND-LYT-35G6TP)
         - traces(FVRT-OVRV-2TC9QW)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -139,9 +142,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the page "Richiedi un reso"
@@ -163,6 +166,7 @@ feature:
         - functional
         - c4-component
         - traces(LYT-HDR-AND-LYT-6CV63V)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -174,9 +178,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am at the step "Trova l'ordine"
@@ -196,6 +200,7 @@ feature:
         - functional
         - c4-component
         - traces(RESI-E-RCSS-9V365F)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.295Z'
@@ -207,9 +212,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am at the step "Trova l'ordine" and the field <field> is empty or only spaces
@@ -241,6 +246,7 @@ feature:
         - functional
         - c4-component
         - traces(RESI-E-RCSS-9V365F)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -252,9 +258,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am at the step "Trova l'ordine" and I typed "mario.rossi" in "Email"
@@ -278,6 +284,7 @@ feature:
         - functional
         - c4-component
         - traces(RESI-E-RCSS-8M69QQ)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -289,9 +296,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I typed an order number and an email, with spaces around them
@@ -318,6 +325,7 @@ feature:
         - c4-component
         - traces(RESI-E-RCSS-8M69QQ)
         - traces(RESI-E-RCSS-72DMB3)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -329,9 +337,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the server found my order and a return can be requested
@@ -362,6 +370,7 @@ feature:
         - c4-component
         - traces(RESI-E-RCSS-8M69QQ)
         - traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -373,9 +382,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I typed an order number and an email that do not belong to the same order
@@ -400,6 +409,7 @@ feature:
         - c4-component
         - traces(SRVR-NGZ-ORDN-E-RESI-6QV4E2)
         - traces(SRVR-NGZ-ORDN-E-RESI-599GUW)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:56.638Z'
@@ -411,9 +421,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: >-
@@ -450,6 +460,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -461,9 +472,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I typed a valid order number and email
@@ -487,6 +498,7 @@ feature:
         - non-functional
         - c4-component
         - traces(LYT-HDR-AND-LYT-7YBETJ)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'
@@ -501,9 +513,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am at the step "Trova l'ordine"
@@ -533,6 +545,7 @@ feature:
         - functional
         - c4-component
         - traces(LNGG-STT-8DN3DY)
+        - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.295Z'
@@ -544,9 +557,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the site is in English or Spanish
