@@ -1,0 +1,17 @@
+version: 1
+document:
+  sourceFeature: palette-e-font.feature
+  generatedAt: '2026-12-17T16:32:20.611Z'
+  copilotSessionId: 8f4ec6b6a2dc8ac16a40ea048cd4bb8d
+feature:
+  id: 5bde5103-558d-4b65-bb3a-c8db296678a7
+  createdAt: '2026-12-17T16:28:40.764Z'
+  updatedAt: '2026-12-17T16:28:40.764Z'
+  title: Palette panna e font unico
+  description:
+    - As a cliente del negozio
+    - I want vedere un sito dai colori caldi color panna, senza verde, e con un solo carattere
+    - So that leggere il sito in modo uniforme e riconoscerne lo stile
+  tags:
+    - c4-id:c01292a7-a13a-2c8a-5335-9de968150c57
+  scenarios: []

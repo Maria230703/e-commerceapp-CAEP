@@ -62,29 +62,6 @@ Feature: Carrello
     When apro il carrello
     Then il pulsante "+" appare sopra il pulsante "-"
 
-  @id(CRRL-CRNC-PRSN-BCS-010) @functional @c4-container @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
-  Scenario: Aggiungere una cornice personalizzata
-    Given il carrello è vuoto
-    And sto configurando una cornice 13x18 con profilo "Classico" e passe-partout "Bianco"
-    When tocco "Aggiungi al carrello"
-    Then il carrello contiene "Cornice su misura" a 30,90 euro
-    And la riga riporta "13x18 cm, Classico, passe-partout Bianco"
-
-  @id(CRRL-CRNC-PRSN-BCS-020) @functional @c4-container @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
-  Scenario: Cornice personalizzata con foto
-    Given sto configurando una cornice 13x18 con profilo "Classico" e passe-partout "Bianco"
-    And ho caricato il file "mare.jpg"
-    When tocco "Aggiungi al carrello"
-    Then la riga della cornice riporta "Stampa foto su carta fotografica: omaggio"
-    And il prezzo della riga è 30,90 euro
-
-  @id(CRRL-CRNC-PRSN-BCS-030) @functional @c4-container @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
-  Scenario: Cornici con scelte diverse sono righe separate
-    Given nel carrello c'è una cornice 13x18 "Classico", passe-partout "Bianco"
-    When aggiungo una cornice 13x18 "Contemporaneo", passe-partout "Bianco"
-    Then il carrello ha due righe di cornice
-    And il subtotale è 63,80 euro
-
   @id(SPDZ-STP-010) @functional @c4-container @c4-primary(94d6dcb5-3ead-b352-1700-b2185272c021) @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
   Scenario Outline: Costo della spedizione
     Given il subtotale del carrello è <subtotale> euro
@@ -139,11 +116,3 @@ Feature: Carrello
     Given "Lampada Lume" è nel carrello
     When tolgo "Lampada Lume" dal carrello
     Then il pulsante di "Lampada Lume" torna "Aggiungi"
-
-  @id(CRRL-7NPEW3) @functional @c4-container @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
-  Scenario: Il pulsante della cornice dice "Aggiungi al carrello" e poi "Aggiunto al carrello"
-    Given sto configurando una cornice nella pagina "Crea la tua cornice"
-    When guardo il pulsante sotto l'anteprima
-    Then il pulsante mostra "Aggiungi al carrello"
-    And dopo averlo toccato mostra "Aggiunto al carrello"
-    And il testo per intero si legge dentro il pulsante, anche tradotto in inglese e spagnolo

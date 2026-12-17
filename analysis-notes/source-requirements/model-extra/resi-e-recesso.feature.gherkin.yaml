@@ -1,0 +1,197 @@
+version: 1
+document:
+  sourceFeature: resi-e-recesso.feature
+  generatedAt: '2026-12-17T16:28:41.240Z'
+  copilotSessionId: b7422945775ff39ad940829ffb58e0c9
+feature:
+  id: 8f6f9000-0e0d-4314-a142-e4d94c1230aa
+  createdAt: '2026-12-17T16:28:33.867Z'
+  updatedAt: '2026-12-17T16:28:33.867Z'
+  title: Resi e recesso (simulati)
+  description:
+    - As a cliente del negozio
+    - I want sapere come si rende un articolo e richiedere il reso entro 14 giorni
+    - So that comprare con serenità, sapendo che il reso è chiaro e gratuito, in un prototipo senza resi reali
+  tags:
+    - c4-id:3cefbedd-3090-8275-b84d-9096dd792b31
+  scenarios:
+    - id: RESI-E-RCSS-4AZRKU
+      title: La pagina Resi e recesso spiega le regole
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono nella pagina "Resi e recesso"
+        - keyword: When
+          text: la leggo
+        - keyword: Then
+          text: >-
+            trovo il termine di 14 giorni dalla data dell'ordine confermato, con la nota che nel prototipo la consegna è
+            simulata mentre la legge conta dalla consegna
+        - keyword: And
+          text: trovo come richiedere il reso, con il pulsante "Richiedi un reso"
+        - keyword: And
+          text: >-
+            trovo che le cornici personalizzate non si rendono, con il motivo "Le cornici personalizzate non possono
+            essere rese perché realizzate su misura (art. 59 del Codice del consumo)."
+        - keyword: And
+          text: trovo che le spese di restituzione sono a carico del negozio, con etichetta di reso gratuita simulata
+        - keyword: And
+          text: trovo che il rimborso arriva entro 14 giorni dalla comunicazione, in modo simulato
+        - keyword: And
+          text: 'vedo l''avviso "Prototipo di tirocinio: nessun reso reale"'
+    - id: RESI-E-RCSS-4N49KU
+      title: Il collegamento Resi e recesso sta in fondo a tutte le pagine
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono su una pagina qualsiasi del sito
+        - keyword: When
+          text: scorro in fondo
+        - keyword: Then
+          text: vedo il collegamento "Resi e recesso" nel piè di pagina, nello stile del sito
+        - keyword: And
+          text: l'avviso sullo scopo formativo resta solo nella pagina iniziale
+    - id: RESI-E-RCSS-98NW3A
+      title: Il collegamento sta anche nel pagamento e nella conferma d'ordine
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono nella pagina del pagamento
+        - keyword: When
+          text: guardo sopra il pulsante "Conferma ordine"
+        - keyword: Then
+          text: vedo il collegamento "Resi e recesso"
+        - keyword: And
+          text: lo stesso collegamento compare nella conferma d'ordine, insieme a "Richiedi un reso"
+    - id: RESI-E-RCSS-8BKJZ7
+      title: Le schede degli articoli annunciano il reso gratuito
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono sulla scheda di un articolo del catalogo
+        - keyword: When
+          text: guardo sotto il prezzo
+        - keyword: Then
+          text: leggo "Reso gratuito entro 14 giorni" con il collegamento alla pagina "Resi e recesso"
+    - id: RESI-E-RCSS-2EQ783
+      title: La pagina Richiedi un reso ha un solo titolo ed è raggiungibile da più punti
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono nel sito
+        - keyword: When
+          text: cerco dove richiedere un reso
+        - keyword: Then
+          text: la pagina "Richiedi un reso" ha un solo titolo principale
+        - keyword: And
+          text: la raggiungo dal piè di pagina, dall'informativa "Resi e recesso" e dalla conferma d'ordine
+        - keyword: And
+          text: dalla conferma d'ordine il numero d'ordine è già scritto e l'email va comunque inserita
+    - id: RESI-E-RCSS-8M69QQ
+      title: 'Passo 1: trovare l''ordine'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono al passo "Trova l'ordine"
+        - keyword: When
+          text: scrivo "Numero d'ordine" ed "Email" e cerco
+        - keyword: Then
+          text: i dati viaggiano nel corpo di una richiesta POST e mai nell'indirizzo
+        - keyword: And
+          text: l'email vale anche se scritta in maiuscolo o con spazi attorno
+        - keyword: And
+          text: >-
+            se non c'è corrispondenza leggo "Non troviamo un ordine con questi dati." senza sapere quale dei due è
+            sbagliato
+        - keyword: And
+          text: 'dopo la ricerca leggo "Ordine N° … · Stato: …" con lo stato aggiornato'

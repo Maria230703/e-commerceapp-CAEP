@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-lookup.feature
-  updatedAt: '2026-12-15T18:51:02.251Z'
+  updatedAt: '2026-12-17T16:32:20.635Z'
 changes:
   - changedAt: '2026-12-10T17:08:45.783Z'
     ref: ORDR-RTRN-LKP-33GRBG
@@ -73,3 +73,59 @@ changes:
     before: '  @id(ORDR-RTRN-LKP-2CAK6W) @non-functional @c4-component'
     after: '  @id(ORDR-RTRN-LKP-2CAK6W) @non-functional @c4-component @wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.635Z'
+    author: caip-composer
+    ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+    constructType: Scenario
+    offset: 0
+    before: document 'ordini-e-resi'
+    after: moved from 'ordini-e-resi' to 'return-lookup'
+  - changedAt: '2026-12-17T16:32:20.635Z'
+    author: caip-composer
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 0
+    before: document 'ordini-e-resi'
+    after: moved from 'ordini-e-resi' to 'return-lookup'
+  - changedAt: '2026-12-17T16:32:20.635Z'
+    author: caip-composer
+    ref: SRVR-NGZ-ORDN-E-RESI-9Y7VH8
+    constructType: Scenario
+    offset: 0
+    before: document 'ordini-e-resi'
+    after: moved from 'ordini-e-resi' to 'return-lookup'
+  - changedAt: '2026-12-17T16:32:20.635Z'
+    author: caip-composer
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 0
+    before: document 'ordini-e-resi'
+    after: moved from 'ordini-e-resi' to 'return-lookup'
+  - changedAt: '2026-12-17T16:32:20.635Z'
+    author: caip-composer
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 0
+    before: document 'ordini-e-resi'
+    after: moved from 'ordini-e-resi' to 'return-lookup'
+  - changedAt: '2026-12-17T16:32:20.635Z'
+    author: caip-composer
+    ref: SRVR-NGZ-ORDN-E-RESI-9JB59N
+    constructType: Scenario
+    offset: 0
+    before: document 'ordini-e-resi'
+    after: moved from 'ordini-e-resi' to 'return-lookup'
+  - changedAt: '2026-12-17T16:32:20.635Z'
+    author: caip-composer
+    ref: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+    constructType: Scenario
+    offset: 0
+    before: document 'ordini-e-resi'
+    after: moved from 'ordini-e-resi' to 'return-lookup'
+  - changedAt: '2026-12-17T16:32:20.635Z'
+    author: caip-composer
+    ref: SRVR-NGZ-ORDN-E-RESI-599GUW
+    constructType: Scenario
+    offset: 0
+    before: document 'ordini-e-resi'
+    after: moved from 'ordini-e-resi' to 'return-lookup'

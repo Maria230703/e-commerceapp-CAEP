@@ -9,3 +9,6 @@ annotations:
       13cba259-fb5d-4e8c-472e-cbf3bc4936db:
         x: 90.5
         'y': 555
+transitions:
+  - target: bcf16795-7a95-4b4f-0ef8-98fdbb7c98d6
+    name: summary

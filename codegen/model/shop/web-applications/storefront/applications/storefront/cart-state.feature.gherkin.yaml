@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-state.feature
-  generatedAt: '2026-12-03T15:18:13.161Z'
+  generatedAt: '2026-12-17T16:32:19.693Z'
   copilotSessionId: 81e72b0f24e1f8dbe3c06b4af541ceff
 feature:
   id: cff99a23-ec0d-410f-8a52-29b4b0411801
@@ -41,9 +41,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 3
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart is empty and I am on the page of "Vaso Duna"
@@ -76,9 +76,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 3
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -108,9 +108,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 3
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -140,9 +140,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 3
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the Scopri page and the cart is empty
@@ -180,9 +180,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 3
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: '"Lampada Lume" is in the cart'
@@ -212,9 +212,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 3
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: '"Lampada Lume" is in the cart'
@@ -222,3 +222,88 @@ feature:
           text: I remove "Lampada Lume" from the cart
         - keyword: Then
           text: the button of "Lampada Lume" reads "Aggiungi"
+    - id: CRRL-CRNC-PRSN-BCS-010
+      title: Aggiungere una cornice personalizzata
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: il carrello è vuoto
+        - keyword: And
+          text: sto configurando una cornice 13x18 con profilo "Classico" e passe-partout "Bianco"
+        - keyword: When
+          text: tocco "Aggiungi al carrello"
+        - keyword: Then
+          text: il carrello contiene "Cornice su misura" a 30,90 euro
+        - keyword: And
+          text: la riga riporta "13x18 cm, Classico, passe-partout Bianco"
+    - id: CRRL-CRNC-PRSN-BCS-020
+      title: Cornice personalizzata con foto
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sto configurando una cornice 13x18 con profilo "Classico" e passe-partout "Bianco"
+        - keyword: And
+          text: ho caricato il file "mare.jpg"
+        - keyword: When
+          text: tocco "Aggiungi al carrello"
+        - keyword: Then
+          text: 'la riga della cornice riporta "Stampa foto su carta fotografica: omaggio"'
+        - keyword: And
+          text: il prezzo della riga è 30,90 euro
+    - id: CRRL-CRNC-PRSN-BCS-030
+      title: Cornici con scelte diverse sono righe separate
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è una cornice 13x18 "Classico", passe-partout "Bianco"
+        - keyword: When
+          text: aggiungo una cornice 13x18 "Contemporaneo", passe-partout "Bianco"
+        - keyword: Then
+          text: il carrello ha due righe di cornice
+        - keyword: And
+          text: il subtotale è 63,80 euro

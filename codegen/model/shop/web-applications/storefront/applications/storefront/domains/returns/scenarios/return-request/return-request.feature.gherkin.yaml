@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-request.feature
-  generatedAt: '2026-12-15T18:51:02.548Z'
+  generatedAt: '2026-12-17T16:28:41.107Z'
   copilotSessionId: 0b813e61b768922ced17603e31e1cbef
 feature:
   id: 7395e659-ccec-4547-a934-de212928605c
@@ -616,3 +616,30 @@ feature:
           text: >-
             | Non è stato possibile contattare il server. Riprova. | The server could not be reached. Try again. | No se
             ha podido contactar con el servidor. Inténtalo de nuevo. |
+    - id: RESI-E-RCSS-4JZN3W
+      title: L'indicatore dei passi dice a che punto sono e il focus segue
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono nel modulo di reso
+        - keyword: When
+          text: cambio passo
+        - keyword: Then
+          text: l'indicatore mostra il passo corrente in grassetto con aria-current="step"
+        - keyword: And
+          text: il focus va al titolo del nuovo passo

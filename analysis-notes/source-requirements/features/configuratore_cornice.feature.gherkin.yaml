@@ -1,0 +1,17 @@
+version: 1
+document:
+  sourceFeature: configuratore_cornice.feature
+  generatedAt: '2026-12-17T16:28:41.403Z'
+  copilotSessionId: e4bcb2951f0d227578e853d68fb767f4
+feature:
+  id: 67c95738-0b1d-4264-8536-72b2320027a4
+  createdAt: '2026-12-17T16:28:40.771Z'
+  updatedAt: '2026-12-17T16:28:40.771Z'
+  title: Personalizzazione della cornice
+  description:
+    - As a cliente del negozio
+    - I want scegliere misura, profilo e passe-partout della mia cornice
+    - So that vedere il risultato e il prezzo prima di acquistare
+  tags:
+    - c4-id:d4ed3df2-88bc-7f7e-6fdd-a185fc8ff39b
+  scenarios: []

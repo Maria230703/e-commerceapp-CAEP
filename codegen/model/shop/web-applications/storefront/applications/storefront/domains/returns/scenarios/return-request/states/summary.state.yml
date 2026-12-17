@@ -1,0 +1,16 @@
+type: state
+name: summary
+description: >-
+  The summary step of ReturnRequest: items, estimated refund, free simulated
+  return label, confirm button.
+id: bcf16795-7a95-4b4f-0ef8-98fdbb7c98d6
+annotations:
+  - namespace: c4modeler
+    name: position
+    value:
+      13cba259-fb5d-4e8c-472e-cbf3bc4936db:
+        x: 90.5
+        'y': 825
+transitions:
+  - target: c803742d-000f-a4d8-085d-ac6031b8dea7
+    name: confirmed

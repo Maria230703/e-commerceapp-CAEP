@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: storefront.feature
-  generatedAt: '2026-12-10T10:31:06.253Z'
+  generatedAt: '2026-12-17T16:32:20.484Z'
   copilotSessionId: 642d1f5359c3fd0482037eac4fdf060c
 feature:
   id: 179023b6-389c-44ed-a9fa-b94031829850
@@ -116,3 +116,236 @@ feature:
           text: it is in the language I chose among Italian, English and Spanish, Italian being the default
         - keyword: And
           text: amounts are always in euro in the Italian format, whatever the language
+    - id: PLTT-E-FONT-3AQKRP
+      title: Nel sito non c'è nessun verde
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: il sito è in qualunque pagina e modalità
+        - keyword: When
+          text: guardo i fogli di stile e i file JavaScript
+        - keyword: Then
+          text: non ci sono tonalità di verde, tranne le opzioni del configuratore e le illustrazioni dei prodotti
+    - id: PLTT-E-FONT-92CH3F
+      title: La palette è definita in un solo punto
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: il sito usa i colori panna
+        - keyword: When
+          text: guardo il foglio di stile
+        - keyword: Then
+          text: >-
+            panna, bordo del panna, panna in hover, testo su panna, pallino dei conteggi, bordo dei pulsanti e contorno
+            del focus sono variabili definite in un solo punto
+    - id: PLTT-E-FONT-73QEB8
+      title: Il panna è usato dove previsto
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono sulla pagina iniziale
+        - keyword: When
+          text: guardo barra superiore, logo, pulsante carrello, filtro categoria attivo e pulsante "Aggiunto"
+        - keyword: Then
+          text: tutti usano il panna con il testo scuro su panna
+        - keyword: And
+          text: i pallini dei conteggi hanno sfondo scuro e testo panna
+    - id: PLTT-E-FONT-2JDECG
+      title: Il pulsante di acquisto è trasparente con bordo e "Aggiunto" è riconoscibile dal testo
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: vedo un articolo nel catalogo
+        - keyword: When
+          text: guardo il pulsante "Aggiungi" normale
+        - keyword: Then
+          text: ha sfondo trasparente, bordo da 1,5 pixel e testo scuro
+        - keyword: And
+          text: dopo averlo toccato diventa "Aggiunto", con sfondo panna e cambio di testo oltre che di colore
+    - id: PLTT-E-FONT-8N7D2D
+      title: Il focus da tastiera ha un contorno scuro
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: navigo con la tastiera
+        - keyword: When
+          text: un controllo riceve il focus
+        - keyword: Then
+          text: ha un contorno scuro di 2 pixel a 2 pixel di distanza
+    - id: PLTT-E-FONT-3VRGUJ
+      title: Le opzioni del configuratore e le illustrazioni non cambiano colore
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono nel configuratore della cornice
+        - keyword: When
+          text: guardo i passe-partout, per esempio "Verde smeraldo"
+        - keyword: Then
+          text: i loro colori sono quelli di prima, come le illustrazioni dei prodotti
+    - id: PLTT-E-FONT-5C5H2A
+      title: Tutto il sito usa un solo font
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono su una pagina del sito
+        - keyword: When
+          text: guardo testi, campi, segnaposto, pulsanti ed etichette
+        - keyword: Then
+          text: usano tutti lo stesso font, definito da una sola variabile, Cambria, Caladea, Georgia, serif
+    - id: PLTT-E-FONT-7XFJRW
+      title: Il font ha solo due pesi
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono su una pagina del sito
+        - keyword: When
+          text: guardo i testi
+        - keyword: Then
+          text: i testi sono a peso 400
+        - keyword: And
+          text: titoli, nomi degli articoli, prezzi e pulsanti principali sono a peso 700, senza altri pesi
+    - id: PLTT-E-FONT-6RQYMU
+      title: Si carica solo Caladea in due pesi
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.764Z'
+        updatedAt: '2026-12-17T16:28:40.764Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: la pagina si apre
+        - keyword: When
+          text: il browser carica i font
+        - keyword: Then
+          text: carica Caladea nei pesi 400 e 700 e nessun altro font

@@ -1,0 +1,411 @@
+version: 1
+document:
+  sourceFeature: ordini-e-resi.feature
+  updatedAt: '2026-12-17T16:32:20.972Z'
+changes:
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-6QV4E2) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il termine di 14 giorni dalla data dell''ordine'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+    constructType: Scenario
+    offset: 2
+    before: '    Given la data corrente è passata come parametro alla verifica'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+    constructType: Scenario
+    offset: 3
+    before: '    When controllo un ordine confermato'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+    constructType: Scenario
+    offset: 4
+    before: '    Then il reso è possibile fino a 14 giorni dalla data dell''ordine, estremi compresi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+    constructType: Scenario
+    offset: 5
+    before: '    And dopo 14 giorni il server risponde "Il termine di 14 giorni per il reso è scaduto."'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-968VR3) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Righe rendibili e non rendibili'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 2
+    before: '    Given un ordine con articoli del catalogo e una cornice personalizzata'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 3
+    before: '    When il server valuta le righe'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 4
+    before: '    Then gli articoli del catalogo sono rendibili fino alla quantità residua'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 5
+    before: '    And la cornice personalizzata non è rendibile'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 6
+    before: '    And una riga già resa per intero risulta "Già reso"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-968VR3
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9Y7VH8
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-9Y7VH8) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9Y7VH8
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Quantità residua'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9Y7VH8
+    constructType: Scenario
+    offset: 2
+    before: '    Given una riga acquistata in 3 pezzi di cui 2 già inclusi in un reso'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9Y7VH8
+    constructType: Scenario
+    offset: 3
+    before: '    When chiedo il reso di 2 pezzi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9Y7VH8
+    constructType: Scenario
+    offset: 4
+    before: '    Then il server rifiuta la richiesta oltre la quantità residua di 1'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9Y7VH8
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-8KEDKK) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Rimborso stimato in centesimi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 2
+    before: '    Given un ordine con sconto coupon e spedizione pagata'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 3
+    before: '    When calcolo il rimborso di alcune righe'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 4
+    before: '    Then è la somma dei prezzi pagati per gli articoli resi, al netto della quota di sconto in proporzione al loro valore'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 5
+    before: '    And la spedizione si rimborsa solo se tutte le righe dell''ordine vengono rese'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 6
+    before: '    And il calcolo è in centesimi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-3GB9Q7) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Stato dell''ordine dopo il reso'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 2
+    before: '    Given un ordine con righe rendibili'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 3
+    before: '    When il reso richiede per intero tutte le righe rendibili'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 4
+    before: '    Then lo stato dell''ordine diventa "Reso richiesto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 5
+    before: '    And se resta qualcosa da rendere lo stato diventa "Reso parziale richiesto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 6
+    before: '    And gli altri stati restano com''erano'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9JB59N
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-9JB59N) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9JB59N
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Codice del reso'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9JB59N
+    constructType: Scenario
+    offset: 2
+    before: '    Given il server accetta un reso'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9JB59N
+    constructType: Scenario
+    offset: 3
+    before: '    When genera il codice'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9JB59N
+    constructType: Scenario
+    offset: 4
+    before: '    Then ha il formato RES-AAAAMMGG-NNN, con la data del giorno e un numero progressivo di tre cifre'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9JB59N
+    constructType: Scenario
+    offset: 5
+    before: '    And lo stato del reso è "Richiesto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-9JB59N
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-2XU4Y9) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il reso viene salvato nell''ordine, senza dati personali in più'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+    constructType: Scenario
+    offset: 2
+    before: '    Given il server accetta un reso'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+    constructType: Scenario
+    offset: 3
+    before: '    When salva'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+    constructType: Scenario
+    offset: 4
+    before: '    Then nel file degli ordini l''ordine contiene l''elenco dei resi con codice, data, righe e quantità, motivo, nota, rimborso stimato e stato'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+    constructType: Scenario
+    offset: 5
+    before: '    And non vengono aggiunti dati personali rispetto a quelli già presenti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-599GUW
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-599GUW) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-599GUW
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Le verifiche si ripetono lato server'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-599GUW
+    constructType: Scenario
+    offset: 2
+    before: '    Given una richiesta di reso che aggira il browser'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-599GUW
+    constructType: Scenario
+    offset: 3
+    before: '    When arriva al server'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-599GUW
+    constructType: Scenario
+    offset: 4
+    before: '    Then il server verifica termine, idoneità delle righe, quantità, motivo, nota di massimo 300 caratteri e stato di pagamento'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-599GUW
+    constructType: Scenario
+    offset: 5
+    before: '    And un ordine con bonifico in attesa risponde "Questo ordine non risulta ancora pagato: non è possibile richiedere un reso."'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.972Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-599GUW
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

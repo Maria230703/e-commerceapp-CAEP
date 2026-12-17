@@ -1,0 +1,131 @@
+version: 1
+document:
+  sourceFeature: return-items.feature
+  updatedAt: '2026-12-17T16:28:40.879Z'
+changes:
+  - changedAt: '2026-12-17T16:28:40.803Z'
+    author: caip-composer
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 0
+    before: document 'resi-e-recesso'
+    after: moved from 'resi-e-recesso' to 'return-items'
+  - changedAt: '2026-12-17T16:28:40.803Z'
+    author: caip-composer
+    ref: RESI-E-RCSS-9V365F
+    constructType: Scenario
+    offset: 0
+    before: document 'resi-e-recesso'
+    after: moved from 'resi-e-recesso' to 'return-items'
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(RESI-E-RCSS-72DMB3) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Passo 2: scegliere gli articoli e il motivo'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given ho trovato il mio ordine'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When guardo le righe dell''ordine'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then ogni riga mostra la quantità acquistata e, se rendibile, una casella di selezione e la quantità da 1 alla residua'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And le righe non rendibili restano visibili e disattivate con il motivo "Cornice personalizzata: non rendibile" oppure "Già reso"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And devo scegliere un motivo tra "Non corrisponde a ciò che mi aspettavo", "Difettoso o danneggiato", "Ho cambiato idea" e "Altro"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And posso scrivere una nota facoltativa di massimo 300 caratteri'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-72DMB3
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-9V365F
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(RESI-E-RCSS-9V365F) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-9V365F
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Gli errori sono collegati ai campi e annunciati'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-9V365F
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given compilo il modulo in modo sbagliato'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-9V365F
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When invio'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-9V365F
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then leggo "Seleziona almeno un articolo.", "Scegli un motivo.", "Il termine di 14 giorni per il reso è scaduto." oppure "Questo ordine non risulta ancora pagato: non è possibile richiedere un reso."'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-9V365F
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And ogni errore è collegato al suo campo con aria-describedby e annunciato con role="alert"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:40.879Z'
+    ref: RESI-E-RCSS-9V365F
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>

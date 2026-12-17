@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-state.feature
-  updatedAt: '2026-12-15T14:37:57.741Z'
+  updatedAt: '2026-12-17T16:32:19.589Z'
 changes:
   - changedAt: '2026-12-09T20:33:09.256Z'
     author: AI:anthropic/claude-sonnet-5-5
@@ -157,3 +157,24 @@ changes:
       vuole che un secondo «Aggiungi» dalla scheda porti la quantità a 2, ma i requisiti CART-STT-9SRGSD e
       CTLG-PRDC-DTL-34MZ43 dicono che il secondo tocco toglie il prodotto. Contraddizione: decidere quale vale (la
       quantità si può già portare a 2 dal carrello).
+  - changedAt: '2026-12-17T16:32:19.589Z'
+    author: caip-composer
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 0
+    before: document 'carrello'
+    after: moved from 'carrello' to 'cart-state'
+  - changedAt: '2026-12-17T16:32:19.589Z'
+    author: caip-composer
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 0
+    before: document 'carrello'
+    after: moved from 'carrello' to 'cart-state'
+  - changedAt: '2026-12-17T16:32:19.589Z'
+    author: caip-composer
+    ref: CRRL-CRNC-PRSN-BCS-030
+    constructType: Scenario
+    offset: 0
+    before: document 'carrello'
+    after: moved from 'carrello' to 'cart-state'

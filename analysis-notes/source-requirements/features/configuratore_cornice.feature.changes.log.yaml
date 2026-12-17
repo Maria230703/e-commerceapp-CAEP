@@ -1,0 +1,481 @@
+version: 1
+document:
+  sourceFeature: configuratore_cornice.feature
+  updatedAt: '2026-12-17T16:28:41.438Z'
+changes:
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-010
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRSN-CRNC-TMM-010) @functional @c4-container @wiki(entity-d4ed3df2-88bc-7f7e-6fdd-a185fc8ff39b)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-010
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Aprire il configuratore dalla pagina Scopri'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-010
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono sulla pagina Scopri'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-010
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco "Crea la tua cornice"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-010
+    constructType: Scenario
+    offset: 4
+    before: '    Then vedo la pagina "Crea la tua cornice" con l''anteprima'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-010
+    constructType: Scenario
+    offset: 5
+    before: '    And il titolo "Crea la tua cornice" compare una sola volta'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-010
+    constructType: Scenario
+    offset: 6
+    before: '    And vedo il pulsante "← Torna al catalogo"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-010
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-020
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRSN-CRNC-TMM-020) @functional @c4-container @wiki(entity-d4ed3df2-88bc-7f7e-6fdd-a185fc8ff39b)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-020
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il collegamento alla cornice appare una volta sotto Scopri'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-020
+    constructType: Scenario
+    offset: 2
+    before: '    Given il negozio ha 6 articoli'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-020
+    constructType: Scenario
+    offset: 3
+    before: '    When apro la pagina Scopri'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-020
+    constructType: Scenario
+    offset: 4
+    before: '    Then vedo una sola volta "Crea la tua cornice"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-020
+    constructType: Scenario
+    offset: 5
+    before: '    And il collegamento appare sotto il titolo "Scopri", accanto alla categoria "Cornici"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-020
+    constructType: Scenario
+    offset: 6
+    before: '    And il testo "Crea la tua cornice" si legge dentro il pulsante, chiaro sia in modalità giorno sia in modalità notte'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-020
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-030
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRSN-CRNC-TMM-030) @functional @c4-container @wiki(entity-d4ed3df2-88bc-7f7e-6fdd-a185fc8ff39b)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-030
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Selezione iniziale'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-030
+    constructType: Scenario
+    offset: 2
+    before: '    Given non ho ancora fatto nessuna scelta'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-030
+    constructType: Scenario
+    offset: 3
+    before: '    When apro il configuratore'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-030
+    constructType: Scenario
+    offset: 4
+    before: '    Then risultano scelti misura 13x18, profilo "Classico" e passe-partout "Bianco"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-030
+    constructType: Scenario
+    offset: 5
+    before: '    And la cornice ha l''aspetto Noce standard senza una scelta di finitura'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-030
+    constructType: Scenario
+    offset: 6
+    before: '    And il prezzo è 30,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-030
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRSN-CRNC-TMM-040) @functional @c4-container @wiki(entity-d4ed3df2-88bc-7f7e-6fdd-a185fc8ff39b)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario Outline: Cambiare la misura'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 2
+    before: '    Given sto configurando una cornice con profilo "Classico" e passe-partout "Bianco"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 3
+    before: '    When scelgo la misura <misura>'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 4
+    before: '    Then il prezzo è <prezzo> euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 5
+    before: '    Examples:'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 6
+    before: '    | misura | prezzo |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 7
+    before: '    | 10x15  | 26,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 8
+    before: '    | 13x18  | 30,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 9
+    before: '    | 15x20  | 35,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 10
+    before: '    | 30x30  | 50,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 11
+    before: '    | 50x70  | 90,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-040
+    constructType: Scenario
+    offset: 12
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRSN-CRNC-TMM-050) @functional @c4-container @wiki(entity-d4ed3df2-88bc-7f7e-6fdd-a185fc8ff39b)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario Outline: Cambiare il profilo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 2
+    before: '    Given sto configurando una cornice 13x18 con passe-partout "Bianco"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 3
+    before: '    When scelgo il profilo "<profilo>"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 4
+    before: '    Then il prezzo è <prezzo> euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 5
+    before: '    And l''anteprima mostra la cornice con profilo "<profilo>"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 6
+    before: '    Examples:'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 7
+    before: '    | profilo       | prezzo |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 8
+    before: '    | Classico      | 30,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 9
+    before: '    | Contemporaneo | 32,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-050
+    constructType: Scenario
+    offset: 10
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRSN-CRNC-TMM-060) @functional @c4-container @wiki(entity-d4ed3df2-88bc-7f7e-6fdd-a185fc8ff39b)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario Outline: Cambiare il passe-partout'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 2
+    before: '    Given sto configurando una cornice 13x18 con profilo "Classico"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 3
+    before: '    When scelgo il passe-partout "<passepartout>"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 4
+    before: '    Then il prezzo è <prezzo> euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 5
+    before: '    And l''anteprima mostra il passe-partout "<passepartout>"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 6
+    before: '    Examples:'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 7
+    before: '    | passepartout   | prezzo |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 8
+    before: '    | Nessuno        | 25,00  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 9
+    before: '    | Bianco         | 30,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 10
+    before: '    | Verde smeraldo | 30,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 11
+    before: '    | Rosso carminio | 30,90  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-060
+    constructType: Scenario
+    offset: 12
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-070
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRSN-CRNC-TMM-070) @functional @c4-container @wiki(entity-d4ed3df2-88bc-7f7e-6fdd-a185fc8ff39b)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-070
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Combinare più scelte'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-070
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono nel configuratore della cornice'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-070
+    constructType: Scenario
+    offset: 3
+    before: '    When scelgo la misura 50x70, il profilo "Contemporaneo" e il passe-partout "Rosso carminio"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-070
+    constructType: Scenario
+    offset: 4
+    before: '    Then il riepilogo indica "50x70 cm, Contemporaneo, passe-partout Rosso carminio"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-070
+    constructType: Scenario
+    offset: 5
+    before: '    And il prezzo è 92,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.438Z'
+    ref: PRSN-CRNC-TMM-070
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

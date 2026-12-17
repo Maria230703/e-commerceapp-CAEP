@@ -50,12 +50,6 @@ Feature: Preferiti e carrello collegati
     Then il pulsante dice "Già nei preferiti" ed è disattivato
     And "Rimuovi" resta com'è
 
-  @id(PRFR-E-CRRL-4JQ6CN) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
-  Scenario: Le cornici personalizzate non si salvano nei preferiti
-    Given nel carrello c'è una cornice personalizzata
-    When guardo la sua riga
-    Then non c'è il pulsante "Salva nei preferiti"
-
   @id(PRFR-E-CRRL-62BSED) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
   Scenario: Cuore e Salva nei preferiti condividono lo stato e sono annunciati
     Given sono su una pagina qualsiasi

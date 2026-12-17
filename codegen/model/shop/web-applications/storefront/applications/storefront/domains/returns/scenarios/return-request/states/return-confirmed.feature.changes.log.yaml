@@ -1,0 +1,75 @@
+version: 1
+document:
+  sourceFeature: return-confirmed.feature
+  updatedAt: '2026-12-17T16:28:41.040Z'
+changes:
+  - changedAt: '2026-12-17T16:28:40.972Z'
+    author: caip-composer
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 0
+    before: document 'resi-e-recesso'
+    after: moved from 'resi-e-recesso' to 'return-confirmed'
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(RESI-E-RCSS-847Q83) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Passo 4: conferma con il codice del reso'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given il server ha accettato il reso'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When vedo la conferma'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then leggo il codice del reso generato dal server nel formato RES-AAAAMMGG-NNN e lo stato "Richiesto"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And leggo le istruzioni simulate "Imballa gli articoli, applica l''etichetta e consegna il pacco"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And leggo "Nel prototipo non viene inviata nessuna email: conserva il codice"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And trovo il pulsante "Torna al catalogo"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.040Z'
+    ref: RESI-E-RCSS-847Q83
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>

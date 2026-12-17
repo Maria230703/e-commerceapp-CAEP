@@ -1,0 +1,46 @@
+version: 1
+document:
+  sourceFeature: ordini-e-resi.feature
+  generatedAt: '2026-12-17T16:32:20.963Z'
+  copilotSessionId: 3d6489e75b49ed9e4567f40b4f68d41e
+feature:
+  id: 60b918fa-024e-45ac-83fa-61cba01d5bb6
+  createdAt: '2026-12-17T16:28:40.755Z'
+  updatedAt: '2026-12-17T16:28:40.755Z'
+  title: Ordini e resi nel server
+  description:
+    - As a negozio
+    - I want registrare i resi sugli ordini e ripetere sul server tutte le verifiche
+    - So that che il reso sia corretto anche se il browser viene aggirato
+  tags:
+    - c4-id:50faddec-e1ab-6f69-4ca9-df027e199ed9
+  scenarios:
+    - id: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+      title: Il server trova l'ordine con numero ed email
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: esiste un ordine con numero ed email
+        - keyword: When
+          text: il server riceve la ricerca in una richiesta POST
+        - keyword: Then
+          text: confronta l'email senza distinguere maiuscole e spazi
+        - keyword: And
+          text: se numero o email non corrispondono risponde sempre con lo stesso errore generico
+        - keyword: And
+          text: non restituisce l'indirizzo di spedizione né altri dati personali

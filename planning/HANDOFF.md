@@ -38,7 +38,8 @@ gh auth refresh -s project
 gh project list --owner Maria230703
 ```
 
-Annota il numero del Project qui: `PROJECT_NUMBER = ______`.
+Annota il numero del Project qui: `PROJECT_NUMBER = 1`
+`PROJECT_ID = PVT_kwHOFIi_sM4BwOSt` (id GraphQL del Project, fornito da Maria il 2026-12-17).
 
 ## Regole del repository (da `.claude/CLAUDE.md`)
 

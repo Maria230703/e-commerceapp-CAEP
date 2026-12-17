@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-request.feature
-  updatedAt: '2026-12-15T18:51:02.553Z'
+  updatedAt: '2026-12-17T16:28:41.053Z'
 changes:
   - changedAt: '2026-12-10T17:08:17.329Z'
     ref: RTRN-RTRN-RQST-5RU7EQ
@@ -267,3 +267,10 @@ changes:
     before: '  @id(RTRN-RTRN-RQST-6UE26V) @functional @c4-component @traces(LNGG-STT-8DN3DY)'
     after: '  @id(RTRN-RTRN-RQST-6UE26V) @functional @c4-component @traces(LNGG-STT-8DN3DY) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.053Z'
+    author: caip-composer
+    ref: RESI-E-RCSS-4JZN3W
+    constructType: Scenario
+    offset: 0
+    before: document 'resi-e-recesso'
+    after: moved from 'resi-e-recesso' to 'return-request'

@@ -1,0 +1,222 @@
+version: 1
+document:
+  sourceFeature: carrello.feature
+  updatedAt: '2026-12-17T16:32:19.870Z'
+changes:
+  - changedAt: '2026-12-17T16:28:41.565Z'
+    ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CRRL-7NPEW3) @functional @c4-container @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.565Z'
+    ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il pulsante della cornice dice "Aggiungi al carrello" e poi "Aggiunto al carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.565Z'
+    ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 2
+    before: '    Given sto configurando una cornice nella pagina "Crea la tua cornice"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.565Z'
+    ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo il pulsante sotto l''anteprima'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.565Z'
+    ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 4
+    before: '    Then il pulsante mostra "Aggiungi al carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.565Z'
+    ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 5
+    before: '    And dopo averlo toccato mostra "Aggiunto al carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.565Z'
+    ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 6
+    before: '    And il testo per intero si legge dentro il pulsante, anche tradotto in inglese e spagnolo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.565Z'
+    ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CRRL-CRNC-PRSN-BCS-010) @functional @c4-container @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Aggiungere una cornice personalizzata'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 2
+    before: '    Given il carrello è vuoto'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 3
+    before: '    And sto configurando una cornice 13x18 con profilo "Classico" e passe-partout "Bianco"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 4
+    before: '    When tocco "Aggiungi al carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 5
+    before: '    Then il carrello contiene "Cornice su misura" a 30,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 6
+    before: '    And la riga riporta "13x18 cm, Classico, passe-partout Bianco"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-010
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CRRL-CRNC-PRSN-BCS-020) @functional @c4-container @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Cornice personalizzata con foto'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 2
+    before: '    Given sto configurando una cornice 13x18 con profilo "Classico" e passe-partout "Bianco"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 3
+    before: '    And ho caricato il file "mare.jpg"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 4
+    before: '    When tocco "Aggiungi al carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 5
+    before: '    Then la riga della cornice riporta "Stampa foto su carta fotografica: omaggio"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 6
+    before: '    And il prezzo della riga è 30,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-020
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-030
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CRRL-CRNC-PRSN-BCS-030) @functional @c4-container @wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-030
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Cornici con scelte diverse sono righe separate'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-030
+    constructType: Scenario
+    offset: 2
+    before: '    Given nel carrello c''è una cornice 13x18 "Classico", passe-partout "Bianco"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-030
+    constructType: Scenario
+    offset: 3
+    before: '    When aggiungo una cornice 13x18 "Contemporaneo", passe-partout "Bianco"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-030
+    constructType: Scenario
+    offset: 4
+    before: '    Then il carrello ha due righe di cornice'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-030
+    constructType: Scenario
+    offset: 5
+    before: '    And il subtotale è 63,80 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:19.870Z'
+    ref: CRRL-CRNC-PRSN-BCS-030
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

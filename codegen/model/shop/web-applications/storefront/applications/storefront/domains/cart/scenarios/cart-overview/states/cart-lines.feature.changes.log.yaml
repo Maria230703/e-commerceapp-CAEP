@@ -1,0 +1,704 @@
+version: 1
+document:
+  sourceFeature: cart-lines.feature
+  updatedAt: '2026-12-17T16:32:20.328Z'
+changes:
+  - changedAt: '2026-12-09T18:33:57.522Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-5FS6DD) @functional @c4-component'
+    after: '  @id(CART-OVRV-5FS6DD) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.580Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-63W3MV) @functional @c4-component'
+    after: '  @id(CART-OVRV-63W3MV) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T18:33:57.599Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-8EA7NN) @functional @c4-component'
+    after: '  @id(CART-OVRV-8EA7NN) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-09T20:33:09.896Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:33:09.921Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-09T20:33:09.949Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: >-
+      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
+      ended without an outcome
+  - changedAt: '2026-12-10T09:08:48.541Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:48.656Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-10T09:08:48.765Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-15T19:06:34.977Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-15T19:06:35.235Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-15T19:06:35.356Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-15T19:06:35.546Z'
+    author: AI:anthropic/claude-sonnet-5-5
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-17T15:32:56.903Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-6R5RKH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    after: '  @id(CART-OVRV-6R5RKH) @functional @c4-component'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:56.903Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    after: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:56.903Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    after: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:56.945Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-6R5RKH) @functional @c4-component'
+    after: '  @id(CART-OVRV-6R5RKH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:56.983Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component'
+    after: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:57.017Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component'
+    after: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T16:32:19.877Z'
+    author: caip-composer
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 0
+    before: document 'cart-overview'
+    after: moved from 'cart-overview' to 'cart-lines'
+  - changedAt: '2026-12-17T16:32:19.877Z'
+    author: caip-composer
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 0
+    before: document 'cart-overview'
+    after: moved from 'cart-overview' to 'cart-lines'
+  - changedAt: '2026-12-17T16:32:19.877Z'
+    author: caip-composer
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 0
+    before: document 'cart-overview'
+    after: moved from 'cart-overview' to 'cart-lines'
+  - changedAt: '2026-12-17T16:32:19.877Z'
+    author: caip-composer
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 0
+    before: document 'cart-overview'
+    after: moved from 'cart-overview' to 'cart-lines'
+  - changedAt: '2026-12-17T16:32:19.877Z'
+    author: caip-composer
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 0
+    before: document 'cart-overview'
+    after: moved from 'cart-overview' to 'cart-lines'
+  - changedAt: '2026-12-17T16:32:19.877Z'
+    author: caip-composer
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 0
+    before: document 'cart-overview'
+    after: moved from 'cart-overview' to 'cart-lines'
+  - changedAt: '2026-12-17T16:32:19.877Z'
+    author: caip-composer
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 0
+    before: document 'cart-overview'
+    after: moved from 'cart-overview' to 'cart-lines'
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: feature:cart-page-lines
+    constructType: Feature
+    offset: 3
+    before: null
+    after: '  # Each catalogue product line shows the first photo of the product as a 72x72 px rounded thumbnail left of the name, with the product name as alt text.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: feature:cart-page-lines
+    constructType: Feature
+    offset: 4
+    before: null
+    after: '  # Ogni riga con un prodotto del catalogo ha la sua foto principale piccola, a sinistra del nome.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CART-OVRV-5GDXUH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Product line shows the main photo of the product'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the cart holds 1 "Vaso Duna"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I open the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the line "Vaso Duna" shows the first photo of the product, left of the name'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the photo is a square of 72 by 72 px with rounded corners of 8 px and the image covers it without distortion'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the alternative text of the photo is "Vaso Duna", so the name is announced once in the line'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # A "Cornice su misura" line shows the small copy of the uploaded photo, or a neutral cream square with no text and an empty alt when none was uploaded.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5GDXUH
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # La cornice su misura mostra la foto caricata; senza foto, un quadrato color panna neutro.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CART-OVRV-6R5RKH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Custom frame line shows the customer''s photo'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the cart holds a "Cornice su misura" line'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I open the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the line shows the small copy of the photo I uploaded, left of the name'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    But when no photo was uploaded the line shows a neutral cream square with no text'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And that square is decorative, with an empty alternative text'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # If a line''s picture is missing or fails to load, the line shows the same neutral cream square and stays fully usable.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # Se la foto manca o non si carica: quadrato panna e la riga funziona come sempre.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: A missing or broken picture falls back to a neutral square'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the cart holds a line whose picture is missing or fails to load'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I open the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the line shows a neutral cream square with no text in place of the picture'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And I can still change the quantity, save it to the favourites and remove the line'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # Below 600 px the picture stays beside the name and the line buttons stay inside the card.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Sotto i 600px la foto resta accanto al nome e i pulsanti non escono dalla scheda.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: On narrow screens the picture stays beside the name'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the cart holds 1 "Vaso Duna" and the screen is narrower than 600 px'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I open the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the photo stays beside the name of the line'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And no button of the line is pushed outside the card'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # "Salva nei preferiti" moves the line out of the cart into the favourites and offers "Annulla" for 5 seconds; header counts update at once.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Salvo nei preferiti: la riga lascia il carrello, 5 secondi per annullare.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CART-OVRV-5FS6DD) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Save a cart line to the favourites'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the cart holds "Vaso Duna" twice and it is not a favourite'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I tap "Salva nei preferiti" on its line'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the line disappears from the cart and "Vaso Duna" is a favourite'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And for 5 seconds "Spostato nei preferiti" appears with the button "Annulla"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the header counts update immediately'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Tapping "Annulla" within 5 seconds restores the line with its quantity.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-5FS6DD
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # Annulla entro 5 secondi: la riga torna con la sua quantità.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CART-OVRV-63W3MV) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Undo the move to favourites'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I just moved the line "Vaso Duna" with quantity 2 to the favourites'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When within 5 seconds I tap "Annulla"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the line "Vaso Duna" is back in the cart with quantity 2'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And "Vaso Duna" is no longer a favourite added by that action'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # The line button reads "Già nei preferiti" and is disabled; "Rimuovi" is unchanged.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-63W3MV
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Se è già nei preferiti il pulsante è spento.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CART-OVRV-8EA7NN) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: A product already among the favourites'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given the cart holds "Vaso Duna" and it is already a favourite'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I look at its line'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then the button reads "Già nei preferiti" and is disabled'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And "Rimuovi" stays as it is'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.056Z'
+    ref: CART-OVRV-8EA7NN
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.075Z'
+    author: caip-composer
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 0
+    before: document 'preferiti-e-carrello'
+    after: moved from 'preferiti-e-carrello' to 'cart-lines'
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(PRFR-E-CRRL-4JQ6CN) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: Le cornici personalizzate non si salvano nei preferiti'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given nel carrello c''è una cornice personalizzata'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When guardo la sua riga'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then non c''è il pulsante "Salva nei preferiti"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>

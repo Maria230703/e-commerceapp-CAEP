@@ -1,0 +1,24 @@
+version: 1
+document:
+  sourceFeature: foto_cornice.feature
+  generatedAt: '2026-12-17T16:28:41.660Z'
+  copilotSessionId: cfec936fcbb5a8871c2c9268cc35979e
+feature:
+  id: a7105bd6-ef68-4bb7-bbf0-9aa494b4e132
+  createdAt: '2026-12-17T16:28:40.777Z'
+  updatedAt: '2026-12-17T16:28:40.777Z'
+  title: Stampa della propria foto
+  description:
+    - As a cliente del negozio
+    - I want caricare la mia foto e riceverla stampata nella cornice
+    - So that avere un ricordo mio senza costi di stampa
+  tags:
+    - c4-id:dc487e23-0a3f-05ad-a17e-92db88a7daab
+  background:
+    comments:
+      - Per ora la stampa è disponibile solo su carta fotografica
+      - 'La stampa è un servizio in omaggio: non modifica il prezzo'
+    steps:
+      - keyword: Given
+        text: sto configurando una cornice 13x18 con profilo "Classico" e passe-partout "Bianco"
+  scenarios: []

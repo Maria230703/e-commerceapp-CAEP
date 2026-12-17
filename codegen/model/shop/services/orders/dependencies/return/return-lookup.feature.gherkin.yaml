@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-lookup.feature
-  generatedAt: '2026-12-15T18:51:02.247Z'
+  generatedAt: '2026-12-17T16:32:20.814Z'
   copilotSessionId: cf1cf37e692f5eb2e0cd5b0ce624a80e
 feature:
   id: accaeb8c-38d3-4169-bfc0-8c6f75ccebf6
@@ -187,3 +187,231 @@ feature:
           text: the answer is a server error with a short generic message
         - keyword: And
           text: it holds no stack trace, file path or order data
+    - id: SRVR-NGZ-ORDN-E-RESI-6QV4E2
+      title: Il termine di 14 giorni dalla data dell'ordine
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: la data corrente è passata come parametro alla verifica
+        - keyword: When
+          text: controllo un ordine confermato
+        - keyword: Then
+          text: il reso è possibile fino a 14 giorni dalla data dell'ordine, estremi compresi
+        - keyword: And
+          text: dopo 14 giorni il server risponde "Il termine di 14 giorni per il reso è scaduto."
+    - id: SRVR-NGZ-ORDN-E-RESI-968VR3
+      title: Righe rendibili e non rendibili
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: un ordine con articoli del catalogo e una cornice personalizzata
+        - keyword: When
+          text: il server valuta le righe
+        - keyword: Then
+          text: gli articoli del catalogo sono rendibili fino alla quantità residua
+        - keyword: And
+          text: la cornice personalizzata non è rendibile
+        - keyword: And
+          text: una riga già resa per intero risulta "Già reso"
+    - id: SRVR-NGZ-ORDN-E-RESI-9Y7VH8
+      title: Quantità residua
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: una riga acquistata in 3 pezzi di cui 2 già inclusi in un reso
+        - keyword: When
+          text: chiedo il reso di 2 pezzi
+        - keyword: Then
+          text: il server rifiuta la richiesta oltre la quantità residua di 1
+    - id: SRVR-NGZ-ORDN-E-RESI-8KEDKK
+      title: Rimborso stimato in centesimi
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: un ordine con sconto coupon e spedizione pagata
+        - keyword: When
+          text: calcolo il rimborso di alcune righe
+        - keyword: Then
+          text: >-
+            è la somma dei prezzi pagati per gli articoli resi, al netto della quota di sconto in proporzione al loro
+            valore
+        - keyword: And
+          text: la spedizione si rimborsa solo se tutte le righe dell'ordine vengono rese
+        - keyword: And
+          text: il calcolo è in centesimi
+    - id: SRVR-NGZ-ORDN-E-RESI-3GB9Q7
+      title: Stato dell'ordine dopo il reso
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: un ordine con righe rendibili
+        - keyword: When
+          text: il reso richiede per intero tutte le righe rendibili
+        - keyword: Then
+          text: lo stato dell'ordine diventa "Reso richiesto"
+        - keyword: And
+          text: se resta qualcosa da rendere lo stato diventa "Reso parziale richiesto"
+        - keyword: And
+          text: gli altri stati restano com'erano
+    - id: SRVR-NGZ-ORDN-E-RESI-9JB59N
+      title: Codice del reso
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: il server accetta un reso
+        - keyword: When
+          text: genera il codice
+        - keyword: Then
+          text: ha il formato RES-AAAAMMGG-NNN, con la data del giorno e un numero progressivo di tre cifre
+        - keyword: And
+          text: lo stato del reso è "Richiesto"
+    - id: SRVR-NGZ-ORDN-E-RESI-2XU4Y9
+      title: Il reso viene salvato nell'ordine, senza dati personali in più
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: il server accetta un reso
+        - keyword: When
+          text: salva
+        - keyword: Then
+          text: >-
+            nel file degli ordini l'ordine contiene l'elenco dei resi con codice, data, righe e quantità, motivo, nota,
+            rimborso stimato e stato
+        - keyword: And
+          text: non vengono aggiunti dati personali rispetto a quelli già presenti
+    - id: SRVR-NGZ-ORDN-E-RESI-599GUW
+      title: Le verifiche si ripetono lato server
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-17T16:28:40.755Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: una richiesta di reso che aggira il browser
+        - keyword: When
+          text: arriva al server
+        - keyword: Then
+          text: >-
+            il server verifica termine, idoneità delle righe, quantità, motivo, nota di massimo 300 caratteri e stato di
+            pagamento
+        - keyword: And
+          text: >-
+            un ordine con bonifico in attesa risponde "Questo ordine non risulta ancora pagato: non è possibile
+            richiedere un reso."

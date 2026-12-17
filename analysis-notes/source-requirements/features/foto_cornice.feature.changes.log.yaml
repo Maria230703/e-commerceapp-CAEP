@@ -1,0 +1,495 @@
+version: 1
+document:
+  sourceFeature: foto_cornice.feature
+  updatedAt: '2026-12-17T16:28:41.678Z'
+changes:
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-010
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-010) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-010
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Anteprima prima del caricamento'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-010
+    constructType: Scenario
+    offset: 2
+    before: '    When guardo l''anteprima'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-010
+    constructType: Scenario
+    offset: 3
+    before: '    Then l''anteprima mostra il segnaposto "La tua foto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-010
+    constructType: Scenario
+    offset: 4
+    before: '    And vedo il pulsante "Carica la tua foto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-010
+    constructType: Scenario
+    offset: 5
+    before: '    And vedo la frase "Stampa su carta fotografica inclusa nel prezzo"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-010
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-020) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario Outline: Caricare una foto valida'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 2
+    before: '    When carico il file "<file>"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 3
+    before: '    Then l''anteprima mostra la mia foto dentro la cornice'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 4
+    before: '    And il segnaposto "La tua foto" non è più visibile'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 5
+    before: '    And vedo il nome del file "<file>"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 6
+    before: '    Examples:'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 7
+    before: '    | file      |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 8
+    before: '    | mare.jpg  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 9
+    before: '    | mare.png  |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 10
+    before: '    | mare.webp |'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 11
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-030
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-030) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-030
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: File di formato non accettato'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-030
+    constructType: Scenario
+    offset: 2
+    before: '    When carico il file "documento.pdf"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-030
+    constructType: Scenario
+    offset: 3
+    before: '    Then vedo il messaggio "Formato non supportato. Carica un''immagine JPG, PNG o WebP."'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-030
+    constructType: Scenario
+    offset: 4
+    before: '    And l''anteprima mostra ancora il segnaposto "La tua foto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-030
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-040
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-040) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-040
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Foto troppo pesante'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-040
+    constructType: Scenario
+    offset: 2
+    before: '    When carico il file "panorama.jpg" da 12 MB'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-040
+    constructType: Scenario
+    offset: 3
+    before: '    Then vedo il messaggio "La foto supera i 10 MB. Scegline una più leggera."'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-040
+    constructType: Scenario
+    offset: 4
+    before: '    And l''anteprima mostra ancora il segnaposto "La tua foto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-040
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-050
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-050) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-050
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: La stampa è un omaggio e non cambia il prezzo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-050
+    constructType: Scenario
+    offset: 2
+    before: '    When carico il file "mare.jpg"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-050
+    constructType: Scenario
+    offset: 3
+    before: '    Then il riepilogo mostra "Stampa foto su carta fotografica: omaggio"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-050
+    constructType: Scenario
+    offset: 4
+    before: '    And il prezzo è 30,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-050
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-060
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-060) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-060
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: La carta fotografica è l''unico tipo di stampa'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-060
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho caricato il file "mare.jpg"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-060
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo il tipo di stampa'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-060
+    constructType: Scenario
+    offset: 4
+    before: '    Then vedo "Carta fotografica" come tipo di stampa'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-060
+    constructType: Scenario
+    offset: 5
+    before: '    And non vedo nessuna scelta del tipo di carta'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-060
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-070
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-070) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-070
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Senza foto non c''è la stampa'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-070
+    constructType: Scenario
+    offset: 2
+    before: '    When guardo il riepilogo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-070
+    constructType: Scenario
+    offset: 3
+    before: '    Then il riepilogo non mostra la voce di stampa'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-070
+    constructType: Scenario
+    offset: 4
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-080
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-080) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-080
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: La foto resta cambiando le scelte'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-080
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho caricato il file "mare.jpg"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-080
+    constructType: Scenario
+    offset: 3
+    before: '    When scelgo il profilo "Contemporaneo" e il passe-partout "Rosso carminio"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-080
+    constructType: Scenario
+    offset: 4
+    before: '    Then l''anteprima mostra ancora la mia foto, con il nuovo profilo e il nuovo passe-partout'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-080
+    constructType: Scenario
+    offset: 5
+    before: '    And il prezzo è 32,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-080
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-090
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-090) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-090
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Sostituire la foto'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-090
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho caricato il file "mare.jpg"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-090
+    constructType: Scenario
+    offset: 3
+    before: '    When carico il file "montagna.jpg"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-090
+    constructType: Scenario
+    offset: 4
+    before: '    Then l''anteprima mostra la nuova foto'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-090
+    constructType: Scenario
+    offset: 5
+    before: '    And vedo il nome del file "montagna.jpg"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-090
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-100
+    constructType: Scenario
+    offset: 0
+    before: '  @id(STMP-DLL-PRPR-FOTO-JUL-100) @functional @c4-container @wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-100
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Togliere la foto'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-100
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho caricato il file "mare.jpg"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-100
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco "Rimuovi foto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-100
+    constructType: Scenario
+    offset: 4
+    before: '    Then l''anteprima mostra di nuovo il segnaposto "La tua foto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-100
+    constructType: Scenario
+    offset: 5
+    before: '    And il riepilogo non mostra la voce di stampa'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:28:41.678Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-100
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

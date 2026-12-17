@@ -36,12 +36,6 @@ Feature: Resi e recesso (simulati)
     When guardo sotto il prezzo
     Then leggo "Reso gratuito entro 14 giorni" con il collegamento alla pagina "Resi e recesso"
 
-  @id(RESI-E-RCSS-8WN4V9) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
-  Scenario: Le cornici personalizzate sono segnalate come non rendibili
-    Given sono nel configuratore della cornice o ho una cornice personalizzata nel carrello
-    When guardo la pagina
-    Then leggo "Le cornici personalizzate non sono rendibili"
-
   @id(RESI-E-RCSS-2EQ783) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
   Scenario: La pagina Richiedi un reso ha un solo titolo ed è raggiungibile da più punti
     Given sono nel sito
@@ -58,42 +52,3 @@ Feature: Resi e recesso (simulati)
     And l'email vale anche se scritta in maiuscolo o con spazi attorno
     And se non c'è corrispondenza leggo "Non troviamo un ordine con questi dati." senza sapere quale dei due è sbagliato
     And dopo la ricerca leggo "Ordine N° … · Stato: …" con lo stato aggiornato
-
-  @id(RESI-E-RCSS-72DMB3) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
-  Scenario: Passo 2: scegliere gli articoli e il motivo
-    Given ho trovato il mio ordine
-    When guardo le righe dell'ordine
-    Then ogni riga mostra la quantità acquistata e, se rendibile, una casella di selezione e la quantità da 1 alla residua
-    And le righe non rendibili restano visibili e disattivate con il motivo "Cornice personalizzata: non rendibile" oppure "Già reso"
-    And devo scegliere un motivo tra "Non corrisponde a ciò che mi aspettavo", "Difettoso o danneggiato", "Ho cambiato idea" e "Altro"
-    And posso scrivere una nota facoltativa di massimo 300 caratteri
-
-  @id(RESI-E-RCSS-55KASH) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
-  Scenario: Passo 3: riepilogo e conferma del reso
-    Given ho scelto articoli, quantità e motivo
-    When guardo il riepilogo
-    Then vedo articoli e quantità, il rimborso stimato con due decimali e la virgola, "Spedizione di reso: gratuita (etichetta simulata)" e l'avviso del prototipo
-    And toccando "Conferma reso" il pulsante diventa "Invio in corso…" e si disattiva finché il server risponde
-
-  @id(RESI-E-RCSS-847Q83) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
-  Scenario: Passo 4: conferma con il codice del reso
-    Given il server ha accettato il reso
-    When vedo la conferma
-    Then leggo il codice del reso generato dal server nel formato RES-AAAAMMGG-NNN e lo stato "Richiesto"
-    And leggo le istruzioni simulate "Imballa gli articoli, applica l'etichetta e consegna il pacco"
-    And leggo "Nel prototipo non viene inviata nessuna email: conserva il codice"
-    And trovo il pulsante "Torna al catalogo"
-
-  @id(RESI-E-RCSS-9V365F) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
-  Scenario: Gli errori sono collegati ai campi e annunciati
-    Given compilo il modulo in modo sbagliato
-    When invio
-    Then leggo "Seleziona almeno un articolo.", "Scegli un motivo.", "Il termine di 14 giorni per il reso è scaduto." oppure "Questo ordine non risulta ancora pagato: non è possibile richiedere un reso."
-    And ogni errore è collegato al suo campo con aria-describedby e annunciato con role="alert"
-
-  @id(RESI-E-RCSS-4JZN3W) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
-  Scenario: L'indicatore dei passi dice a che punto sono e il focus segue
-    Given sono nel modulo di reso
-    When cambio passo
-    Then l'indicatore mostra il passo corrente in grassetto con aria-current="step"
-    And il focus va al titolo del nuovo passo

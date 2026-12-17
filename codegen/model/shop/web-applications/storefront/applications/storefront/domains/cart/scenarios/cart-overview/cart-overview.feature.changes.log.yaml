@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-overview.feature
-  updatedAt: '2026-12-17T15:32:57.017Z'
+  updatedAt: '2026-12-17T16:32:19.877Z'
 changes:
   - changedAt: '2026-12-03T15:18:13.481Z'
     ref: CART-OVRV-4KMT42
@@ -86,27 +86,6 @@ changes:
     offset: 0
     before: '  @id(CART-OVRV-2XKDDH) @non-functional @c4-component'
     after: '  @id(CART-OVRV-2XKDDH) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:33:57.522Z'
-    ref: CART-OVRV-5FS6DD
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-5FS6DD) @functional @c4-component'
-    after: '  @id(CART-OVRV-5FS6DD) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:33:57.580Z'
-    ref: CART-OVRV-63W3MV
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-63W3MV) @functional @c4-component'
-    after: '  @id(CART-OVRV-63W3MV) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    author: Maria230703 <maria.morgese.03@gmail.com>
-  - changedAt: '2026-12-09T18:33:57.599Z'
-    ref: CART-OVRV-8EA7NN
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-8EA7NN) @functional @c4-component'
-    after: '  @id(CART-OVRV-8EA7NN) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
     author: Maria230703 <maria.morgese.03@gmail.com>
   - changedAt: '2026-12-09T20:33:09.254Z'
     author: AI:anthropic/claude-sonnet-5-5
@@ -198,33 +177,6 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
       ended without an outcome
-  - changedAt: '2026-12-09T20:33:09.896Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-5FS6DD
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: >-
-      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
-      ended without an outcome
-  - changedAt: '2026-12-09T20:33:09.921Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-63W3MV
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: >-
-      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
-      ended without an outcome
-  - changedAt: '2026-12-09T20:33:09.949Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-8EA7NN
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: >-
-      AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 1 · error: <unfinished> the turn
-      ended without an outcome
   - changedAt: '2026-12-10T09:08:47.953Z'
     author: AI:anthropic/claude-sonnet-5-5
     ref: CART-OVRV-4MHMRA
@@ -249,27 +201,6 @@ changes:
   - changedAt: '2026-12-10T09:08:48.410Z'
     author: AI:anthropic/claude-sonnet-5-5
     ref: CART-OVRV-2XKDDH
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
-  - changedAt: '2026-12-10T09:08:48.541Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-5FS6DD
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
-  - changedAt: '2026-12-10T09:08:48.656Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-63W3MV
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
-  - changedAt: '2026-12-10T09:08:48.765Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-8EA7NN
     constructType: Scenario
     offset: 0
     before: null
@@ -342,73 +273,3 @@ changes:
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 3 · error: <blocked> Visto dal
       vivo (sulla pagina Scopri nessun riepilogo del carrello, il pulsante Carrello resta nell'intestazione), ma nessun
       test lo cita: serve un test di componente per le pagine di stato.
-  - changedAt: '2026-12-15T19:06:34.977Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-5GDXUH
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
-  - changedAt: '2026-12-15T19:06:35.235Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-6R5RKH
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
-  - changedAt: '2026-12-15T19:06:35.356Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-5WGTZG
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
-  - changedAt: '2026-12-15T19:06:35.546Z'
-    author: AI:anthropic/claude-sonnet-5-5
-    ref: CART-OVRV-4MC5XY
-    constructType: Scenario
-    offset: 0
-    before: null
-    after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
-  - changedAt: '2026-12-17T15:32:56.903Z'
-    ref: CART-OVRV-6R5RKH
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-6R5RKH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    after: '  @id(CART-OVRV-6R5RKH) @functional @c4-component'
-    author: Gianluca Maggio <gmaggio@codearchitects.com>
-  - changedAt: '2026-12-17T15:32:56.903Z'
-    ref: CART-OVRV-5WGTZG
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    after: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component'
-    author: Gianluca Maggio <gmaggio@codearchitects.com>
-  - changedAt: '2026-12-17T15:32:56.903Z'
-    ref: CART-OVRV-4MC5XY
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    after: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component'
-    author: Gianluca Maggio <gmaggio@codearchitects.com>
-  - changedAt: '2026-12-17T15:32:56.945Z'
-    ref: CART-OVRV-6R5RKH
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-6R5RKH) @functional @c4-component'
-    after: '  @id(CART-OVRV-6R5RKH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    author: Gianluca Maggio <gmaggio@codearchitects.com>
-  - changedAt: '2026-12-17T15:32:56.983Z'
-    ref: CART-OVRV-5WGTZG
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component'
-    after: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    author: Gianluca Maggio <gmaggio@codearchitects.com>
-  - changedAt: '2026-12-17T15:32:57.017Z'
-    ref: CART-OVRV-4MC5XY
-    constructType: Scenario
-    offset: 0
-    before: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component'
-    after: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
-    author: Gianluca Maggio <gmaggio@codearchitects.com>

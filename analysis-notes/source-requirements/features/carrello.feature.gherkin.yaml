@@ -1,0 +1,441 @@
+version: 1
+document:
+  sourceFeature: carrello.feature
+  generatedAt: '2026-12-17T16:32:19.832Z'
+  copilotSessionId: 1a7e30a006c29a489655e53f767471db
+feature:
+  id: e012c130-379f-4c14-9a75-c9dba7b1bd98
+  createdAt: '2026-12-17T16:28:40.790Z'
+  updatedAt: '2026-12-17T16:28:40.790Z'
+  title: Carrello
+  description:
+    - As a cliente del negozio
+    - I want raccogliere gli articoli che voglio comprare e vedere il totale
+    - So that decidere cosa acquistare
+  tags:
+    - c4-id:32be3296-6b21-5964-8815-ef0bf817c0ab
+  scenarios:
+    - id: CRRL-RGH-E-QNTT-KWT-010
+      title: Carrello vuoto
+      comments:
+        - Spedizione 4,90 euro, gratuita da 79,00 euro di subtotale
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: non ho aggiunto nulla
+        - keyword: When
+          text: apro il carrello
+        - keyword: Then
+          text: vedo il messaggio "Il carrello è vuoto"
+        - keyword: And
+          text: non vedo il pulsante "Vai al pagamento"
+    - id: CRRL-RGH-E-QNTT-KWT-020
+      title: Il riepilogo non appare nella pagina Scopri
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono sulla pagina Scopri
+        - keyword: When
+          text: non ho ancora toccato il pulsante Carrello
+        - keyword: Then
+          text: non vedo il riepilogo del carrello
+        - keyword: And
+          text: il pulsante Carrello resta visibile nell'intestazione
+    - id: CRRL-RGH-E-QNTT-KWT-030
+      title: Aprire il carrello dal pulsante
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono sulla pagina Scopri
+        - keyword: When
+          text: tocco il pulsante Carrello
+        - keyword: Then
+          text: si apre la pagina del carrello
+        - keyword: And
+          text: posso vedere il riepilogo e il totale
+        - keyword: And
+          text: vedo il pulsante "← Torna al catalogo"
+    - id: CRRL-RGH-E-QNTT-KWT-040
+      title: Aggiungere un articolo dalla scheda
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: il carrello è vuoto
+        - keyword: And
+          text: sto guardando la scheda di "Vaso Duna"
+        - keyword: When
+          text: tocco "Aggiungi"
+        - keyword: Then
+          text: il carrello contiene 1 articolo "Vaso Duna" a 34,00 euro
+        - keyword: And
+          text: l'icona del carrello mostra 1
+    - id: CRRL-RGH-E-QNTT-KWT-050
+      title: Aggiungere due volte lo stesso articolo
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è 1 articolo "Vaso Duna"
+        - keyword: When
+          text: aggiungo di nuovo "Vaso Duna" dalla sua scheda
+        - keyword: Then
+          text: il carrello ha una sola riga "Vaso Duna" con quantità 2
+        - keyword: And
+          text: l'icona del carrello mostra 2
+    - id: CRRL-RGH-E-QNTT-KWT-060
+      title: Aumentare la quantità
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è 1 articolo "Vaso Duna"
+        - keyword: When
+          text: aumento la quantità di "Vaso Duna" a 3
+        - keyword: Then
+          text: la riga "Vaso Duna" mostra 102,00 euro
+    - id: CRRL-RGH-E-QNTT-KWT-070
+      title: Togliere un articolo diminuendo la quantità
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è 1 articolo "Vaso Duna"
+        - keyword: When
+          text: diminuisco la quantità di "Vaso Duna"
+        - keyword: Then
+          text: '"Vaso Duna" non è più nel carrello'
+        - keyword: And
+          text: vedo il messaggio "Il carrello è vuoto"
+    - id: CRRL-RGH-E-QNTT-KWT-080
+      title: I pulsanti quantità sono ordinati in verticale
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è 1 articolo "Vaso Duna"
+        - keyword: When
+          text: apro il carrello
+        - keyword: Then
+          text: il pulsante "+" appare sopra il pulsante "-"
+    - id: SPDZ-STP-010
+      title: Costo della spedizione
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-container
+        - c4-primary(94d6dcb5-3ead-b352-1700-b2185272c021)
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: il subtotale del carrello è <subtotale> euro
+        - keyword: When
+          text: guardo il riepilogo del carrello
+        - keyword: Then
+          text: la spedizione costa <spedizione> euro
+        - keyword: And
+          text: il totale è <totale> euro
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| subtotale | spedizione | totale |'
+        - keyword: __raw__
+          text: '| 34,00     | 4,90       | 38,90  |'
+        - keyword: __raw__
+          text: '| 78,90     | 4,90       | 83,80  |'
+        - keyword: __raw__
+          text: '| 79,00     | 0,00       | 79,00  |'
+        - keyword: __raw__
+          text: '| 123,00    | 0,00       | 123,00 |'
+    - id: SPDZ-STP-020
+      title: Barra della spedizione gratuita
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - c4-primary(94d6dcb5-3ead-b352-1700-b2185272c021)
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è 1 articolo "Vaso Duna"
+        - keyword: When
+          text: guardo il riepilogo del carrello
+        - keyword: Then
+          text: vedo "Ti mancano 45,00 euro per la spedizione gratuita"
+    - id: SPDZ-STP-030
+      title: Spedizione gratuita raggiunta
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - c4-primary(94d6dcb5-3ead-b352-1700-b2185272c021)
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è 1 articolo "Lampada Lume"
+        - keyword: When
+          text: guardo il riepilogo del carrello
+        - keyword: Then
+          text: vedo "Spedizione gratuita sbloccata"
+    - id: CRRL-RGH-E-QNTT-KWT-090
+      title: Il carrello resta dopo la ricarica
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è 1 articolo "Vaso Duna"
+        - keyword: When
+          text: ricarico la pagina
+        - keyword: Then
+          text: il carrello contiene ancora 1 articolo "Vaso Duna"
+    - id: CRRL-RGH-E-QNTT-KWT-100
+      title: Il pulsante diventa Aggiunto e mantiene la posizione
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono sulla pagina Scopri e il carrello è vuoto
+        - keyword: When
+          text: tocco "Aggiungi" su "Lampada Lume"
+        - keyword: Then
+          text: il pulsante di "Lampada Lume" diventa panna e mostra "Aggiunto"
+        - keyword: And
+          text: >-
+            per 3 secondi compare vicino al carrello il messaggio "Aggiunto al carrello" con il collegamento "Vedi
+            carrello"
+        - keyword: And
+          text: il messaggio è annunciato a chi usa uno screen reader e non copre nessun altro controllo
+        - keyword: And
+          text: la stessa conferma compare aggiungendo dalla scheda, dai preferiti o dalla personalizzazione
+        - keyword: And
+          text: il pulsante resta nella stessa posizione
+        - keyword: And
+          text: gli altri articoli mantengono il pulsante "Aggiungi"
+    - id: CRRL-RGH-E-QNTT-KWT-110
+      title: Il secondo tocco rimuove l'articolo
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: '"Lampada Lume" è nel carrello'
+        - keyword: When
+          text: tocco di nuovo il pulsante di "Lampada Lume"
+        - keyword: Then
+          text: '"Lampada Lume" non è più nel carrello'
+        - keyword: And
+          text: il pulsante di "Lampada Lume" torna "Aggiungi"
+    - id: CRRL-RGH-E-QNTT-KWT-120
+      title: Il pulsante torna normale se l'articolo esce dal carrello
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - wiki(entity-32be3296-6b21-5964-8815-ef0bf817c0ab)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.790Z'
+        updatedAt: '2026-12-17T16:28:40.790Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: '"Lampada Lume" è nel carrello'
+        - keyword: When
+          text: tolgo "Lampada Lume" dal carrello
+        - keyword: Then
+          text: il pulsante di "Lampada Lume" torna "Aggiungi"

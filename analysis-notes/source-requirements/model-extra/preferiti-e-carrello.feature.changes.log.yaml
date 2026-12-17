@@ -1,0 +1,47 @@
+version: 1
+document:
+  sourceFeature: preferiti-e-carrello.feature
+  updatedAt: '2026-12-17T16:32:20.328Z'
+changes:
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-4JQ6CN) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Le cornici personalizzate non si salvano nei preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 2
+    before: '    Given nel carrello c''è una cornice personalizzata'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo la sua riga'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 4
+    before: '    Then non c''è il pulsante "Salva nei preferiti"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.328Z'
+    ref: PRFR-E-CRRL-4JQ6CN
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

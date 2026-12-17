@@ -1,0 +1,247 @@
+version: 1
+document:
+  sourceFeature: preferiti-e-carrello.feature
+  generatedAt: '2026-12-17T16:32:20.306Z'
+  copilotSessionId: a7bca4957e89e9357a2537d4966da690
+feature:
+  id: 7d0c6c7f-e753-438e-ab68-13e42783a0c2
+  createdAt: '2026-12-17T16:28:40.797Z'
+  updatedAt: '2026-12-17T16:28:40.797Z'
+  title: Preferiti e carrello collegati
+  description:
+    - As a cliente del negozio
+    - I want passare gli articoli dai preferiti al carrello e dal carrello ai preferiti
+    - So that non perdere ciò che mi interessa e comprare più in fretta
+  tags:
+    - c4-id:7d40d91f-0bed-f5f3-4479-83b4d838c2ee
+  scenarios:
+    - id: PRFR-E-CRRL-365ZZ2
+      title: Aggiungere al carrello un articolo dei preferiti
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.797Z'
+        updatedAt: '2026-12-17T16:28:40.797Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: '"Vaso Duna" è tra i preferiti e non è nel carrello'
+        - keyword: When
+          text: nella pagina Preferiti tocco "Aggiungi" su "Vaso Duna"
+        - keyword: Then
+          text: il pulsante diventa "Aggiunto", come nelle card del catalogo
+        - keyword: And
+          text: compare per 3 secondi "Aggiunto al carrello" con il collegamento "Vedi carrello"
+        - keyword: And
+          text: '"Vaso Duna" resta tra i preferiti'
+        - keyword: And
+          text: se l'articolo è già nel carrello il pulsante mostra già "Aggiunto"
+    - id: PRFR-E-CRRL-2YUAWD
+      title: Aggiungere tutti i preferiti al carrello
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.797Z'
+        updatedAt: '2026-12-17T16:28:40.797Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: ho tra i preferiti "Vaso Duna", "Lampada Lume" e "Cornice Atelier" e nel carrello c'è "Vaso Duna"
+        - keyword: When
+          text: sopra l'elenco tocco "Aggiungi tutti al carrello"
+        - keyword: Then
+          text: vengono aggiunti solo gli articoli mancanti, "Lampada Lume" e "Cornice Atelier"
+        - keyword: And
+          text: compare per 3 secondi "2 articoli aggiunti al carrello" con il collegamento "Vedi carrello"
+        - keyword: And
+          text: i tre articoli restano tra i preferiti
+    - id: PRFR-E-CRRL-78PN9H
+      title: Aggiungi tutti non compare se sono già tutti nel carrello
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.797Z'
+        updatedAt: '2026-12-17T16:28:40.797Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: tutti gli articoli dei preferiti sono già nel carrello
+        - keyword: When
+          text: apro la pagina Preferiti
+        - keyword: Then
+          text: il pulsante "Aggiungi tutti al carrello" non compare
+    - id: PRFR-E-CRRL-5VKDD4
+      title: Salvare nei preferiti una riga del carrello
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.797Z'
+        updatedAt: '2026-12-17T16:28:40.797Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è 2 volte "Vaso Duna" e non è tra i preferiti
+        - keyword: When
+          text: nella riga tocco "Salva nei preferiti"
+        - keyword: Then
+          text: la riga sparisce dal carrello e "Vaso Duna" è tra i preferiti
+        - keyword: And
+          text: compare per 5 secondi "Spostato nei preferiti" con il pulsante "Annulla"
+        - keyword: And
+          text: i conteggi nella testata si aggiornano subito
+    - id: PRFR-E-CRRL-9CN2TP
+      title: Annullare lo spostamento nei preferiti
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.797Z'
+        updatedAt: '2026-12-17T16:28:40.797Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: ho appena spostato nei preferiti la riga "Vaso Duna" che aveva quantità 2
+        - keyword: When
+          text: entro 5 secondi tocco "Annulla"
+        - keyword: Then
+          text: la riga "Vaso Duna" torna nel carrello con quantità 2
+        - keyword: And
+          text: '"Vaso Duna" non è più tra i preferiti aggiunti da quell''azione'
+    - id: PRFR-E-CRRL-2WMCS3
+      title: Articolo già nei preferiti
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.797Z'
+        updatedAt: '2026-12-17T16:28:40.797Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è "Vaso Duna" ed è già tra i preferiti
+        - keyword: When
+          text: guardo la riga
+        - keyword: Then
+          text: il pulsante dice "Già nei preferiti" ed è disattivato
+        - keyword: And
+          text: '"Rimuovi" resta com''è'
+    - id: PRFR-E-CRRL-62BSED
+      title: Cuore e Salva nei preferiti condividono lo stato e sono annunciati
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.797Z'
+        updatedAt: '2026-12-17T16:28:40.797Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: sono su una pagina qualsiasi
+        - keyword: When
+          text: tocco il cuore di un articolo oppure "Salva nei preferiti"
+        - keyword: Then
+          text: i preferiti si aggiornano allo stesso modo e il conteggio nella testata cambia subito
+        - keyword: And
+          text: i messaggi sono annunciati agli screen reader
+        - keyword: And
+          text: i pulsanti hanno etichette complete, per esempio "Aggiungi Vaso Duna al carrello"
+    - id: PRFR-E-CRRL-5R2BYC
+      title: Togliere un articolo dall'elenco dei preferiti toccando il cuore
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(PRFR-BSO-030)
+      metadata:
+        createdAt: '2026-12-17T16:28:40.797Z'
+        updatedAt: '2026-12-17T16:28:40.797Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: >-
+            "Vaso Duna" è tra i preferiti e sono nella pagina Preferiti, dove accanto al nome c'è il cuore nero e di
+            fianco c'è un solo pulsante "Aggiungi"
+        - keyword: When
+          text: tocco il cuore di "Vaso Duna"
+        - keyword: Then
+          text: il cuore diventa trasparente
+        - keyword: And
+          text: subito dopo "Vaso Duna" sparisce dall'elenco e dai preferiti, senza chiedere conferma
+        - keyword: And
+          text: il conteggio nella testata si aggiorna e il carrello non cambia
+        - keyword: And
+          text: se era l'ultimo articolo compare il messaggio di nessun preferito

@@ -1,0 +1,404 @@
+version: 1
+document:
+  sourceFeature: palette-e-font.feature
+  updatedAt: '2026-12-17T16:32:20.629Z'
+changes:
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3AQKRP
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-3AQKRP) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3AQKRP
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Nel sito non c''è nessun verde'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3AQKRP
+    constructType: Scenario
+    offset: 2
+    before: '    Given il sito è in qualunque pagina e modalità'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3AQKRP
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo i fogli di stile e i file JavaScript'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3AQKRP
+    constructType: Scenario
+    offset: 4
+    before: '    Then non ci sono tonalità di verde, tranne le opzioni del configuratore e le illustrazioni dei prodotti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3AQKRP
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-92CH3F
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-92CH3F) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-92CH3F
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: La palette è definita in un solo punto'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-92CH3F
+    constructType: Scenario
+    offset: 2
+    before: '    Given il sito usa i colori panna'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-92CH3F
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo il foglio di stile'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-92CH3F
+    constructType: Scenario
+    offset: 4
+    before: '    Then panna, bordo del panna, panna in hover, testo su panna, pallino dei conteggi, bordo dei pulsanti e contorno del focus sono variabili definite in un solo punto'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-92CH3F
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-73QEB8
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-73QEB8) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-73QEB8
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il panna è usato dove previsto'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-73QEB8
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono sulla pagina iniziale'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-73QEB8
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo barra superiore, logo, pulsante carrello, filtro categoria attivo e pulsante "Aggiunto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-73QEB8
+    constructType: Scenario
+    offset: 4
+    before: '    Then tutti usano il panna con il testo scuro su panna'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-73QEB8
+    constructType: Scenario
+    offset: 5
+    before: '    And i pallini dei conteggi hanno sfondo scuro e testo panna'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-73QEB8
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-2JDECG
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-2JDECG) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-2JDECG
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il pulsante di acquisto è trasparente con bordo e "Aggiunto" è riconoscibile dal testo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-2JDECG
+    constructType: Scenario
+    offset: 2
+    before: '    Given vedo un articolo nel catalogo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-2JDECG
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo il pulsante "Aggiungi" normale'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-2JDECG
+    constructType: Scenario
+    offset: 4
+    before: '    Then ha sfondo trasparente, bordo da 1,5 pixel e testo scuro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-2JDECG
+    constructType: Scenario
+    offset: 5
+    before: '    And dopo averlo toccato diventa "Aggiunto", con sfondo panna e cambio di testo oltre che di colore'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-2JDECG
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-8N7D2D
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-8N7D2D) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-8N7D2D
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il focus da tastiera ha un contorno scuro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-8N7D2D
+    constructType: Scenario
+    offset: 2
+    before: '    Given navigo con la tastiera'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-8N7D2D
+    constructType: Scenario
+    offset: 3
+    before: '    When un controllo riceve il focus'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-8N7D2D
+    constructType: Scenario
+    offset: 4
+    before: '    Then ha un contorno scuro di 2 pixel a 2 pixel di distanza'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-8N7D2D
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3VRGUJ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-3VRGUJ) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3VRGUJ
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Le opzioni del configuratore e le illustrazioni non cambiano colore'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3VRGUJ
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono nel configuratore della cornice'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3VRGUJ
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo i passe-partout, per esempio "Verde smeraldo"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3VRGUJ
+    constructType: Scenario
+    offset: 4
+    before: '    Then i loro colori sono quelli di prima, come le illustrazioni dei prodotti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-3VRGUJ
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-5C5H2A
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-5C5H2A) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-5C5H2A
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Tutto il sito usa un solo font'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-5C5H2A
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono su una pagina del sito'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-5C5H2A
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo testi, campi, segnaposto, pulsanti ed etichette'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-5C5H2A
+    constructType: Scenario
+    offset: 4
+    before: '    Then usano tutti lo stesso font, definito da una sola variabile, Cambria, Caladea, Georgia, serif'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-5C5H2A
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-7XFJRW
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-7XFJRW) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-7XFJRW
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il font ha solo due pesi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-7XFJRW
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono su una pagina del sito'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-7XFJRW
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo i testi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-7XFJRW
+    constructType: Scenario
+    offset: 4
+    before: '    Then i testi sono a peso 400'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-7XFJRW
+    constructType: Scenario
+    offset: 5
+    before: '    And titoli, nomi degli articoli, prezzi e pulsanti principali sono a peso 700, senza altri pesi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-7XFJRW
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-6RQYMU
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PLTT-E-FONT-6RQYMU) @functional @c4-container @wiki(entity-c01292a7-a13a-2c8a-5335-9de968150c57)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-6RQYMU
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Si carica solo Caladea in due pesi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-6RQYMU
+    constructType: Scenario
+    offset: 2
+    before: '    Given la pagina si apre'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-6RQYMU
+    constructType: Scenario
+    offset: 3
+    before: '    When il browser carica i font'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-6RQYMU
+    constructType: Scenario
+    offset: 4
+    before: '    Then carica Caladea nei pesi 400 e 700 e nessun altro font'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.629Z'
+    ref: PLTT-E-FONT-6RQYMU
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

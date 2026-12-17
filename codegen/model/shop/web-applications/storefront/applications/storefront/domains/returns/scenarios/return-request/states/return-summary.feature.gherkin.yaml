@@ -1,0 +1,45 @@
+version: 1
+document:
+  sourceFeature: return-summary.feature
+  generatedAt: '2026-12-17T16:28:40.915Z'
+  copilotSessionId: 7b4219740800151fff0a75d896ad8666
+feature:
+  id: b5e03224-2f30-4490-bb42-2643ef1e0ec6
+  createdAt: '2026-12-17T16:28:10.851Z'
+  updatedAt: '2026-12-17T16:28:10.851Z'
+  title: 'Return request step 3: summary and confirmation'
+  tags:
+    - c4-id:bcf16795-7a95-4b4f-0ef8-98fdbb7c98d6
+    - c4-type:component
+    - c4-level:3
+    - c4-ref:return-summary
+  scenarios:
+    - id: RESI-E-RCSS-55KASH
+      title: 'Passo 3: riepilogo e conferma del reso'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: ho scelto articoli, quantità e motivo
+        - keyword: When
+          text: guardo il riepilogo
+        - keyword: Then
+          text: >-
+            vedo articoli e quantità, il rimborso stimato con due decimali e la virgola, "Spedizione di reso: gratuita
+            (etichetta simulata)" e l'avviso del prototipo
+        - keyword: And
+          text: toccando "Conferma reso" il pulsante diventa "Invio in corso…" e si disattiva finché il server risponde

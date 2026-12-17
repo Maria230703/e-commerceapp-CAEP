@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: storefront.feature
-  updatedAt: '2026-12-10T10:31:06.294Z'
+  updatedAt: '2026-12-17T16:32:20.334Z'
 changes:
   - changedAt: '2026-12-09T18:33:57.994Z'
     ref: STRF-2J88RH
@@ -66,3 +66,66 @@ changes:
     before: '  # Per ora tutto in italiano ed euro.'
     after: '  # Testi nella lingua scelta (italiano di default), importi sempre in euro.'
     author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-3AQKRP
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-92CH3F
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-73QEB8
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-2JDECG
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-8N7D2D
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-3VRGUJ
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-5C5H2A
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-7XFJRW
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'
+  - changedAt: '2026-12-17T16:32:20.334Z'
+    author: caip-composer
+    ref: PLTT-E-FONT-6RQYMU
+    constructType: Scenario
+    offset: 0
+    before: document 'palette-e-font'
+    after: moved from 'palette-e-font' to 'storefront'

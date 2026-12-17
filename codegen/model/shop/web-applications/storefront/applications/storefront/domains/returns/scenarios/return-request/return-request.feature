@@ -166,3 +166,10 @@ Feature: Richiedi un reso: step 1, find the order
     | Il termine di 14 giorni per il reso è scaduto. | The 14-day return period has expired. | El plazo de 14 días para la devolución ha vencido. |
     | Questo ordine non risulta ancora pagato: non è possibile richiedere un reso. | This order is not yet paid: a return cannot be requested. | Este pedido aún no figura como pagado: no se puede solicitar una devolución. |
     | Non è stato possibile contattare il server. Riprova. | The server could not be reached. Try again. | No se ha podido contactar con el servidor. Inténtalo de nuevo. |
+
+  @id(RESI-E-RCSS-4JZN3W) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+  Scenario: L'indicatore dei passi dice a che punto sono e il focus segue
+    Given sono nel modulo di reso
+    When cambio passo
+    Then l'indicatore mostra il passo corrente in grassetto con aria-current="step"
+    And il focus va al titolo del nuovo passo

@@ -1,0 +1,47 @@
+version: 1
+document:
+  sourceFeature: return-confirmed.feature
+  generatedAt: '2026-12-17T16:28:40.996Z'
+  copilotSessionId: 6cd3d342af6e9ac3e704996ccc5cc560
+feature:
+  id: bdabcf5c-6d4b-466f-8b26-e37cac593974
+  createdAt: '2026-12-17T16:28:10.899Z'
+  updatedAt: '2026-12-17T16:28:10.899Z'
+  title: 'Return request step 4: return code'
+  tags:
+    - c4-id:c803742d-000f-a4d8-085d-ac6031b8dea7
+    - c4-type:component
+    - c4-level:3
+    - c4-ref:return-confirmed
+  scenarios:
+    - id: RESI-E-RCSS-847Q83
+      title: 'Passo 4: conferma con il codice del reso'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
+      metadata:
+        createdAt: '2026-12-17T16:28:33.867Z'
+        updatedAt: '2026-12-17T16:28:33.867Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: il server ha accettato il reso
+        - keyword: When
+          text: vedo la conferma
+        - keyword: Then
+          text: leggo il codice del reso generato dal server nel formato RES-AAAAMMGG-NNN e lo stato "Richiesto"
+        - keyword: And
+          text: leggo le istruzioni simulate "Imballa gli articoli, applica l'etichetta e consegna il pacco"
+        - keyword: And
+          text: 'leggo "Nel prototipo non viene inviata nessuna email: conserva il codice"'
+        - keyword: And
+          text: trovo il pulsante "Torna al catalogo"
