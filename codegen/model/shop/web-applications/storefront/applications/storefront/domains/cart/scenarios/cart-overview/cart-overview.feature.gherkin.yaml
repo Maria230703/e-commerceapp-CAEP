@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-overview.feature
-  generatedAt: '2026-12-15T19:05:07.606Z'
+  generatedAt: '2026-12-17T15:32:56.998Z'
   copilotSessionId: 76ba0d48752c04a5f31db547be85a4b1
 feature:
   id: 6b01e275-5e8c-4fec-b619-0011244f8776
@@ -495,6 +495,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
       metadata:
         createdAt: '2026-12-15T19:05:07.573Z'
         updatedAt: '2026-12-15T19:05:07.573Z'
@@ -506,9 +507,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna"
@@ -531,6 +532,7 @@ feature:
       tags:
         - functional
         - c4-component
+        - wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
       metadata:
         createdAt: '2026-12-15T19:05:07.573Z'
         updatedAt: '2026-12-15T19:05:07.573Z'
@@ -542,9 +544,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds a "Cornice su misura" line
@@ -567,6 +569,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
       metadata:
         createdAt: '2026-12-15T19:05:07.573Z'
         updatedAt: '2026-12-15T19:05:07.573Z'
@@ -578,9 +581,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds a line whose picture is missing or fails to load
@@ -599,6 +602,7 @@ feature:
       tags:
         - non-functional
         - c4-component
+        - wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
       metadata:
         createdAt: '2026-12-15T19:05:07.573Z'
         updatedAt: '2026-12-15T19:05:07.573Z'
@@ -610,9 +614,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna" and the screen is narrower than 600 px

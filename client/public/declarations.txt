@@ -90362,6 +90362,57 @@ protected reset():void
 private legacyCopy
 }
 /**
+* "Crea la tua cornice": choose size, profile and mat, see the frame and the price, and put your own photo in it.
+* The pictures of the profiles and of the mats are cut into nine parts, so the frame follows the shape of the chosen size.
+* §REQ:PRSN-CRNC-TMM-010 §REQ:PRSN-CRNC-TMM-030 §REQ:PRSN-CRNC-TMM-040 §REQ:PRSN-CRNC-TMM-050 §REQ:PRSN-CRNC-TMM-060 §REQ:PRSN-CRNC-TMM-070
+* §REQ:STMP-DLL-PRPR-FOTO-JUL-010 §REQ:STMP-DLL-PRPR-FOTO-JUL-020 §REQ:STMP-DLL-PRPR-FOTO-JUL-030 §REQ:STMP-DLL-PRPR-FOTO-JUL-040
+* §REQ:STMP-DLL-PRPR-FOTO-JUL-050 §REQ:STMP-DLL-PRPR-FOTO-JUL-060 §REQ:STMP-DLL-PRPR-FOTO-JUL-070 §REQ:STMP-DLL-PRPR-FOTO-JUL-080
+* §REQ:STMP-DLL-PRPR-FOTO-JUL-090 §REQ:STMP-DLL-PRPR-FOTO-JUL-100
+*/
+declare class FrameConfiguratorComponent implements OnDestroy {
+protected readonly sizes:string[]
+protected readonly profiles:string[]
+protected readonly mats:string[]
+protected readonly size:import("@angular/core").WritableSignal<string>
+protected readonly profile:import("@angular/core").WritableSignal<string>
+protected readonly mat:import("@angular/core").WritableSignal<string>
+/** Object URL of the uploaded photo and its file name null before a photo is chosen. */
+protected readonly photoUrl:import("@angular/core").WritableSignal<string>
+protected readonly photoName:import("@angular/core").WritableSignal<string>
+protected readonly photoError:import("@angular/core").WritableSignal<string>
+private readonly config
+protected readonly priceCents:import("@angular/core").Signal<number>
+protected readonly summary:import("@angular/core").Signal<string>
+protected readonly print:import("@angular/core").Signal<string[]>
+/** Width over height of the chosen size ("13x18" is 13 wide and 18 high). */
+protected readonly ratio:import("@angular/core").Signal<string>
+protected readonly frameStyle:import("@angular/core").Signal<Record<string,string>>
+protected readonly matStyle:import("@angular/core").Signal<Record<string,string>>
+/** The opening of the frame:where the photo and the mat sit. */
+protected readonly interiorStyle:import("@angular/core").Signal<{
+top:string
+right:string
+bottom:string
+left:string
+}>
+private readonly cart
+/** Small copy of the uploaded photo,ready for the cart line undefined while it is being made or when it could not be made. */
+private photoThumb
+/** §REQ:CRRL-7NPEW3 True after "Aggiungi al carrello" and until the choices or the photo change. */
+protected readonly added:import("@angular/core").WritableSignal<boolean>
+protected choose(group:'size'|'profile'|'mat',value:string):void
+/** §REQ:CRRL-CRNC-PRSN-BCS-010 §REQ:CRRL-CRNC-PRSN-BCS-020 §REQ:CRRL-CRNC-PRSN-BCS-030 Puts the frame as configured in the cart,at the price shown. */
+protected addToCart():void
+/** §REQ:STMP-DLL-PRPR-FOTO-JUL-020 §REQ:STMP-DLL-PRPR-FOTO-JUL-090 A valid photo replaces the previous one a refused file changes nothing but the message. */
+protected onFile(event:Event):void
+/** §REQ:STMP-DLL-PRPR-FOTO-JUL-100 Takes the photo out:the placeholder comes back. */
+protected remove():void
+ngOnDestroy():void
+private revoke
+/** Style of the element that draws a picture as a border:it reaches beyond its box by the transparent margin of the picture,which the box then clips. */
+private nineSlice
+}
+/**
 * Language button of the top bar: it shows the code of the current language and opens a small menu with the two others.
 * §REQ:LYT-LNGG-SWTC-9PJUER §REQ:LYT-LNGG-SWTC-2Y7N9Z §REQ:LYT-LNGG-SWTC-7E2GJ5 §REQ:LYT-LNGG-SWTC-6RVSAB
 * §REQ:LYT-LNGG-SWTC-3YU7UY §REQ:LYT-LNGG-SWTC-5XEZFV §REQ:LYT-LNGG-SWTC-4DHX94
@@ -90682,6 +90733,10 @@ unitCents:number
 quantity:number
 /** Whether the product is already among the favourites. */
 isFavourite:boolean
+/** §REQ:CRRL-CRNC-PRSN-BCS-010 True for a custom frame:it has no "Salva nei preferiti" (§REQ:PRFR-E-CRRL-4JQ6CN). */
+isCustom?:boolean
+/** Extra lines under the name:the choices of a custom frame and its print. */
+details?:string[]
 }
 /**
 * Cart page body: lines with quantity buttons, free-shipping message, server quote and payment button.
@@ -90708,6 +90763,10 @@ readonly remove:import("@angular/core").OutputEmitterRef<string>
 readonly saveToFavourites:import("@angular/core").OutputEmitterRef<string>
 /** Emits when the customer taps "Vai al pagamento". */
 readonly checkout:import("@angular/core").OutputEmitterRef<void>
+/** §REQ:CART-OVRV-5WGTZG Slugs of the lines whose picture failed to load:they show the neutral square. */
+protected readonly broken:import("@angular/core").WritableSignal<ReadonlySet<string>>
+/** §REQ:CART-OVRV-5WGTZG Remembers a picture that did not load. */
+protected markBroken(slug:string):void
 /** Total pieces,for hosts that need it. */
 readonly pieces:import("@angular/core").Signal<number>
 }
@@ -90730,6 +90789,13 @@ declare const cartOverviewGuard:CanMatchFn
 \**********************************************************/
 interface ICartOverviewPayload extends IPayload {
 }
+/** §REQ:CRRL-CRNC-PRSN-BCS-010 Name of a custom frame line. */
+declare const FRAME_LINE_NAME="Cornice su misura"
+/**
+* §REQ:CRRL-CRNC-PRSN-BCS-010 §REQ:CRRL-CRNC-PRSN-BCS-020 Cart line of a custom frame as the page shows it: the name, the summary
+* of the choices, the print of the photo when there is one, and the price the configurator showed.
+*/
+declare function frameLineView(line:ICartLine):ICartLineView
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -91169,6 +91235,8 @@ private static readonly sceneSpots
 protected readonly lookSpots:import("@angular/core").Signal<ILookSpot[]>
 /** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB Opens the product page of the tapped name. */
 protected onOpenProduct(slug:string):void
+/** §REQ:PRSN-CRNC-TMM-010 Opens the page "Crea la tua cornice". */
+protected onCreateFrame():void
 protected onInit(routeParams?:ICatalogRouteParams,queryParams?:ICatalogQueryParams):Promise<void>
 /** §REQ:CTLG-BRWS-CTLG-9X3JGH Reads the products on failure shows the error with a retry. */
 protected loadProducts():Promise<void>
@@ -91258,6 +91326,31 @@ declare const frameConfiguratorGuard:CanMatchFn
 \**********************************************************/
 interface IFrameConfiguratorPayload extends IPayload {
 }
+interface FrameConfig {
+size:string
+profile:string
+mat:string
+}
+declare const FRAME_SIZES:string[]
+declare const FRAME_PROFILES:string[]
+declare const FRAME_MATS:string[]
+/** §REQ:PRSN-CRNC-TMM-030 First selection:13x18,Classico,Bianco. */
+declare const DEFAULT_CONFIG:FrameConfig
+/** §REQ:PRSN-CRNC-TMM-070 Price of the chosen combination,in cents. The print on photographic paper is a gift. */
+declare function framePriceCents(config:FrameConfig):number
+/** §REQ:PRSN-CRNC-TMM-070 "50x70 cm,Contemporaneo,passe-partout Rosso carminio" or "…,senza passe-partout". */
+declare function frameSummary(config:FrameConfig):string
+declare const PHOTO_FORMAT_ERROR="Formato non supportato. Carica un'immagine JPG,PNG o WebP."
+declare const PHOTO_SIZE_ERROR="La foto supera i 10 MB. Scegline una pi\u00F9 leggera."
+declare const PHOTO_MAX_BYTES:number
+/** §REQ:STMP-DLL-PRPR-FOTO-JUL-020 JPG,PNG or WebP up to 10 MB returns the error message,or null when the file is fine. */
+declare function validatePhoto(file:{
+name:string
+type:string
+size:number
+}):string|null
+/** §REQ:STMP-DLL-PRPR-FOTO-JUL-050 §REQ:STMP-DLL-PRPR-FOTO-JUL-070 The print lines of the summary:none without a photo. */
+declare function printLines(fileName:string|null):string[]
 /**********************************************************\
 * Automatically produced by CA code generator            *
 *                                                        *
@@ -91272,6 +91365,11 @@ interface IFrameConfiguratorPayload extends IPayload {
 declare class FrameConfiguratorDelegatesService extends CatalogDelegatesService {
 constructor()
 }
+/**
+* §REQ:CRRL-CRNC-PRSN-BCS-020 Small JPEG copy of the photo (data URL) to show on the cart line and keep in the browser storage:
+* the original file, up to 10 MB, would not fit. Returns undefined when the browser cannot read the image.
+*/
+declare function photoThumbnail(file:Blob):Promise<string|undefined>
 /**
 * Activity directive for the FrameConfigurator Configurator state.
 * Provides composition-based navigation helpers (no inheritance from the state component).
@@ -91306,6 +91404,9 @@ interface IConfiguratorRouteParams {
 interface IConfiguratorQueryParams {
 }
 declare class ConfiguratorComponent extends StateComponent<IFrameConfiguratorPayload,IConfiguratorRouteParams,IConfiguratorQueryParams,FrameConfiguratorDelegatesService,ConfiguratorActivity>{
+private readonly storeNavigation
+/** §REQ:PRSN-CRNC-TMM-010 "← Torna al catalogo" goes back to Scopri. */
+protected onBack():void
 protected onInit(routeParams?:IConfiguratorRouteParams,queryParams?:IConfiguratorQueryParams):Promise<void>
 protected onDestroy():Promise<void>
 protected onParamsChange(change:IParamsChange<IConfiguratorRouteParams,IConfiguratorQueryParams>):Promise<void>
@@ -91839,6 +91940,7 @@ declare function hasEnteredData(form:IShippingForm,couponInput:string,method:Pay
 declare function summaryLines(lines:readonly {
 slug:string
 quantity:number
+frame?:unknown
 }[],products:readonly {
 slug:string
 name:string
@@ -94114,10 +94216,23 @@ private static readonly format
 /** §REQ:MNY-DSPL-2YYSSE Euro cents to Italian currency,e.g. 3400 gives "34,00 €". */
 transform(value:any,...args:any[]):any
 }
-/** One cart line:the product slug and the pieces prices always come from the server. */
+/** §REQ:CRRL-CRNC-PRSN-BCS-010 A custom frame in the cart:its choices,the photo and the unit price the configurator showed. */
+interface ICartFrame {
+size:string
+profile:string
+mat:string
+/** §REQ:CRRL-CRNC-PRSN-BCS-020 Name of the photo to print,when one was uploaded. */
+photoName?:string
+/** Small copy of the photo (data URL) to show on the line the original file is not kept. */
+photoDataUrl?:string
+/** Unit price in euro cents. */
+unitCents:number
+}
+/** One cart line:the product slug and the pieces prices always come from the server. A custom frame carries its own choices and price. */
 interface ICartLine {
 slug:string
 quantity:number
+frame?:ICartFrame
 }
 /** Confirmation shown near the cart after an add. */
 interface ICartNotice {
@@ -94161,6 +94276,11 @@ add(slug:string):void
 toggle(slug:string):void
 /** §REQ:CART-OVRV-7VMC2M Sets the pieces of a line zero or less removes it. */
 setQuantity(slug:string,quantity:number):void
+/**
+* §REQ:CRRL-CRNC-PRSN-BCS-010 §REQ:CRRL-CRNC-PRSN-BCS-030 Adds a custom frame: frames with other choices or another photo are
+* separate lines, the same frame adds a piece. Confirms the add (§REQ:CRRL-7NPEW3). Returns the slug of the line.
+*/
+addFrame(frame:ICartFrame):string
 /** §REQ:CART-OVRV-9VN4JS Takes one piece away the last piece removes the line. */
 decrease(slug:string):void
 /** §REQ:CHCK-PYMN-DTLS-PYMN-ORDR-SBMS-8CKZBH Empties the cart after a placed order. */
@@ -94323,6 +94443,13 @@ private apply
 private read
 private store
 }
+/**
+* §REQ:CRRL-CRNC-PRSN-BCS-010 Order lines of the cart for the Orders service: the catalogue products only.
+* A custom frame is not a catalogue product, so it is priced apart (customFramesCents) until the Orders service accepts custom lines.
+*/
+declare function catalogueOrderLines(lines:readonly ICartLine[]):OrderLineInput[]
+/** §REQ:CRRL-CRNC-PRSN-BCS-030 Euro cents of the custom frames in the cart:the price shown by the configurator times the pieces. */
+declare function customFramesCents(lines:readonly ICartLine[]):number
 declare class OrderDelegates extends BaseProxyDelegates {
 constructor()
 /**
@@ -94375,13 +94502,13 @@ findOrderForReturnAsync(orderNumber:string,email:string):Promise<IFindOrderForRe
 /** True while quotes and orders are simulated in the browser instead of asking the Orders service. */
 declare const TEMPORARY_ORDERS_ENABLED=true
 /** Prices a cart:subtotal,shipping,coupon discount and total,in euro cents. */
-declare function temporaryQuoteOrder(lines:OrderLineInput[],couponCode?:string):IQuoteOrderResponse
+declare function temporaryQuoteOrder(lines:OrderLineInput[],couponCode?:string,customCents?:number):IQuoteOrderResponse
 /** "Places" an order:validates like the service,authorises the simulated card and returns the confirmation. Stores nothing. */
-declare function temporaryPlaceOrder(lines:OrderLineInput[],_address:ShippingAddress,paymentMethod:PaymentMethod,couponCode?:string,card?:CardDetails):IPlaceOrderResponse
+declare function temporaryPlaceOrder(lines:OrderLineInput[],_address:ShippingAddress,paymentMethod:PaymentMethod,couponCode?:string,card?:CardDetails,customCents?:number):IPlaceOrderResponse
 /** The quote from the local rules when the temporary orders are on,otherwise from the given Orders call. */
-declare function temporaryOrServiceQuote(lines:OrderLineInput[],couponCode:string|undefined,fromService:() =>Promise<IQuoteOrderResponse>):Promise<IQuoteOrderResponse>
+declare function temporaryOrServiceQuote(lines:OrderLineInput[],couponCode:string|undefined,fromService:() =>Promise<IQuoteOrderResponse>,customCents?:number):Promise<IQuoteOrderResponse>
 /** The confirmation from the local rules when the temporary orders are on,otherwise from the given Orders call. */
-declare function temporaryOrServicePlaceOrder(lines:OrderLineInput[],address:ShippingAddress,paymentMethod:PaymentMethod,couponCode:string|undefined,card:CardDetails|undefined,fromService:() =>Promise<IPlaceOrderResponse>):Promise<IPlaceOrderResponse>
+declare function temporaryOrServicePlaceOrder(lines:OrderLineInput[],address:ShippingAddress,paymentMethod:PaymentMethod,couponCode:string|undefined,card:CardDetails|undefined,fromService:() =>Promise<IPlaceOrderResponse>,customCents?:number):Promise<IPlaceOrderResponse>
 /**
 * Interface for page header configuration
 */
@@ -94616,6 +94743,8 @@ toCatalog():Promise<boolean>
 toFavourites():Promise<boolean>
 /** §REQ:CTLG-BRWS-CTLG-LOOK-SCN-4K2RWB Opens the product page of a product,identified by its slug. */
 toProduct(slug:string):Promise<boolean>
+/** §REQ:PRSN-CRNC-TMM-010 Opens the page "Crea la tua cornice". */
+toFrameConfigurator():Promise<boolean>
 /** §REQ:RTRN-INFO-8V5PAB §REQ:RTRN-RTRN-RQST-7FR54D Opens the information page "Resi e recesso". */
 toReturnsInfo():Promise<boolean>
 /** §REQ:RTRN-INFO-8V5PAB §REQ:RTRN-RTRN-RQST-7FR54D Opens step 1 of the return request,"Trova l'ordine". */

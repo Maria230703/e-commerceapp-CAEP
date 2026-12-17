@@ -89,10 +89,10 @@ public static class App
   // --inject:DB_CONTEXT--
   public static WebApplicationBuilder AddDbContext(this WebApplicationBuilder builder)
   {
-    builder.Services.AddDbContext<CatalogDataContext>(opt => opt.UseNpgsql(
+    builder.Services.AddDbContext<CatalogDataContext>(opt => opt.UseSqlServer(
     Environment.GetEnvironmentVariable("ConnectionStrings__DefaultConnection") ??
     builder.Configuration["ConnectionString"], dbOptions => dbOptions.EnableRetryOnFailure(
-    maxRetryCount : 5, maxRetryDelay : TimeSpan.FromSeconds(30), errorCodesToAdd : null)));
+    maxRetryCount : 5, maxRetryDelay : TimeSpan.FromSeconds(30), errorNumbersToAdd : null)));
     return builder;
   }
   // --inject:DB_CONTEXT--

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-overview.feature
-  updatedAt: '2026-12-15T19:06:35.546Z'
+  updatedAt: '2026-12-17T15:32:57.017Z'
 changes:
   - changedAt: '2026-12-03T15:18:13.481Z'
     ref: CART-OVRV-4KMT42
@@ -370,3 +370,45 @@ changes:
     offset: 0
     before: null
     after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 1
+  - changedAt: '2026-12-17T15:32:56.903Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-6R5RKH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    after: '  @id(CART-OVRV-6R5RKH) @functional @c4-component'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:56.903Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    after: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:56.903Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    after: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:56.945Z'
+    ref: CART-OVRV-6R5RKH
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-6R5RKH) @functional @c4-component'
+    after: '  @id(CART-OVRV-6R5RKH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:56.983Z'
+    ref: CART-OVRV-5WGTZG
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component'
+    after: '  @id(CART-OVRV-5WGTZG) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>
+  - changedAt: '2026-12-17T15:32:57.017Z'
+    ref: CART-OVRV-4MC5XY
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component'
+    after: '  @id(CART-OVRV-4MC5XY) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)'
+    author: Gianluca Maggio <gmaggio@codearchitects.com>

@@ -1,6 +1,6 @@
 type: database
 name: CatalogDb
-provider: postgres
+provider: sqlserver
 title: Catalog database
 description: The data of Catalog.
 id: f1b7f894-083f-5e5b-72a7-30267b9362a2

@@ -1,6 +1,6 @@
 type: database
 name: OrdersDb
-provider: postgres
+provider: sqlserver
 title: Orders database
 description: The data of Orders.
 id: b6eb6371-5278-7c26-86ab-ae89de59a802

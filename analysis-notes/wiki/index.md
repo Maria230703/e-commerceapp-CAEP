@@ -27,6 +27,7 @@ Every page of the wiki, by kind. Generated from the pages: do not edit.
 - [Returns](pages/entity-9d3405d9-6091-b14e-dc36-d3c2f62c5199.md) — The C4 component Returns.
 - [Product](pages/entity-9e46642f-38bf-26f7-3303-749ad6e07398.md) — The C4 component Product.
 - [Return](pages/entity-a3a32dfe-1b53-befe-bebe-e309a58adc07.md) — The C4 component Return.
+- [FrameConfigurator](pages/entity-a840c168-1a05-4dea-ab14-a2197ee5202f.md) — The C4 component FrameConfigurator.
 - [Catalog](pages/entity-b137290f-5344-d1c4-33e8-00889978ecd0.md) — The C4 container Catalog.
 - [CouponBanner](pages/entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f.md) — The C4 component CouponBanner.
 - [OrdersDb](pages/entity-b6eb6371-5278-7c26-86ab-ae89de59a802.md) — The C4 container OrdersDb.

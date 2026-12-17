@@ -6,9 +6,8 @@ version: '3.4'
 services:
 
 #  --inject:MICRO_SERVICES--
-
-  postgres:
-    image: postgres:14.1-alpine
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2019-latest
 
   store-catalog:
     image: ${DOCKER_REGISTRY-}storecatalog
@@ -16,7 +15,7 @@ services:
       context: ..
       dockerfile: server/EShop.Store.Catalog/src/EShop.Store.Catalog/Dockerfile
     depends_on:
-      - postgres
+      - sqlserver
 
   store-orders:
     image: ${DOCKER_REGISTRY-}storeorders
@@ -24,7 +23,7 @@ services:
       context: ..
       dockerfile: server/EShop.Store.Orders/src/EShop.Store.Orders/Dockerfile
     depends_on:
-      - postgres
+      - sqlserver
 
   nexus:
     image: nexus
@@ -47,8 +46,7 @@ services:
 
 #  --inject:VOLUMES--
 volumes:
-  postgresvolume:
-    driver: local
+  sqlservervolume:
   formsdata:
     name: storefront
     driver: local

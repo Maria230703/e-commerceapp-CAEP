@@ -16,12 +16,13 @@ using System.IO;
 var builder = DistributedApplication.CreateBuilder(args);
 // <custom:builder>
 // </custom:builder>
-// <custom:postgresParameters>
-// </custom:postgresParameters>
-var postgresPassword = builder.AddParameter("postgres-password", "postgres", secret : true);
-var postgres = builder.AddPostgres("postgres", password : postgresPassword, port : 5432)
-  // <custom:postgres>
-  // </custom:postgres>
+// <custom:sqlParameters>
+var sqlPassword = builder.AddParameter("sql-password", "Password1", secret : true);
+// </custom:sqlParameters>
+var sql = builder.AddSqlServer("sqlserver", password : sqlPassword, port : 5433)
+  // <custom:sql>
+  // </custom:sql>
+  .WithEnvironment("ACCEPT_EULA", "Y")
   .WithDataVolume();
 var npmrcSecret = builder.AddParameter("npmrc", () => File.ReadAllText(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".npmrc")), secret : true);
 
@@ -35,13 +36,11 @@ var nexus = builder.AddDockerfile("nexus", GetFullPath("../Nexus"))
   .WithHttpEndpoint(port : 3000, targetPort : 3000, name : "http")
   .WithBindMount(Path.Combine("..", "..", "client", "forms"), "/app/client/forms");
 
-var catalogDatabase = postgres.AddDatabase("store-catalog-db", "catalog_db");
-var catalog = builder.AddProject<Projects.EShop_Store_Catalog>("store-catalog", "http").WithReference(postgres).WaitFor(catalogDatabase)
+var catalog = builder.AddProject<Projects.EShop_Store_Catalog>("store-catalog", "http").WithReference(sql).WaitFor(sql)
 // <custom:Catalog>
 // </custom:Catalog>
 ;
-var ordersDatabase = postgres.AddDatabase("store-orders-db", "orders_db");
-var orders = builder.AddProject<Projects.EShop_Store_Orders>("store-orders", "http").WithReference(postgres).WaitFor(ordersDatabase)
+var orders = builder.AddProject<Projects.EShop_Store_Orders>("store-orders", "http").WithReference(sql).WaitFor(sql)
 // <custom:Orders>
 // </custom:Orders>
 ;

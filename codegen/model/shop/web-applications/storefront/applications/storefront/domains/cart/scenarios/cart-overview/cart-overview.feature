@@ -135,7 +135,7 @@ Feature: Cart page
 
   # Each catalogue product line shows the first photo of the product as a 72x72 px rounded thumbnail left of the name, with the product name as alt text.
   # Ogni riga con un prodotto del catalogo ha la sua foto principale piccola, a sinistra del nome.
-  @id(CART-OVRV-5GDXUH) @functional @c4-component
+  @id(CART-OVRV-5GDXUH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Product line shows the main photo of the product
     Given the cart holds 1 "Vaso Duna"
     When I open the cart
@@ -145,7 +145,7 @@ Feature: Cart page
 
   # A "Cornice su misura" line shows the small copy of the uploaded photo, or a neutral cream square with no text and an empty alt when none was uploaded.
   # La cornice su misura mostra la foto caricata; senza foto, un quadrato color panna neutro.
-  @id(CART-OVRV-6R5RKH) @functional @c4-component
+  @id(CART-OVRV-6R5RKH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: Custom frame line shows the customer's photo
     Given the cart holds a "Cornice su misura" line
     When I open the cart
@@ -155,7 +155,7 @@ Feature: Cart page
 
   # If a line's picture is missing or fails to load, the line shows the same neutral cream square and stays fully usable.
   # Se la foto manca o non si carica: quadrato panna e la riga funziona come sempre.
-  @id(CART-OVRV-5WGTZG) @non-functional @c4-component
+  @id(CART-OVRV-5WGTZG) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: A missing or broken picture falls back to a neutral square
     Given the cart holds a line whose picture is missing or fails to load
     When I open the cart
@@ -164,7 +164,7 @@ Feature: Cart page
 
   # Below 600 px the picture stays beside the name and the line buttons stay inside the card.
   # Sotto i 600px la foto resta accanto al nome e i pulsanti non escono dalla scheda.
-  @id(CART-OVRV-4MC5XY) @non-functional @c4-component
+  @id(CART-OVRV-4MC5XY) @non-functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)
   Scenario: On narrow screens the picture stays beside the name
     Given the cart holds 1 "Vaso Duna" and the screen is narrower than 600 px
     When I open the cart
