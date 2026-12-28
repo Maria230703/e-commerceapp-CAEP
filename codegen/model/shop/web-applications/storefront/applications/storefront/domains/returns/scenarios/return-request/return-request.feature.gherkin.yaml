@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-request.feature
-  generatedAt: '2026-12-28T12:54:45.891Z'
+  generatedAt: '2026-12-28T13:01:05.847Z'
   copilotSessionId: 0b813e61b768922ced17603e31e1cbef
 feature:
   id: 7395e659-ccec-4547-a934-de212928605c
@@ -283,6 +283,7 @@ feature:
         - wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
         - functional
         - c4-component
+        - traces(ORDR-RTRN-LKP-4K6BBP)
       metadata:
         createdAt: '2026-12-10T17:08:17.273Z'
         updatedAt: '2026-12-10T17:08:17.273Z'

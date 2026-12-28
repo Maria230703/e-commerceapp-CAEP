@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-request.feature
-  updatedAt: '2026-12-28T12:54:45.904Z'
+  updatedAt: '2026-12-28T13:01:05.853Z'
 changes:
   - changedAt: '2026-12-10T17:08:17.329Z'
     ref: RTRN-RTRN-RQST-5RU7EQ
@@ -350,4 +350,11 @@ changes:
     offset: 0
     before: '  @id(RTRN-RTRN-RQST-4BW6SC) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)'
     after: '  @id(RTRN-RTRN-RQST-4BW6SC) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(ORDR-RTRN-LKP-94TQNC)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T13:01:05.853Z'
+    ref: RTRN-RTRN-RQST-6GUDEJ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-RTRN-RQST-6GUDEJ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component'
+    after: '  @id(RTRN-RTRN-RQST-6GUDEJ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(ORDR-RTRN-LKP-4K6BBP)'
     author: Maria230703 <maria.morgese.03@gmail.com>

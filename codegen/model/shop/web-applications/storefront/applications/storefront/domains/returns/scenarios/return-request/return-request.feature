@@ -74,7 +74,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # A valid search sends number and email, trimmed, in a POST body; while it runs the button is disabled and reads "Ricerca in corso…".
   # Ricerca valida: dati ripuliti nel corpo di una POST; intanto il pulsante è spento e dice "Ricerca in corso…".
-  @id(RTRN-RTRN-RQST-6GUDEJ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component
+  @id(RTRN-RTRN-RQST-6GUDEJ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(ORDR-RTRN-LKP-4K6BBP)
   Scenario: The search goes out once and the button shows it is working
     Given I typed an order number and an email, with spaces around them
     When I tap "Cerca ordine"
