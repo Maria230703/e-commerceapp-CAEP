@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-state.feature
-  updatedAt: '2026-12-28T09:37:10.904Z'
+  updatedAt: '2026-12-28T12:46:19.325Z'
 changes:
   - changedAt: '2026-12-10T10:30:29.830Z'
     ref: LNGG-STT-9W3XHW
@@ -185,4 +185,67 @@ changes:
     offset: 4
     before: '    Then no fixed word or sentence of header, top bar message and tooltip, scene, Scopri, product cards, cart, product page, footer and notices stays in Italian'
     after: '    Then no fixed word or sentence of header, top bar message and tooltip, scene, Scopri, product cards, cart, product page, Preferiti, payment, order outcome, frame configurator, returns pages, footer and notices stays in Italian'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-84QFZY
+    constructType: Scenario
+    offset: 7
+    before: '  # This release translates the built pages only; the favourites, payment and returns pages will be covered when they exist.'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-84QFZY
+    constructType: Scenario
+    offset: 8
+    before: '  # Preferiti, pagamento e resi non sono ancora tradotti: li faremo con le loro pagine.'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LNGG-STT-9JBSY7) @functional @c4-component'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Pages not built yet are out of scope for this release'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 2
+    before: '    Given the site is in English or Spanish'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 3
+    before: '    When I reach a page that is not built yet: Preferiti, payment, order outcome or the returns pages'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 4
+    before: '    Then its texts are not part of this requirement and may stay in Italian until the page is built'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 5
+    before: '    And the header, the footer and the buttons shown on those pages are still translated'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:46:19.325Z'
+    ref: LNGG-STT-9JBSY7
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
     author: Maria230703 <maria.morgese.03@gmail.com>

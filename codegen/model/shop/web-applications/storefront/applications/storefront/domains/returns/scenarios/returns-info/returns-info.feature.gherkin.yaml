@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: returns-info.feature
-  generatedAt: '2026-12-15T18:51:02.659Z'
+  generatedAt: '2026-12-28T12:54:45.954Z'
   copilotSessionId: 25dba15d696524ecb6045fcbb0de76be
 feature:
   id: 9a3f3d1c-492b-4327-b9be-c8e38b0d6dbd
@@ -107,10 +107,10 @@ feature:
         - Il pulsante sotto "Come richiedere il reso" apre il modulo, al primo passo.
       type: scenario
       tags:
+        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
         - functional
         - c4-component
-        - traces(RESI-E-RCSS-2EQ783)
-        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
+        - traces(RTRN-RTRN-RQST-5TZWAX)
       metadata:
         createdAt: '2026-12-10T17:07:44.900Z'
         updatedAt: '2026-12-10T17:07:44.900Z'
@@ -143,11 +143,10 @@ feature:
         - 'In fondo solo il link "Resi e recesso": quello per richiedere il reso è già nella pagina.'
       type: scenario
       tags:
+        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
         - functional
         - c4-component
-        - traces(RESI-E-RCSS-4N49KU)
         - traces(LYT-HDR-AND-LYT-35G6TP)
-        - wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
       metadata:
         createdAt: '2026-12-10T17:07:44.900Z'
         updatedAt: '2026-12-10T17:07:44.900Z'

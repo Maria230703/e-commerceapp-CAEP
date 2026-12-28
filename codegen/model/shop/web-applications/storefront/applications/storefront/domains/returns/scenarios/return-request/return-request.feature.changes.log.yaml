@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-request.feature
-  updatedAt: '2026-12-17T16:28:41.053Z'
+  updatedAt: '2026-12-28T12:54:45.904Z'
 changes:
   - changedAt: '2026-12-10T17:08:17.329Z'
     ref: RTRN-RTRN-RQST-5RU7EQ
@@ -274,3 +274,80 @@ changes:
     offset: 0
     before: document 'resi-e-recesso'
     after: moved from 'resi-e-recesso' to 'return-request'
+  - changedAt: '2026-12-28T12:54:25.278Z'
+    ref: RTRN-RTRN-RQST-6UYDME
+    constructType: Scenario
+    offset: 2
+    before: '    Given the server found my order and a return can be requested'
+    after: '    Given I typed the order number and the email, the email perhaps in capitals or with spaces around it, and the server found my order and a return can be requested'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.278Z'
+    ref: RTRN-RTRN-RQST-6UYDME
+    constructType: Scenario
+    offset: 3
+    before: '    When the answer arrives'
+    after: '    When I tap "Cerca ordine" and the answer arrives'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.278Z'
+    ref: RTRN-RTRN-RQST-6UYDME
+    constructType: Scenario
+    offset: 4
+    before: '    Then I read "Ordine N° <number> · Stato: <status>" with the current status, announced to screen readers as a status'
+    after: '    Then the number and the email travel in the body of a POST request and never in the address'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.278Z'
+    ref: RTRN-RTRN-RQST-6UYDME
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the email counts also when written in capitals or with spaces around it'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.278Z'
+    ref: RTRN-RTRN-RQST-6UYDME
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And I read "Ordine N° <number> · Stato: <status>" with the current status, announced to screen readers as a status'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.320Z'
+    ref: RTRN-RTRN-RQST-4BW6SC
+    constructType: Scenario
+    offset: 4
+    before: '    Then I read "Non troviamo un ordine con questi dati." once, under the two fields'
+    after: '    Then I read "Non troviamo un ordine con questi dati." once, under the two fields, without knowing which of the two is wrong'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.706Z'
+    ref: RTRN-RTRN-RQST-5TZWAX
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-RTRN-RQST-5TZWAX) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)'
+    after: '  @id(RTRN-RTRN-RQST-5TZWAX) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.763Z'
+    ref: RTRN-RTRN-RQST-97GJWS
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-RTRN-RQST-97GJWS) @functional @c4-component @traces(RESI-E-RCSS-4JZN3W) @traces(PSS-ACQS-985JD4) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)'
+    after: '  @id(RTRN-RTRN-RQST-97GJWS) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(RESI-E-RCSS-4JZN3W) @traces(CHCK-PYMN-DTLS-9JRMPB)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.836Z'
+    ref: RTRN-RTRN-RQST-6GUDEJ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-RTRN-RQST-6GUDEJ) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)'
+    after: '  @id(RTRN-RTRN-RQST-6GUDEJ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.871Z'
+    ref: RTRN-RTRN-RQST-6UYDME
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-RTRN-RQST-6UYDME) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(RESI-E-RCSS-72DMB3) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)'
+    after: '  @id(RTRN-RTRN-RQST-6UYDME) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(RESI-E-RCSS-72DMB3)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.904Z'
+    ref: RTRN-RTRN-RQST-4BW6SC
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-RTRN-RQST-4BW6SC) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)'
+    after: '  @id(RTRN-RTRN-RQST-4BW6SC) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(ORDR-RTRN-LKP-94TQNC)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

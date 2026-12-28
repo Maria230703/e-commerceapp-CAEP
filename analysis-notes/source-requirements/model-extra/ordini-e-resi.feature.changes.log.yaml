@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: ordini-e-resi.feature
-  updatedAt: '2026-12-17T16:32:20.972Z'
+  updatedAt: '2026-12-28T12:17:43.649Z'
 changes:
   - changedAt: '2026-12-17T16:32:20.972Z'
     ref: SRVR-NGZ-ORDN-E-RESI-6QV4E2
@@ -406,6 +406,62 @@ changes:
     ref: SRVR-NGZ-ORDN-E-RESI-599GUW
     constructType: Scenario
     offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.649Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SRVR-NGZ-ORDN-E-RESI-7XTUR7) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.649Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Il server trova l''ordine con numero ed email'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.649Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+    constructType: Scenario
+    offset: 2
+    before: '    Given esiste un ordine con numero ed email'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.649Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+    constructType: Scenario
+    offset: 3
+    before: '    When il server riceve la ricerca in una richiesta POST'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.649Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+    constructType: Scenario
+    offset: 4
+    before: '    Then confronta l''email senza distinguere maiuscole e spazi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.649Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+    constructType: Scenario
+    offset: 5
+    before: '    And se numero o email non corrispondono risponde sempre con lo stesso errore generico'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.649Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+    constructType: Scenario
+    offset: 6
+    before: '    And non restituisce l''indirizzo di spedizione né altri dati personali'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.649Z'
+    ref: SRVR-NGZ-ORDN-E-RESI-7XTUR7
+    constructType: Scenario
+    offset: 7
     before: ''
     after: null
     author: Maria230703 <maria.morgese.03@gmail.com>

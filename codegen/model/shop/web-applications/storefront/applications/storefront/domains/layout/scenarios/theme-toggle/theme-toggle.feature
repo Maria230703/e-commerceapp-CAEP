@@ -27,6 +27,8 @@ Feature: Day and night button in the top bar
     When I tap the day and night button
     Then the site switches to <to> mode and the icon changes to <icon>
     And the palette of every page changes at once, without reloading
+    And in night mode the site becomes dark with light texts that are still readable, as "Text stays readable in both modes" requires
+    And back in day mode the site returns to the light colours
     Examples:
     | from | to | icon |
     | day | night | the moon |

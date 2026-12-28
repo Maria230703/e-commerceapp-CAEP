@@ -31,18 +31,19 @@ Feature: Product page with image gallery
   Scenario Outline: Read the product information
     Given I am on the page of "<name>"
     When I read the product information
-    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:"
+    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:", with the row "Colore:" between "Dimensioni:" and "Provenienza:" only for a product that has a colour
     And each row is its label in bold followed by its value in muted text
     And Descrizione is "<description>", Materiali "<materials>", Dimensioni "<dimensions>" and Provenienza "Made in Italy"
+    And Colore is "<colour>" when the product has one, and when the column reads "none" there is no "Colore:" row, as the colour row requirement says
     And the rows are at the bottom of the right column, below "Aggiungi" and the heart
     Examples:
-    | name | description | materials | dimensions |
-    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |
-    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |
-    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |
-    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |
-    | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm |
-    | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm |
+    | name | description | materials | dimensions | colour |
+    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |
+    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |
+    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm | none |
+    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |
+    | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm | none |
+    | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |
 
   # "← Torna al catalogo" returns to the Scopri page.
   # Torno al catalogo.

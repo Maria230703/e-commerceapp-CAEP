@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-switcher.feature
-  updatedAt: '2026-12-28T09:37:10.835Z'
+  updatedAt: '2026-12-28T12:54:25.127Z'
 changes:
   - changedAt: '2026-12-10T10:30:11.501Z'
     ref: LYT-LNGG-SWTC-9PJUER
@@ -340,4 +340,11 @@ changes:
     offset: 2
     before: '    Given I am on the Scopri page, the cart or a product page'
     after: '    Given I am on the Scopri page, the cart, Preferiti or a product page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.127Z'
+    ref: LYT-LNGG-SWTC-9PJUER
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the button has a touch area of at least 44 pixels high and wide'
     author: Maria230703 <maria.morgese.03@gmail.com>

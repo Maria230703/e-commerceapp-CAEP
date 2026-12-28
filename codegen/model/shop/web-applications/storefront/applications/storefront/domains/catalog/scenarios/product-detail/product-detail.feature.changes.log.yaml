@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-detail.feature
-  updatedAt: '2026-12-28T09:44:05.886Z'
+  updatedAt: '2026-12-28T12:54:14.778Z'
 changes:
   - changedAt: '2026-12-03T15:17:32.191Z'
     ref: CTLG-PRDC-DTL-9S33AH
@@ -997,4 +997,116 @@ changes:
     offset: 8
     before: null
     after: '    And on narrow screens, with a single column, the product information is at the bottom of the page, below "Aggiungi" and the heart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:"'
+    after: '    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:", with the row "Colore:" between "Dimensioni:" and "Provenienza:" only for a product that has a colour'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And Colore is "<colour>" when the product has one, and when the column reads "none" there is no "Colore:" row, as the colour row requirement says'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 10
+    before: '    | name | description | materials | dimensions |'
+    after: '      | name | description | materials | dimensions | colour |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 11
+    before: '    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    after: '      | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 12
+    before: '    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    after: '      | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 13
+    before: '    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    after: '      | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 14
+    before: '    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    after: '      | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 15
+    before: '    | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm |'
+    after: '      | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 16
+    before: '    | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm |'
+    after: '      | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 10
+    before: '      | name | description | materials | dimensions | colour |'
+    after: '    | name | description | materials | dimensions | colour |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 11
+    before: '      | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |'
+    after: '    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 12
+    before: '      | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |'
+    after: '    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 13
+    before: '      | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm | none |'
+    after: '    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 14
+    before: '      | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |'
+    after: '    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 15
+    before: '      | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm | none |'
+    after: '    | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 16
+    before: '      | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |'
+    after: '    | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |'
     author: Maria230703 <maria.morgese.03@gmail.com>

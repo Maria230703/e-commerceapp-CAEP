@@ -29,7 +29,7 @@ Feature: Resi e recesso: information page
 
   # The "Richiedi un reso" button under "Come richiedere il reso" opens the return form at its first step.
   # Il pulsante sotto "Come richiedere il reso" apre il modulo, al primo passo.
-  @id(RTRN-INFO-8V5PAB) @functional @c4-component @traces(RESI-E-RCSS-2EQ783) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
+  @id(RTRN-INFO-8V5PAB) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b) @functional @c4-component @traces(RTRN-RTRN-RQST-5TZWAX)
   Scenario: The Richiedi un reso button opens the return form
     Given I am on the page "Resi e recesso"
     When I look at the section "Come richiedere il reso"
@@ -38,7 +38,7 @@ Feature: Resi e recesso: information page
 
   # Under the panel the footer shows only "Resi e recesso": the request link is already in the page, and the purpose sentence is not shown.
   # In fondo solo il link "Resi e recesso": quello per richiedere il reso è già nella pagina.
-  @id(RTRN-INFO-9E45R4) @functional @c4-component @traces(RESI-E-RCSS-4N49KU) @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)
+  @id(RTRN-INFO-9E45R4) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP)
   Scenario: The footer of the page shows the Resi e recesso link
     Given I am on the page "Resi e recesso"
     When I look under the panel

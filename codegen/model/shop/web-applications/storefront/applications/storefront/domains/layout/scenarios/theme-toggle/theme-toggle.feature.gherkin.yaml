@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: theme-toggle.feature
-  generatedAt: '2026-12-28T09:35:31.614Z'
+  generatedAt: '2026-12-28T12:54:25.142Z'
   copilotSessionId: cc85ef8552406e696fc4a30061270493
 feature:
   id: c07ad2e3-ea91-479a-9d31-17a0be3d61b4
@@ -74,7 +74,7 @@ feature:
         - wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
       metadata:
         createdAt: '2026-12-10T10:30:55.959Z'
-        updatedAt: '2026-12-10T10:30:55.980Z'
+        updatedAt: '2026-12-28T12:54:25.146Z'
         aiGeneratedAt: null
         aiStartedAt: '2026-12-10T10:33:44.741Z'
         aiEndedAt: '2026-12-10T10:36:25.768Z'
@@ -95,6 +95,12 @@ feature:
           text: the site switches to <to> mode and the icon changes to <icon>
         - keyword: And
           text: the palette of every page changes at once, without reloading
+        - keyword: And
+          text: >-
+            in night mode the site becomes dark with light texts that are still readable, as "Text stays readable in
+            both modes" requires
+        - keyword: And
+          text: back in day mode the site returns to the light colours
         - keyword: __raw__
           text: 'Examples:'
         - keyword: __raw__

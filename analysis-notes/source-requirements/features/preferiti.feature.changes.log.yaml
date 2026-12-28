@@ -1,0 +1,397 @@
+version: 1
+document:
+  sourceFeature: preferiti.feature
+  updatedAt: '2026-12-28T12:16:23.911Z'
+changes:
+  - changedAt: '2026-12-28T12:16:23.709Z'
+    ref: PRFR-BSO-010
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-BSO-010) @functional @c4-container @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.709Z'
+    ref: PRFR-BSO-010
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Aggiungere un articolo ai preferiti dal catalogo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.709Z'
+    ref: PRFR-BSO-010
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono sulla pagina Scopri e non ho preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.709Z'
+    ref: PRFR-BSO-010
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco il cuore di "Vaso Duna"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.709Z'
+    ref: PRFR-BSO-010
+    constructType: Scenario
+    offset: 4
+    before: '    Then il cuore di "Vaso Duna" risulta attivo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.709Z'
+    ref: PRFR-BSO-010
+    constructType: Scenario
+    offset: 5
+    before: '    And il cuore è nero pece senza spunta'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.709Z'
+    ref: PRFR-BSO-010
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.733Z'
+    ref: PRFR-BSO-020
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-BSO-020) @functional @c4-container @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.733Z'
+    ref: PRFR-BSO-020
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Aggiungere un articolo ai preferiti dalla scheda'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.733Z'
+    ref: PRFR-BSO-020
+    constructType: Scenario
+    offset: 2
+    before: '    Given sto guardando la scheda di "Lampada Lume"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.733Z'
+    ref: PRFR-BSO-020
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco il cuore'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.733Z'
+    ref: PRFR-BSO-020
+    constructType: Scenario
+    offset: 4
+    before: '    Then il cuore risulta attivo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.733Z'
+    ref: PRFR-BSO-020
+    constructType: Scenario
+    offset: 5
+    before: '    And il cuore è nero pece senza spunta'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.733Z'
+    ref: PRFR-BSO-020
+    constructType: Scenario
+    offset: 6
+    before: '    And "Lampada Lume" compare nella pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.733Z'
+    ref: PRFR-BSO-020
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.758Z'
+    ref: PRFR-BSO-030
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-BSO-030) @functional @c4-container @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.758Z'
+    ref: PRFR-BSO-030
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Togliere un articolo dai preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.758Z'
+    ref: PRFR-BSO-030
+    constructType: Scenario
+    offset: 2
+    before: '    Given "Vaso Duna" è tra i preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.758Z'
+    ref: PRFR-BSO-030
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco di nuovo il cuore di "Vaso Duna"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.758Z'
+    ref: PRFR-BSO-030
+    constructType: Scenario
+    offset: 4
+    before: '    Then il cuore di "Vaso Duna" non è più attivo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.758Z'
+    ref: PRFR-BSO-030
+    constructType: Scenario
+    offset: 5
+    before: '    And "Vaso Duna" non compare nella pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.758Z'
+    ref: PRFR-BSO-030
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-BSO-040) @functional @c4-container @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Vedere l''elenco dei preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho tra i preferiti "Vaso Duna" e "Cornice Atelier"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 3
+    before: '    When apro la pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 4
+    before: '    Then vedo 2 articoli'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 5
+    before: '    And vedo "Vaso Duna" a 34 euro e "Cornice Atelier" a 29 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 6
+    before: '    And ogni articolo mostra la propria immagine accanto al nome'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 7
+    before: '    And ogni articolo ha il pulsante "Aggiungi", lo stesso delle card del catalogo, che diventa "Aggiunto" quando l''articolo è nel carrello'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 8
+    before: '    And aggiungendo da qui compare la conferma "Aggiunto al carrello" e resto nella pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.791Z'
+    ref: PRFR-BSO-040
+    constructType: Scenario
+    offset: 9
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.832Z'
+    ref: PRFR-BSO-050
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-BSO-050) @functional @c4-container @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.832Z'
+    ref: PRFR-BSO-050
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Aprire un articolo dai preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.832Z'
+    ref: PRFR-BSO-050
+    constructType: Scenario
+    offset: 2
+    before: '    Given "Vaso Duna" è tra i preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.832Z'
+    ref: PRFR-BSO-050
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco l''articolo "Vaso Duna" nella pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.832Z'
+    ref: PRFR-BSO-050
+    constructType: Scenario
+    offset: 4
+    before: '    Then vedo la scheda di "Vaso Duna"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.832Z'
+    ref: PRFR-BSO-050
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.865Z'
+    ref: PRFR-BSO-060
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-BSO-060) @functional @c4-container @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.865Z'
+    ref: PRFR-BSO-060
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Tornare ai preferiti dalla scheda di un articolo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.865Z'
+    ref: PRFR-BSO-060
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho aperto la scheda di "Vaso Duna" dalla pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.865Z'
+    ref: PRFR-BSO-060
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco "← Torna ai preferiti"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.865Z'
+    ref: PRFR-BSO-060
+    constructType: Scenario
+    offset: 4
+    before: '    Then torno alla pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.865Z'
+    ref: PRFR-BSO-060
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.888Z'
+    ref: PRFR-BSO-070
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-BSO-070) @functional @c4-container @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.888Z'
+    ref: PRFR-BSO-070
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Nessun preferito'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.888Z'
+    ref: PRFR-BSO-070
+    constructType: Scenario
+    offset: 2
+    before: '    Given non ho preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.888Z'
+    ref: PRFR-BSO-070
+    constructType: Scenario
+    offset: 3
+    before: '    When apro la pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.888Z'
+    ref: PRFR-BSO-070
+    constructType: Scenario
+    offset: 4
+    before: '    Then vedo il messaggio "Tocca il cuore sugli oggetti che ti piacciono: li ritrovi tutti qui."'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.888Z'
+    ref: PRFR-BSO-070
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.911Z'
+    ref: PRFR-BSO-080
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-BSO-080) @functional @c4-container @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.911Z'
+    ref: PRFR-BSO-080
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: I preferiti restano dopo aver ricaricato la pagina'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.911Z'
+    ref: PRFR-BSO-080
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho tra i preferiti "Vaso Duna"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.911Z'
+    ref: PRFR-BSO-080
+    constructType: Scenario
+    offset: 3
+    before: '    When ricarico la pagina'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.911Z'
+    ref: PRFR-BSO-080
+    constructType: Scenario
+    offset: 4
+    before: '    Then il cuore di "Vaso Duna" è ancora attivo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.911Z'
+    ref: PRFR-BSO-080
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

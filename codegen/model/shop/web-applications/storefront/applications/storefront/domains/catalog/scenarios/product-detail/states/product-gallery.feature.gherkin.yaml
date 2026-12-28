@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-gallery.feature
-  generatedAt: '2026-12-10T16:18:13.316Z'
+  generatedAt: '2026-12-28T12:54:14.920Z'
   copilotSessionId: fc35cfb971f0455b78d33ea5686a0080
 feature:
   id: 6f5173d1-6329-4e76-a2a0-4bd9582ebc09
@@ -72,7 +72,7 @@ feature:
         - c4-component
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
-        updatedAt: '2026-12-03T15:17:32.094Z'
+        updatedAt: '2026-12-28T12:54:14.800Z'
         aiGeneratedAt: '2026-12-15T13:55:41.392Z'
         aiStartedAt: '2026-12-15T13:50:08.989Z'
         aiEndedAt: '2026-12-15T13:55:41.392Z'
@@ -93,6 +93,8 @@ feature:
           text: I see photo 1
         - keyword: And
           text: I see the navigation arrows and <photos> thumbnails
+        - keyword: And
+          text: I can read the product description, in the row "Descrizione:" of the product information
         - keyword: __raw__
           text: 'Examples:'
         - keyword: __raw__
@@ -120,7 +122,7 @@ feature:
         - c4-component
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
-        updatedAt: '2026-12-03T15:17:32.094Z'
+        updatedAt: '2026-12-28T12:54:14.851Z'
         aiGeneratedAt: '2026-12-15T13:55:41.533Z'
         aiStartedAt: '2026-12-15T13:50:09.007Z'
         aiEndedAt: '2026-12-15T13:55:41.533Z'
@@ -148,11 +150,23 @@ feature:
         - keyword: __raw__
           text: '| Lampada Lume | 1 | 2 |'
         - keyword: __raw__
+          text: '| Specchio Orbita | 1 | 2 |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 1 | 2 |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 1 | 2 |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | 1 | 2 |'
+        - keyword: __raw__
+          text: '| Cornice Atelier | 1 | 2 |'
+        - keyword: __raw__
           text: '| Lampada Lume | 2 | 3 |'
+        - keyword: __raw__
+          text: '| Portavaso Trama | 2 | 3 |'
         - keyword: __raw__
           text: '| Vaso Duna | 2 | 3 |'
         - keyword: __raw__
-          text: '| Cornice Atelier | 1 | 2 |'
+          text: '| Candela Vaniglia | 2 | 3 |'
     - id: CTLG-PRDC-DTL-7Q8ZWM
       title: Wrap to the first photo after the last
       comments:
@@ -164,7 +178,7 @@ feature:
         - c4-component
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
-        updatedAt: '2026-12-03T15:17:32.094Z'
+        updatedAt: '2026-12-28T12:54:14.895Z'
         aiGeneratedAt: '2026-12-15T13:55:41.691Z'
         aiStartedAt: '2026-12-15T13:50:09.028Z'
         aiEndedAt: '2026-12-15T13:55:41.691Z'
@@ -183,6 +197,8 @@ feature:
           text: I tap the right arrow
         - keyword: Then
           text: I see photo 1 of <last>
+        - keyword: And
+          text: the sliding goes on in the established order
         - keyword: __raw__
           text: 'Examples:'
         - keyword: __raw__
@@ -193,6 +209,10 @@ feature:
           text: '| Specchio Orbita | 2 |'
         - keyword: __raw__
           text: '| Portavaso Trama | 3 |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 3 |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia | 3 |'
         - keyword: __raw__
           text: '| Cornice Atelier | 2 |'
     - id: CTLG-PRDC-DTL-9RHQCA
@@ -206,7 +226,7 @@ feature:
         - c4-component
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
-        updatedAt: '2026-12-03T15:17:32.094Z'
+        updatedAt: '2026-12-28T12:54:14.939Z'
         aiGeneratedAt: '2026-12-15T13:55:41.859Z'
         aiStartedAt: '2026-12-15T13:50:09.051Z'
         aiEndedAt: '2026-12-15T13:55:41.859Z'
@@ -235,6 +255,12 @@ feature:
           text: '| Lampada Lume |'
         - keyword: __raw__
           text: '| Specchio Orbita |'
+        - keyword: __raw__
+          text: '| Portavaso Trama |'
+        - keyword: __raw__
+          text: '| Vaso Duna |'
+        - keyword: __raw__
+          text: '| Candela Vaniglia |'
         - keyword: __raw__
           text: '| Cornice Atelier |'
     - id: CTLG-PRDC-DTL-48FXTE

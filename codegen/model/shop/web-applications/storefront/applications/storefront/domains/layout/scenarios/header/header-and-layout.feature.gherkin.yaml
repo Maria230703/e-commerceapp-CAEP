@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: header-and-layout.feature
-  generatedAt: '2026-12-28T09:37:31.472Z'
+  generatedAt: '2026-12-28T12:54:25.174Z'
   copilotSessionId: 53cc2de84f43d5ee40e6a8213539b2da
 feature:
   id: 7c801214-6d68-4bf9-9220-b912ac6667e0
@@ -364,7 +364,7 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-10T17:10:11.952Z'
+        updatedAt: '2026-12-28T12:54:25.199Z'
         aiGeneratedAt: '2026-12-10T17:16:40.648Z'
         aiStartedAt: '2026-12-10T17:10:27.501Z'
         aiEndedAt: '2026-12-10T17:16:40.648Z'
@@ -390,6 +390,8 @@ feature:
             effettuato."
         - keyword: And
           text: the text uses the same font as the rest of the site
+        - keyword: And
+          text: the same text, translated, appears in English and in Spanish when I choose those languages
         - keyword: And
           text: >-
             the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except

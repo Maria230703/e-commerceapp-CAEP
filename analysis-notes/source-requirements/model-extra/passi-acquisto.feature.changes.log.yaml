@@ -1,0 +1,117 @@
+version: 1
+document:
+  sourceFeature: passi-acquisto.feature
+  updatedAt: '2026-12-28T12:17:43.694Z'
+changes:
+  - changedAt: '2026-12-28T12:17:43.671Z'
+    ref: PSS-ACQS-985JD4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PSS-ACQS-985JD4) @functional @c4-component @wiki(entity-bd43ab9c-56da-6742-9ed3-b1f2db1b2019)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.671Z'
+    ref: PSS-ACQS-985JD4
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: I passi dell''acquisto mostrano a che punto sono'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.671Z'
+    ref: PSS-ACQS-985JD4
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono sulla pagina del carrello, del pagamento o dopo la conferma dell''ordine'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.671Z'
+    ref: PSS-ACQS-985JD4
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo la parte alta della pagina'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.671Z'
+    ref: PSS-ACQS-985JD4
+    constructType: Scenario
+    offset: 4
+    before: '    Then vedo "Carrello → Dati e pagamento → Conferma"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.671Z'
+    ref: PSS-ACQS-985JD4
+    constructType: Scenario
+    offset: 5
+    before: '    And il passo corrente è in grassetto e segnato come passo corrente per gli screen reader, non solo dal colore'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.671Z'
+    ref: PSS-ACQS-985JD4
+    constructType: Scenario
+    offset: 6
+    before: '    And nel carrello il passo corrente è "Carrello", nel pagamento "Dati e pagamento", dopo la conferma "Conferma"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.671Z'
+    ref: PSS-ACQS-985JD4
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.694Z'
+    ref: PSS-ACQS-9GX4Y7
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PSS-ACQS-9GX4Y7) @functional @c4-component @wiki(entity-bd43ab9c-56da-6742-9ed3-b1f2db1b2019)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.694Z'
+    ref: PSS-ACQS-9GX4Y7
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Un passo già completato si può toccare solo se si torna senza perdere dati'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.694Z'
+    ref: PSS-ACQS-9GX4Y7
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono nella pagina del pagamento'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.694Z'
+    ref: PSS-ACQS-9GX4Y7
+    constructType: Scenario
+    offset: 3
+    before: '    When non ho ancora inserito nessun dato né scelto un metodo di pagamento'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.694Z'
+    ref: PSS-ACQS-9GX4Y7
+    constructType: Scenario
+    offset: 4
+    before: '    Then il passo "Carrello" è un collegamento che porta al carrello'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.694Z'
+    ref: PSS-ACQS-9GX4Y7
+    constructType: Scenario
+    offset: 5
+    before: '    And appena inserisco un dato o scelgo un metodo, "Carrello" smette di essere un collegamento'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.694Z'
+    ref: PSS-ACQS-9GX4Y7
+    constructType: Scenario
+    offset: 6
+    before: '    And dopo la conferma dell''ordine nessun passo è un collegamento'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.694Z'
+    ref: PSS-ACQS-9GX4Y7
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

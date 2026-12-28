@@ -100,12 +100,3 @@ Feature: Site language in the browser
     When I choose another language
     Then the texts already on the page change at once, without reloading and without losing the cart, the favourites, the chosen category or the photo shown
     And texts that appear afterwards, such as a product loaded later or a cart line added, appear in the chosen language
-
-  # This release translates the built pages only; the favourites, payment and returns pages will be covered when they exist.
-  # Preferiti, pagamento e resi non sono ancora tradotti: li faremo con le loro pagine.
-  @id(LNGG-STT-9JBSY7) @functional @c4-component
-  Scenario: Pages not built yet are out of scope for this release
-    Given the site is in English or Spanish
-    When I reach a page that is not built yet: Preferiti, payment, order outcome or the returns pages
-    Then its texts are not part of this requirement and may stay in Italian until the page is built
-    And the header, the footer and the buttons shown on those pages are still translated

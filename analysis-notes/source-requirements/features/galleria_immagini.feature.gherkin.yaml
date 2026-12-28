@@ -1,0 +1,25 @@
+version: 1
+document:
+  sourceFeature: galleria_immagini.feature
+  generatedAt: '2026-12-28T12:54:38.475Z'
+  copilotSessionId: f85bb62a4ac7938fe64662ca3d178314
+feature:
+  id: a7dac8c8-32dd-48df-849e-00b50ee32524
+  createdAt: '2026-12-28T12:16:48.990Z'
+  updatedAt: '2026-12-28T12:16:48.990Z'
+  title: Galleria di immagini della scheda prodotto
+  description:
+    - As a cliente
+    - I want vedere meglio l'articolo attraverso le sue foto
+    - So that valutarlo prima di decidere se comprarlo
+  tags:
+    - c4-id:37f816a0-7bf6-7916-6560-d364f7a06cd1
+  background:
+    steps:
+      - keyword: Given
+        text: voglio vedere la galleria di un articolo del catalogo
+      - keyword: And
+        text: sono disponibili tutte le foto fornite per quell'articolo
+      - keyword: And
+        text: posso navigare sia con le frecce sia con le miniature
+  scenarios: []

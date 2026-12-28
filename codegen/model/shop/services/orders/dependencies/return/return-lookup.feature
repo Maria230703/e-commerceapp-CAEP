@@ -9,7 +9,7 @@ Feature: Order lookup for a return
 
   # A found order answers with its number, status, whether a return can be requested and, if not, the reason; never address, name, phone or email.
   # Risposta minima: numero, stato, rendibile sì/no e motivo; nessun dato personale.
-  @id(ORDR-RTRN-LKP-33MYFQ) @functional @c4-component @traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7) @wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
+  @id(ORDR-RTRN-LKP-33MYFQ) @wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07) @functional @c4-component @traces(ORDR-RTRN-LKP-94TQNC)
   Scenario: The answer holds only what the form needs
     Given an order that matches the number and the email
     When the lookup answers
@@ -30,7 +30,7 @@ Feature: Order lookup for a return
 
   # The lookup accepts POST only, never the address; a missing or non-text field gets the same generic error as a wrong pair; oversized or malformed bodies are rejected.
   # Solo POST col corpo; campo mancante o non testo: stesso errore generico; corpo enorme o rotto: rifiutato.
-  @id(ORDR-RTRN-LKP-4K6BBP) @non-functional @c4-component @traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7) @traces(ORDR-ORDR-API-8HXSKC) @wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
+  @id(ORDR-RTRN-LKP-4K6BBP) @wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07) @non-functional @c4-component @traces(ORDR-RTRN-LKP-94TQNC) @traces(ORDR-ORDR-API-8HXSKC)
   Scenario Outline: Number and email are read only from the POST body
     Given the lookup operation of the Orders service
     When a request arrives with <input>
@@ -125,7 +125,7 @@ Feature: Order lookup for a return
   @id(ORDR-RTRN-LKP-94TQNC) @functional @c4-component @traces(ORDR-RTRN-LKP-33MYFQ)
   Scenario Outline: The email is matched without case and spaces, and a mismatch gives one generic answer
     Given an order "ORD-20261208-EF56GH78" placed with the email "Maria.Esempio@example.it"
-    When the lookup receives the number "<number>" and the email "<email>" in a POST body
+    When the lookup receives the number "<number>" and the email "<email>" in a POST body, never in the address
     Then the answer is <answer>
     And a refusal never says whether the number or the email is the wrong one, and it holds no order data
     Examples:

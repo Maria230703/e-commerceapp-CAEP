@@ -1,0 +1,18 @@
+version: 1
+document:
+  sourceFeature: modalita-giorno-notte.feature
+  generatedAt: '2026-12-28T12:54:38.516Z'
+  copilotSessionId: 21cbf18373a553cca1524d3bdda28e07
+feature:
+  id: 9962b446-7914-4bad-b553-ae084ec5da7c
+  createdAt: '2026-12-28T12:17:24.357Z'
+  updatedAt: '2026-12-28T12:17:24.357Z'
+  title: Modalità giorno e notte
+  description:
+    - As a cliente del negozio
+    - I want passare dalla modalità giorno (chiara) alla modalità notte (scura) e viceversa
+    - So that leggere il sito con i colori che mi affaticano meno gli occhi
+  tags:
+    - c4-id:4aacdf16-f4ed-6ac7-42f7-d78fb318ffdb
+    - c4-related(c01292a7-a13a-2c8a-5335-9de968150c57)
+  scenarios: []

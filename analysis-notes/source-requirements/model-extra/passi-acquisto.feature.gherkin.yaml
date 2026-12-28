@@ -1,0 +1,17 @@
+version: 1
+document:
+  sourceFeature: passi-acquisto.feature
+  generatedAt: '2026-12-28T12:17:43.689Z'
+  copilotSessionId: f258e5c0d970c06237817e9e19286cf3
+feature:
+  id: be9fa77a-81fc-4ee7-9a28-022fdce18349
+  createdAt: '2026-12-28T12:17:43.666Z'
+  updatedAt: '2026-12-28T12:17:43.666Z'
+  title: Passi dell'acquisto
+  description:
+    - As a cliente del negozio
+    - I want capire a che punto sono nel carrello e nel pagamento
+    - So that completare l'acquisto senza perdermi e sapere cosa manca
+  tags:
+    - c4-id:bd43ab9c-56da-6742-9ed3-b1f2db1b2019
+  scenarios: []

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-state.feature
-  generatedAt: '2026-12-28T09:37:10.885Z'
+  generatedAt: '2026-12-28T12:46:19.320Z'
   copilotSessionId: 3d0b0c89507e5a85b54e7f1502d5b6c3
 feature:
   id: 24756f12-3997-4ed7-acae-f091bae03708
@@ -346,40 +346,3 @@ feature:
           text: >-
             texts that appear afterwards, such as a product loaded later or a cart line added, appear in the chosen
             language
-    - id: LNGG-STT-9JBSY7
-      title: Pages not built yet are out of scope for this release
-      comments:
-        - >-
-          This release translates the built pages only; the favourites, payment and returns pages will be covered when
-          they exist.
-        - 'Preferiti, pagamento e resi non sono ancora tradotti: li faremo con le loro pagine.'
-      type: scenario
-      tags:
-        - functional
-        - c4-component
-      metadata:
-        createdAt: '2026-12-10T10:30:29.665Z'
-        updatedAt: '2026-12-10T10:30:29.665Z'
-        aiGeneratedAt: null
-        aiStartedAt: '2026-12-15T18:15:56.702Z'
-        aiEndedAt: '2026-12-15T18:25:37.145Z'
-        aiEnabled: true
-        errorMessage: >-
-          <blocked> Il requisito dice che favoriti, pagamento, esito ordine e resi possono restare in italiano; su tua
-          richiesta ("l'intero sito") li ho tradotti comunque. Serve una tua decisione: aggiornare il requisito o
-          lasciare le pagine in italiano. Nessun test lo cita.
-        aiErrorCount: 0
-        aiErrorTotal: 0
-        aiRevisionCount: 2
-        aiProvider: anthropic
-        aiModel: claude-sonnet-5-5
-        author: Maria230703 <maria.morgese.03@gmail.com>
-      steps:
-        - keyword: Given
-          text: the site is in English or Spanish
-        - keyword: When
-          text: 'I reach a page that is not built yet: Preferiti, payment, order outcome or the returns pages'
-        - keyword: Then
-          text: its texts are not part of this requirement and may stay in Italian until the page is built
-        - keyword: And
-          text: the header, the footer and the buttons shown on those pages are still translated

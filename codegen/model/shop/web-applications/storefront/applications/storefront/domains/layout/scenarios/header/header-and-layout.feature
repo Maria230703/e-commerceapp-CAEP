@@ -108,4 +108,5 @@ Feature: Top bar, header and footer
     Then I see the footer with the links "Resi e recesso" and "Richiedi un reso"
     And below them I read: "Il sito è stato realizzato a scopo formativo e di creazione di un portfolio personale. Ogni articolo è stato creato tramite generazione di immagini con Gemini. Nessun acquisto reale può essere effettuato."
     And the text uses the same font as the rest of the site
+    And the same text, translated, appears in English and in Spanish when I choose those languages
     And the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except the Preferiti page and the "Richiedi un reso" page, which also show "Richiedi un reso"

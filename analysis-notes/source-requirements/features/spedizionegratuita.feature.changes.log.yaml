@@ -1,0 +1,103 @@
+version: 1
+document:
+  sourceFeature: spedizionegratuita.feature
+  updatedAt: '2026-12-28T12:17:43.714Z'
+changes:
+  - changedAt: '2026-12-28T12:15:46.076Z'
+    ref: SPDZ-STP-050
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SPDZ-STP-050) @functional @c4-container @wiki(entity-94d6dcb5-3ead-b352-1700-b2185272c021)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:15:46.076Z'
+    ref: SPDZ-STP-050
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Spedizione a pagamento a 4,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:15:46.076Z'
+    ref: SPDZ-STP-050
+    constructType: Scenario
+    offset: 2
+    before: '    Given nel carrello c''è ''Vaso Duna'' a 34,00 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:15:46.076Z'
+    ref: SPDZ-STP-050
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco ''Vai al pagamento'''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:15:46.076Z'
+    ref: SPDZ-STP-050
+    constructType: Scenario
+    offset: 4
+    before: '    Then la spedizione costa 4,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:15:46.076Z'
+    ref: SPDZ-STP-050
+    constructType: Scenario
+    offset: 5
+    before: '    And il totale è di 38,90 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:15:46.076Z'
+    ref: SPDZ-STP-050
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.714Z'
+    ref: SPDZ-STP-040
+    constructType: Scenario
+    offset: 0
+    before: '  @id(SPDZ-STP-040) @functional @c4-container @wiki(entity-94d6dcb5-3ead-b352-1700-b2185272c021)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.714Z'
+    ref: SPDZ-STP-040
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Spedizione gratuita da 79,00 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.714Z'
+    ref: SPDZ-STP-040
+    constructType: Scenario
+    offset: 2
+    before: '    Given nel carrello c''è ''Specchio Orbita'' a 119,00 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.714Z'
+    ref: SPDZ-STP-040
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco ''Vai al pagamento'''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.714Z'
+    ref: SPDZ-STP-040
+    constructType: Scenario
+    offset: 4
+    before: '    Then la spedizione costa 0,00 euro'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.714Z'
+    ref: SPDZ-STP-040
+    constructType: Scenario
+    offset: 5
+    before: '    And il totale è di 119,00'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:17:43.714Z'
+    ref: SPDZ-STP-040
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>

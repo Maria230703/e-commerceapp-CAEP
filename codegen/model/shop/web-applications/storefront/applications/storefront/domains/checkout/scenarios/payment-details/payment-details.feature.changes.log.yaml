@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: payment-details.feature
-  updatedAt: '2026-12-28T09:53:33.741Z'
+  updatedAt: '2026-12-28T12:54:45.992Z'
 changes:
   - changedAt: '2026-12-03T15:18:50.083Z'
     ref: CHCK-PYMN-DTLS-7SGGEP
@@ -896,4 +896,11 @@ changes:
     offset: 0
     before: '  @id(CHCK-PYMN-DTLS-2HCARD) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
     after: '  @id(CHCK-PYMN-DTLS-2HCARD) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ) @traces(ORDR-ORDR-RLS-7SXFPH)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.992Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-6Q7RFD) @non-functional @c4-component @traces(LNGG-STT-8DN3DY) @traces(LNGG-STT-9JBSY7) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    after: '  @id(CHCK-PYMN-DTLS-6Q7RFD) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @non-functional @c4-component @traces(LNGG-STT-8DN3DY)'
     author: Maria230703 <maria.morgese.03@gmail.com>

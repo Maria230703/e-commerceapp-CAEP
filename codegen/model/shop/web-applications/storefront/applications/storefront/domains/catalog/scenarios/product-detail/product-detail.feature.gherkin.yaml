@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-detail.feature
-  generatedAt: '2026-12-28T09:44:05.859Z'
+  generatedAt: '2026-12-28T12:54:14.653Z'
   copilotSessionId: 0305ce60c6682bd6251923d7216f3e69
 feature:
   id: 950dbc5e-b893-45b1-aa50-8d9774138b8c
@@ -90,7 +90,7 @@ feature:
         - wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
-        updatedAt: '2026-12-28T09:37:20.007Z'
+        updatedAt: '2026-12-28T12:54:14.731Z'
         aiGeneratedAt: '2026-12-15T13:55:39.283Z'
         aiStartedAt: '2026-12-15T13:50:08.657Z'
         aiEndedAt: '2026-12-15T13:55:39.283Z'
@@ -108,7 +108,9 @@ feature:
         - keyword: When
           text: I read the product information
         - keyword: Then
-          text: I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:"
+          text: >-
+            I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:", with the row
+            "Colore:" between "Dimensioni:" and "Provenienza:" only for a product that has a colour
         - keyword: And
           text: each row is its label in bold followed by its value in muted text
         - keyword: And
@@ -116,35 +118,39 @@ feature:
             Descrizione is "<description>", Materiali "<materials>", Dimensioni "<dimensions>" and Provenienza "Made in
             Italy"
         - keyword: And
+          text: >-
+            Colore is "<colour>" when the product has one, and when the column reads "none" there is no "Colore:" row,
+            as the colour row requirement says
+        - keyword: And
           text: the rows are at the bottom of the right column, below "Aggiungi" and the heart
         - keyword: __raw__
           text: 'Examples:'
         - keyword: __raw__
-          text: '| name | description | materials | dimensions |'
+          text: '| name | description | materials | dimensions | colour |'
         - keyword: __raw__
           text: >-
             | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina
-            in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |
+            in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |
         - keyword: __raw__
           text: >-
             | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro
-            pancia 22 cm, imboccatura 13 cm, base 11 cm |
+            pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |
         - keyword: __raw__
           text: >-
             | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in
-            sughero, ganci in acciaio | 40 x 60 cm |
+            sughero, ganci in acciaio | 40 x 60 cm | none |
         - keyword: __raw__
           text: >-
             | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro |
-            altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |
+            altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |
         - keyword: __raw__
           text: >-
             | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato |
-            diametro 100 cm |
+            diametro 100 cm | none |
         - keyword: __raw__
           text: >-
             | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo
-            impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm |
+            impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |
     - id: CTLG-PRDC-DTL-5NH7E7
       title: Back to the catalogue
       comments:

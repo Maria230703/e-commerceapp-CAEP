@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: payment-details.feature
-  generatedAt: '2026-12-28T09:53:33.722Z'
+  generatedAt: '2026-12-28T12:54:45.986Z'
   copilotSessionId: 41f15cf6a060955c1e0af8a440e66919
 feature:
   id: 8a9f23fe-56cd-44e8-ab19-db1afc23d6f4
@@ -574,11 +574,10 @@ feature:
         - Pagamento tradotto in inglese e spagnolo, anche i messaggi del server.
       type: scenarioOutline
       tags:
+        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
         - non-functional
         - c4-component
         - traces(LNGG-STT-8DN3DY)
-        - traces(LNGG-STT-9JBSY7)
-        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
       metadata:
         createdAt: '2026-12-10T16:18:05.768Z'
         updatedAt: '2026-12-10T16:18:05.787Z'

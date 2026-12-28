@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: header-and-layout.feature
-  updatedAt: '2026-12-28T09:37:31.495Z'
+  updatedAt: '2026-12-28T12:54:25.233Z'
 changes:
   - changedAt: '2026-12-09T18:33:58.661Z'
     ref: LYT-HDR-AND-LYT-5UXHU7
@@ -521,4 +521,11 @@ changes:
     offset: 2
     before: '    Given I am on any page: product page, cart, payment or favourites'
     after: '    Given I am on any page: product page, frame configurator, cart, payment or favourites'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.233Z'
+    ref: LYT-HDR-AND-LYT-35G6TP
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And the same text, translated, appears in English and in Spanish when I choose those languages'
     author: Maria230703 <maria.morgese.03@gmail.com>

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-switcher.feature
-  generatedAt: '2026-12-28T09:37:10.808Z'
+  generatedAt: '2026-12-28T12:54:25.107Z'
   copilotSessionId: 2fef291f8d6543bdd393c71e30c878e4
 feature:
   id: a019c988-de9b-4d35-adbb-76f53cb22864
@@ -37,7 +37,7 @@ feature:
         - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
-        updatedAt: '2026-12-10T10:30:11.443Z'
+        updatedAt: '2026-12-28T12:54:25.112Z'
         aiGeneratedAt: '2026-12-15T18:25:35.105Z'
         aiStartedAt: '2026-12-15T18:15:56.290Z'
         aiEndedAt: '2026-12-15T18:25:35.105Z'
@@ -56,6 +56,8 @@ feature:
           text: I look at the top bar
         - keyword: Then
           text: on the right, before the day and night button, I see the button "<code>"
+        - keyword: And
+          text: the button has a touch area of at least 44 pixels high and wide
         - keyword: __raw__
           text: 'Examples:'
         - keyword: __raw__

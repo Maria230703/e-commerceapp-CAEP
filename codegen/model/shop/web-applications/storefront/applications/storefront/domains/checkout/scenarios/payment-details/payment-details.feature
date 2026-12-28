@@ -157,7 +157,7 @@ Feature: Shipping data and payment choice
 
   # In English or Spanish all fixed texts of the payment page, including placeholders, labels, screen reader names and messages from Orders, are translated; names, codes and amounts are not.
   # Pagamento tradotto in inglese e spagnolo, anche i messaggi del server.
-  @id(CHCK-PYMN-DTLS-6Q7RFD) @non-functional @c4-component @traces(LNGG-STT-8DN3DY) @traces(LNGG-STT-9JBSY7) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  @id(CHCK-PYMN-DTLS-6Q7RFD) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @non-functional @c4-component @traces(LNGG-STT-8DN3DY)
   Scenario Outline: Every text of the payment page is translated
     Given the site is in English or Spanish
     When I open the payment page and trigger its messages

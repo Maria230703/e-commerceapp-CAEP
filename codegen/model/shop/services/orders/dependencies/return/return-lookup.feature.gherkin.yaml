@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-lookup.feature
-  generatedAt: '2026-12-28T09:37:52.223Z'
+  generatedAt: '2026-12-28T12:54:45.670Z'
   copilotSessionId: cf1cf37e692f5eb2e0cd5b0ce624a80e
 feature:
   id: accaeb8c-38d3-4169-bfc0-8c6f75ccebf6
@@ -31,10 +31,10 @@ feature:
         - 'Risposta minima: numero, stato, rendibile sì/no e motivo; nessun dato personale.'
       type: scenario
       tags:
+        - wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
         - functional
         - c4-component
-        - traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
-        - wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
+        - traces(ORDR-RTRN-LKP-94TQNC)
       metadata:
         createdAt: '2026-12-10T17:08:45.730Z'
         updatedAt: '2026-12-10T17:08:45.730Z'
@@ -112,11 +112,11 @@ feature:
         - 'Solo POST col corpo; campo mancante o non testo: stesso errore generico; corpo enorme o rotto: rifiutato.'
       type: scenarioOutline
       tags:
+        - wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
         - non-functional
         - c4-component
-        - traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7)
+        - traces(ORDR-RTRN-LKP-94TQNC)
         - traces(ORDR-ORDR-API-8HXSKC)
-        - wiki(entity-a3a32dfe-1b53-befe-bebe-e309a58adc07)
       metadata:
         createdAt: '2026-12-10T17:08:45.730Z'
         updatedAt: '2026-12-10T17:08:45.746Z'
@@ -472,7 +472,7 @@ feature:
         - traces(ORDR-RTRN-LKP-33MYFQ)
       metadata:
         createdAt: '2026-12-28T09:37:52.190Z'
-        updatedAt: '2026-12-28T09:37:52.223Z'
+        updatedAt: '2026-12-28T12:54:25.342Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -486,7 +486,7 @@ feature:
         - keyword: Given
           text: an order "ORD-20261208-EF56GH78" placed with the email "Maria.Esempio@example.it"
         - keyword: When
-          text: the lookup receives the number "<number>" and the email "<email>" in a POST body
+          text: the lookup receives the number "<number>" and the email "<email>" in a POST body, never in the address
         - keyword: Then
           text: the answer is <answer>
         - keyword: And

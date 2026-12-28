@@ -14,6 +14,7 @@ Feature: Language button and menu in the top bar
     Given the site is in <language>
     When I look at the top bar
     Then on the right, before the day and night button, I see the button "<code>"
+    And the button has a touch area of at least 44 pixels high and wide
     Examples:
     | language | code |
     | Italian | ITA |

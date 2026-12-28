@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: preferiti-e-carrello.feature
-  updatedAt: '2026-12-17T16:32:20.328Z'
+  updatedAt: '2026-12-28T12:54:38.573Z'
 changes:
   - changedAt: '2026-12-17T16:32:20.328Z'
     ref: PRFR-E-CRRL-4JQ6CN
@@ -42,6 +42,440 @@ changes:
     ref: PRFR-E-CRRL-4JQ6CN
     constructType: Scenario
     offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-365ZZ2) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Aggiungere al carrello un articolo dei preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 2
+    before: '    Given "Vaso Duna" è tra i preferiti e non è nel carrello'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 3
+    before: '    When nella pagina Preferiti tocco "Aggiungi" su "Vaso Duna"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 4
+    before: '    Then il pulsante diventa "Aggiunto", come nelle card del catalogo'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 5
+    before: '    And compare per 3 secondi "Aggiunto al carrello" con il collegamento "Vedi carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 6
+    before: '    And "Vaso Duna" resta tra i preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 7
+    before: '    And se l''articolo è già nel carrello il pulsante mostra già "Aggiunto"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.931Z'
+    ref: PRFR-E-CRRL-365ZZ2
+    constructType: Scenario
+    offset: 8
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.952Z'
+    ref: PRFR-E-CRRL-2YUAWD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-2YUAWD) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.952Z'
+    ref: PRFR-E-CRRL-2YUAWD
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Aggiungere tutti i preferiti al carrello'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.952Z'
+    ref: PRFR-E-CRRL-2YUAWD
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho tra i preferiti "Vaso Duna", "Lampada Lume" e "Cornice Atelier" e nel carrello c''è "Vaso Duna"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.952Z'
+    ref: PRFR-E-CRRL-2YUAWD
+    constructType: Scenario
+    offset: 3
+    before: '    When sopra l''elenco tocco "Aggiungi tutti al carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.952Z'
+    ref: PRFR-E-CRRL-2YUAWD
+    constructType: Scenario
+    offset: 4
+    before: '    Then vengono aggiunti solo gli articoli mancanti, "Lampada Lume" e "Cornice Atelier"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.952Z'
+    ref: PRFR-E-CRRL-2YUAWD
+    constructType: Scenario
+    offset: 5
+    before: '    And compare per 3 secondi "2 articoli aggiunti al carrello" con il collegamento "Vedi carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.952Z'
+    ref: PRFR-E-CRRL-2YUAWD
+    constructType: Scenario
+    offset: 6
+    before: '    And i tre articoli restano tra i preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.952Z'
+    ref: PRFR-E-CRRL-2YUAWD
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.974Z'
+    ref: PRFR-E-CRRL-78PN9H
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-78PN9H) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.974Z'
+    ref: PRFR-E-CRRL-78PN9H
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Aggiungi tutti non compare se sono già tutti nel carrello'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.974Z'
+    ref: PRFR-E-CRRL-78PN9H
+    constructType: Scenario
+    offset: 2
+    before: '    Given tutti gli articoli dei preferiti sono già nel carrello'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.974Z'
+    ref: PRFR-E-CRRL-78PN9H
+    constructType: Scenario
+    offset: 3
+    before: '    When apro la pagina Preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.974Z'
+    ref: PRFR-E-CRRL-78PN9H
+    constructType: Scenario
+    offset: 4
+    before: '    Then il pulsante "Aggiungi tutti al carrello" non compare'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:23.974Z'
+    ref: PRFR-E-CRRL-78PN9H
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.005Z'
+    ref: PRFR-E-CRRL-5VKDD4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-5VKDD4) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.005Z'
+    ref: PRFR-E-CRRL-5VKDD4
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Salvare nei preferiti una riga del carrello'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.005Z'
+    ref: PRFR-E-CRRL-5VKDD4
+    constructType: Scenario
+    offset: 2
+    before: '    Given nel carrello c''è 2 volte "Vaso Duna" e non è tra i preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.005Z'
+    ref: PRFR-E-CRRL-5VKDD4
+    constructType: Scenario
+    offset: 3
+    before: '    When nella riga tocco "Salva nei preferiti"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.005Z'
+    ref: PRFR-E-CRRL-5VKDD4
+    constructType: Scenario
+    offset: 4
+    before: '    Then la riga sparisce dal carrello e "Vaso Duna" è tra i preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.005Z'
+    ref: PRFR-E-CRRL-5VKDD4
+    constructType: Scenario
+    offset: 5
+    before: '    And compare per 5 secondi "Spostato nei preferiti" con il pulsante "Annulla"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.005Z'
+    ref: PRFR-E-CRRL-5VKDD4
+    constructType: Scenario
+    offset: 6
+    before: '    And i conteggi nella testata si aggiornano subito'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.005Z'
+    ref: PRFR-E-CRRL-5VKDD4
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.027Z'
+    ref: PRFR-E-CRRL-9CN2TP
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-9CN2TP) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.027Z'
+    ref: PRFR-E-CRRL-9CN2TP
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Annullare lo spostamento nei preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.027Z'
+    ref: PRFR-E-CRRL-9CN2TP
+    constructType: Scenario
+    offset: 2
+    before: '    Given ho appena spostato nei preferiti la riga "Vaso Duna" che aveva quantità 2'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.027Z'
+    ref: PRFR-E-CRRL-9CN2TP
+    constructType: Scenario
+    offset: 3
+    before: '    When entro 5 secondi tocco "Annulla"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.027Z'
+    ref: PRFR-E-CRRL-9CN2TP
+    constructType: Scenario
+    offset: 4
+    before: '    Then la riga "Vaso Duna" torna nel carrello con quantità 2'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.027Z'
+    ref: PRFR-E-CRRL-9CN2TP
+    constructType: Scenario
+    offset: 5
+    before: '    And "Vaso Duna" non è più tra i preferiti aggiunti da quell''azione'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.027Z'
+    ref: PRFR-E-CRRL-9CN2TP
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.047Z'
+    ref: PRFR-E-CRRL-2WMCS3
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-2WMCS3) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.047Z'
+    ref: PRFR-E-CRRL-2WMCS3
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Articolo già nei preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.047Z'
+    ref: PRFR-E-CRRL-2WMCS3
+    constructType: Scenario
+    offset: 2
+    before: '    Given nel carrello c''è "Vaso Duna" ed è già tra i preferiti'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.047Z'
+    ref: PRFR-E-CRRL-2WMCS3
+    constructType: Scenario
+    offset: 3
+    before: '    When guardo la riga'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.047Z'
+    ref: PRFR-E-CRRL-2WMCS3
+    constructType: Scenario
+    offset: 4
+    before: '    Then il pulsante dice "Già nei preferiti" ed è disattivato'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.047Z'
+    ref: PRFR-E-CRRL-2WMCS3
+    constructType: Scenario
+    offset: 5
+    before: '    And "Rimuovi" resta com''è'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.047Z'
+    ref: PRFR-E-CRRL-2WMCS3
+    constructType: Scenario
+    offset: 6
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.072Z'
+    ref: PRFR-E-CRRL-62BSED
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-62BSED) @functional @c4-component @wiki(entity-7d40d91f-0bed-f5f3-4479-83b4d838c2ee)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.072Z'
+    ref: PRFR-E-CRRL-62BSED
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Cuore e Salva nei preferiti condividono lo stato e sono annunciati'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.072Z'
+    ref: PRFR-E-CRRL-62BSED
+    constructType: Scenario
+    offset: 2
+    before: '    Given sono su una pagina qualsiasi'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.072Z'
+    ref: PRFR-E-CRRL-62BSED
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco il cuore di un articolo oppure "Salva nei preferiti"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.072Z'
+    ref: PRFR-E-CRRL-62BSED
+    constructType: Scenario
+    offset: 4
+    before: '    Then i preferiti si aggiornano allo stesso modo e il conteggio nella testata cambia subito'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.072Z'
+    ref: PRFR-E-CRRL-62BSED
+    constructType: Scenario
+    offset: 5
+    before: '    And i messaggi sono annunciati agli screen reader'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.072Z'
+    ref: PRFR-E-CRRL-62BSED
+    constructType: Scenario
+    offset: 6
+    before: '    And i pulsanti hanno etichette complete, per esempio "Aggiungi Vaso Duna al carrello"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:16:24.072Z'
+    ref: PRFR-E-CRRL-62BSED
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PRFR-E-CRRL-5R2BYC) @functional @c4-component @traces(PRFR-BSO-030)'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Togliere un articolo dall''elenco dei preferiti toccando il cuore'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 2
+    before: '    Given "Vaso Duna" è tra i preferiti e sono nella pagina Preferiti, dove accanto al nome c''è il cuore nero e di fianco c''è un solo pulsante "Aggiungi"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 3
+    before: '    When tocco il cuore di "Vaso Duna"'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 4
+    before: '    Then il cuore diventa trasparente'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 5
+    before: '    And subito dopo "Vaso Duna" sparisce dall''elenco e dai preferiti, senza chiedere conferma'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 6
+    before: '    And il conteggio nella testata si aggiorna e il carrello non cambia'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 7
+    before: '    And se era l''ultimo articolo compare il messaggio di nessun preferito'
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:38.573Z'
+    ref: PRFR-E-CRRL-5R2BYC
+    constructType: Scenario
+    offset: 8
     before: ''
     after: null
     author: Maria230703 <maria.morgese.03@gmail.com>

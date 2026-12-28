@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: returns-info.feature
-  updatedAt: '2026-12-15T18:51:02.664Z'
+  updatedAt: '2026-12-28T12:54:45.961Z'
 changes:
   - changedAt: '2026-12-10T17:07:44.955Z'
     ref: RTRN-INFO-6535FB
@@ -103,4 +103,18 @@ changes:
     offset: 0
     before: '  @id(RTRN-INFO-6535FB) @functional @c4-component @traces(LNGG-STT-8DN3DY)'
     after: '  @id(RTRN-INFO-6535FB) @functional @c4-component @traces(LNGG-STT-8DN3DY) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.929Z'
+    ref: RTRN-INFO-8V5PAB
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-INFO-8V5PAB) @functional @c4-component @traces(RESI-E-RCSS-2EQ783) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    after: '  @id(RTRN-INFO-8V5PAB) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b) @functional @c4-component @traces(RTRN-RTRN-RQST-5TZWAX)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.961Z'
+    ref: RTRN-INFO-9E45R4
+    constructType: Scenario
+    offset: 0
+    before: '  @id(RTRN-INFO-9E45R4) @functional @c4-component @traces(RESI-E-RCSS-4N49KU) @traces(LYT-HDR-AND-LYT-35G6TP) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b)'
+    after: '  @id(RTRN-INFO-9E45R4) @wiki(entity-f26cdd57-7702-27f0-4bbe-84be19eb550b) @functional @c4-component @traces(LYT-HDR-AND-LYT-35G6TP)'
     author: Maria230703 <maria.morgese.03@gmail.com>

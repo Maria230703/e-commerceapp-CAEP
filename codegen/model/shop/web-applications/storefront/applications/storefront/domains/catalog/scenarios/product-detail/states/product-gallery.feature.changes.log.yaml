@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-gallery.feature
-  updatedAt: '2026-12-15T13:55:42.226Z'
+  updatedAt: '2026-12-28T12:54:15.001Z'
 changes:
   - changedAt: '2026-12-10T10:29:32.970Z'
     ref: CTLG-PRDC-DTL-PRDC-GLLR-3TS3YU
@@ -857,3 +857,367 @@ changes:
     offset: 0
     before: null
     after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-28T12:54:14.816Z'
+    ref: CTLG-PRDC-DTL-4ABQNA
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And I can read the product description, in the row "Descrizione:" of the product information'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 7
+    before: '    | name | from | to |'
+    after: '      | name | from | to |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 8
+    before: '    | Lampada Lume | 1 | 2 |'
+    after: '      | Lampada Lume | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 9
+    before: '    | Lampada Lume | 2 | 3 |'
+    after: '      | Specchio Orbita | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 10
+    before: '    | Vaso Duna | 2 | 3 |'
+    after: '      | Portavaso Trama | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 11
+    before: '    | Cornice Atelier | 1 | 2 |'
+    after: '      | Vaso Duna | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '      | Candela Vaniglia | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '      | Cornice Atelier | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: '      | Lampada Lume | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 15
+    before: null
+    after: '      | Portavaso Trama | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 16
+    before: null
+    after: '      | Vaso Duna | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.861Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 17
+    before: null
+    after: '      | Candela Vaniglia | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 7
+    before: '      | name | from | to |'
+    after: '    | name | from | to |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 8
+    before: '      | Lampada Lume | 1 | 2 |'
+    after: '    | Lampada Lume | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 9
+    before: '      | Specchio Orbita | 1 | 2 |'
+    after: '    | Specchio Orbita | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 10
+    before: '      | Portavaso Trama | 1 | 2 |'
+    after: '    | Portavaso Trama | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 11
+    before: '      | Vaso Duna | 1 | 2 |'
+    after: '    | Vaso Duna | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 12
+    before: '      | Candela Vaniglia | 1 | 2 |'
+    after: '    | Candela Vaniglia | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 13
+    before: '      | Cornice Atelier | 1 | 2 |'
+    after: '    | Cornice Atelier | 1 | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 14
+    before: '      | Lampada Lume | 2 | 3 |'
+    after: '    | Lampada Lume | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 15
+    before: '      | Portavaso Trama | 2 | 3 |'
+    after: '    | Portavaso Trama | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 16
+    before: '      | Vaso Duna | 2 | 3 |'
+    after: '    | Vaso Duna | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.905Z'
+    ref: CTLG-PRDC-DTL-6ARR7K
+    constructType: Scenario
+    offset: 17
+    before: '      | Candela Vaniglia | 2 | 3 |'
+    after: '    | Candela Vaniglia | 2 | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.950Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the sliding goes on in the established order'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.950Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 7
+    before: '    | name | last |'
+    after: '      | name | last |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.950Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 8
+    before: '    | Lampada Lume | 4 |'
+    after: '      | Lampada Lume | 4 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.950Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 9
+    before: '    | Specchio Orbita | 2 |'
+    after: '      | Specchio Orbita | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.950Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 10
+    before: '    | Portavaso Trama | 3 |'
+    after: '      | Portavaso Trama | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.950Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 11
+    before: '    | Cornice Atelier | 2 |'
+    after: '      | Vaso Duna | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.950Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '      | Candela Vaniglia | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.950Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '      | Cornice Atelier | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.984Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 7
+    before: '      | name | last |'
+    after: '    | name | last |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.984Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 8
+    before: '      | Lampada Lume | 4 |'
+    after: '    | Lampada Lume | 4 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.984Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 9
+    before: '      | Specchio Orbita | 2 |'
+    after: '    | Specchio Orbita | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.984Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 10
+    before: '      | Portavaso Trama | 3 |'
+    after: '    | Portavaso Trama | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.984Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 11
+    before: '      | Vaso Duna | 3 |'
+    after: '    | Vaso Duna | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.984Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 12
+    before: '      | Candela Vaniglia | 3 |'
+    after: '    | Candela Vaniglia | 3 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.984Z'
+    ref: CTLG-PRDC-DTL-7Q8ZWM
+    constructType: Scenario
+    offset: 13
+    before: '      | Cornice Atelier | 2 |'
+    after: '    | Cornice Atelier | 2 |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.996Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 7
+    before: '    | name |'
+    after: '      | name |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.996Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 8
+    before: '    | Lampada Lume |'
+    after: '      | Lampada Lume |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.996Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 9
+    before: '    | Specchio Orbita |'
+    after: '      | Specchio Orbita |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.996Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 10
+    before: '    | Cornice Atelier |'
+    after: '      | Portavaso Trama |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.996Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '      | Vaso Duna |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.996Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '      | Candela Vaniglia |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.996Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: '      | Cornice Atelier |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:15.001Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 7
+    before: '      | name |'
+    after: '    | name |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:15.001Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 8
+    before: '      | Lampada Lume |'
+    after: '    | Lampada Lume |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:15.001Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 9
+    before: '      | Specchio Orbita |'
+    after: '    | Specchio Orbita |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:15.001Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 10
+    before: '      | Portavaso Trama |'
+    after: '    | Portavaso Trama |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:15.001Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 11
+    before: '      | Vaso Duna |'
+    after: '    | Vaso Duna |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:15.001Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 12
+    before: '      | Candela Vaniglia |'
+    after: '    | Candela Vaniglia |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:15.001Z'
+    ref: CTLG-PRDC-DTL-9RHQCA
+    constructType: Scenario
+    offset: 13
+    before: '      | Cornice Atelier |'
+    after: '    | Cornice Atelier |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
