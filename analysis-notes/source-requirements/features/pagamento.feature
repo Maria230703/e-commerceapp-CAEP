@@ -126,10 +126,3 @@ Feature: Pagamento
     Given ho pagato con carta
     When riapro la pagina del pagamento
     Then i campi della carta sono vuoti
-
-  @id(PGMN-EST-ORDN-PEC-070) @functional @c4-container @foto @wiki(entity-bd43ab9c-56da-6742-9ed3-b1f2db1b2019)
-  Scenario: La foto da stampare arriva al negozio
-    Given nel carrello c'è una cornice con la foto "mare.jpg"
-    And ho pagato con successo
-    When guardo l'ordine
-    Then l'ordine riporta la foto "mare.jpg" da stampare su carta fotografica

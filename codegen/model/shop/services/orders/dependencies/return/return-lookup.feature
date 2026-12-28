@@ -99,7 +99,7 @@ Feature: Order lookup for a return
   Scenario: Il reso viene salvato nell'ordine, senza dati personali in più
     Given il server accetta un reso
     When salva
-    Then nel file degli ordini l'ordine contiene l'elenco dei resi con codice, data, righe e quantità, motivo, nota, rimborso stimato e stato
+    Then nel database degli ordini (OrdersDb) l'ordine contiene l'elenco dei resi con codice, data, righe e quantità, motivo, nota, rimborso stimato e stato
     And non vengono aggiunti dati personali rispetto a quelli già presenti
 
   @id(SRVR-NGZ-ORDN-E-RESI-599GUW) @functional @c4-component @wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
@@ -108,3 +108,29 @@ Feature: Order lookup for a return
     When arriva al server
     Then il server verifica termine, idoneità delle righe, quantità, motivo, nota di massimo 300 caratteri e stato di pagamento
     And un ordine con bonifico in attesa risponde "Questo ordine non risulta ancora pagato: non è possibile richiedere un reso."
+
+  # The server creates the return from a valid request and answers with code, status and estimated refund.
+  # Il server crea il reso da una richiesta valida e risponde con codice, stato e rimborso stimato.
+  @id(ORDR-RTRN-LKP-256NR5) @functional @c4-component @traces(SRVR-NGZ-ORDN-E-RESI-9JB59N) @traces(SRVR-NGZ-ORDN-E-RESI-8KEDKK) @traces(SRVR-NGZ-ORDN-E-RESI-3GB9Q7) @traces(SRVR-NGZ-ORDN-E-RESI-2XU4Y9) @traces(SRVR-NGZ-ORDN-E-RESI-599GUW)
+  Scenario: A valid return request is accepted and stored
+    Given an order found by its number and email, confirmed 3 days ago, with 3 "vaso-duna" and no earlier return
+    When the server receives, in a POST body, the number, the email, 2 pieces of "vaso-duna", the reason "Ho cambiato idea" and an optional note
+    Then the server creates the return and answers with its code in the format RES-AAAAMMGG-NNN, its status "Richiesto" and the estimated refund in cents
+    And the order status becomes "Reso parziale richiesto" because 1 piece is still returnable
+    And the return is stored with the order, so a later lookup sees 1 piece left
+    And the answer holds no shipping address, name, phone number or email
+
+  # The lookup compares the email ignoring case and spaces; any mismatch gives the same generic answer.
+  # Il server confronta l'email senza maiuscole e spazi; se qualcosa non torna risponde sempre con lo stesso errore generico.
+  @id(ORDR-RTRN-LKP-94TQNC) @functional @c4-component @traces(ORDR-RTRN-LKP-33MYFQ)
+  Scenario Outline: The email is matched without case and spaces, and a mismatch gives one generic answer
+    Given an order "ORD-20261208-EF56GH78" placed with the email "Maria.Esempio@example.it"
+    When the lookup receives the number "<number>" and the email "<email>" in a POST body
+    Then the answer is <answer>
+    And a refusal never says whether the number or the email is the wrong one, and it holds no order data
+    Examples:
+    | number | email | answer |
+    | ORD-20261208-EF56GH78 | Maria.Esempio@example.it | the order found |
+    | ORD-20261208-EF56GH78 |   maria.esempio@EXAMPLE.IT   | the order found |
+    | ORD-20261208-EF56GH78 | altra.persona@example.it | the generic "not found" client error |
+    | ORD-20261208-ZZ99ZZ99 | Maria.Esempio@example.it | the same generic "not found" client error |

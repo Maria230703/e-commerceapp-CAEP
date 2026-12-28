@@ -126,3 +126,27 @@ Feature: Catalog service
     | vaso-duna | Naturale |
     | candela-vaniglia | Profumata |
     | cornice-atelier | Elegante |
+
+  # The Catalog holds the price table of the custom frame and computes the price from size, profile and mat.
+  # Il prezzo della cornice su misura lo calcola il Catalog dalla tabella: misura, profilo e passe-partout.
+  @id(CTLG-SRVC-5NFRYK) @functional @c4-container @traces(PRSN-CRNC-TMM-040) @traces(PRSN-CRNC-TMM-050) @traces(PRSN-CRNC-TMM-060)
+  Scenario Outline: The price of a custom frame is calculated from its options
+    Given the catalogue is seeded
+    When a client asks the price of a custom frame with size "<size>", profile "<profile>" and mat "<mat>"
+    Then the Catalog answers <priceCents> cents, from its own price table: a base price per size, plus a supplement for the profile and a reduction for no mat
+    Examples:
+    | size | profile | mat | priceCents |
+    | 13x18 | Classico | Bianco | 3090 |
+    | 10x15 | Classico | Bianco | 2690 |
+    | 50x70 | Contemporaneo | Rosso carminio | 9290 |
+    | 13x18 | Classico | Nessuno | 2500 |
+    | 13x18 | Contemporaneo | Nessuno | 2700 |
+
+  # The custom frame never appears in the catalogue list, so the counts of Scopri stay 6 and 1.
+  # La cornice su misura non è nell'elenco: si arriva solo dal configuratore, i conteggi restano 6 e 1.
+  @id(CTLG-SRVC-6HRC86) @functional @c4-container @traces(CTLG-SRVC-43SHQF) @traces(CTLG-SRVC-8B5GES) @traces(CTLG-SRVC-5NFRYK)
+  Scenario: The custom frame is not in the product list
+    Given the catalogue is seeded and prices custom frames
+    When a client reads the product list, without filters or with category "Cornici"
+    Then it returns 6 products, or 1 for "Cornici", and none of them is the custom frame
+    And the custom frame is reached only from the frame configurator

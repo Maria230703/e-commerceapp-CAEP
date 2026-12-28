@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: theme-toggle.feature
-  generatedAt: '2026-12-15T18:51:02.776Z'
+  generatedAt: '2026-12-28T09:35:31.614Z'
   copilotSessionId: cc85ef8552406e696fc4a30061270493
 feature:
   id: c07ad2e3-ea91-479a-9d31-17a0be3d61b4
@@ -190,12 +190,13 @@ feature:
         - Sempre uguale e nello stesso posto, a destra del pulsante lingua.
       type: scenario
       tags:
+        - wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
         - functional
         - c4-component
-        - wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
+        - traces(PLTT-E-FONT-3AQKRP)
       metadata:
         createdAt: '2026-12-10T10:30:55.959Z'
-        updatedAt: '2026-12-10T10:30:55.959Z'
+        updatedAt: '2026-12-28T09:35:29.431Z'
         aiGeneratedAt: null
         aiStartedAt: '2026-12-10T10:33:44.769Z'
         aiEndedAt: '2026-12-10T10:36:25.971Z'
@@ -214,6 +215,10 @@ feature:
           text: I look at the day and night button
         - keyword: Then
           text: it has a transparent background with border and icon in the colours of the cream top bar, with no green
+        - keyword: And
+          text: >-
+            the only greens of the site are the mat options of the frame configurator (for example "Verde smeraldo") and
+            the product illustrations, never this button
         - keyword: And
           text: >-
             it is in the same place on every page, to the right of the language button, with a touch area of at least 44

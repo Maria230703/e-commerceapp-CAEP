@@ -155,3 +155,80 @@ Feature: Pricing, coupon and payment rules
     | phone | 12ab | Inserisci un numero di telefono valido |
     | email | maria.esempio.it | Inserisci un'email valida |
     | phonePrefix | +1 | Seleziona un prefisso internazionale valido |
+
+  # The phone number needs 6 to 15 digits; spaces, dots, brackets and hyphens are ignored. The cases "12ab" and "+1" are in the malformed shipping data scenario.
+  # Il telefono vale se ha da 6 a 15 cifre, ignorando spazi, punti, parentesi e trattini.
+  @id(ORDR-ORDR-RLS-7SXFPH) @functional @c4-component @traces(ORDR-ORDR-RLS-43X38H)
+  Scenario Outline: A phone number has 6 to 15 digits, with separators allowed
+    Given complete valid shipping data except the phone "<phone>" with the prefix "+39"
+    When the shipping data is validated
+    Then the error for "phone" is "<message>"
+    Examples:
+    | phone | message |
+    | 123456 | none |
+    | 333 123-4567 | none |
+    | (333) 123.4567 | none |
+    | 123456789012345 | none |
+    | 12345 | Inserisci un numero di telefono valido |
+    | 1234567890123456 | Inserisci un numero di telefono valido |
+    | 333abc4567 | Inserisci un numero di telefono valido |
+
+  # Only the prefixes of the list (the one the payment page offers, Italia +39 first) are accepted.
+  # Sono validi solo i prefissi europei della lista, quella che offre la pagina del pagamento.
+  @id(ORDR-ORDR-RLS-829XXP) @functional @c4-component @traces(ORDR-ORDR-RLS-43X38H)
+  Scenario Outline: Only the European phone prefixes are accepted
+    Given complete valid shipping data except the phone prefix "<prefix>" of <country>
+    When the shipping data is validated
+    Then there is no error for "phonePrefix"
+    And any other prefix, for example "+1" or "+999", gives the error "Seleziona un prefisso internazionale valido"
+    Examples:
+    | country | prefix |
+    | Albania | +355 |
+    | Andorra | +376 |
+    | Armenia | +374 |
+    | Austria | +43 |
+    | Azerbaigian | +994 |
+    | Belgio | +32 |
+    | Bielorussia | +375 |
+    | Bosnia ed Erzegovina | +387 |
+    | Bulgaria | +359 |
+    | Cipro | +357 |
+    | Croazia | +385 |
+    | Danimarca | +45 |
+    | Estonia | +372 |
+    | Finlandia | +358 |
+    | Francia | +33 |
+    | Georgia | +995 |
+    | Germania | +49 |
+    | Grecia | +30 |
+    | Irlanda | +353 |
+    | Islanda | +354 |
+    | Italia | +39 |
+    | Kosovo | +383 |
+    | Lettonia | +371 |
+    | Liechtenstein | +423 |
+    | Lituania | +370 |
+    | Lussemburgo | +352 |
+    | Macedonia del Nord | +389 |
+    | Malta | +356 |
+    | Moldavia | +373 |
+    | Monaco | +377 |
+    | Montenegro | +382 |
+    | Norvegia | +47 |
+    | Paesi Bassi | +31 |
+    | Polonia | +48 |
+    | Portogallo | +351 |
+    | Regno Unito | +44 |
+    | Repubblica Ceca | +420 |
+    | Romania | +40 |
+    | Russia | +7 |
+    | San Marino | +378 |
+    | Serbia | +381 |
+    | Slovacchia | +421 |
+    | Slovenia | +386 |
+    | Spagna | +34 |
+    | Svezia | +46 |
+    | Svizzera | +41 |
+    | Turchia | +90 |
+    | Ucraina | +380 |
+    | Ungheria | +36 |

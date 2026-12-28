@@ -43,7 +43,7 @@ Feature: Cart state in the browser
     Then the button of "Lampada Lume" turns cream and reads "Aggiunto"
     And for 3 seconds "Aggiunto al carrello" appears near the cart with the link "Vedi carrello"
     And the message is announced to screen readers and covers no other control
-    And the same confirmation appears when adding from the product page or the favourites
+    And the same confirmation appears when adding from the product page, the favourites or the frame configurator
     And the button stays where it is
     And the other products keep "Aggiungi"
 

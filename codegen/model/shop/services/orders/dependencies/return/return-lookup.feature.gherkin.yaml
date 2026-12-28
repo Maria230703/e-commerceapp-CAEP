@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: return-lookup.feature
-  generatedAt: '2026-12-17T16:32:20.814Z'
+  generatedAt: '2026-12-28T09:37:52.223Z'
   copilotSessionId: cf1cf37e692f5eb2e0cd5b0ce624a80e
 feature:
   id: accaeb8c-38d3-4169-bfc0-8c6f75ccebf6
@@ -364,7 +364,7 @@ feature:
         - wiki(entity-50faddec-e1ab-6f69-4ca9-df027e199ed9)
       metadata:
         createdAt: '2026-12-17T16:28:40.755Z'
-        updatedAt: '2026-12-17T16:28:40.755Z'
+        updatedAt: '2026-12-28T09:35:14.786Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -380,8 +380,8 @@ feature:
           text: salva
         - keyword: Then
           text: >-
-            nel file degli ordini l'ordine contiene l'elenco dei resi con codice, data, righe e quantità, motivo, nota,
-            rimborso stimato e stato
+            nel database degli ordini (OrdersDb) l'ordine contiene l'elenco dei resi con codice, data, righe e quantità,
+            motivo, nota, rimborso stimato e stato
         - keyword: And
           text: non vengono aggiunti dati personali rispetto a quelli già presenti
     - id: SRVR-NGZ-ORDN-E-RESI-599GUW
@@ -415,3 +415,91 @@ feature:
           text: >-
             un ordine con bonifico in attesa risponde "Questo ordine non risulta ancora pagato: non è possibile
             richiedere un reso."
+    - id: ORDR-RTRN-LKP-256NR5
+      title: A valid return request is accepted and stored
+      comments:
+        - The server creates the return from a valid request and answers with code, status and estimated refund.
+        - Il server crea il reso da una richiesta valida e risponde con codice, stato e rimborso stimato.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(SRVR-NGZ-ORDN-E-RESI-9JB59N)
+        - traces(SRVR-NGZ-ORDN-E-RESI-8KEDKK)
+        - traces(SRVR-NGZ-ORDN-E-RESI-3GB9Q7)
+        - traces(SRVR-NGZ-ORDN-E-RESI-2XU4Y9)
+        - traces(SRVR-NGZ-ORDN-E-RESI-599GUW)
+      metadata:
+        createdAt: '2026-12-28T09:35:14.705Z'
+        updatedAt: '2026-12-28T09:35:14.705Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: an order found by its number and email, confirmed 3 days ago, with 3 "vaso-duna" and no earlier return
+        - keyword: When
+          text: >-
+            the server receives, in a POST body, the number, the email, 2 pieces of "vaso-duna", the reason "Ho cambiato
+            idea" and an optional note
+        - keyword: Then
+          text: >-
+            the server creates the return and answers with its code in the format RES-AAAAMMGG-NNN, its status
+            "Richiesto" and the estimated refund in cents
+        - keyword: And
+          text: the order status becomes "Reso parziale richiesto" because 1 piece is still returnable
+        - keyword: And
+          text: the return is stored with the order, so a later lookup sees 1 piece left
+        - keyword: And
+          text: the answer holds no shipping address, name, phone number or email
+    - id: ORDR-RTRN-LKP-94TQNC
+      title: The email is matched without case and spaces, and a mismatch gives one generic answer
+      comments:
+        - The lookup compares the email ignoring case and spaces; any mismatch gives the same generic answer.
+        - >-
+          Il server confronta l'email senza maiuscole e spazi; se qualcosa non torna risponde sempre con lo stesso
+          errore generico.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(ORDR-RTRN-LKP-33MYFQ)
+      metadata:
+        createdAt: '2026-12-28T09:37:52.190Z'
+        updatedAt: '2026-12-28T09:37:52.223Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: an order "ORD-20261208-EF56GH78" placed with the email "Maria.Esempio@example.it"
+        - keyword: When
+          text: the lookup receives the number "<number>" and the email "<email>" in a POST body
+        - keyword: Then
+          text: the answer is <answer>
+        - keyword: And
+          text: a refusal never says whether the number or the email is the wrong one, and it holds no order data
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| number | email | answer |'
+        - keyword: __raw__
+          text: '| ORD-20261208-EF56GH78 | Maria.Esempio@example.it | the order found |'
+        - keyword: __raw__
+          text: '| ORD-20261208-EF56GH78 |   maria.esempio@EXAMPLE.IT   | the order found |'
+        - keyword: __raw__
+          text: '| ORD-20261208-EF56GH78 | altra.persona@example.it | the generic "not found" client error |'
+        - keyword: __raw__
+          text: '| ORD-20261208-ZZ99ZZ99 | Maria.Esempio@example.it | the same generic "not found" client error |'

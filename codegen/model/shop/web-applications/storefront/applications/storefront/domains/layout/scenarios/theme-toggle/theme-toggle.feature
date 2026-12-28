@@ -59,9 +59,10 @@ Feature: Day and night button in the top bar
 
   # Same look and place on every page: transparent, cream palette, to the right of the language button.
   # Sempre uguale e nello stesso posto, a destra del pulsante lingua.
-  @id(LYT-THM-TGGL-8WQKUQ) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)
+  @id(LYT-THM-TGGL-8WQKUQ) @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626) @functional @c4-component @traces(PLTT-E-FONT-3AQKRP)
   Scenario: The button uses the cream palette and is on every page
     Given I am on the Scopri page, the cart or a product page, in day or night mode
     When I look at the day and night button
     Then it has a transparent background with border and icon in the colours of the cream top bar, with no green
+    And the only greens of the site are the mat options of the frame configurator (for example "Verde smeraldo") and the product illustrations, never this button
     And it is in the same place on every page, to the right of the language button, with a touch area of at least 44 by 44 pixels

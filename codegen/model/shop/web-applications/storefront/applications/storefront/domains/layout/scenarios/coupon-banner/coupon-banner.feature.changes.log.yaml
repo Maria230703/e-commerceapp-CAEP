@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: coupon-banner.feature
-  updatedAt: '2026-12-10T09:44:06.817Z'
+  updatedAt: '2026-12-28T09:36:08.080Z'
 changes:
   - changedAt: '2026-12-09T18:33:58.894Z'
     ref: LYT-CPN-BNNR-768NH5
@@ -200,3 +200,10 @@ changes:
     offset: 0
     before: null
     after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 3
+  - changedAt: '2026-12-28T09:36:08.080Z'
+    ref: LYT-CPN-BNNR-768NH5
+    constructType: Scenario
+    offset: 5
+    before: '    And the message is there whatever the cart subtotal'
+    after: '    And the message is there whatever the cart subtotal, in place of the former button "Coupon per te disponibile", which is no longer shown'
+    author: Maria230703 <maria.morgese.03@gmail.com>

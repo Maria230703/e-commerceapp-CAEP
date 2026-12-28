@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: order-placement.feature
-  updatedAt: '2026-12-09T18:33:59.671Z'
+  updatedAt: '2026-12-28T09:39:00.797Z'
 changes:
   - changedAt: '2026-12-03T15:16:41.274Z'
     ref: ORDR-ORDR-PLCM-9EM7GC
@@ -114,4 +114,18 @@ changes:
     offset: 0
     before: '  @id(ORDR-ORDR-PLCM-8BW39H) @functional @c4-component'
     after: '  @id(ORDR-ORDR-PLCM-8BW39H) @functional @c4-component @wiki(entity-293ee5c7-88da-9556-bb12-1387715017d0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:34:59.423Z'
+    author: caip-composer
+    ref: PGMN-EST-ORDN-PEC-070
+    constructType: Scenario
+    offset: 0
+    before: document 'pagamento'
+    after: 'moved from ''pagamento'' to ''order-placement'' (C4 level: component)'
+  - changedAt: '2026-12-28T09:39:00.797Z'
+    ref: PGMN-EST-ORDN-PEC-070
+    constructType: Scenario
+    offset: 0
+    before: '  @id(PGMN-EST-ORDN-PEC-070) @functional @c4-component @foto @wiki(entity-bd43ab9c-56da-6742-9ed3-b1f2db1b2019)'
+    after: '  @id(PGMN-EST-ORDN-PEC-070) @functional @c4-component @foto @wiki(entity-293ee5c7-88da-9556-bb12-1387715017d0)'
     author: Maria230703 <maria.morgese.03@gmail.com>

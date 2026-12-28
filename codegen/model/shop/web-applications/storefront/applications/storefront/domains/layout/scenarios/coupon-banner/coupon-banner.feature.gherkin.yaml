@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: coupon-banner.feature
-  generatedAt: '2026-12-10T09:23:39.704Z'
+  generatedAt: '2026-12-28T09:36:08.058Z'
   copilotSessionId: e05f499221934e892cf8d39838172e59
 feature:
   id: c9c45850-9c38-4d0a-9dbc-22218f520a8e
@@ -34,7 +34,7 @@ feature:
         - wiki(entity-b3aacce7-2f5b-c49d-213c-ba1f9a77823f)
       metadata:
         createdAt: '2026-12-03T15:19:23.327Z'
-        updatedAt: '2026-12-10T09:23:39.709Z'
+        updatedAt: '2026-12-28T09:36:08.064Z'
         aiGeneratedAt: '2026-12-10T09:44:06.817Z'
         aiStartedAt: '2026-12-10T09:25:20.843Z'
         aiEndedAt: '2026-12-10T09:44:06.817Z'
@@ -54,7 +54,9 @@ feature:
         - keyword: Then
           text: 'I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code "FirstPurchase"'
         - keyword: And
-          text: the message is there whatever the cart subtotal
+          text: >-
+            the message is there whatever the cart subtotal, in place of the former button "Coupon per te disponibile",
+            which is no longer shown
     - id: LYT-CPN-BNNR-6P3GWZ
       title: The code shown is the one the checkout accepts
       comments:

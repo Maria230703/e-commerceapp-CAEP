@@ -104,3 +104,13 @@ Feature: Cart page
     When I open the cart
     Then I see a message that the total cannot be calculated
     And I do not see the button "Vai al pagamento"
+
+  # The cart page shows the purchase steps, with the first one as the current step.
+  # Nella pagina del carrello si vedono i passi dell'acquisto e quello corrente è "Carrello".
+  @id(CART-OVRV-2GZUP8) @functional @c4-component @traces(CHCK-PYMN-DTLS-9JRMPB)
+  Scenario: The cart page shows the purchase steps with Carrello as the current one
+    Given the cart holds 1 "Vaso Duna"
+    When I open the cart page
+    Then at the top of the page I see "Carrello → Dati e pagamento → Conferma"
+    And "Carrello" is bold and marked as the current step for screen readers, not only by colour
+    And "Dati e pagamento" and "Conferma" are muted and are not links

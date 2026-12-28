@@ -38,12 +38,17 @@ Feature: Language button and menu in the top bar
   # Choosing an option switches the site language, updates the button code, closes the menu and returns focus to the button.
   # Scelgo Inglese: il sito passa in inglese, il pulsante dice ENG, il menu si chiude.
   @id(LYT-LNGG-SWTC-7E2GJ5) @functional @c4-component @wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
-  Scenario: Choosing a language switches the site
-    Given the site is in Italian and the language menu is open
-    When I choose "Inglese"
-    Then the button shows "ENG" and the menu closes
-    And every visible text of the built pages is in English, as the Language service requirements say
+  Scenario Outline: Choosing a language switches the site
+    Given the site is in <current> and the language menu is open
+    When I choose "<choice>"
+    Then the button shows "<code>" and the menu closes
+    And every visible text of the built pages is in <language>, as the Language service requirements say
     And focus goes back to the language button
+    Examples:
+    | current | choice | code | language |
+    | Italian | Inglese | ENG | English |
+    | Italian | Spagnolo | ESP | Spanish |
+    | English | Italian | ITA | Italian |
 
   # Esc, a tap outside or a second tap on the button closes the menu and leaves the language as it was.
   # Esc, tocco fuori o secondo tocco sul pulsante: il menu si chiude e la lingua resta.
@@ -80,19 +85,19 @@ Feature: Language button and menu in the top bar
 
   # The button stays on the cream top bar in both modes; the menu card follows the day or night panel colours.
   # Il pulsante resta panna anche di notte; il menu prende i colori del giorno o della notte.
-  @id(LYT-LNGG-SWTC-4DHX94) @functional @c4-component @wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
+  @id(LYT-LNGG-SWTC-4DHX94) @wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b) @functional @c4-component @traces(PLTT-E-FONT-3AQKRP)
   Scenario: The button and the menu use the cream palette in both modes
     Given I am on any page, in day or in night mode
     When I look at the language button and its menu
     Then the button has a transparent background with border and text in the dark ink of the cream top bar, as in the prototype
     And the menu is a rounded card with a thin border, light text on the panel colour of the current mode (dark panel in night mode)
-    And there is no green anywhere
+    And there is no green in the button or in the menu: the only greens of the site are the mat options of the frame configurator (for example "Verde smeraldo") and the product illustrations
 
   # The button is in the same place on every built page and always shows the chosen language.
   # Il pulsante c'è su ogni pagina, sempre nello stesso posto.
   @id(LYT-LNGG-SWTC-5QJX7X) @functional @c4-component @wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
   Scenario: The language button is on every page
-    Given I am on the Scopri page, the cart or a product page
+    Given I am on the Scopri page, the cart, Preferiti or a product page
     When I look at the top bar
     Then the language button is in the same place, right of the top bar, beside the day and night button
     And it shows the code of the language chosen, whichever page I came from

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-service.feature
-  generatedAt: '2026-12-10T10:28:21.020Z'
+  generatedAt: '2026-12-28T09:53:33.841Z'
   copilotSessionId: da8481f5ef81c59fad2bad5237746648
 feature:
   id: 052d7495-8517-4ff0-86b4-ca5f3a78c83e
@@ -413,3 +413,83 @@ feature:
           text: '| candela-vaniglia | Profumata |'
         - keyword: __raw__
           text: '| cornice-atelier | Elegante |'
+    - id: CTLG-SRVC-5NFRYK
+      title: The price of a custom frame is calculated from its options
+      comments:
+        - The Catalog holds the price table of the custom frame and computes the price from size, profile and mat.
+        - 'Il prezzo della cornice su misura lo calcola il Catalog dalla tabella: misura, profilo e passe-partout.'
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-container
+        - traces(PRSN-CRNC-TMM-040)
+        - traces(PRSN-CRNC-TMM-050)
+        - traces(PRSN-CRNC-TMM-060)
+      metadata:
+        createdAt: '2026-12-28T09:44:05.893Z'
+        updatedAt: '2026-12-28T09:44:05.915Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded
+        - keyword: When
+          text: a client asks the price of a custom frame with size "<size>", profile "<profile>" and mat "<mat>"
+        - keyword: Then
+          text: >-
+            the Catalog answers <priceCents> cents, from its own price table: a base price per size, plus a supplement
+            for the profile and a reduction for no mat
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| size | profile | mat | priceCents |'
+        - keyword: __raw__
+          text: '| 13x18 | Classico | Bianco | 3090 |'
+        - keyword: __raw__
+          text: '| 10x15 | Classico | Bianco | 2690 |'
+        - keyword: __raw__
+          text: '| 50x70 | Contemporaneo | Rosso carminio | 9290 |'
+        - keyword: __raw__
+          text: '| 13x18 | Classico | Nessuno | 2500 |'
+        - keyword: __raw__
+          text: '| 13x18 | Contemporaneo | Nessuno | 2700 |'
+    - id: CTLG-SRVC-6HRC86
+      title: The custom frame is not in the product list
+      comments:
+        - The custom frame never appears in the catalogue list, so the counts of Scopri stay 6 and 1.
+        - 'La cornice su misura non è nell''elenco: si arriva solo dal configuratore, i conteggi restano 6 e 1.'
+      type: scenario
+      tags:
+        - functional
+        - c4-container
+        - traces(CTLG-SRVC-43SHQF)
+        - traces(CTLG-SRVC-8B5GES)
+        - traces(CTLG-SRVC-5NFRYK)
+      metadata:
+        createdAt: '2026-12-28T09:53:33.817Z'
+        updatedAt: '2026-12-28T09:53:33.817Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the catalogue is seeded and prices custom frames
+        - keyword: When
+          text: a client reads the product list, without filters or with category "Cornici"
+        - keyword: Then
+          text: it returns 6 products, or 1 for "Cornici", and none of them is the custom frame
+        - keyword: And
+          text: the custom frame is reached only from the frame configurator

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-switcher.feature
-  generatedAt: '2026-12-15T18:51:02.926Z'
+  generatedAt: '2026-12-28T09:37:10.808Z'
   copilotSessionId: 2fef291f8d6543bdd393c71e30c878e4
 feature:
   id: a019c988-de9b-4d35-adbb-76f53cb22864
@@ -118,14 +118,14 @@ feature:
           Choosing an option switches the site language, updates the button code, closes the menu and returns focus to
           the button.
         - 'Scelgo Inglese: il sito passa in inglese, il pulsante dice ENG, il menu si chiude.'
-      type: scenario
+      type: scenarioOutline
       tags:
         - functional
         - c4-component
         - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
-        updatedAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-28T09:37:10.778Z'
         aiGeneratedAt: '2026-12-15T18:25:35.446Z'
         aiStartedAt: '2026-12-15T18:15:56.377Z'
         aiEndedAt: '2026-12-15T18:25:35.446Z'
@@ -139,15 +139,25 @@ feature:
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
-          text: the site is in Italian and the language menu is open
+          text: the site is in <current> and the language menu is open
         - keyword: When
-          text: I choose "Inglese"
+          text: I choose "<choice>"
         - keyword: Then
-          text: the button shows "ENG" and the menu closes
+          text: the button shows "<code>" and the menu closes
         - keyword: And
-          text: every visible text of the built pages is in English, as the Language service requirements say
+          text: every visible text of the built pages is in <language>, as the Language service requirements say
         - keyword: And
           text: focus goes back to the language button
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| current | choice | code | language |'
+        - keyword: __raw__
+          text: '| Italian | Inglese | ENG | English |'
+        - keyword: __raw__
+          text: '| Italian | Spagnolo | ESP | Spanish |'
+        - keyword: __raw__
+          text: '| English | Italian | ITA | Italian |'
     - id: LYT-LNGG-SWTC-6RVSAB
       title: The menu closes without changing anything
       comments:
@@ -272,12 +282,13 @@ feature:
         - Il pulsante resta panna anche di notte; il menu prende i colori del giorno o della notte.
       type: scenario
       tags:
+        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
         - functional
         - c4-component
-        - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
+        - traces(PLTT-E-FONT-3AQKRP)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
-        updatedAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-28T09:35:29.395Z'
         aiGeneratedAt: '2026-12-15T18:25:35.933Z'
         aiStartedAt: '2026-12-15T18:15:56.491Z'
         aiEndedAt: '2026-12-15T18:25:35.933Z'
@@ -303,7 +314,9 @@ feature:
             the menu is a rounded card with a thin border, light text on the panel colour of the current mode (dark
             panel in night mode)
         - keyword: And
-          text: there is no green anywhere
+          text: >-
+            there is no green in the button or in the menu: the only greens of the site are the mat options of the frame
+            configurator (for example "Verde smeraldo") and the product illustrations
     - id: LYT-LNGG-SWTC-5QJX7X
       title: The language button is on every page
       comments:
@@ -316,7 +329,7 @@ feature:
         - wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)
       metadata:
         createdAt: '2026-12-10T10:30:11.407Z'
-        updatedAt: '2026-12-10T10:30:11.407Z'
+        updatedAt: '2026-12-28T09:37:10.819Z'
         aiGeneratedAt: '2026-12-15T18:25:36.077Z'
         aiStartedAt: '2026-12-15T18:15:56.518Z'
         aiEndedAt: '2026-12-15T18:25:36.077Z'
@@ -330,7 +343,7 @@ feature:
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
-          text: I am on the Scopri page, the cart or a product page
+          text: I am on the Scopri page, the cart, Preferiti or a product page
         - keyword: When
           text: I look at the top bar
         - keyword: Then

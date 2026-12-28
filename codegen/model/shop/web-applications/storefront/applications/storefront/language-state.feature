@@ -52,8 +52,8 @@ Feature: Site language in the browser
   @id(LNGG-STT-8DN3DY) @functional @c4-component
   Scenario Outline: Every text of the built pages is translated
     Given the site is in English or Spanish
-    When I open the Scopri page, the product page or the cart
-    Then no fixed word or sentence of header, top bar message and tooltip, scene, Scopri, product cards, cart, product page, footer and notices stays in Italian
+    When I open any page of the site: Scopri, the product page, the cart, Preferiti, the payment page, the order outcome, the frame configurator, Resi e recesso or Richiedi un reso
+    Then no fixed word or sentence of header, top bar message and tooltip, scene, Scopri, product cards, cart, product page, Preferiti, payment, order outcome, frame configurator, returns pages, footer and notices stays in Italian
     And this includes placeholders, screen reader names (aria-label), image descriptions (alt) and title attributes
     And for example "<italian>" reads "<english>" in English and "<spanish>" in Spanish
     Examples:

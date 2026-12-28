@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: payment-details.feature
-  generatedAt: '2026-12-10T16:18:13.007Z'
+  generatedAt: '2026-12-28T09:53:33.722Z'
   copilotSessionId: 41f15cf6a060955c1e0af8a440e66919
 feature:
   id: 8a9f23fe-56cd-44e8-ab19-db1afc23d6f4
@@ -49,9 +49,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the cart holds 1 "Vaso Duna" and the total is 38,90 euro
@@ -84,9 +84,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -115,9 +115,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -154,12 +154,13 @@ feature:
         - Scelgo il prefisso europeo per il telefono.
       type: scenario
       tags:
+        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
         - functional
         - c4-component
-        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+        - traces(ORDR-ORDR-RLS-829XXP)
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
-        updatedAt: '2026-12-03T15:18:49.762Z'
+        updatedAt: '2026-12-28T09:53:33.625Z'
         aiGeneratedAt: '2026-12-10T17:03:15.849Z'
         aiStartedAt: '2026-12-10T17:03:15.849Z'
         aiEndedAt: '2026-12-10T17:03:15.849Z'
@@ -168,9 +169,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -180,6 +181,10 @@ feature:
           text: I select the prefix "+33"
         - keyword: Then
           text: the prefix "+33" is selected for the phone number
+        - keyword: And
+          text: >-
+            the prefix list offers only the European prefixes of the Orders phone rules, with "Italia (+39)" selected at
+            first
     - id: CHCK-PYMN-DTLS-8M7U95
       title: Invalid postal code
       comments:
@@ -201,9 +206,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -232,9 +237,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -263,9 +268,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I filled in the shipping data correctly
@@ -298,9 +303,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I filled in the shipping data correctly and chose "PayPal"
@@ -322,7 +327,7 @@ feature:
         - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
       metadata:
         createdAt: '2026-12-03T15:18:49.762Z'
-        updatedAt: '2026-12-03T15:18:49.762Z'
+        updatedAt: '2026-12-28T09:35:05.629Z'
         aiGeneratedAt: '2026-12-10T17:03:16.440Z'
         aiStartedAt: '2026-12-10T17:03:16.440Z'
         aiEndedAt: '2026-12-10T17:03:16.440Z'
@@ -331,9 +336,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the cart page, the payment page or after the order confirmation
@@ -342,7 +347,7 @@ feature:
         - keyword: Then
           text: I see "Carrello → Dati e pagamento → Conferma"
         - keyword: And
-          text: the current step is bold and marked as current step for screen readers
+          text: the current step is bold and marked as current step for screen readers, not only by colour
         - keyword: And
           text: >-
             the current step is "Carrello" in the cart, "Dati e pagamento" in the payment page and "Conferma" after
@@ -370,9 +375,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -411,9 +416,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page with 1 "Portavaso Trama" in the cart
@@ -461,9 +466,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -482,10 +487,11 @@ feature:
         - 'Telefono sbagliato: messaggio mentre scrivo.'
       type: scenarioOutline
       tags:
+        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
         - functional
         - c4-component
         - traces(CHCK-PYMN-DTLS-2UA7HJ)
-        - wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+        - traces(ORDR-ORDR-RLS-7SXFPH)
       metadata:
         createdAt: '2026-12-10T16:18:05.768Z'
         updatedAt: '2026-12-10T16:18:05.787Z'
@@ -499,9 +505,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -543,9 +549,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: I am on the payment page
@@ -584,9 +590,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 2
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the site is in English or Spanish

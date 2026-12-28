@@ -1,13 +1,17 @@
 version: 1
 document:
   sourceFeature: frame-configurator.feature
-  generatedAt: '2026-12-17T16:28:41.491Z'
+  generatedAt: '2026-12-28T09:56:28.809Z'
   copilotSessionId: 5dc594f043037056d028adb9327943b0
 feature:
   id: 1798aab6-64ea-4465-93e9-b54c186646a8
   createdAt: '2026-12-17T16:28:10.947Z'
-  updatedAt: '2026-12-17T16:28:10.947Z'
+  updatedAt: '2026-12-28T09:53:37.681Z'
   title: 'Crea la tua cornice: frame configurator'
+  description:
+    - As a customer
+    - I want configure a custom frame with size, profile, mat and my own photo
+    - So that I see the price and the result before adding it to the cart
   tags:
     - c4-id:a840c168-1a05-4dea-ab14-a2197ee5202f
     - c4-type:component
@@ -297,3 +301,78 @@ feature:
           text: dopo averlo toccato mostra "Aggiunto al carrello"
         - keyword: And
           text: il testo per intero si legge dentro il pulsante, anche tradotto in inglese e spagnolo
+    - id: CTLG-FRM-CNFG-72324C
+      title: The price shown is the price of the Catalog
+      comments:
+        - The configurator shows the price the Catalog calculates from the chosen options, with a single price table.
+        - Il configuratore mostra il prezzo calcolato dal Catalog, c'è una sola tabella dei prezzi.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(CTLG-SRVC-5NFRYK)
+        - traces(PRSN-CRNC-TMM-040)
+      metadata:
+        createdAt: '2026-12-28T09:53:33.774Z'
+        updatedAt: '2026-12-28T09:53:33.774Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am configuring a custom frame with size 13x18, profile "Classico" and mat "Bianco"
+        - keyword: When
+          text: I look at the price
+        - keyword: Then
+          text: the price is 30,90 euro, the one the Catalog calculates for those options
+        - keyword: And
+          text: whenever I change size, profile or mat the price shown is the Catalog price of the new combination
+        - keyword: And
+          text: the page holds no price table of its own
+    - id: CTLG-FRM-CNFG-6M2R8S
+      title: 'The price cannot be calculated: error with Riprova'
+      comments:
+        - >-
+          If the Catalog does not answer, the configurator hides the price, disables Aggiungi al carrello and offers
+          Riprova.
+        - 'Se il Catalog non risponde: errore con Riprova, prezzo nascosto e Aggiungi al carrello disattivato.'
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(CTLG-FRM-CNFG-72324C)
+        - traces(CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-4XAT2D)
+        - traces(CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7YH9SE)
+      metadata:
+        createdAt: '2026-12-28T09:56:28.779Z'
+        updatedAt: '2026-12-28T09:56:28.779Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am configuring a custom frame and the Catalog does not answer
+        - keyword: When
+          text: the page asks the price of the chosen options
+        - keyword: Then
+          text: >-
+            I see the message "Non è stato possibile calcolare il prezzo" announced to screen readers, and the button
+            "Riprova"
+        - keyword: And
+          text: no price is shown and the button "Aggiungi al carrello" is disabled
+        - keyword: And
+          text: >-
+            when the Catalog answers again and I tap "Riprova", the message and "Riprova" disappear, the price of the
+            chosen options is shown and "Aggiungi al carrello" is enabled

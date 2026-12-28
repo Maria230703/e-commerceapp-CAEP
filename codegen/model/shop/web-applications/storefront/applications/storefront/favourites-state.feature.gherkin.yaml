@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: favourites-state.feature
-  generatedAt: '2026-12-03T15:17:32.261Z'
+  generatedAt: '2026-12-28T09:39:12.709Z'
   copilotSessionId: 11612961d6f8398317422d24e6d1d32c
 feature:
   id: 2f690e10-8b83-4d73-816b-76f8c820104e
@@ -122,7 +122,7 @@ feature:
         - c4-component
       metadata:
         createdAt: '2026-12-03T15:17:32.209Z'
-        updatedAt: '2026-12-03T15:17:32.209Z'
+        updatedAt: '2026-12-28T09:39:12.715Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -143,6 +143,8 @@ feature:
           text: the count in the header changes immediately
         - keyword: And
           text: the change is announced to screen readers
+        - keyword: And
+          text: the buttons have complete labels, for example "Aggiungi Vaso Duna al carrello"
     - id: FVRT-STT-6Y78PQ
       title: Unreadable stored favourites are ignored
       comments:

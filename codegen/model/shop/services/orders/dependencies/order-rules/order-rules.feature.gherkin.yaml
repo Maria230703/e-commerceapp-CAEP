@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: order-rules.feature
-  generatedAt: '2026-12-09T18:33:59.269Z'
+  generatedAt: '2026-12-28T09:53:25.127Z'
   copilotSessionId: 1ef900c51fe53cbd641f2fb7a28ebe64
 feature:
   id: 73e6ab18-75e3-47d5-bcdd-3abdfabc935b
@@ -45,9 +45,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: a cart with subtotal <subtotalCents> cents
@@ -92,9 +92,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: a cart with subtotal <subtotalCents> cents
@@ -462,3 +462,185 @@ feature:
           text: '| email | maria.esempio.it | Inserisci un''email valida |'
         - keyword: __raw__
           text: '| phonePrefix | +1 | Seleziona un prefisso internazionale valido |'
+    - id: ORDR-ORDR-RLS-7SXFPH
+      title: A phone number has 6 to 15 digits, with separators allowed
+      comments:
+        - >-
+          The phone number needs 6 to 15 digits; spaces, dots, brackets and hyphens are ignored. The cases "12ab" and
+          "+1" are in the malformed shipping data scenario.
+        - Il telefono vale se ha da 6 a 15 cifre, ignorando spazi, punti, parentesi e trattini.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(ORDR-ORDR-RLS-43X38H)
+      metadata:
+        createdAt: '2026-12-28T09:53:25.089Z'
+        updatedAt: '2026-12-28T09:53:25.127Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: complete valid shipping data except the phone "<phone>" with the prefix "+39"
+        - keyword: When
+          text: the shipping data is validated
+        - keyword: Then
+          text: the error for "phone" is "<message>"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| phone | message |'
+        - keyword: __raw__
+          text: '| 123456 | none |'
+        - keyword: __raw__
+          text: '| 333 123-4567 | none |'
+        - keyword: __raw__
+          text: '| (333) 123.4567 | none |'
+        - keyword: __raw__
+          text: '| 123456789012345 | none |'
+        - keyword: __raw__
+          text: '| 12345 | Inserisci un numero di telefono valido |'
+        - keyword: __raw__
+          text: '| 1234567890123456 | Inserisci un numero di telefono valido |'
+        - keyword: __raw__
+          text: '| 333abc4567 | Inserisci un numero di telefono valido |'
+    - id: ORDR-ORDR-RLS-829XXP
+      title: Only the European phone prefixes are accepted
+      comments:
+        - Only the prefixes of the list (the one the payment page offers, Italia +39 first) are accepted.
+        - Sono validi solo i prefissi europei della lista, quella che offre la pagina del pagamento.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(ORDR-ORDR-RLS-43X38H)
+      metadata:
+        createdAt: '2026-12-28T09:53:25.089Z'
+        updatedAt: '2026-12-28T09:53:25.127Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: complete valid shipping data except the phone prefix "<prefix>" of <country>
+        - keyword: When
+          text: the shipping data is validated
+        - keyword: Then
+          text: there is no error for "phonePrefix"
+        - keyword: And
+          text: any other prefix, for example "+1" or "+999", gives the error "Seleziona un prefisso internazionale valido"
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| country | prefix |'
+        - keyword: __raw__
+          text: '| Albania | +355 |'
+        - keyword: __raw__
+          text: '| Andorra | +376 |'
+        - keyword: __raw__
+          text: '| Armenia | +374 |'
+        - keyword: __raw__
+          text: '| Austria | +43 |'
+        - keyword: __raw__
+          text: '| Azerbaigian | +994 |'
+        - keyword: __raw__
+          text: '| Belgio | +32 |'
+        - keyword: __raw__
+          text: '| Bielorussia | +375 |'
+        - keyword: __raw__
+          text: '| Bosnia ed Erzegovina | +387 |'
+        - keyword: __raw__
+          text: '| Bulgaria | +359 |'
+        - keyword: __raw__
+          text: '| Cipro | +357 |'
+        - keyword: __raw__
+          text: '| Croazia | +385 |'
+        - keyword: __raw__
+          text: '| Danimarca | +45 |'
+        - keyword: __raw__
+          text: '| Estonia | +372 |'
+        - keyword: __raw__
+          text: '| Finlandia | +358 |'
+        - keyword: __raw__
+          text: '| Francia | +33 |'
+        - keyword: __raw__
+          text: '| Georgia | +995 |'
+        - keyword: __raw__
+          text: '| Germania | +49 |'
+        - keyword: __raw__
+          text: '| Grecia | +30 |'
+        - keyword: __raw__
+          text: '| Irlanda | +353 |'
+        - keyword: __raw__
+          text: '| Islanda | +354 |'
+        - keyword: __raw__
+          text: '| Italia | +39 |'
+        - keyword: __raw__
+          text: '| Kosovo | +383 |'
+        - keyword: __raw__
+          text: '| Lettonia | +371 |'
+        - keyword: __raw__
+          text: '| Liechtenstein | +423 |'
+        - keyword: __raw__
+          text: '| Lituania | +370 |'
+        - keyword: __raw__
+          text: '| Lussemburgo | +352 |'
+        - keyword: __raw__
+          text: '| Macedonia del Nord | +389 |'
+        - keyword: __raw__
+          text: '| Malta | +356 |'
+        - keyword: __raw__
+          text: '| Moldavia | +373 |'
+        - keyword: __raw__
+          text: '| Monaco | +377 |'
+        - keyword: __raw__
+          text: '| Montenegro | +382 |'
+        - keyword: __raw__
+          text: '| Norvegia | +47 |'
+        - keyword: __raw__
+          text: '| Paesi Bassi | +31 |'
+        - keyword: __raw__
+          text: '| Polonia | +48 |'
+        - keyword: __raw__
+          text: '| Portogallo | +351 |'
+        - keyword: __raw__
+          text: '| Regno Unito | +44 |'
+        - keyword: __raw__
+          text: '| Repubblica Ceca | +420 |'
+        - keyword: __raw__
+          text: '| Romania | +40 |'
+        - keyword: __raw__
+          text: '| Russia | +7 |'
+        - keyword: __raw__
+          text: '| San Marino | +378 |'
+        - keyword: __raw__
+          text: '| Serbia | +381 |'
+        - keyword: __raw__
+          text: '| Slovacchia | +421 |'
+        - keyword: __raw__
+          text: '| Slovenia | +386 |'
+        - keyword: __raw__
+          text: '| Spagna | +34 |'
+        - keyword: __raw__
+          text: '| Svezia | +46 |'
+        - keyword: __raw__
+          text: '| Svizzera | +41 |'
+        - keyword: __raw__
+          text: '| Turchia | +90 |'
+        - keyword: __raw__
+          text: '| Ucraina | +380 |'
+        - keyword: __raw__
+          text: '| Ungheria | +36 |'

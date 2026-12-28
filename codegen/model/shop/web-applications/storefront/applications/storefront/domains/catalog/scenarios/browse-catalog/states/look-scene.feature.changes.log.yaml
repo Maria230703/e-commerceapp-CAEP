@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: look-scene.feature
-  updatedAt: '2026-12-15T14:37:57.691Z'
+  updatedAt: '2026-12-28T09:37:10.869Z'
 changes:
   - changedAt: '2026-12-10T09:57:23.912Z'
     ref: CTLG-BRWS-CTLG-LOOK-SCN-8KTQT8
@@ -126,3 +126,10 @@ changes:
     offset: 0
     before: null
     after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 2
+  - changedAt: '2026-12-28T09:37:10.869Z'
+    ref: CTLG-BRWS-CTLG-LOOK-SCN-5ZQZ7D
+    constructType: Scenario
+    offset: 7
+    before: '    And the names come from the product data'
+    after: '    And the names come from the product data and are translated like the rest of the site'
+    author: Maria230703 <maria.morgese.03@gmail.com>

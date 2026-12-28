@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: header-and-layout.feature
-  updatedAt: '2026-12-10T17:16:40.648Z'
+  updatedAt: '2026-12-28T09:37:31.495Z'
 changes:
   - changedAt: '2026-12-09T18:33:58.661Z'
     ref: LYT-HDR-AND-LYT-5UXHU7
@@ -494,3 +494,31 @@ changes:
     offset: 0
     before: null
     after: AI elaboration green · provider anthropic · model claude-sonnet-5-5 · revision 5
+  - changedAt: '2026-12-28T09:37:31.384Z'
+    ref: LYT-HDR-AND-LYT-5WYKV4
+    constructType: Scenario
+    offset: 2
+    before: '    Given I am on any page: Scopri, product page, cart, favourites or payment'
+    after: '    Given I am on any page: Scopri, product page, frame configurator, cart, favourites or payment'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:31.440Z'
+    ref: LYT-HDR-AND-LYT-6CV63V
+    constructType: Scenario
+    offset: 2
+    before: '    Given I am on an inner page: product page, cart, favourites or payment'
+    after: '    Given I am on an inner page: product page, frame configurator, cart, favourites or payment'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:31.440Z'
+    ref: LYT-HDR-AND-LYT-6CV63V
+    constructType: Scenario
+    offset: 5
+    before: '    And its text is "← Torna al catalogo" on the product page, cart and favourites, "← Torna ai preferiti" on a product page opened from the favourites, "← Torna al carrello" on the payment page'
+    after: '    And its text is "← Torna al catalogo" on the product page, the frame configurator, cart and favourites, "← Torna ai preferiti" on a product page opened from the favourites, "← Torna al carrello" on the payment page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:31.495Z'
+    ref: LYT-HDR-AND-LYT-9P8YU2
+    constructType: Scenario
+    offset: 2
+    before: '    Given I am on any page: product page, cart, payment or favourites'
+    after: '    Given I am on any page: product page, frame configurator, cart, payment or favourites'
+    author: Maria230703 <maria.morgese.03@gmail.com>
