@@ -6,7 +6,7 @@ document:
 feature:
   id: 675d6e9b-65aa-41b3-b26d-17a6fb66ffd6
   createdAt: '2026-12-17T16:28:11.062Z'
-  updatedAt: '2026-12-17T16:28:11.062Z'
+  updatedAt: '2026-12-29T10:15:21.326Z'
   title: 'Cart page: lines'
   tags:
     - c4-id:d4bcb709-c01c-8e5a-c618-d0532753b702
@@ -284,3 +284,7 @@ feature:
           text: guardo la sua riga
         - keyword: Then
           text: non c'è il pulsante "Salva nei preferiti"
+  description:
+    - As a customer with products in my cart
+    - I want each cart line to show its photo and let me save it to the favourites
+    - So that I recognise what I am buying and can keep products for later

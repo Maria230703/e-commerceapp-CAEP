@@ -6,7 +6,7 @@ document:
 feature:
   id: 5d39b9a0-491b-45a7-95e7-3662fb5ab7ec
   createdAt: '2026-12-17T16:28:10.766Z'
-  updatedAt: '2026-12-17T16:28:10.766Z'
+  updatedAt: '2026-12-29T10:15:21.231Z'
   title: 'Return request step 2: choose items and reason'
   tags:
     - c4-id:73548d12-849e-6300-aabb-fc1ba6a7d57d
@@ -80,3 +80,7 @@ feature:
             oppure "Questo ordine non risulta ancora pagato: non è possibile richiedere un reso."
         - keyword: And
           text: ogni errore è collegato al suo campo con aria-describedby e annunciato con role="alert"
+  description:
+    - As a customer who has found my order
+    - I want choose which items to return, with the quantity and the reason
+    - So that I return only what I want and the shop knows why
