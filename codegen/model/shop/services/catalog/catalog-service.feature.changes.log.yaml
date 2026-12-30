@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-service.feature
-  updatedAt: '2026-12-10T10:28:21.026Z'
+  updatedAt: '2026-12-28T09:44:05.992Z'
 changes:
   - changedAt: '2026-12-03T15:15:41.819Z'
     ref: CTLG-SRVC-43SHQF
@@ -340,4 +340,11 @@ changes:
     offset: 0
     before: '  @id(CTLG-SRVC-9ESTH5) @functional @c4-container'
     after: '  @id(CTLG-SRVC-9ESTH5) @functional @c4-container @wiki(entity-b137290f-5344-d1c4-33e8-00889978ecd0)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:44:05.992Z'
+    ref: CTLG-SRVC-5NFRYK
+    constructType: Scenario
+    offset: 5
+    before: ''
+    after: null
     author: Maria230703 <maria.morgese.03@gmail.com>

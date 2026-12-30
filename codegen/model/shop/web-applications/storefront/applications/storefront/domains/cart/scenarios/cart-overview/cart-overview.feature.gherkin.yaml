@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-overview.feature
-  generatedAt: '2026-12-17T16:32:20.027Z'
+  generatedAt: '2026-12-28T12:54:25.421Z'
   copilotSessionId: 76ba0d48752c04a5f31db547be85a4b1
 feature:
   id: 6b01e275-5e8c-4fec-b619-0011244f8776
@@ -381,3 +381,75 @@ feature:
           text: I see a message that the total cannot be calculated
         - keyword: And
           text: I do not see the button "Vai al pagamento"
+    - id: CART-OVRV-2GZUP8
+      title: The cart page shows the purchase steps with Carrello as the current one
+      comments:
+        - The cart page shows the purchase steps, with the first one as the current step.
+        - Nella pagina del carrello si vedono i passi dell'acquisto e quello corrente è "Carrello".
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(CHCK-PYMN-DTLS-9JRMPB)
+      metadata:
+        createdAt: '2026-12-28T09:35:05.561Z'
+        updatedAt: '2026-12-28T09:35:05.561Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds 1 "Vaso Duna"
+        - keyword: When
+          text: I open the cart page
+        - keyword: Then
+          text: at the top of the page I see "Carrello → Dati e pagamento → Conferma"
+        - keyword: And
+          text: '"Carrello" is bold and marked as the current step for screen readers, not only by colour'
+        - keyword: And
+          text: '"Dati e pagamento" and "Conferma" are muted and are not links'
+    - id: CART-OVRV-66KAG2
+      title: Shipping and total when I tap Vai al pagamento
+      comments:
+        - Shipping and total are the same when the customer taps "Vai al pagamento".
+        - Toccando "Vai al pagamento" spedizione e totale sono quelli del riepilogo.
+      type: scenarioOutline
+      tags:
+        - functional
+        - c4-component
+        - traces(CART-OVRV-4KMT42)
+      metadata:
+        createdAt: '2026-12-28T12:54:25.397Z'
+        updatedAt: '2026-12-28T12:54:25.421Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the cart holds only "<product>" at <price> euro
+        - keyword: When
+          text: I tap "Vai al pagamento"
+        - keyword: Then
+          text: shipping costs <shipping> euro
+        - keyword: And
+          text: the total is <total> euro
+        - keyword: __raw__
+          text: 'Examples:'
+        - keyword: __raw__
+          text: '| product | price | shipping | total |'
+        - keyword: __raw__
+          text: '| Specchio Orbita | 119,00 | 0,00 | 119,00 |'
+        - keyword: __raw__
+          text: '| Vaso Duna | 34,00 | 4,90 | 38,90 |'

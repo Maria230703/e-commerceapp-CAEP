@@ -1,6 +1,10 @@
 @c4-id:73548d12-849e-6300-aabb-fc1ba6a7d57d @c4-type:component @c4-level:3 @c4-ref:return-items
 Feature: Return request step 2: choose items and reason
 
+  As a customer who has found my order
+  I want choose which items to return, with the quantity and the reason
+  So that I return only what I want and the shop knows why
+
   @id(RESI-E-RCSS-72DMB3) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
   Scenario: Passo 2: scegliere gli articoli e il motivo
     Given ho trovato il mio ordine

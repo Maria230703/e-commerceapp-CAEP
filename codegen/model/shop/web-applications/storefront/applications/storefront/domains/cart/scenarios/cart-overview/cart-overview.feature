@@ -104,3 +104,26 @@ Feature: Cart page
     When I open the cart
     Then I see a message that the total cannot be calculated
     And I do not see the button "Vai al pagamento"
+
+  # The cart page shows the purchase steps, with the first one as the current step.
+  # Nella pagina del carrello si vedono i passi dell'acquisto e quello corrente è "Carrello".
+  @id(CART-OVRV-2GZUP8) @functional @c4-component @traces(CHCK-PYMN-DTLS-9JRMPB)
+  Scenario: The cart page shows the purchase steps with Carrello as the current one
+    Given the cart holds 1 "Vaso Duna"
+    When I open the cart page
+    Then at the top of the page I see "Carrello → Dati e pagamento → Conferma"
+    And "Carrello" is bold and marked as the current step for screen readers, not only by colour
+    And "Dati e pagamento" and "Conferma" are muted and are not links
+
+  # Shipping and total are the same when the customer taps "Vai al pagamento".
+  # Toccando "Vai al pagamento" spedizione e totale sono quelli del riepilogo.
+  @id(CART-OVRV-66KAG2) @functional @c4-component @traces(CART-OVRV-4KMT42)
+  Scenario Outline: Shipping and total when I tap Vai al pagamento
+    Given the cart holds only "<product>" at <price> euro
+    When I tap "Vai al pagamento"
+    Then shipping costs <shipping> euro
+    And the total is <total> euro
+    Examples:
+    | product | price | shipping | total |
+    | Specchio Orbita | 119,00 | 0,00 | 119,00 |
+    | Vaso Duna | 34,00 | 4,90 | 38,90 |

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-state.feature
-  generatedAt: '2026-12-17T16:32:19.693Z'
+  generatedAt: '2026-12-28T09:35:51.718Z'
   copilotSessionId: 81e72b0f24e1f8dbe3c06b4af541ceff
 feature:
   id: cff99a23-ec0d-410f-8a52-29b4b0411801
@@ -131,7 +131,7 @@ feature:
         - c4-component
       metadata:
         createdAt: '2026-12-03T15:18:13.105Z'
-        updatedAt: '2026-12-03T15:18:13.105Z'
+        updatedAt: '2026-12-28T09:35:51.725Z'
         aiGeneratedAt: '2026-12-15T14:37:56.709Z'
         aiStartedAt: '2026-12-15T14:37:56.709Z'
         aiEndedAt: '2026-12-15T14:37:56.709Z'
@@ -155,7 +155,7 @@ feature:
         - keyword: And
           text: the message is announced to screen readers and covers no other control
         - keyword: And
-          text: the same confirmation appears when adding from the product page or the favourites
+          text: the same confirmation appears when adding from the product page, the favourites or the frame configurator
         - keyword: And
           text: the button stays where it is
         - keyword: And

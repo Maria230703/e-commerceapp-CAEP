@@ -1,13 +1,17 @@
 version: 1
 document:
   sourceFeature: frame-photo.feature
-  generatedAt: '2026-12-17T16:28:41.599Z'
+  generatedAt: '2026-12-29T10:15:21.627Z'
   copilotSessionId: cf8746fafbd2843adf93c6d3052979c6
 feature:
   id: 88f3e60a-7184-4e5a-830c-c597399f6d14
   createdAt: '2026-12-17T16:28:11.004Z'
-  updatedAt: '2026-12-17T16:28:11.004Z'
+  updatedAt: '2026-12-29T10:15:21.379Z'
   title: 'Crea la tua cornice: photo to print'
+  description:
+    - As a customer configuring a custom frame
+    - I want upload my own photo to be printed in the frame
+    - So that the frame I order shows my picture
   tags:
     - c4-id:869e658e-7414-041e-26df-67616d557dec
     - c4-type:component
@@ -23,7 +27,7 @@ feature:
         - wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)
       metadata:
         createdAt: '2026-12-17T16:28:40.777Z'
-        updatedAt: '2026-12-17T16:28:40.777Z'
+        updatedAt: '2026-12-29T10:15:21.451Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -33,6 +37,8 @@ feature:
         aiErrorTotal: 0
         aiRevisionCount: 0
       steps:
+        - keyword: Given
+          text: apro il configuratore della cornice e non ho caricato nessuna foto
         - keyword: When
           text: guardo l'anteprima
         - keyword: Then
@@ -50,7 +56,7 @@ feature:
         - wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)
       metadata:
         createdAt: '2026-12-17T16:28:40.777Z'
-        updatedAt: '2026-12-17T16:28:40.777Z'
+        updatedAt: '2026-12-29T10:15:21.496Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -60,6 +66,8 @@ feature:
         aiErrorTotal: 0
         aiRevisionCount: 0
       steps:
+        - keyword: Given
+          text: sto configurando una cornice e non ho caricato nessuna foto
         - keyword: When
           text: carico il file "<file>"
         - keyword: Then
@@ -87,7 +95,7 @@ feature:
         - wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)
       metadata:
         createdAt: '2026-12-17T16:28:40.777Z'
-        updatedAt: '2026-12-17T16:28:40.777Z'
+        updatedAt: '2026-12-29T10:15:21.533Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -97,6 +105,8 @@ feature:
         aiErrorTotal: 0
         aiRevisionCount: 0
       steps:
+        - keyword: Given
+          text: sto configurando una cornice e non ho caricato nessuna foto
         - keyword: When
           text: carico il file "documento.pdf"
         - keyword: Then
@@ -112,7 +122,7 @@ feature:
         - wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)
       metadata:
         createdAt: '2026-12-17T16:28:40.777Z'
-        updatedAt: '2026-12-17T16:28:40.777Z'
+        updatedAt: '2026-12-29T10:15:21.567Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -122,6 +132,8 @@ feature:
         aiErrorTotal: 0
         aiRevisionCount: 0
       steps:
+        - keyword: Given
+          text: sto configurando una cornice e non ho caricato nessuna foto
         - keyword: When
           text: carico il file "panorama.jpg" da 12 MB
         - keyword: Then
@@ -137,7 +149,7 @@ feature:
         - wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)
       metadata:
         createdAt: '2026-12-17T16:28:40.777Z'
-        updatedAt: '2026-12-17T16:28:40.777Z'
+        updatedAt: '2026-12-29T10:15:21.600Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -147,6 +159,8 @@ feature:
         aiErrorTotal: 0
         aiRevisionCount: 0
       steps:
+        - keyword: Given
+          text: ho aperto il configuratore della cornice e non ho fatto nessuna scelta
         - keyword: When
           text: carico il file "mare.jpg"
         - keyword: Then
@@ -189,7 +203,7 @@ feature:
         - wiki(entity-dc487e23-0a3f-05ad-a17e-92db88a7daab)
       metadata:
         createdAt: '2026-12-17T16:28:40.777Z'
-        updatedAt: '2026-12-17T16:28:40.777Z'
+        updatedAt: '2026-12-29T10:15:21.635Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -199,6 +213,8 @@ feature:
         aiErrorTotal: 0
         aiRevisionCount: 0
       steps:
+        - keyword: Given
+          text: sto configurando una cornice e non ho caricato nessuna foto
         - keyword: When
           text: guardo il riepilogo
         - keyword: Then

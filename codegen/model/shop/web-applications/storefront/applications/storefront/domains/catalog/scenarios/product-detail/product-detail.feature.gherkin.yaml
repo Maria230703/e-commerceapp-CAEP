@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-detail.feature
-  generatedAt: '2026-12-10T16:18:13.420Z'
+  generatedAt: '2026-12-28T12:54:14.653Z'
   copilotSessionId: 0305ce60c6682bd6251923d7216f3e69
 feature:
   id: 950dbc5e-b893-45b1-aa50-8d9774138b8c
@@ -90,7 +90,7 @@ feature:
         - wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
-        updatedAt: '2026-12-10T10:29:54.915Z'
+        updatedAt: '2026-12-28T12:54:14.731Z'
         aiGeneratedAt: '2026-12-15T13:55:39.283Z'
         aiStartedAt: '2026-12-15T13:50:08.657Z'
         aiEndedAt: '2026-12-15T13:55:39.283Z'
@@ -108,7 +108,9 @@ feature:
         - keyword: When
           text: I read the product information
         - keyword: Then
-          text: I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:"
+          text: >-
+            I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:", with the row
+            "Colore:" between "Dimensioni:" and "Provenienza:" only for a product that has a colour
         - keyword: And
           text: each row is its label in bold followed by its value in muted text
         - keyword: And
@@ -116,27 +118,39 @@ feature:
             Descrizione is "<description>", Materiali "<materials>", Dimensioni "<dimensions>" and Provenienza "Made in
             Italy"
         - keyword: And
+          text: >-
+            Colore is "<colour>" when the product has one, and when the column reads "none" there is no "Colore:" row,
+            as the colour row requirement says
+        - keyword: And
           text: the rows are at the bottom of the right column, below "Aggiungi" and the heart
         - keyword: __raw__
           text: 'Examples:'
         - keyword: __raw__
-          text: '| name | description | materials | dimensions |'
+          text: '| name | description | materials | dimensions | colour |'
         - keyword: __raw__
           text: >-
             | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina
-            in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |
+            in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |
         - keyword: __raw__
           text: >-
             | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro
-            pancia 22 cm, imboccatura 13 cm, base 11 cm |
+            pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |
         - keyword: __raw__
           text: >-
             | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in
-            sughero, ganci in acciaio | 40 x 60 cm |
+            sughero, ganci in acciaio | 40 x 60 cm | none |
         - keyword: __raw__
           text: >-
             | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro |
-            altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |
+            altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |
+        - keyword: __raw__
+          text: >-
+            | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato |
+            diametro 100 cm | none |
+        - keyword: __raw__
+          text: >-
+            | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo
+            impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |
     - id: CTLG-PRDC-DTL-5NH7E7
       title: Back to the catalogue
       comments:
@@ -254,7 +268,7 @@ feature:
         - wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
       metadata:
         createdAt: '2026-12-03T15:17:31.998Z'
-        updatedAt: '2026-12-10T10:29:55.014Z'
+        updatedAt: '2026-12-28T09:44:05.866Z'
         aiGeneratedAt: null
         aiStartedAt: '2026-12-15T13:50:08.761Z'
         aiEndedAt: '2026-12-15T13:56:13.472Z'
@@ -281,6 +295,10 @@ feature:
           text: right below the link are "Aggiungi" and the heart
         - keyword: And
           text: the product information comes after them at the bottom of the right column
+        - keyword: And
+          text: >-
+            on narrow screens, with a single column, the product information is at the bottom of the page, below
+            "Aggiungi" and the heart
     - id: CTLG-PRDC-DTL-88UNEJ
       title: Title, price and Aggiungi are visible without scrolling
       comments:
@@ -354,12 +372,10 @@ feature:
         - keyword: And
           text: the header, top bar and footer are shown as on every page
     - id: CTLG-PRDC-DTL-37BJAX
-      title: The free-returns link under the price is inert for now
+      title: The free-returns link under the price opens Resi e recesso
       comments:
-        - >-
-          The "Reso gratuito entro 14 giorni" link is shown on every product page but does nothing yet; later it opens
-          "Resi e recesso".
-        - Il link del reso gratuito c'è ma per ora non porta da nessuna parte; poi aprirà Resi e recesso.
+        - The free-returns link under the price is active and opens the page "Resi e recesso".
+        - 'Il link "Reso gratuito entro 14 giorni" sotto il prezzo funziona: porta alla pagina Resi e recesso.'
       type: scenario
       tags:
         - functional
@@ -367,7 +383,7 @@ feature:
         - wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
       metadata:
         createdAt: '2026-12-10T10:29:55.134Z'
-        updatedAt: '2026-12-10T10:29:55.134Z'
+        updatedAt: '2026-12-28T09:33:24.515Z'
         aiGeneratedAt: null
         aiStartedAt: '2026-12-15T13:50:08.870Z'
         aiEndedAt: '2026-12-15T13:56:13.603Z'
@@ -389,11 +405,9 @@ feature:
         - keyword: Then
           text: I read "Reso gratuito entro 14 giorni" as an underlined link in the text colour
         - keyword: And
-          text: >-
-            in this release tapping it changes nothing and I stay on the product page, because the returns pages are a
-            later block
+          text: tapping it opens the page "Resi e recesso"
         - keyword: And
-          text: when those pages exist the link will open the page "Resi e recesso"
+          text: the link sits between the price and the button "Aggiungi", as the order of the details requires
     - id: CTLG-PRDC-DTL-34MZ43
       title: Aggiungi and Aggiunto follow the cart
       comments:
@@ -509,3 +523,34 @@ feature:
           text: I see the row "Colore:" with "bianco latte e arancione", between "Dimensioni:" and "Provenienza:"
         - keyword: And
           text: on the page of "Candela Vaniglia", which has no colour, there is no "Colore:" row
+    - id: CTLG-PRDC-DTL-9JTQCK
+      title: The back button sits above the two columns and is the only one
+      comments:
+        - The product page has a single secondary back button above its two columns, placed like on the other pages.
+        - Nella scheda il pulsante "← Torna al catalogo" sta sopra le due colonne ed è l'unico di ritorno.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(LYT-HDR-AND-LYT-6CV63V)
+      metadata:
+        createdAt: '2026-12-28T09:37:20.035Z'
+        updatedAt: '2026-12-28T09:37:20.035Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: I am on the page of "Vaso Duna"
+        - keyword: When
+          text: I look at the page
+        - keyword: Then
+          text: I see the button "← Torna al catalogo" above the two columns, in the same position as on the other pages
+        - keyword: And
+          text: it is the only back button of the page, in secondary style

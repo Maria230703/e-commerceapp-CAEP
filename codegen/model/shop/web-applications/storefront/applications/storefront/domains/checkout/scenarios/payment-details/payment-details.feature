@@ -47,12 +47,13 @@ Feature: Shipping data and payment choice
 
   # I can type the phone number and choose a European prefix such as +33.
   # Scelgo il prefisso europeo per il telefono.
-  @id(CHCK-PYMN-DTLS-2UA7HJ) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  @id(CHCK-PYMN-DTLS-2UA7HJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @functional @c4-component @traces(ORDR-ORDR-RLS-829XXP)
   Scenario: Phone with a European prefix
     Given I am on the payment page
     When I enter the phone number "3331234567"
     And I select the prefix "+33"
     Then the prefix "+33" is selected for the phone number
+    And the prefix list offers only the European prefixes of the Orders phone rules, with "Italia (+39)" selected at first
 
   # A postal code that is not 5 digits shows its message.
   # CAP sbagliato: messaggio.
@@ -94,7 +95,7 @@ Feature: Shipping data and payment choice
     Given I am on the cart page, the payment page or after the order confirmation
     When I look at the top of the page
     Then I see "Carrello → Dati e pagamento → Conferma"
-    And the current step is bold and marked as current step for screen readers
+    And the current step is bold and marked as current step for screen readers, not only by colour
     And the current step is "Carrello" in the cart, "Dati e pagamento" in the payment page and "Conferma" after confirmation
 
   # "Carrello" is a link while the form is untouched, stops being one as soon as I enter data or choose a method, and no step is a link after confirmation.
@@ -132,7 +133,7 @@ Feature: Shipping data and payment choice
 
   # A phone number that is not 6 to 15 digits shows its message as I type.
   # Telefono sbagliato: messaggio mentre scrivo.
-  @id(CHCK-PYMN-DTLS-2HCARD) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  @id(CHCK-PYMN-DTLS-2HCARD) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ) @traces(ORDR-ORDR-RLS-7SXFPH)
   Scenario Outline: Malformed phone number
     Given I am on the payment page
     When I enter the phone number "<number>"
@@ -156,7 +157,7 @@ Feature: Shipping data and payment choice
 
   # In English or Spanish all fixed texts of the payment page, including placeholders, labels, screen reader names and messages from Orders, are translated; names, codes and amounts are not.
   # Pagamento tradotto in inglese e spagnolo, anche i messaggi del server.
-  @id(CHCK-PYMN-DTLS-6Q7RFD) @non-functional @c4-component @traces(LNGG-STT-8DN3DY) @traces(LNGG-STT-9JBSY7) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)
+  @id(CHCK-PYMN-DTLS-6Q7RFD) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @non-functional @c4-component @traces(LNGG-STT-8DN3DY)
   Scenario Outline: Every text of the payment page is translated
     Given the site is in English or Spanish
     When I open the payment page and trigger its messages

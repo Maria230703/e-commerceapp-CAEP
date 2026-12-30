@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: product-detail.feature
-  updatedAt: '2026-12-15T13:56:13.603Z'
+  updatedAt: '2026-12-28T12:54:14.778Z'
 changes:
   - changedAt: '2026-12-03T15:17:32.191Z'
     ref: CTLG-PRDC-DTL-9S33AH
@@ -795,3 +795,318 @@ changes:
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Link inerte
       sotto il prezzo: visto dal vivo (l'indirizzo non cambia), ma nessun test lo cita; manca il banco di prova per le
       pagine di stato.
+  - changedAt: '2026-12-28T09:33:24.545Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: The free-returns link under the price is inert for now'
+    after: '  Scenario: The free-returns link under the price opens Resi e recesso'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:33:24.545Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 5
+    before: '    And in this release tapping it changes nothing and I stay on the product page, because the returns pages are a later block'
+    after: '    And tapping it opens the page "Resi e recesso"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:33:24.545Z'
+    ref: CTLG-PRDC-DTL-37BJAX
+    constructType: Scenario
+    offset: 6
+    before: '    And when those pages exist the link will open the page "Resi e recesso"'
+    after: '    And the link sits between the price and the button "Aggiungi", as the order of the details requires'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:33:24.602Z'
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 8
+    before: '  # The "Reso gratuito entro 14 giorni" link is shown on every product page but does nothing yet; later it opens "Resi e recesso".'
+    after: '  # The free-returns link under the price is active and opens the page "Resi e recesso".'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:33:24.602Z'
+    ref: CTLG-PRDC-DTL-4GKM3W
+    constructType: Scenario
+    offset: 9
+    before: '  # Il link del reso gratuito c''è ma per ora non porta da nessuna parte; poi aprirà Resi e recesso.'
+    after: '  # Il link "Reso gratuito entro 14 giorni" sotto il prezzo funziona: porta alla pagina Resi e recesso.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.024Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 9
+    before: '    | name | description | materials | dimensions |'
+    after: '      | name | description | materials | dimensions |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.024Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 10
+    before: '    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    after: '      | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.024Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 11
+    before: '    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    after: '      | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.024Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 12
+    before: '    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    after: '      | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.024Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 13
+    before: '    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    after: '      | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.024Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 14
+    before: null
+    after: '      | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.024Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 15
+    before: null
+    after: '      | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.069Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 9
+    before: '      | name | description | materials | dimensions |'
+    after: '    | name | description | materials | dimensions |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.069Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 10
+    before: '      | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    after: '    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.069Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 11
+    before: '      | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    after: '    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.069Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 12
+    before: '      | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    after: '    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.069Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 13
+    before: '      | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    after: '    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.069Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 14
+    before: '      | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm |'
+    after: '    | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.069Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 15
+    before: '      | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm |'
+    after: '    | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '  # The product page has a single secondary back button above its two columns, placed like on the other pages.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9GYCWP
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # Nella scheda il pulsante "← Torna al catalogo" sta sopra le due colonne ed è l''unico di ritorno.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9JTQCK
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-PRDC-DTL-9JTQCK) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9JTQCK
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: The back button sits above the two columns and is the only one'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9JTQCK
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am on the page of "Vaso Duna"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9JTQCK
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When I look at the page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9JTQCK
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see the button "← Torna al catalogo" above the two columns, in the same position as on the other pages'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9JTQCK
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And it is the only back button of the page, in secondary style'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:20.079Z'
+    ref: CTLG-PRDC-DTL-9JTQCK
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:44:05.886Z'
+    ref: CTLG-PRDC-DTL-3FFCKK
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    And on narrow screens, with a single column, the product information is at the bottom of the page, below "Aggiungi" and the heart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 4
+    before: '    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:"'
+    after: '    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:", with the row "Colore:" between "Dimensioni:" and "Provenienza:" only for a product that has a colour'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And Colore is "<colour>" when the product has one, and when the column reads "none" there is no "Colore:" row, as the colour row requirement says'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 10
+    before: '    | name | description | materials | dimensions |'
+    after: '      | name | description | materials | dimensions | colour |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 11
+    before: '    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |'
+    after: '      | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 12
+    before: '    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |'
+    after: '      | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 13
+    before: '    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |'
+    after: '      | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 14
+    before: '    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |'
+    after: '      | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 15
+    before: '    | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm |'
+    after: '      | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.768Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 16
+    before: '    | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm |'
+    after: '      | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 10
+    before: '      | name | description | materials | dimensions | colour |'
+    after: '    | name | description | materials | dimensions | colour |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 11
+    before: '      | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |'
+    after: '    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 12
+    before: '      | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |'
+    after: '    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 13
+    before: '      | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm | none |'
+    after: '    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 14
+    before: '      | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |'
+    after: '    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 15
+    before: '      | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm | none |'
+    after: '    | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:14.778Z'
+    ref: CTLG-PRDC-DTL-69R8ZY
+    constructType: Scenario
+    offset: 16
+    before: '      | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |'
+    after: '    | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |'
+    author: Maria230703 <maria.morgese.03@gmail.com>

@@ -137,3 +137,19 @@ Feature: Order placement and quote
     Given an order of 1 "vaso-duna" placed when its price is 3400 cents
     When the Catalog price changes later
     Then the stored order line still shows unit price 3400 cents
+
+  @id(PGMN-EST-ORDN-PEC-070) @functional @c4-component @foto @wiki(entity-293ee5c7-88da-9556-bb12-1387715017d0)
+  Scenario: La foto da stampare arriva al negozio
+    Given nel carrello c'è una cornice con la foto "mare.jpg"
+    And ho pagato con successo
+    When guardo l'ordine
+    Then l'ordine riporta la foto "mare.jpg" da stampare su carta fotografica
+
+  # As for catalogue products, the price of a custom frame always comes from the Catalog, never from the browser.
+  # Anche per la cornice il prezzo viene sempre dal Catalog, mai dal browser.
+  @id(ORDR-ORDR-PLCM-47BSZ6) @functional @c4-component @traces(ORDR-ORDR-PLCM-7R8S7C) @traces(ORDR-CTLG-CLNT-93A8J3)
+  Scenario: A price sent by the browser for a custom frame is ignored
+    Given a request for 2 custom frames of size 13x18, profile "Classico" and mat "Bianco" that also claims a unit price of 1 cent
+    When the cart is quoted or the order is placed
+    Then the line has unit price 3090 cents, calculated by the Catalog from the options
+    And the subtotal is 6180 cents

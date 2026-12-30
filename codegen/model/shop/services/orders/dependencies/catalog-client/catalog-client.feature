@@ -32,3 +32,12 @@ Feature: Catalog client of the Orders service
     When an order is placed
     Then the request fails with a service-unavailable error
     And no order is stored
+
+  # Orders asks the Catalog, with the frame options, for the price of each custom frame line.
+  # Orders chiede al Catalog, con le opzioni, il prezzo di ogni riga cornice.
+  @id(ORDR-CTLG-CLNT-9Q54DR) @functional @c4-component @traces(ORDR-CTLG-CLNT-93A8J3)
+  Scenario: A custom frame line is priced by the Catalog from its options
+    Given the Catalog prices a custom frame of size 13x18, profile "Classico" and mat "Bianco" at 3090 cents
+    When the Orders service prices 2 of those custom frames
+    Then the line has unit price 3090 and quantity 2, as the Catalog answered
+    And the price is never taken from the request

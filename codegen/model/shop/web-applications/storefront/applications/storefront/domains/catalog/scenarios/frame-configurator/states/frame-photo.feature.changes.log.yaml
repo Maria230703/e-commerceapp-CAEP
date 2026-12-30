@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: frame-photo.feature
-  updatedAt: '2026-12-17T16:28:41.678Z'
+  updatedAt: '2026-12-29T10:15:21.644Z'
 changes:
   - changedAt: '2026-12-17T16:28:41.571Z'
     author: caip-composer
@@ -562,4 +562,46 @@ changes:
     offset: 6
     before: null
     after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-29T10:15:21.467Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-010
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given apro il configuratore della cornice e non ho caricato nessuna foto'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-29T10:15:21.503Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-020
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given sto configurando una cornice e non ho caricato nessuna foto'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-29T10:15:21.539Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-030
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given sto configurando una cornice e non ho caricato nessuna foto'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-29T10:15:21.576Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-040
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given sto configurando una cornice e non ho caricato nessuna foto'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-29T10:15:21.610Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-050
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given ho aperto il configuratore della cornice e non ho fatto nessuna scelta'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-29T10:15:21.644Z'
+    ref: STMP-DLL-PRPR-FOTO-JUL-070
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given sto configurando una cornice e non ho caricato nessuna foto'
     author: Maria230703 <maria.morgese.03@gmail.com>

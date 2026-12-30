@@ -126,4 +126,4 @@ Feature: Compra il look: shoppable room scene on Scopri
     Then each point is a button whose label includes the product name, for example "Mostra Lampada Lume", and it states whether it is open
     And pressing Tab after the open point reaches the pill button with the name
     And the open state is recognisable by the symbol "×", not only by colour
-    And the names come from the product data
+    And the names come from the product data and are translated like the rest of the site

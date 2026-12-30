@@ -1,6 +1,10 @@
 @c4-id:a840c168-1a05-4dea-ab14-a2197ee5202f @c4-type:component @c4-level:3 @c4-ref:frame-configurator
 Feature: Crea la tua cornice: frame configurator
 
+  As a customer
+  I want configure a custom frame with size, profile, mat and my own photo
+  So that I see the price and the result before adding it to the cart
+
   @id(RESI-E-RCSS-8WN4V9) @functional @c4-component @wiki(entity-3cefbedd-3090-8275-b84d-9096dd792b31)
   Scenario: Le cornici personalizzate sono segnalate come non rendibili
     Given sono nel configuratore della cornice o ho una cornice personalizzata nel carrello
@@ -82,3 +86,23 @@ Feature: Crea la tua cornice: frame configurator
     Then il pulsante mostra "Aggiungi al carrello"
     And dopo averlo toccato mostra "Aggiunto al carrello"
     And il testo per intero si legge dentro il pulsante, anche tradotto in inglese e spagnolo
+
+  # The configurator shows the price the Catalog calculates from the chosen options, with a single price table.
+  # Il configuratore mostra il prezzo calcolato dal Catalog, c'è una sola tabella dei prezzi.
+  @id(CTLG-FRM-CNFG-72324C) @functional @c4-component @traces(CTLG-SRVC-5NFRYK) @traces(PRSN-CRNC-TMM-040)
+  Scenario: The price shown is the price of the Catalog
+    Given I am configuring a custom frame with size 13x18, profile "Classico" and mat "Bianco"
+    When I look at the price
+    Then the price is 30,90 euro, the one the Catalog calculates for those options
+    And whenever I change size, profile or mat the price shown is the Catalog price of the new combination
+    And the page holds no price table of its own
+
+  # If the Catalog does not answer, the configurator hides the price, disables Aggiungi al carrello and offers Riprova.
+  # Se il Catalog non risponde: errore con Riprova, prezzo nascosto e Aggiungi al carrello disattivato.
+  @id(CTLG-FRM-CNFG-6M2R8S) @functional @c4-component @traces(CTLG-FRM-CNFG-72324C) @traces(CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-4XAT2D) @traces(CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7YH9SE)
+  Scenario: The price cannot be calculated: error with Riprova
+    Given I am configuring a custom frame and the Catalog does not answer
+    When the page asks the price of the chosen options
+    Then I see the message "Non è stato possibile calcolare il prezzo" announced to screen readers, and the button "Riprova"
+    And no price is shown and the button "Aggiungi al carrello" is disabled
+    And when the Catalog answers again and I tap "Riprova", the message and "Riprova" disappear, the price of the chosen options is shown and "Aggiungi al carrello" is enabled

@@ -28,6 +28,7 @@ Feature: Product page gallery
     When I look at the gallery
     Then I see photo 1
     And I see the navigation arrows and <photos> thumbnails
+    And I can read the product description, in the row "Descrizione:" of the product information
     Examples:
     | name | photos |
     | Lampada Lume | 4 |
@@ -48,9 +49,15 @@ Feature: Product page gallery
     Examples:
     | name | from | to |
     | Lampada Lume | 1 | 2 |
-    | Lampada Lume | 2 | 3 |
-    | Vaso Duna | 2 | 3 |
+    | Specchio Orbita | 1 | 2 |
+    | Portavaso Trama | 1 | 2 |
+    | Vaso Duna | 1 | 2 |
+    | Candela Vaniglia | 1 | 2 |
     | Cornice Atelier | 1 | 2 |
+    | Lampada Lume | 2 | 3 |
+    | Portavaso Trama | 2 | 3 |
+    | Vaso Duna | 2 | 3 |
+    | Candela Vaniglia | 2 | 3 |
 
   # From the last photo the right arrow returns to photo 1 and keeps the order.
   # Dopo l'ultima si riparte dalla prima.
@@ -59,11 +66,14 @@ Feature: Product page gallery
     Given I am looking at photo <last> of <last> of "<name>"
     When I tap the right arrow
     Then I see photo 1 of <last>
+    And the sliding goes on in the established order
     Examples:
     | name | last |
     | Lampada Lume | 4 |
     | Specchio Orbita | 2 |
     | Portavaso Trama | 3 |
+    | Vaso Duna | 3 |
+    | Candela Vaniglia | 3 |
     | Cornice Atelier | 2 |
 
   # The left arrow moves back one photo.
@@ -78,6 +88,9 @@ Feature: Product page gallery
     | name |
     | Lampada Lume |
     | Specchio Orbita |
+    | Portavaso Trama |
+    | Vaso Duna |
+    | Candela Vaniglia |
     | Cornice Atelier |
 
   # Tapping a thumbnail shows that photo in the main frame; the selected thumbnail is framed by a light border, as in the prototype.

@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: order-placement.feature
-  generatedAt: '2026-12-09T18:33:59.665Z'
+  generatedAt: '2026-12-28T09:44:06.059Z'
   copilotSessionId: 9edaa2e120eed39274cce7033fc96fd6
 feature:
   id: 64d9f3d2-7698-43f8-8e15-99d108beb289
@@ -458,3 +458,65 @@ feature:
           text: the Catalog price changes later
         - keyword: Then
           text: the stored order line still shows unit price 3400 cents
+    - id: PGMN-EST-ORDN-PEC-070
+      title: La foto da stampare arriva al negozio
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - foto
+        - wiki(entity-293ee5c7-88da-9556-bb12-1387715017d0)
+      metadata:
+        createdAt: '2026-12-28T09:34:54.788Z'
+        updatedAt: '2026-12-28T09:34:54.788Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+      steps:
+        - keyword: Given
+          text: nel carrello c'è una cornice con la foto "mare.jpg"
+        - keyword: And
+          text: ho pagato con successo
+        - keyword: When
+          text: guardo l'ordine
+        - keyword: Then
+          text: l'ordine riporta la foto "mare.jpg" da stampare su carta fotografica
+    - id: ORDR-ORDR-PLCM-47BSZ6
+      title: A price sent by the browser for a custom frame is ignored
+      comments:
+        - As for catalogue products, the price of a custom frame always comes from the Catalog, never from the browser.
+        - Anche per la cornice il prezzo viene sempre dal Catalog, mai dal browser.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(ORDR-ORDR-PLCM-7R8S7C)
+        - traces(ORDR-CTLG-CLNT-93A8J3)
+      metadata:
+        createdAt: '2026-12-28T09:44:06.027Z'
+        updatedAt: '2026-12-28T09:44:06.027Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: >-
+            a request for 2 custom frames of size 13x18, profile "Classico" and mat "Bianco" that also claims a unit
+            price of 1 cent
+        - keyword: When
+          text: the cart is quoted or the order is placed
+        - keyword: Then
+          text: the line has unit price 3090 cents, calculated by the Catalog from the options
+        - keyword: And
+          text: the subtotal is 6180 cents

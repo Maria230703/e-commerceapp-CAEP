@@ -68,7 +68,7 @@ Feature: Preferiti page
   # Tocco il cuore e l'articolo sparisce subito, senza conferma.
   @id(FVRT-OVRV-37KPMZ) @functional @c4-component @wiki(entity-f64c4fdd-c25b-3ada-007d-14910b43a279)
   Scenario: Remove from the list with the heart
-    Given "Vaso Duna" is a favourite and I am on the Preferiti page
+    Given "Vaso Duna" is a favourite and I am on the Preferiti page, where next to the name there is the black heart and beside it a single "Aggiungi" button
     When I tap the heart of "Vaso Duna"
     Then the heart becomes transparent
     And right after, "Vaso Duna" disappears from the list and from the favourites without asking confirmation

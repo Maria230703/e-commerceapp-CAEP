@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: favourites-overview.feature
-  updatedAt: '2026-12-15T14:37:57.806Z'
+  updatedAt: '2026-12-28T12:54:25.393Z'
 changes:
   - changedAt: '2026-12-09T18:33:58.211Z'
     ref: FVRT-OVRV-3F4AEB
@@ -225,3 +225,10 @@ changes:
       prodotto ha solo «← Torna al catalogo»: aperta dai preferiti non mostra «← Torna ai preferiti». Serve un 'torna
       indietro' che conosca la pagina di provenienza; non l'ho fatto perché fuori dal perimetro (scheda/galleria già
       chiuse).
+  - changedAt: '2026-12-28T12:54:25.393Z'
+    ref: FVRT-OVRV-37KPMZ
+    constructType: Scenario
+    offset: 2
+    before: '    Given "Vaso Duna" is a favourite and I am on the Preferiti page'
+    after: '    Given "Vaso Duna" is a favourite and I am on the Preferiti page, where next to the name there is the black heart and beside it a single "Aggiungi" button'
+    author: Maria230703 <maria.morgese.03@gmail.com>

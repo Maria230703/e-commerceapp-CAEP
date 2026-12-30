@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: frame-configurator.feature
-  updatedAt: '2026-12-17T16:28:41.565Z'
+  updatedAt: '2026-12-28T09:56:28.825Z'
 changes:
   - changedAt: '2026-12-17T16:28:41.172Z'
     author: caip-composer
@@ -635,6 +635,104 @@ changes:
     author: Maria230703 <maria.morgese.03@gmail.com>
   - changedAt: '2026-12-17T16:28:41.565Z'
     ref: CRRL-7NPEW3
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:53:37.707Z'
+    ref: feature:crea-la-tua-cornice-frame-configurator
+    constructType: Feature
+    offset: 3
+    before: null
+    after: '  As a customer'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:53:37.707Z'
+    ref: feature:crea-la-tua-cornice-frame-configurator
+    constructType: Feature
+    offset: 4
+    before: null
+    after: '  I want configure a custom frame with size, profile, mat and my own photo'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:53:37.707Z'
+    ref: feature:crea-la-tua-cornice-frame-configurator
+    constructType: Feature
+    offset: 5
+    before: null
+    after: '  So that I see the price and the result before adding it to the cart'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:53:37.707Z'
+    ref: feature:crea-la-tua-cornice-frame-configurator
+    constructType: Feature
+    offset: 6
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-72324C
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '  # If the Catalog does not answer, the configurator hides the price, disables Aggiungi al carrello and offers Riprova.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-72324C
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '  # Se il Catalog non risponde: errore con Riprova, prezzo nascosto e Aggiungi al carrello disattivato.'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-6M2R8S
+    constructType: Scenario
+    offset: 0
+    before: null
+    after: '  @id(CTLG-FRM-CNFG-6M2R8S) @functional @c4-component @traces(CTLG-FRM-CNFG-72324C) @traces(CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-4XAT2D) @traces(CHCK-PYMN-DTLS-PYMN-ORDR-SMMR-7YH9SE)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-6M2R8S
+    constructType: Scenario
+    offset: 1
+    before: null
+    after: '  Scenario: The price cannot be calculated: error with Riprova'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-6M2R8S
+    constructType: Scenario
+    offset: 2
+    before: null
+    after: '    Given I am configuring a custom frame and the Catalog does not answer'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-6M2R8S
+    constructType: Scenario
+    offset: 3
+    before: null
+    after: '    When the page asks the price of the chosen options'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-6M2R8S
+    constructType: Scenario
+    offset: 4
+    before: null
+    after: '    Then I see the message "Non è stato possibile calcolare il prezzo" announced to screen readers, and the button "Riprova"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-6M2R8S
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And no price is shown and the button "Aggiungi al carrello" is disabled'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-6M2R8S
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And when the Catalog answers again and I tap "Riprova", the message and "Riprova" disappear, the price of the chosen options is shown and "Aggiungi al carrello" is enabled'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:56:28.825Z'
+    ref: CTLG-FRM-CNFG-6M2R8S
     constructType: Scenario
     offset: 7
     before: null

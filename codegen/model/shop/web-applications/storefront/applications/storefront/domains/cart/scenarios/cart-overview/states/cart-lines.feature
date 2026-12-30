@@ -1,6 +1,10 @@
 @c4-id:d4bcb709-c01c-8e5a-c618-d0532753b702 @c4-type:component @c4-level:3 @c4-ref:cart-lines
 Feature: Cart page: lines
 
+  As a customer with products in my cart
+  I want each cart line to show its photo and let me save it to the favourites
+  So that I recognise what I am buying and can keep products for later
+
   # Each catalogue product line shows the first photo of the product as a 72x72 px rounded thumbnail left of the name, with the product name as alt text.
   # Ogni riga con un prodotto del catalogo ha la sua foto principale piccola, a sinistra del nome.
   @id(CART-OVRV-5GDXUH) @functional @c4-component @wiki(entity-ddeb8a31-22d7-3618-42e6-7fd6170ad86b)

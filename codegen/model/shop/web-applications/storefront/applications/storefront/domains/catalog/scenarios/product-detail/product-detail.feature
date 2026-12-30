@@ -31,16 +31,19 @@ Feature: Product page with image gallery
   Scenario Outline: Read the product information
     Given I am on the page of "<name>"
     When I read the product information
-    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:"
+    Then I see, in this order, the rows "Descrizione:", "Materiali:", "Dimensioni:" and "Provenienza:", with the row "Colore:" between "Dimensioni:" and "Provenienza:" only for a product that has a colour
     And each row is its label in bold followed by its value in muted text
     And Descrizione is "<description>", Materiali "<materials>", Dimensioni "<dimensions>" and Provenienza "Made in Italy"
+    And Colore is "<colour>" when the product has one, and when the column reads "none" there is no "Colore:" row, as the colour row requirement says
     And the rows are at the bottom of the right column, below "Aggiungi" and the heart
     Examples:
-    | name | description | materials | dimensions |
-    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm |
-    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm |
-    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm |
-    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g |
+    | name | description | materials | dimensions | colour |
+    | Lampada Lume | Paralume in lino e base in metallo. Luce calda e diffusa. | lino, metallo, porta lampadina in acciaio inox | altezza 45 cm, diametro paralume 28 cm, diametro base 16 cm | none |
+    | Vaso Duna | Ceramica smaltata a mano con finitura opaca. | ceramica smaltata | altezza 30 cm, diametro pancia 22 cm, imboccatura 13 cm, base 11 cm | bianco latte e arancione |
+    | Cornice Atelier | Profilo in plastica con vetro antiriflesso. | plastica, vetro antiriflesso, retro in sughero, ganci in acciaio | 40 x 60 cm | none |
+    | Candela Vaniglia | Cera vegetale in vasetto di vetro riutilizzabile. | cera vegetale, vasetto in vetro | altezza 10 cm, diametro 8,5 cm, peso della cera 275 g | none |
+    | Specchio Orbita | Specchio tondo con bordo sottile in metallo. | metallo, vetro, retro in truciolato | diametro 100 cm | none |
+    | Portavaso Trama | Intreccio in rattan naturale con fondo impermeabile. | rattan naturale, fondo impermeabile | diametro esterno 34 cm, diametro interno 27 cm, altezza 33 cm | none |
 
   # "← Torna al catalogo" returns to the Scopri page.
   # Torno al catalogo.
@@ -79,6 +82,7 @@ Feature: Product page with image gallery
     And right below the price is the link "Reso gratuito entro 14 giorni"
     And right below the link are "Aggiungi" and the heart
     And the product information comes after them at the bottom of the right column
+    And on narrow screens, with a single column, the product information is at the bottom of the page, below "Aggiungi" and the heart
 
   # At 1440 by 900 pixels title, price and "Aggiungi" fit on screen.
   # Titolo, prezzo e Aggiungi si vedono senza scorrere.
@@ -98,15 +102,15 @@ Feature: Product page with image gallery
     And the button "← Torna al catalogo" is still there and takes me to the Scopri page
     And the header, top bar and footer are shown as on every page
 
-  # The "Reso gratuito entro 14 giorni" link is shown on every product page but does nothing yet; later it opens "Resi e recesso".
-  # Il link del reso gratuito c'è ma per ora non porta da nessuna parte; poi aprirà Resi e recesso.
+  # The free-returns link under the price is active and opens the page "Resi e recesso".
+  # Il link "Reso gratuito entro 14 giorni" sotto il prezzo funziona: porta alla pagina Resi e recesso.
   @id(CTLG-PRDC-DTL-37BJAX) @functional @c4-component @wiki(entity-7fc46fb7-9952-0257-efac-d28eb6ee69c4)
-  Scenario: The free-returns link under the price is inert for now
+  Scenario: The free-returns link under the price opens Resi e recesso
     Given I am on the page of "Candela Vaniglia"
     When I look right below the price
     Then I read "Reso gratuito entro 14 giorni" as an underlined link in the text colour
-    And in this release tapping it changes nothing and I stay on the product page, because the returns pages are a later block
-    And when those pages exist the link will open the page "Resi e recesso"
+    And tapping it opens the page "Resi e recesso"
+    And the link sits between the price and the button "Aggiungi", as the order of the details requires
 
   # The product page button adds to and removes from the cart and always shows the cart's state; the cart rules are in the cart state requirements.
   # Aggiungi/Aggiunto sulla scheda segue il carrello, come altrove.
@@ -138,3 +142,12 @@ Feature: Product page with image gallery
     When I read the product information
     Then I see the row "Colore:" with "bianco latte e arancione", between "Dimensioni:" and "Provenienza:"
     And on the page of "Candela Vaniglia", which has no colour, there is no "Colore:" row
+
+  # The product page has a single secondary back button above its two columns, placed like on the other pages.
+  # Nella scheda il pulsante "← Torna al catalogo" sta sopra le due colonne ed è l'unico di ritorno.
+  @id(CTLG-PRDC-DTL-9JTQCK) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V)
+  Scenario: The back button sits above the two columns and is the only one
+    Given I am on the page of "Vaso Duna"
+    When I look at the page
+    Then I see the button "← Torna al catalogo" above the two columns, in the same position as on the other pages
+    And it is the only back button of the page, in secondary style

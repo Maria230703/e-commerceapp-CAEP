@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: header-and-layout.feature
-  generatedAt: '2026-12-10T17:10:11.945Z'
+  generatedAt: '2026-12-28T12:54:25.174Z'
   copilotSessionId: 53cc2de84f43d5ee40e6a8213539b2da
 feature:
   id: 7c801214-6d68-4bf9-9220-b912ac6667e0
@@ -143,7 +143,7 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-10T09:23:39.460Z'
+        updatedAt: '2026-12-28T09:37:31.371Z'
         aiGeneratedAt: null
         aiStartedAt: '2026-12-10T09:25:20.804Z'
         aiEndedAt: '2026-12-10T09:44:06.944Z'
@@ -157,7 +157,7 @@ feature:
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
-          text: 'I am on any page: Scopri, product page, cart, favourites or payment'
+          text: 'I am on any page: Scopri, product page, frame configurator, cart, favourites or payment'
         - keyword: When
           text: I look at the header
         - keyword: Then
@@ -294,7 +294,7 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-03T15:19:23.231Z'
+        updatedAt: '2026-12-28T09:37:31.412Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -306,15 +306,15 @@ feature:
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
-          text: 'I am on an inner page: product page, cart, favourites or payment'
+          text: 'I am on an inner page: product page, frame configurator, cart, favourites or payment'
         - keyword: When
           text: I look at the top of the page
         - keyword: Then
           text: I see a single back button, secondary style, above the title and in the same position on all pages
         - keyword: And
           text: >-
-            its text is "← Torna al catalogo" on the product page, cart and favourites, "← Torna ai preferiti" on a
-            product page opened from the favourites, "← Torna al carrello" on the payment page
+            its text is "← Torna al catalogo" on the product page, the frame configurator, cart and favourites, "← Torna
+            ai preferiti" on a product page opened from the favourites, "← Torna al carrello" on the payment page
         - keyword: And
           text: the payment page has no second back button
         - keyword: And
@@ -331,7 +331,7 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-03T15:19:23.231Z'
+        updatedAt: '2026-12-28T09:37:31.484Z'
         aiGeneratedAt: null
         aiStartedAt: null
         aiEndedAt: null
@@ -343,7 +343,7 @@ feature:
         author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
-          text: 'I am on any page: product page, cart, payment or favourites'
+          text: 'I am on any page: product page, frame configurator, cart, payment or favourites'
         - keyword: When
           text: I look at the page title
         - keyword: Then
@@ -364,7 +364,7 @@ feature:
         - wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
       metadata:
         createdAt: '2026-12-03T15:19:23.231Z'
-        updatedAt: '2026-12-10T17:10:11.952Z'
+        updatedAt: '2026-12-28T12:54:25.199Z'
         aiGeneratedAt: '2026-12-10T17:16:40.648Z'
         aiStartedAt: '2026-12-10T17:10:27.501Z'
         aiEndedAt: '2026-12-10T17:16:40.648Z'
@@ -390,6 +390,8 @@ feature:
             effettuato."
         - keyword: And
           text: the text uses the same font as the rest of the site
+        - keyword: And
+          text: the same text, translated, appears in English and in Spanish when I choose those languages
         - keyword: And
           text: >-
             the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except

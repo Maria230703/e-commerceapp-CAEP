@@ -15,7 +15,7 @@ Feature: Coupon message in the top bar
     Given I am on the home page
     When I look at the top bar
     Then I see in the centre the message "Primo acquisto: -10% con" followed by the coupon code "FirstPurchase"
-    And the message is there whatever the cart subtotal
+    And the message is there whatever the cart subtotal, in place of the former button "Coupon per te disponibile", which is no longer shown
 
   # The code is read from the Orders coupon info, so it is the same one the payment field accepts.
   # Il codice in alto è quello che accetta il pagamento.

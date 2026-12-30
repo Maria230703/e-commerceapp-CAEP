@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: payment-details.feature
-  updatedAt: '2026-12-10T17:03:49.398Z'
+  updatedAt: '2026-12-28T12:54:45.992Z'
 changes:
   - changedAt: '2026-12-03T15:18:50.083Z'
     ref: CHCK-PYMN-DTLS-7SGGEP
@@ -869,3 +869,38 @@ changes:
     after: >-
       AI elaboration failed · provider anthropic · model claude-sonnet-5-5 · revision 2 · error: <blocked> Etichette,
       nome del gruppo, aree da 44 px verificati dal vivo, ma nessun test lo cita: la pagina non ha uno spec di stato.
+  - changedAt: '2026-12-28T09:35:05.641Z'
+    ref: CHCK-PYMN-DTLS-9JRMPB
+    constructType: Scenario
+    offset: 5
+    before: '    And the current step is bold and marked as current step for screen readers'
+    after: '    And the current step is bold and marked as current step for screen readers, not only by colour'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:53:33.649Z'
+    ref: CHCK-PYMN-DTLS-2UA7HJ
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And the prefix list offers only the European prefixes of the Orders phone rules, with "Italia (+39)" selected at first'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:53:33.701Z'
+    ref: CHCK-PYMN-DTLS-2UA7HJ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-2UA7HJ) @functional @c4-component @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    after: '  @id(CHCK-PYMN-DTLS-2UA7HJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @functional @c4-component @traces(ORDR-ORDR-RLS-829XXP)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:53:33.741Z'
+    ref: CHCK-PYMN-DTLS-2HCARD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-2HCARD) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    after: '  @id(CHCK-PYMN-DTLS-2HCARD) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @functional @c4-component @traces(CHCK-PYMN-DTLS-2UA7HJ) @traces(ORDR-ORDR-RLS-7SXFPH)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:45.992Z'
+    ref: CHCK-PYMN-DTLS-6Q7RFD
+    constructType: Scenario
+    offset: 0
+    before: '  @id(CHCK-PYMN-DTLS-6Q7RFD) @non-functional @c4-component @traces(LNGG-STT-8DN3DY) @traces(LNGG-STT-9JBSY7) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55)'
+    after: '  @id(CHCK-PYMN-DTLS-6Q7RFD) @wiki(entity-0dc967e9-93e4-1643-8b96-8675b53fdd55) @non-functional @c4-component @traces(LNGG-STT-8DN3DY)'
+    author: Maria230703 <maria.morgese.03@gmail.com>

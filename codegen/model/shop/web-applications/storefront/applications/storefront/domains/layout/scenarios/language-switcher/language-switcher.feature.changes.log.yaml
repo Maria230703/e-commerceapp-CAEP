@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: language-switcher.feature
-  updatedAt: '2026-12-15T18:51:02.931Z'
+  updatedAt: '2026-12-28T12:54:25.127Z'
 changes:
   - changedAt: '2026-12-10T10:30:11.501Z'
     ref: LYT-LNGG-SWTC-9PJUER
@@ -207,4 +207,144 @@ changes:
     offset: 0
     before: '  @id(LYT-LNGG-SWTC-5QJX7X) @functional @c4-component'
     after: '  @id(LYT-LNGG-SWTC-5QJX7X) @functional @c4-component @wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:35:29.410Z'
+    ref: LYT-LNGG-SWTC-4DHX94
+    constructType: Scenario
+    offset: 6
+    before: '    And there is no green anywhere'
+    after: '    And there is no green in the button or in the menu: the only greens of the site are the mat options of the frame configurator (for example "Verde smeraldo") and the product illustrations'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:35:31.601Z'
+    ref: LYT-LNGG-SWTC-4DHX94
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-LNGG-SWTC-4DHX94) @functional @c4-component @wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b)'
+    after: '  @id(LYT-LNGG-SWTC-4DHX94) @wiki(entity-4dc026ed-b582-bbd1-cfac-167b7b6b6c6b) @functional @c4-component @traces(PLTT-E-FONT-3AQKRP)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 1
+    before: '  Scenario: Choosing a language switches the site'
+    after: '  Scenario Outline: Choosing a language switches the site'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 2
+    before: '    Given the site is in Italian and the language menu is open'
+    after: '    Given the site is in <current> and the language menu is open'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 3
+    before: '    When I choose "Inglese"'
+    after: '    When I choose "<choice>"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 4
+    before: '    Then the button shows "ENG" and the menu closes'
+    after: '    Then the button shows "<code>" and the menu closes'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 5
+    before: '    And every visible text of the built pages is in English, as the Language service requirements say'
+    after: '    And every visible text of the built pages is in <language>, as the Language service requirements say'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 8
+    before: null
+    after: '    Examples:'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 9
+    before: null
+    after: '      | current | choice | code | language |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 10
+    before: null
+    after: '      | Italian | Inglese | ENG | English |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 11
+    before: null
+    after: '      | Italian | Spagnolo | ESP | Spanish |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 12
+    before: null
+    after: '      | English | Italian | ITA | Italian |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.789Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 13
+    before: null
+    after: ''
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.829Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 7
+    before: ''
+    after: null
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.829Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 8
+    before: '      | current | choice | code | language |'
+    after: '    | current | choice | code | language |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.829Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 9
+    before: '      | Italian | Inglese | ENG | English |'
+    after: '    | Italian | Inglese | ENG | English |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.829Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 10
+    before: '      | Italian | Spagnolo | ESP | Spanish |'
+    after: '    | Italian | Spagnolo | ESP | Spanish |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.829Z'
+    ref: LYT-LNGG-SWTC-7E2GJ5
+    constructType: Scenario
+    offset: 11
+    before: '      | English | Italian | ITA | Italian |'
+    after: '    | English | Italian | ITA | Italian |'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:37:10.835Z'
+    ref: LYT-LNGG-SWTC-5QJX7X
+    constructType: Scenario
+    offset: 2
+    before: '    Given I am on the Scopri page, the cart or a product page'
+    after: '    Given I am on the Scopri page, the cart, Preferiti or a product page'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.127Z'
+    ref: LYT-LNGG-SWTC-9PJUER
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the button has a touch area of at least 44 pixels high and wide'
     author: Maria230703 <maria.morgese.03@gmail.com>

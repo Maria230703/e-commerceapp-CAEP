@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: catalog-client.feature
-  generatedAt: '2026-12-09T18:33:59.383Z'
+  generatedAt: '2026-12-28T09:44:06.016Z'
   copilotSessionId: ae8a51f90357704a95d2ec193374773f
 feature:
   id: 6863b307-763f-4f0c-b5d7-ef60175822d0
@@ -40,9 +40,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the Catalog holds "vaso-duna" at 3400 cents
@@ -71,9 +71,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the Catalog does not hold "divano-che-non-esiste"
@@ -102,9 +102,9 @@ feature:
         aiErrorCount: 0
         aiErrorTotal: 0
         aiRevisionCount: 1
-        author: Maria230703 <maria.morgese.03@gmail.com>
         aiProvider: anthropic
         aiModel: claude-sonnet-5-5
+        author: Maria230703 <maria.morgese.03@gmail.com>
       steps:
         - keyword: Given
           text: the Catalog service does not answer
@@ -114,3 +114,34 @@ feature:
           text: the request fails with a service-unavailable error
         - keyword: And
           text: no order is stored
+    - id: ORDR-CTLG-CLNT-9Q54DR
+      title: A custom frame line is priced by the Catalog from its options
+      comments:
+        - Orders asks the Catalog, with the frame options, for the price of each custom frame line.
+        - Orders chiede al Catalog, con le opzioni, il prezzo di ogni riga cornice.
+      type: scenario
+      tags:
+        - functional
+        - c4-component
+        - traces(ORDR-CTLG-CLNT-93A8J3)
+      metadata:
+        createdAt: '2026-12-28T09:44:05.997Z'
+        updatedAt: '2026-12-28T09:44:05.997Z'
+        aiGeneratedAt: null
+        aiStartedAt: null
+        aiEndedAt: null
+        aiEnabled: true
+        errorMessage: null
+        aiErrorCount: 0
+        aiErrorTotal: 0
+        aiRevisionCount: 0
+        author: Maria230703 <maria.morgese.03@gmail.com>
+      steps:
+        - keyword: Given
+          text: the Catalog prices a custom frame of size 13x18, profile "Classico" and mat "Bianco" at 3090 cents
+        - keyword: When
+          text: the Orders service prices 2 of those custom frames
+        - keyword: Then
+          text: the line has unit price 3090 and quantity 2, as the Catalog answered
+        - keyword: And
+          text: the price is never taken from the request

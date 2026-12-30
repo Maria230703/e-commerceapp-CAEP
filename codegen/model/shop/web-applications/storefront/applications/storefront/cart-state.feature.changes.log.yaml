@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: cart-state.feature
-  updatedAt: '2026-12-17T16:32:19.589Z'
+  updatedAt: '2026-12-28T09:35:51.738Z'
 changes:
   - changedAt: '2026-12-09T20:33:09.256Z'
     author: AI:anthropic/claude-sonnet-5-5
@@ -178,3 +178,10 @@ changes:
     offset: 0
     before: document 'carrello'
     after: moved from 'carrello' to 'cart-state'
+  - changedAt: '2026-12-28T09:35:51.738Z'
+    ref: CART-STT-389BX9
+    constructType: Scenario
+    offset: 7
+    before: '    And the same confirmation appears when adding from the product page or the favourites'
+    after: '    And the same confirmation appears when adding from the product page, the favourites or the frame configurator'
+    author: Maria230703 <maria.morgese.03@gmail.com>

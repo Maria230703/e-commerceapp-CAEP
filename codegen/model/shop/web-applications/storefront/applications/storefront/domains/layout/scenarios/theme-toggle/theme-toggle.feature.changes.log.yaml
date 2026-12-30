@@ -1,7 +1,7 @@
 version: 1
 document:
   sourceFeature: theme-toggle.feature
-  updatedAt: '2026-12-15T18:51:02.780Z'
+  updatedAt: '2026-12-28T12:54:25.159Z'
 changes:
   - changedAt: '2026-12-10T10:30:56.080Z'
     ref: LYT-THM-TGGL-6FA3ZW
@@ -103,4 +103,32 @@ changes:
     offset: 0
     before: '  @id(LYT-THM-TGGL-8WQKUQ) @functional @c4-component'
     after: '  @id(LYT-THM-TGGL-8WQKUQ) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:35:29.465Z'
+    ref: LYT-THM-TGGL-8WQKUQ
+    constructType: Scenario
+    offset: 5
+    before: null
+    after: '    And the only greens of the site are the mat options of the frame configurator (for example "Verde smeraldo") and the product illustrations, never this button'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T09:35:31.624Z'
+    ref: LYT-THM-TGGL-8WQKUQ
+    constructType: Scenario
+    offset: 0
+    before: '  @id(LYT-THM-TGGL-8WQKUQ) @functional @c4-component @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626)'
+    after: '  @id(LYT-THM-TGGL-8WQKUQ) @wiki(entity-75101dd6-c4d3-a753-ec5f-1ca3a2aa4626) @functional @c4-component @traces(PLTT-E-FONT-3AQKRP)'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.159Z'
+    ref: LYT-THM-TGGL-82GVHT
+    constructType: Scenario
+    offset: 6
+    before: null
+    after: '    And in night mode the site becomes dark with light texts that are still readable, as "Text stays readable in both modes" requires'
+    author: Maria230703 <maria.morgese.03@gmail.com>
+  - changedAt: '2026-12-28T12:54:25.159Z'
+    ref: LYT-THM-TGGL-82GVHT
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And back in day mode the site returns to the light colours'
     author: Maria230703 <maria.morgese.03@gmail.com>

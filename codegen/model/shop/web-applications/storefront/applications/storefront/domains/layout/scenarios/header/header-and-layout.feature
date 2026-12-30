@@ -42,7 +42,7 @@ Feature: Top bar, header and footer
   # Ricerca al centro con il suggerimento "Es. lampada, vaso..."; dalle pagine interne con Invio vado al catalogo.
   @id(LYT-HDR-AND-LYT-5WYKV4) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
   Scenario: Search sits in the centre of the header
-    Given I am on any page: Scopri, product page, cart, favourites or payment
+    Given I am on any page: Scopri, product page, frame configurator, cart, favourites or payment
     When I look at the header
     Then the search bar is in the centre and fills the space between the logo and the right buttons
     And while it is empty it shows the hint "Es. lampada, vaso..."
@@ -83,10 +83,10 @@ Feature: Top bar, header and footer
   # Un solo pulsante di ritorno sopra il titolo, col nome della destinazione.
   @id(LYT-HDR-AND-LYT-6CV63V) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
   Scenario: One back button above the title, saying where it goes
-    Given I am on an inner page: product page, cart, favourites or payment
+    Given I am on an inner page: product page, frame configurator, cart, favourites or payment
     When I look at the top of the page
     Then I see a single back button, secondary style, above the title and in the same position on all pages
-    And its text is "← Torna al catalogo" on the product page, cart and favourites, "← Torna ai preferiti" on a product page opened from the favourites, "← Torna al carrello" on the payment page
+    And its text is "← Torna al catalogo" on the product page, the frame configurator, cart and favourites, "← Torna ai preferiti" on a product page opened from the favourites, "← Torna al carrello" on the payment page
     And the payment page has no second back button
     And going back to the catalogue from a product page keeps the chosen filter
 
@@ -94,7 +94,7 @@ Feature: Top bar, header and footer
   # Un solo titolo principale per pagina.
   @id(LYT-HDR-AND-LYT-9P8YU2) @functional @c4-component @wiki(entity-17d5ff0e-0d76-63c8-7def-98b48df95bd4)
   Scenario: One main title per page
-    Given I am on any page: product page, cart, payment or favourites
+    Given I am on any page: product page, frame configurator, cart, payment or favourites
     When I look at the page title
     Then there is a single main title
     And the same text is not repeated in a second heading inside the page
@@ -108,4 +108,5 @@ Feature: Top bar, header and footer
     Then I see the footer with the links "Resi e recesso" and "Richiedi un reso"
     And below them I read: "Il sito è stato realizzato a scopo formativo e di creazione di un portfolio personale. Ogni articolo è stato creato tramite generazione di immagini con Gemini. Nessun acquisto reale può essere effettuato."
     And the text uses the same font as the rest of the site
+    And the same text, translated, appears in English and in Spanish when I choose those languages
     And the sentence does not appear on other pages, where the footer shows only the link "Resi e recesso", except the Preferiti page and the "Richiedi un reso" page, which also show "Richiedi un reso"

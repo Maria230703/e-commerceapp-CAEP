@@ -43,6 +43,7 @@ Feature: Favourites state in the browser
     Then the favourites change in the same way
     And the count in the header changes immediately
     And the change is announced to screen readers
+    And the buttons have complete labels, for example "Aggiungi Vaso Duna al carrello"
 
   # If the stored value cannot be read the favourites start empty and the page still works.
   # Se i dati salvati sono rovinati si riparte da zero senza errori.

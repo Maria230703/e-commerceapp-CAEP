@@ -9,7 +9,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # The form opens at "Trova l'ordine": back button, one title, steps, the two labelled fields in a narrower column and the full-width "Cerca ordine" button.
   # Si apre su "Trova l'ordine": ritorno, titolo, passi, due campi con etichetta e "Cerca ordine" a tutta larghezza.
-  @id(RTRN-RTRN-RQST-5TZWAX) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
+  @id(RTRN-RTRN-RQST-5TZWAX) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(LYT-HDR-AND-LYT-6CV63V) @traces(LYT-HDR-AND-LYT-9P8YU2)
   Scenario: Step 1 shows the title, the steps, the two fields and the search button
     Given I open the page "Richiedi un reso"
     When I look at the page
@@ -21,7 +21,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # At step 1 only "Trova l'ordine" is bold and marked as the current step; the other three are muted and are not links.
   # Al passo 1 solo "Trova l'ordine" è in grassetto e segnato come corrente; gli altri sono spenti e senza link.
-  @id(RTRN-RTRN-RQST-97GJWS) @functional @c4-component @traces(RESI-E-RCSS-4JZN3W) @traces(PSS-ACQS-985JD4) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
+  @id(RTRN-RTRN-RQST-97GJWS) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(RESI-E-RCSS-4JZN3W) @traces(CHCK-PYMN-DTLS-9JRMPB)
   Scenario: The steps show the current step in bold and the others muted
     Given I am at the step "Trova l'ordine"
     When I look at the steps
@@ -74,7 +74,7 @@ Feature: Richiedi un reso: step 1, find the order
 
   # A valid search sends number and email, trimmed, in a POST body; while it runs the button is disabled and reads "Ricerca in corso…".
   # Ricerca valida: dati ripuliti nel corpo di una POST; intanto il pulsante è spento e dice "Ricerca in corso…".
-  @id(RTRN-RTRN-RQST-6GUDEJ) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
+  @id(RTRN-RTRN-RQST-6GUDEJ) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(ORDR-RTRN-LKP-4K6BBP)
   Scenario: The search goes out once and the button shows it is working
     Given I typed an order number and an email, with spaces around them
     When I tap "Cerca ordine"
@@ -84,22 +84,24 @@ Feature: Richiedi un reso: step 1, find the order
 
   # When the order is found and can be returned I read its number and status and a "Continua" button takes me to "Scegli gli articoli".
   # Ordine trovato e rendibile: vedo numero e stato e "Continua" porta al passo 2.
-  @id(RTRN-RTRN-RQST-6UYDME) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(RESI-E-RCSS-72DMB3) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
+  @id(RTRN-RTRN-RQST-6UYDME) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(RESI-E-RCSS-72DMB3)
   Scenario: An order found for a return shows its status and lets me continue
-    Given the server found my order and a return can be requested
-    When the answer arrives
-    Then I read "Ordine N° <number> · Stato: <status>" with the current status, announced to screen readers as a status
+    Given I typed the order number and the email, the email perhaps in capitals or with spaces around it, and the server found my order and a return can be requested
+    When I tap "Cerca ordine" and the answer arrives
+    Then the number and the email travel in the body of a POST request and never in the address
+    And the email counts also when written in capitals or with spaces around it
+    And I read "Ordine N° <number> · Stato: <status>" with the current status, announced to screen readers as a status
     And I see the button "Continua" and no error
     And tapping "Continua" opens the step "Scegli gli articoli", where "Scegli gli articoli" becomes the current step
     And the found order is kept for the next steps
 
   # If no order matches I read "Non troviamo un ordine con questi dati." without learning which of the two is wrong; the fields keep what I typed.
   # Nessuna corrispondenza: messaggio generico, non si capisce quale dato è sbagliato; i campi restano compilati.
-  @id(RTRN-RTRN-RQST-4BW6SC) @functional @c4-component @traces(RESI-E-RCSS-8M69QQ) @traces(SRVR-NGZ-ORDN-E-RESI-7XTUR7) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db)
+  @id(RTRN-RTRN-RQST-4BW6SC) @wiki(entity-13cba259-fb5d-4e8c-472e-cbf3bc4936db) @functional @c4-component @traces(ORDR-RTRN-LKP-94TQNC)
   Scenario: A wrong number or email gives one generic message
     Given I typed an order number and an email that do not belong to the same order
     When I tap "Cerca ordine"
-    Then I read "Non troviamo un ordine con questi dati." once, under the two fields
+    Then I read "Non troviamo un ordine con questi dati." once, under the two fields, without knowing which of the two is wrong
     And both fields are marked invalid and linked to that message, announced as an alert
     And the focus goes to the field "Numero d'ordine" and both fields keep what I typed
     And I see no status line and no "Continua" button

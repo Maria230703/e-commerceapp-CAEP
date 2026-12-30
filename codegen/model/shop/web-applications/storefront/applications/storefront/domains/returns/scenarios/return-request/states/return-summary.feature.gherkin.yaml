@@ -6,7 +6,7 @@ document:
 feature:
   id: b5e03224-2f30-4490-bb42-2643ef1e0ec6
   createdAt: '2026-12-17T16:28:10.851Z'
-  updatedAt: '2026-12-17T16:28:10.851Z'
+  updatedAt: '2026-12-29T10:15:21.265Z'
   title: 'Return request step 3: summary and confirmation'
   tags:
     - c4-id:bcf16795-7a95-4b4f-0ef8-98fdbb7c98d6
@@ -43,3 +43,7 @@ feature:
             (etichetta simulata)" e l'avviso del prototipo
         - keyword: And
           text: toccando "Conferma reso" il pulsante diventa "Invio in corso…" e si disattiva finché il server risponde
+  description:
+    - As a customer asking for a return
+    - I want see a summary with the estimated refund before I confirm
+    - So that I know exactly what I am asking for

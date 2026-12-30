@@ -6,7 +6,7 @@ document:
 feature:
   id: bdabcf5c-6d4b-466f-8b26-e37cac593974
   createdAt: '2026-12-17T16:28:10.899Z'
-  updatedAt: '2026-12-17T16:28:10.899Z'
+  updatedAt: '2026-12-29T10:15:21.283Z'
   title: 'Return request step 4: return code'
   tags:
     - c4-id:c803742d-000f-a4d8-085d-ac6031b8dea7
@@ -45,3 +45,7 @@ feature:
           text: 'leggo "Nel prototipo non viene inviata nessuna email: conserva il codice"'
         - keyword: And
           text: trovo il pulsante "Torna al catalogo"
+  description:
+    - As a customer who has confirmed a return
+    - I want see the return code and what to do next
+    - So that I can follow the return and send the items back

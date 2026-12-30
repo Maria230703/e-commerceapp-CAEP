@@ -1,0 +1,12 @@
+version: 1
+document:
+  sourceFeature: favourites-state.feature
+  updatedAt: '2026-12-28T09:39:12.730Z'
+changes:
+  - changedAt: '2026-12-28T09:39:12.730Z'
+    ref: FVRT-STT-327QSG
+    constructType: Scenario
+    offset: 7
+    before: null
+    after: '    And the buttons have complete labels, for example "Aggiungi Vaso Duna al carrello"'
+    author: Maria230703 <maria.morgese.03@gmail.com>
